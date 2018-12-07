@@ -25,10 +25,10 @@ This module will enable staff to create or update reports at any time.  The repo
 The module will in the future include the ability to configure dashboards that render data on charts and maps.  This will enable the option to present data visually in a way that helps to make decisions.
 
 # User roles 
- - Kwantu uses roles to determine what a user can and cannot do. Any user can be associated with one or more role. Once defined, roles can be given permission to view, edit or delete any content, page or component on your system. This gives you the ability to define granular access.
+Kwantu uses roles to determine what a user can and cannot do. Any user can be associated with one or more role. Once defined, roles can be given permission to view, edit or delete any content, page or component on your system. This gives you the ability to define granular access.
 
 # Taxonomy
- - The taxonomy component is used to manage pre-defined lists of keywords. Taxonomies are an important part of your information architecture. They ensure that different members of your team are cross-referencing data they collect in the same way. For example, you might create a taxonomy listing a set of age ranges, places or types of stakeholders. Using taxonomies makes your analysis faster, as your data is already coded.
+The taxonomy component is used to manage pre-defined lists of keywords. Taxonomies are an important part of your information architecture. They ensure that different members of your team are cross-referencing data they collect in the same way. For example, you might create a taxonomy listing a set of age ranges, places or types of stakeholders. Using taxonomies makes your analysis faster, as your data is already coded.
 
 # Linkages
 The linkages component is used to link two objects and define a relationship between them. For example, you could link two contact forms and define one as being the sister of the other. The linkages component lets users choose from a taxonomy to select which relationship they want to specify between two objects.
