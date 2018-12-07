@@ -12,40 +12,40 @@ Welcome to our configuration documentation for the Kwantu platform.
 
 ## General architecture and concepts
 
-Entity list
-Entity relationships
+* Entity list
+* Entity relationships
 
 ## Communities
 
-Roles
-Permissions
-Languages
-Taxonomies
-Logos
-Core apps
+* Roles
+* Permissions
+* Languages
+* Taxonomies
+* Logos
+* Core apps
 
 ## Apps
 
-[Modules](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology)
-Versioning
-Pages
-Roles
-Permissions
-Workflow
-Data objects
-Taxonomies
-Searches
-Languages
+* [Modules](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology)
+* Versioning
+* Pages
+* Roles
+* Permissions
+* Workflow
+* Data objects
+* Taxonomies
+* Searches
+* Languages
 
 ## Data registry
 
-Interoperability
-Shared apps
-Shared resources
-Shared data
+* Interoperability
+* Shared apps
+* Shared resources
+* Shared data
 
 ## Installation and upgrade
 
-Server requirements
-Installation
-Upgrade
+* Server requirements
+* Installation
+* Upgrade
