@@ -11,18 +11,18 @@ In cases where a default title is set, the workflow may then update that title b
 
 Each workflow process has an instanceTitle block where the behaviour for instantiation is defined.  Please see the example below:
 
-```javascript
-var s = ""instanceTitle": {
+```
+"instanceTitle": {
                                 "message": {
                                     "i18n": {
-                                        "en": "Prompt text for user goes here",
+                                        "pt": "Digite o nome do perfil do distrito",
+                                        "en": "Please enter the name for the district profile",
                                         "_id": "uuid"
                                     }
                                 },
                                 "_label": "Title",
                                 "_show": false
-                            },";
-alert(s);
+                            },
 ```
 
 This example has the following parameters.
@@ -31,7 +31,6 @@ This example has the following parameters.
 | ------------- |:-------------:| -----:|
 | message      | A message shown to the user prompting them to enter a name for the workflow.  This may be entered in one or more languages. | "en": "Prompt text for user goes here" |
 | _show     | Determines if the prompt to enter a title is shown or not.      | true or false |
-| zebra stripes | are neat      |    $1 |
 
 
 
