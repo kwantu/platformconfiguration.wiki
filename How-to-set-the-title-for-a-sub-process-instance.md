@@ -13,16 +13,16 @@ Each workflow process has an instanceTitle block where the behaviour for instant
 
 ```javascript
 "instanceTitle": {
-                                "message": {
-                                    "i18n": {
-                                        "pt": "Digite o nome do perfil do distrito",
-                                        "en": "Please enter the name for the district profile",
-                                        "_id": "uuid"
-                                    }
-                                },
-                                "_label": "Title",
-                                "_show": false
-                            },
+    "message": {
+        "i18n": {
+            "pt": "Digite o nome do perfil do distrito",
+            "en": "Please enter the name for the district profile",
+            "_id": "uuid"
+        }
+    },
+    "_label": "Title",
+    "_show": false
+},
 ```
 
 This example has the following parameters.
