@@ -37,7 +37,7 @@ Searches are a user-interface feature (also commonly known as a pick-list) in wh
 A server may be virtual or physical computer with an identity on the network, offering services to clients that communicate using a protocol. The network my be local only or a combination of local and wide area networking.  Services themselves can consume other services in order to provide their services.  This fits into the client-server model of application architecture.
 
 # Taxonomy
-Taxonomies are a user-interface phenomenon (also known as a pick-list) in which the pickable items in the list originate inside the App-config-file. [Searches](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#search) are also specified in the APP-config-file along with the [forms](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#forms) and the data-objects themselves.
+Taxonomies are a user-interface feature (also commonly known as a pick-list) in which the pickable items in the list originate inside the App-config-file. [Searches](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#search) are also specified in the APP-config-file along with the [forms](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#forms) and the data-objects themselves.
 
 # User
 A user is a person with a role in a community that has adopted an app and who fulfils one or more of the roles defined in the app in order to accomplish record keeping of the changes that take place in the real-world problem space that the App is designed to track, measure and control.
