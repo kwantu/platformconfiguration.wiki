@@ -7,7 +7,7 @@ Kwantu modules include the following:
  – Kwantu includes a fully configurable workflow engine.  This can be used to define a sequential series of steps that follow a process.  Workflow can then be used to control which users may take which actions or view which data at each step.  Workflow is often used to manage monthly or annual repetitive tasks, ensuring that specific forms are completed, reviewed or updated by specified users at the right time.  Process defined in the process manual are mirrored in the workflow.
 
 # Search
- - The search component is the key to analysing and utilising your data. Use the search component to create a query to extract your data for analysis or to show on a page. The search component makes it easy to find exactly what you want. The simple user interface lets you create queries based on criteria like:
+The search component is the key to analysing and utilising your data. Use the search component to create a query to extract your data for analysis or to show on a page. The search component makes it easy to find exactly what you want. The simple user interface lets you create queries based on criteria like:
 
 * Which form(s) have the data you need
 * If they were saved on, before or within a specific date range
