@@ -10,7 +10,7 @@ Workflow is part of an app and is defined in a workflow configuration file for t
 
 # Workflow configuration file
 
-Please see this article for an overview of the workflow configuration file.
+Please see [this article](https://github.com/kwantu/platformconfiguration/wiki/Workflow-configuration-file) for an overview of the workflow configuration file.
 
 # How to articles
 
