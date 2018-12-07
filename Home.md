@@ -26,6 +26,7 @@ Core apps
 
 ## Apps
 
+[Modules](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology)
 Versioning
 Pages
 Roles
