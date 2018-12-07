@@ -1,0 +1,50 @@
+Welcome to our configuration documentation for the Kwantu platform.
+
+# Process documentation
+
+| Get started          | What's new           | Examples     |
+| -------------------- |:--------------------:| ------------:|
+| Creating a community | Build XXX            | Example apps |
+| Creating an app      |                      | Templates    |
+| Adopting an app      |                      |              |
+
+# Reference documentation
+
+## General architecture and concepts
+
+Entity list
+Entity relationships
+
+## Communities
+
+Roles
+Permissions
+Languages
+Taxonomies
+Logos
+Core apps
+
+## Apps
+
+Versioning
+Pages
+Roles
+Permissions
+Workflow
+Data objects
+Taxonomies
+Searches
+Languages
+
+## Data registry
+
+Interoperability
+Shared apps
+Shared resources
+Shared data
+
+## Installation and upgrade
+
+Server requirements
+Installation
+Upgrade
