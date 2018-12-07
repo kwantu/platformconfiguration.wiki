@@ -16,7 +16,7 @@ A config-file is a configuration file of the Kwantu Platform. There are two kind
 
 
 # Data-Objects
-Data-objects are the mechanism by which the Kwantu Platform persists data, ensuring that once data has been captured, it will be available in the future for maintenance and processing.  The data-objects are processed into information through searches, queries, reports and dashboards.  The data-object is also referred to as an SDO (self-aware data object). It is tightly associated with the definition of the forms of the app, such that a change in the form will provide a corresponding change in the data-object, keeping both the form and data structurally in-sync and conformant to the same data-type and validation constraints, thus ensuring data integrity.
+Data-objects are the mechanism by which the Kwantu Platform persists data, ensuring that once data has been captured, it will be available in the future for maintenance and processing.  The data-objects are processed into information through searches, queries, reports and dashboards.  The data-object is also referred to as an SDO (self-aware data object). It is tightly associated with the definition of the [forms](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#forms) of the app, such that a change in the form will provide a corresponding change in the data-object, keeping both the form and data structurally in-sync and conformant to the same data-type and validation constraints, thus ensuring data integrity.
 
 # Profile
 There is a set of data-objects which are known as core-data-objects.  A profile is a set of data that relates to and characterises a core-data-object.  The following is a list of core-data-objects:
@@ -31,13 +31,13 @@ Users have roles.  A user has responsibilities and  accountabilities which deter
 A root-community is a single community in the top level of a two-level-hierarchy of communities.  The concept exists to provide a mechanism for disparate communities to contribute data to a single centre, in a standardised way, for consolidation into an aggregated form.  Conversely, the communities can inherit a portion of data from the centre, which is in proportion to a contribution which they make.  Root-communities and their Communities all exist on a single server infrastructure.  For this reason for server infrastructures to scale, the Root-community server should be a virtual server consisting of multiple physical servers.
 
 # Search
-Searches are a user-interface phenomenon (also known as a pick-list) in which the pickable items in the list originate in an existing (data-object or SDO). Searches are also specified in the APP-config-file along with the forms and the data-objects themselves.
+Searches are a user-interface phenomenon (also known as a pick-list) in which the pickable items in the list originate in an existing (data-object or SDO). Searches are also specified in the APP-config-file along with the [forms](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#forms) and the data-objects themselves.
 
 # Server
 A server may be virtual or physical computer with an identity on the network, offering services to clients that communicate using a protocol. The network my be local only or a combination of local and wide area networking.  Services themselves can consume other services in order to provide their services.  This fits into the client-server model of application architecture.
 
 # Taxonomy
-Taxonomies are a user-interface phenomenon (also known as a pick-list) in which the pickable items in the list originate inside the App-config-file. Searches are also specified in the APP-config-file along with the forms and the data-objects themselves.
+Taxonomies are a user-interface phenomenon (also known as a pick-list) in which the pickable items in the list originate inside the App-config-file. Searches are also specified in the APP-config-file along with the [forms](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#forms)and the data-objects themselves.
 
 # User
 A user is a person with a role in a community that has adopted an app and who fulfils one or more of the roles defined in the app in order to accomplish record keeping of the changes that take place in the real-world problem space that the App is designed to track, measure and control.
