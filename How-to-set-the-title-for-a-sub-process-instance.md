@@ -32,5 +32,27 @@ This example has the following parameters.
 | message      | A message shown to the user prompting them to enter a name for the workflow.  This may be entered in one or more languages. | "en": "Prompt text for user goes here" |
 | _show     | Determines if the prompt to enter a title is shown or not.      | true or false |
 
+## Configuring how the title is updated
+
+You may also use workflow to update the title based on a variable in a data object in the workflow.  This enables you to update a default title with a more meaningful one once the user has completed the workflow.
 
 
+The example above shows a range of parameters you may use.  These include:
+
+| Parameter        | Explanation           | Example  |
+| ------------- |:-------------:| -----:|
+| elementProperty      | Any value of a data object within that subprocess | |
+| constantValue | Any constant/fixed value      |  |
+| elementWrapper | Any value that needs to be fetched from the data object wrapper |  |
+
+
+ - 
+currentDate - Current date
+randomDigits - Any random digit. You can configure the length of the digits used.
+profileObjectElement - Any element value from the profile indicator for example use profile name in any other subprocess title
+profileObjectWrapper - Any wrapper value from profile indicator
+The separator element at the end is used to specify how multiple parameters will be separated.
+
+Make sure to add this action after the authorise action as these actions will operate on the approved element fields, which will not be populated until the data object is approved.
+
+You may also add this action to any of the post actions in any of the user assigned steps in the workflow.
