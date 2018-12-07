@@ -1,9 +1,9 @@
 # Introduction
 
-When a sub process instance is instantiated it must be given a title.  There are three options for how this title is set:
+When a sub process instance is instantiated it must be given a title.  There are two options for how this title is set:
 
 * The user is prompted to enter a title when the workflow is started
-* The workflow can set a default title
+* The workflow can set a default title, which can then be updated
 
 In cases where a default title is set, the workflow may then update that title based on a value entered in a data object.  This enables the workflow title to be set based on a value (or values) entered in a data object.
 
@@ -36,19 +36,82 @@ This example has the following parameters.
 
 You may also use workflow to update the title based on a variable in a data object in the workflow.  This enables you to update a default title with a more meaningful one once the user has completed the workflow.
 
+```javascript	
+{
+    "_id": "spTitle",
+    "_seq": 2,
+    "description": {
+        "i18n": {
+            "_id": "",
+            "en": "test"
+        }
+    },
+    "method": {
+        "subProcessInstance": {
+            "setTitle": {
+                "calculated": {
+                    "elements": [
+                        {
+                            "elementProperty": {
+                                "elementId": "Farms",
+                                "indicatorSetId": "drldrlandacquisitionform"
+                            }
+                        },
+                        {
+                            "constantValue": {
+                                "value": "ID"
+                            }
+                        },
+                        {
+                            "elementWrapper": {
+                                "elementId": "category.term",
+                                "indicatorSetId": "drldrlandacquisitionform"
+                            }
+                        },
+                        {
+                            "currentDate": {
+                                "today": ""
+                            }
+                        },
+                        {
+                            "randomDigits": {
+                                "digits": 5
+                            }
+                        },
+                        {
+                            "profileObjectElement": {
+                                "elementId": "Name",
+                                "indicatorSetId": "appProfile"
+                            }
+                        },
+                        {
+                            "profileObjectWrapper": {
+                                "indicatorSetId": "appProfile",
+                                "wrapperElementId": "source"
+                            }
+                        }
+                    ],
+                    "separator": "-"
+                }
+            }
+        }
+    }
+}
+```
 
 The example above shows a range of parameters you may use.  These include:
 
-| Parameter        | Explanation           | Example  |
+| Parameter        | Explanation           | Possible values  |
 | ------------- |:-------------:| -----:|
 | elementProperty      | Any value of a data object within that subprocess | |
 | constantValue | Any constant/fixed value      |  |
 | elementWrapper | Any value that needs to be fetched from the data object wrapper |  |
+| currentDate | Current date |  |
+| randomDigits | Any random digit. You can configure the length of the digits used |  |
+| randomDigits | Any random digit. You can configure the length of the digits used |  |
 
 
- - 
-currentDate - Current date
-randomDigits - Any random digit. You can configure the length of the digits used.
+ -  -  - .
 profileObjectElement - Any element value from the profile indicator for example use profile name in any other subprocess title
 profileObjectWrapper - Any wrapper value from profile indicator
 The separator element at the end is used to specify how multiple parameters will be separated.
