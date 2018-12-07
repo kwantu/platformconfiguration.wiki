@@ -31,7 +31,7 @@ Welcome to our configuration documentation for the Kwantu platform.
 * Pages
 * Roles
 * Permissions
-* Workflow
+* [Workflow](https://github.com/kwantu/platformconfiguration/wiki/Workflow)
 * Data objects
 * Taxonomies
 * Searches
