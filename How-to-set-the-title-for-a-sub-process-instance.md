@@ -11,7 +11,7 @@ In cases where a default title is set, the workflow may then update that title b
 
 Each workflow process has an instanceTitle block where the behaviour for instantiation is defined.  Please see the example below:
 
-```
+```javascript
 "instanceTitle": {
                                 "message": {
                                     "i18n": {
