@@ -12,7 +12,7 @@ Welcome to our configuration documentation for the Kwantu platform.
 
 ## General architecture and concepts
 
-* Key concepts and terms
+* [Key concepts and terms](https://github.com/kwantu/platformconfiguration/wiki/Entity-list)
 * Entity relationships
 
 ## Communities
