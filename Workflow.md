@@ -16,3 +16,4 @@ Please see [this article](https://github.com/kwantu/platformconfiguration/wiki/W
 
 Please refer to the following how to guides for guidance.
 
+* How to set the title for a sub process instance
