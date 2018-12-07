@@ -13,8 +13,6 @@ Welcome to our configuration documentation for the Kwantu platform.
 ## General architecture and concepts
 
 * Entity list
-***
-
 * Entity relationships
 
 ## Communities
