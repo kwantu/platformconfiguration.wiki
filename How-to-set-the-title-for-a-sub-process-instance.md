@@ -36,6 +36,8 @@ This example has the following parameters.
 
 You may also use workflow to update the title based on a variable in a data object in the workflow.  This enables you to update a default title with a more meaningful one once the user has completed the workflow.
 
+The following code example is added as a pre or post action in a workflow step.  This step must be after the step in which the user enters the values in a data object that will be used to set the title.  The action must also be after the data is authorised using the _formAuthoriseAction_.
+
 ```javascript	
 {
     "_id": "spTitle",
@@ -99,23 +101,26 @@ You may also use workflow to update the title based on a variable in a data obje
 }
 ```
 
-The example above shows a range of parameters you may use.  These include:
+The example above shows a range of options you may use.  These include:
+
+* elementProperty - Any property of a data object within that workflow subprocess
+* constantValue - Any constant/fixed value that you specify
+* elementWrapper - Any value that needs to be fetched from the data object envelope
+* currentDate - Current date
+* randomDigits - Any random digit. You can configure the length of the digits used.
+* profileObjectElement - Any element value from the profile data object for example use profile name in any other subprocess title
+* profileObjectWrapper - Any wrapper value from profile data object
+
+The example above includes all potential options.  Include only those you wish to use.  The "separator" tag is used to denote the separator between different options.  The order in which you define them is the order in which they are displayed.
+
+The table below explains which parameters are available.
 
 | Parameter        | Explanation           | Possible values  |
 | ------------- |:-------------:| -----:|
-| elementProperty      | Any value of a data object within that subprocess | |
-| constantValue | Any constant/fixed value      |  |
-| elementWrapper | Any value that needs to be fetched from the data object wrapper |  |
-| currentDate | Current date |  |
+| elementId      | The field in a data object that contains the value you wish to use. | Any element ID from a data object |
+| indicatorSetId | The data object that contains the value you wish to use. | Any data object ID |
+| value | A fixed value specified by you | Any string |
+| currentDate | The current date | today |
+| digits | A number between one and ten digits | Number |
 | randomDigits | Any random digit. You can configure the length of the digits used |  |
-| randomDigits | Any random digit. You can configure the length of the digits used |  |
-
-
- -  -  - .
-profileObjectElement - Any element value from the profile indicator for example use profile name in any other subprocess title
-profileObjectWrapper - Any wrapper value from profile indicator
-The separator element at the end is used to specify how multiple parameters will be separated.
-
-Make sure to add this action after the authorise action as these actions will operate on the approved element fields, which will not be populated until the data object is approved.
-
-You may also add this action to any of the post actions in any of the user assigned steps in the workflow.
+| wrapperElementId | To be defined | source |
