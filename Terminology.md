@@ -17,14 +17,14 @@ The search component is the key to analysing and utilising your data. Use the se
 
 Using these and other criteria you can create very precise search queries quickly and easily. Once configured you can display the search results on any page of your community or on a profile page.
 
-Repor# ts
+# Reports
  – The reports module enables you to create your own report templates.  These can then be displayed on any page, enabling your users to export data in real time.  When configuring a report, you can select which fields from which forms are included on the report.  You may also add your own heading for that field.  Reports can be downloaded as a PDF, Rich Text or XLS file.
 
 This module will enable staff to create or update reports at any time.  The reports module will draw on the data dictionary (see below) to enable the report to include any field from any form.  This will provide enormous flexibility in terms of the types of questions that reports can answer.  Providing the field exists to collect data, it can be included in a report.  The tool will also provide the option to compare data over time to identify trends.
 
 The module will in the future include the ability to configure dashboards that render data on charts and maps.  This will enable the option to present data visually in a way that helps to make decisions.
 
-User roles# 
+# User roles 
  - Kwantu uses roles to determine what a user can and cannot do. Any user can be associated with one or more role. Once defined, roles can be given permission to view, edit or delete any content, page or component on your system. This gives you the ability to define granular access.
 
 # Taxonomy
