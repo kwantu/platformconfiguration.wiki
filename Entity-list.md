@@ -9,22 +9,35 @@ Apps are **adopted **by communities to create a suite of solutions that solve th
 A community is a group of users who all have similar real-world problems and the solutions to their problems will likely be very similar or even identical.  For that reason, a community is likely to adopt the same apps.
 
 # Config-file
-A config-file is a configuration file of the Kwantu Platform. There are two kinds of config-file: 1) **XML **(eXtensible Markup Language); and 2) **JASON **(Java Script Object Notation.   The config-file is the mechanism by which the Kwantu Platform provides control over the apps that are configured in the platform. By design these files contain a structured declarative language which contain organised key-value pairs. The structures possible within these files are simultaneously elaborate and simple, allowing almost anyone with the aptitude to grasp hierarchical document models, to adopt and adapt existing apps and also to develop new apps.
+A config-file is a configuration file of the Kwantu Platform. There are two kinds of config-file: 1) **XML **(eXtensible Markup Language); and 2) **JASON **(Java Script Object Notation.   The config-file is the mechanism by which the Kwantu Platform provides control over the apps that are configured in the platform. By design these files contain a structured declarative language which contain organised key-value pairs. The structures possible within these files are simultaneously elaborate and simple, allowing almost anyone with the aptitude to grasp hierarchical document models, to adopt and adapt existing apps and also to develop new apps. The following is a list of config-files used in the Kwantu Platform:
+# App-config-file
+# Community-config-file
+# Adoption-config-file
+
 
 # Data-Objects
-Data-objects are the mechanism by which the Kwantu-platform persists data, ensuring that once it is captured, it will be available in the future for maintenance and processing into information through searches, queries, reports and dashboards.  The data-object is also referred to as a SDO (self-aware data object). It is naturally tightly associated with the definition of the forms of the app, such that a change in the form will provide a corresponding change in the persistence mechanism which is data-object, keeping both the form and data structurally in-sync and conforming to the same data type and validation constraints, maintaining data quality.
+Data-objects are the mechanism by which the Kwantu Platform persists data, ensuring that once data has been captured, it will be available in the future for maintenance and processing.  The data-objects are processed into information through searches, queries, reports and dashboards.  The data-object is also referred to as an SDO (self-aware data object). It is tightly associated with the definition of the forms of the app, such that a change in the form will provide a corresponding change in the data-object, keeping both the form and data structurally in-sync and conformant to the same data-type and validation constraints, thus ensuring data integrity.
 
 # Profile
-A profile is a set of data that relates to; and characterises one of the following possibilities:
-* an App;
-* a Community; or
-* a User.
+There is a set of data-objects which are known as core-data-objects.  A profile is a set of data that relates to and characterises a core-data-object.  The following is a list of core-data-objects:
+* App-profile;
+* Community-profile; and
+* User-profile.
 
 # Role
-Users have roles.  That is to say, that the user's roles will determine what they can and cannot do in the app. or in other words, the role governs the permissions assigned to specific functionalities in the app.
+Users have roles.  A user has responsibilities and  accountabilities which determine what they can and cannot do in the app.  This is the user's role.  The role governs the permissions required by specific functional features of the app that is being developed in the Kwantu Platform.  The roles and permissions in the Kwantu Platform are specified in a specific type of config-file called the App-config-file (not to be confused with the App-profile which is a Data-object).
 
 # Root-Community
-# Searches
+A root-community is a single community in the top level of a two-level-hierarchy of communities.  The concept exists to provide a mechanism for disparate communities to contribute data to a single centre, in a standardised way, for consolidation into an aggregated form.  Conversely, the communities can inherit a portion of data from the centre, which is in proportion to a contribution which they make.  Root-communities and their Communities all exist on a single server infrastructure.  For this reason for server infrastructures to scale, the Root-community server should be a virtual server consisting of multiple physical servers.
+
+# Search
+Searches are a user-interface phenomenon (also known as a pick-list) in which the pickable items in the list originate in an existing (data-object or SDO). Searches are also specified in the APP-config-file along with the forms and the data-objects themselves.
+
 # Server
+A server may be virtual or physical computer with an identity on the network, offering services to clients that communicate using a protocol. The network my be local only or a combination of local and wide area networking.  Services themselves can consume other services in order to provide their services.  This fits into the client-server model of application architecture.
+
 # Taxonomy
+Taxonomies are a user-interface phenomenon (also known as a pick-list) in which the pickable items in the list originate inside the App-config-file. Searches are also specified in the APP-config-file along with the forms and the data-objects themselves.
+
 # User
+A user is a person with a role in a community that has adopted an app and who fulfils one or more of the roles defined in the app in order to accomplish record keeping of the changes that take place in the real-world problem space that the App is designed to track, measure and control.
