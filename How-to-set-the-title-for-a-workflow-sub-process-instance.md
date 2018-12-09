@@ -1,6 +1,6 @@
 # Introduction
 
-When a sub process instance is instantiated it must be given a title.  There are two options for how this title is set:
+When a workflow sub process instance is instantiated it must be given a title.  There are two options for how this title is set:
 
 * The user is prompted to enter a title when the workflow is started
 * The workflow can set a default title, which can then be updated
