@@ -125,4 +125,5 @@ The table below explains which parameters are available.
 | currentDate | The current date | today |
 | digits | A number between one and ten digits | Number |
 | randomDigits | Any random digit. You can configure the length of the digits used |  |
-| wrapperElementId | To be defined | source |
+| wrapperElementId | The appProfile data object is only used in workflows associated with profile creation.  In this example you can reference any field in the envelope | See this page for options |
+| profileObjectWrapper | The appProfile data object is only used in workflows associated with profile creation.  In this example you can reference any field in the data model | See this page for options |
