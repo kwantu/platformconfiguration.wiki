@@ -7,6 +7,8 @@ When a workflow sub process instance is instantiated it must be given a title.  
 
 In cases where a default title is set, the workflow may then update that title based on a value entered in a data object.  This enables the workflow title to be set based on a value (or values) entered in a data object.
 
+![Workflow sub process instance title](https://github.com/kwantu/platformconfiguration/blob/master/Workflow%20sub%20process%20instance%20title.png)
+
 ## Prompting the user to enter a title for the workflow
 
 Each workflow process has an instanceTitle block where the behaviour for instantiation is defined.  Please see the example below:
