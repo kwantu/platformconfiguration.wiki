@@ -19,3 +19,4 @@ The following code example shows how to define which roles may view the user man
         }
     ],
 ```
+Permissions may also be defined at the app level.  See this article for details.
