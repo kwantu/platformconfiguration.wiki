@@ -1,5 +1,8 @@
 Created by Rob Worthington, last modified on Aug 23, 2018.  Copied from Kwantu wiki 2018-12-10. (todo: update links to link to Github wiki)
 
+# Introduction
+Data objects are fundamental to the Kwantu Platform, which departs from the Traditional IT approach of persisting data in an RDB (relational database), preferring the modern alternative of the hierarchical data structures in the DOM (document object model) of XML and more recently JASON. In stead of rows in tables in a relational data-model in an RDB, the Kwantu Applications store their data in globally uniquely identified hierarchical documents.  All the software layers in the Kwantu Platform Stack have been chosen or developed specifically to operate with this kind of data.  The reasoning for this approach is the known limitations of scaleability in the RDBMS approach.  It is through this mechanism that the Kwantu Platform achieves built-in scaleability over other development approaches.
+
 # Data objects preview 
 [This tool](http://staging1.kwantu.org/#!/testIndicator) allows you to preview data objects as you configure them:
 
