@@ -20,6 +20,8 @@ Chrome has a built in tool to see which requests your browser is making and if t
 
 [Screen shot. Fig 2.](https://drive.google.com/open?id=1niHvC4GlGHpsA5IxYngPDQaBICynLZO-)
 
+[Screen shot. Fig 3.](https://drive.google.com/open?id=1EyLB6l9EQ5VV8-a-jewakkaPAQUGYyQF)
+
 **4. Check which Pouch SDOs (self-aware **Data Objects**) are available on local**
 To be run on console of browser 
 ```javascript
