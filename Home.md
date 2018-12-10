@@ -19,7 +19,7 @@ Welcome to our configuration documentation for the Kwantu platform.
 ## Communities
 
 * Community
-** Roles
+* Roles
 * Permissions
 * Languages
 * Taxonomies
@@ -28,6 +28,7 @@ Welcome to our configuration documentation for the Kwantu platform.
 
 ## Apps
 
+* Apps
 * [Modules](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology)
 * Versioning
 * Pages
