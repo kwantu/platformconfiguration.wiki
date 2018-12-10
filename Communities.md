@@ -17,7 +17,7 @@ This checklist is the start of a standard operating procedure for creating new c
 1. Request to adopt the app into a community
 1. Confirm the adoption from the community
 1. The app is now ready to view
-1. Set up the following API calls in Restlet:
+1. Set up the following API calls in [Restlet](chrome-extension://aejoelaoggembcahagimdiliamlcdmfm/restlet_client.html):
     * Community config
     * App config
     * App workflow
