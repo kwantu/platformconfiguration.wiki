@@ -18,19 +18,7 @@ The following parameters may be used when configuring notifications.
 
 | Parameter        | Explanation           | Example           |
 | ------------- |:-------------:|:-------------:|
-| notificationAction | This determines the action that will be taken when the user clicks on the link in the notification.  It may either call a specific URL or open the workflow. | URL
-
-"goto": "profile"
-
-"goto": "processListing"
-
-"goto": "subProcessInstance"
-
-"goto": "subProfile"
-
-"goto": "subProfileListing"
-
-"goto": "subProfileSubProcessInstance" |
+| notificationAction | This determines the action that will be taken when the user clicks on the link in the notification.  It may either call a specific URL or open the workflow. | URL (opens a URL you specify), "goto": "profile" (opens the default page for the profile in which the workflow is located), "goto": "processListing" (opens the workflow page for the profile), "goto": "subProcessInstance" (opens the sub process instance for the workflow), "goto": "subProfile" (used in cases where the workflow is at the sub profile level), "goto": "subProfileListing" (used in cases where the workflow is at the sub profile level), "goto": "subProfileSubProcessInstance" (used in cases where the workflow is at the sub profile level) |
 | Acceptance | Triggered when the workflow advances to a step for which there are multiple users assigned the role for the step | Process |
 | Re-assignment | Triggered when the workflow is manually re-assigned to another user | Process |
 
