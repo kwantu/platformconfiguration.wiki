@@ -1,5 +1,5 @@
 # Applications
-Created by Rob Worthington, last modified on Jun 03, 2018 
+Created by Rob Worthington, last modified on Jun 03, 2018. Copied from KWantu wiki 2018-12-10. (todo: update links to link to Github wiki)
 
 This page links to configuration documentation for core applications.  Client specific applications are documented in the client space.
 
