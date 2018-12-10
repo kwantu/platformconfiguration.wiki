@@ -15,7 +15,8 @@ A community is a group of users who all have similar real-world problems and the
 # Config-file
 A config-file is a configuration file of the Kwantu Platform. There are two kinds of config-file, both containing hierarchical data: 
 1. **XML **(eXtensible Markup Language); and 
-1. **JASON **(Java Script Object Notation.   
+1. **JASON **(Java Script Object Notation.
+
 The config-file is the mechanism by which the Kwantu Platform provides control over the functionality offered by the Apps that are configured in the platform. By design these files contain a structured declarative language, which consists of structurally organised key-value pairs. The structures possible within these files are simultaneously elaborate and simple, allowing almost anyone with the aptitude to grasp hierarchical document models, to adopt and adapt existing Apps and also to develop new Apps. The following is a list of config-files used in the Kwantu Platform:
 * App-config-file
 * Community-config-file
