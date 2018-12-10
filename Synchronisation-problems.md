@@ -15,6 +15,7 @@ Chrome has a built in tool to see which requests your browser is making and if t
 * The local Internet is not working; 
 * The server is blocked from responding; or 
 * There is a problem on the server.
+
 ![Fig 1.](https://drive.google.com/open?id=1pnJrHGPqIgCkbSU36XMBFDVkqIZBSDmc)
 ![Fig 2.](https://drive.google.com/open?id=1niHvC4GlGHpsA5IxYngPDQaBICynLZO-)
 
