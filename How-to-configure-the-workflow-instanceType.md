@@ -27,12 +27,12 @@ In this case we will instead use newInstance type workflow.  With this option we
 
 ```
 "instanceType": {
-                        "newInstance": {
-                            "maxSequences": -1,
-                            "mayDelete": true,
-                            "maxInstances": 1
-                        }
-                    },
+    "newInstance": {
+        "maxSequences": -1,
+        "mayDelete": true,
+        "maxInstances": 1
+    }
+},
 ```
 | Parameter        | Explanation           | Values  |
 | ------------- |:-------------:| -----:|
