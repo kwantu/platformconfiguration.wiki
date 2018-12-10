@@ -51,7 +51,7 @@ Each workflow process must either be defined as periodic, ad hoc or cover page. 
 
 ## Notifications
 
-Workflow may also generate notification messages.  These may be sent to the user assigned a step or to all users with the role designated for a step.  Notifications can be generated as part of a step pre or post action.  They may also be generated is a step is overdue after a specific time period.  [More on notifications
+Workflow may also generate notification messages.  These may be sent to the user assigned a step or to all users with the role designated for a step.  Notifications can be generated as part of a step pre or post action.  They may also be generated is a step is overdue after a specific time period.  [More on notifications](https://github.com/kwantu/platformconfiguration/wiki/Notifications)
 
 # How to articles
 
