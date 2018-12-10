@@ -1,6 +1,6 @@
 Created by Rob Worthington, last modified on Feb 21, 2018. Copied from Kwantu wiki 2018-12-10. (todo: update links to link to Github wiki)
 
-This page shows a list of all clients and projects.  It has links to documentation and default URLs and user accounts.
+**This page shows a list of all clients and projects.  It has links to documentation and default URLs and user accounts.**
 
 |Client|Project|Budget|Staging|Pre-production|Production|General spec|Report spec|Tracking document|
 |------|-------|------|-------|--------------|----------|------------|-----------|-----------------|
