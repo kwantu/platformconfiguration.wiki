@@ -27,7 +27,7 @@ Each sub process must have one or more steps.  Each step may either be a system 
 Each workflow process may operate at one of three different levels in the app.  These are described in the following table.
 
 | Level        | Explanation           |
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:|
 | Apex      | Apex level workflows are shown at the app level.  They are typically used to manage app configuration, for example setting defaults or editing taxonomies |
 | Profile      | Profile level workflows are shown on an app profile.  These are used to manage data related to the profile |
 | Sub profile      | Sub profile workflows are used in cases where it is useful to have a second level for an app.  You may have different types of sub profile within the same app. |
