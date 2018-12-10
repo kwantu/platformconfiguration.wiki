@@ -18,7 +18,8 @@ Welcome to our configuration documentation for the Kwantu platform.
 
 ## Communities
 
-* Roles
+* Community
+** Roles
 * Permissions
 * Languages
 * Taxonomies
