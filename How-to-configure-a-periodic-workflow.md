@@ -58,7 +58,8 @@ This value must be set to false.  This will prevent users from editing an existi
 "create": {
 "i18n": {
 "_id": "uuid",
-"en": "Capture monthly progress"```
+"en": "Capture monthly progress"
+```
 
 The label for the 'create' action should be set to something meaningful for both initiating the first period and for starting the next period.  The same button will show each time.
 
