@@ -24,25 +24,27 @@ The following parameters may be used when configuring notifications.
 | variables | You may personalise notifications using one or more of the variables. | Please see below for a list of variables |
 | recipients | Workflow may either be assigned directly to the user assigned the workflow for a step or to all users with the role associated with the step.  In the latter case replace "Capturer" with the relevant role ID | stepAssignee or role":"Capturer" |
 
-Variables:
+The following variables may be used to personalise the notification messaging.
 
-* "#PROFILE_ID#"
-* "#PROFILE_NAME#"
-* "#COMMUNITY_ID#"
-* "#COMMUNITY_NAME#"
-* "#APPLICATION_ID#"
-* "#APPLICATION_NAME#"
-* "#CURRENT_USER_ID#"
-* "#CURRENT_USER_NAME#"
-* "#SUB_PROCESS_ID#"
-* "#SUB_PROCESS_NAME#"
-* "#VALID_DATE#"
-* "#NODE_TITLE#"
-* "#STEP_ID#"
-* "#STEP_NAME#"
-* "#STEP_CREATED_DATE_TIME#" 
-* "#NOTIFICATION_DATE_TIME#"
-* "#DUE_DATE#"
+| Variable        | Explanation           |
+| ------------- |:-------------:|
+| "#PROFILE_ID#" | Displays the UUID of the profile in which the workflow is located | 
+| "#PROFILE_NAME#" | Displays the name of the profile in which the workflow is located | 
+| "#COMMUNITY_ID#" | Displays the UUID of the community in which the workflow is located | 
+| "#COMMUNITY_NAME#" | Displays the name of the community in which the workflow is located | 
+| "#APPLICATION_ID#" | Displays the UUID of the app in which the workflow is located | 
+| "#APPLICATION_NAME#" | Displays the name of the app in which the workflow is located | 
+| "#CURRENT_USER_ID#" | Displays the UUID of the user to which the notification is being sent | 
+| "#CURRENT_USER_NAME#" | Displays the name of the user to which the notification is being sent | 
+| "#SUB_PROCESS_ID#" | Displays the UUID of the sub process for the workflow | 
+| "#SUB_PROCESS_NAME#" | Displays the name of the sub process for the workflow | 
+| "#VALID_DATE#" | Displays the UUID of the user to which the notification is being sent | 
+| "#NODE_TITLE#" | Displays the name of the sub profile in which the workflow is located | 
+| "#STEP_ID#" | Displays the UUID of the step to which the notification is related | 
+| "#STEP_NAME#" | Displays the name of the step to which the notification is related | 
+| "#STEP_CREATED_DATE_TIME#" | Displays the date and time on which the step associated with the notification is created | 
+| "#NOTIFICATION_DATE_TIME#" | Displays the date and time on which the notification is generated | 
+| "#DUE_DATE#" | Displays the date on which the workflow sub process instance is due | 
 
 # Process level notifications
 
@@ -50,15 +52,14 @@ Following are examples of process level notifications.  These are configured at 
 
 ## Assignment notification
 
-
+The following example code is for a process level assignment notification.  This will trigger a notification each time a step in the workflow process is assigned to a user.
 
 ```
 "assignment": {
                     "message": {
                         "i18n": {
                             "_id": "en",
-                            "en": "\u003cdiv\u003eHi #CURRENT_USER_NAME#,\u003cbr/\u003e A new workflow is assigned to you. Please follow below link to move to subprocess\u003c/div\u003e",
-                            "pt": "Workflow is assigned to you. Please follow action."
+                            "en": "Hi #CURRENT_USER_NAME#, A new workflow is assigned to you. Please follow below link to move to subprocess"
                         }
                     },
                     "messageType": "action",
@@ -69,8 +70,7 @@ Following are examples of process level notifications.  These are configured at 
                         "label": {
                             "i18n": {
                                 "_id": "en",
-                                "en": "Open subprocess",
-                                "pt": "Open subprocess(pt)"
+                                "en": "Open subprocess"
                             }
                         }
                     },
@@ -78,8 +78,7 @@ Following are examples of process level notifications.  These are configured at 
                     "title": {
                         "i18n": {
                             "_id": "en",
-                            "en": "Workflow acceptance #SUB_PROCESS_NAME# Test",
-                            "pt": "Workflow acceptance"
+                            "en": "Workflow acceptance #SUB_PROCESS_NAME# Test"
                         }
                     }
                 }
