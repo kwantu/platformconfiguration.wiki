@@ -1,6 +1,6 @@
 # Introduction
 
-The workflow configuration file is used to define one or more workflow processes for an app.  Each process may contain one or more steps.  This page provides an overview of the workflow configuration file.
+The workflow configuration file is used to define one or more workflow processes for an app.  This page provides an overview of the workflow configuration file and it's schema.
 
 ## Accessing the configuration file
 
@@ -36,7 +36,5 @@ The workflow configuration file has the following overall structure:
 | "type": | This defines the configuration file as workflow | "workflowConfig" |
 | "processes": | This is the main section of the file and defines the processes and steps |  |
 
-```javascript
-var s = "JavaScript syntax highlighting";
 alert(s);
 ```
