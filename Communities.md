@@ -9,16 +9,16 @@ This checklist is the start of a standard operating procedure for creating new c
 1. Create the JSON files for each taxonomy
 1. Upload the JSON files for each taxonomy in the Data Registry
 1. For each app:
-*     Associate the required data objects
-*     Associate the required taxonomies
-*     Specify the roles
-*     Specify the permissions for each role
+    * Associate the required data objects
+    * Associate the required taxonomies
+    * Specify the roles
+    * Specify the permissions for each role
 1. Once this is complete, release the application
 1. Request to adopt the app into a community
 1. Confirm the adoption from the community
 1. The app is now ready to view
 1. Set up the following API calls in Restlet:
-*     Community config
-*     App config
-*     App workflow
-*     Add adoption
+    * Community config
+    * App config
+    * App workflow
+    * Add adoption
