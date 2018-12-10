@@ -16,8 +16,9 @@ Chrome has a built in tool to see which requests your browser is making and if t
 * The server is blocked from responding; or 
 * There is a problem on the server.
 
-![Fig 1.](https://drive.google.com/open?id=1pnJrHGPqIgCkbSU36XMBFDVkqIZBSDmc)
-![Fig 2.](https://drive.google.com/open?id=1niHvC4GlGHpsA5IxYngPDQaBICynLZO-)
+[Screen shot. Fig 1.](https://drive.google.com/open?id=1pnJrHGPqIgCkbSU36XMBFDVkqIZBSDmc)
+
+[Screen shot. Fig 2.](https://drive.google.com/open?id=1niHvC4GlGHpsA5IxYngPDQaBICynLZO-)
 
 **4. Check which Pouch SDOs (self-aware **Data Objects**) are available on local**
 To be run on console of browser 
