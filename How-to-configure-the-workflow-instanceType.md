@@ -39,3 +39,9 @@ In this case we will instead use newInstance type workflow.  With this option we
 | maxInstances | The maximum number of instances allowed | Any number 1 or greater.  Use -1 for unlimited |
 | maxSequences | The maximum number of sequences allowed | Any number 1 or greater.  Use -1 for unlimited |
 | mayDelete | If the workflow process may be deleted | true or false |
+
+## Periodic workflows
+
+Periodic workflows are used to models processes that repeat according to a specific frequency.  Examples include recording daily attendance on a work site or monthly progress on a project.
+
+In this case we could use either a newSequence or a newInstance type workflow.  We recommend using the newInstance option, as this will create a new instance of each data object for each period in the workflow.  This is often easier to work with when generating reports, as you can more easily compare data across periods.
