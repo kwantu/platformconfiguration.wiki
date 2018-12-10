@@ -11,8 +11,7 @@ This page links to configuration documentation for core applications.  Client sp
 |Facility|
 |[User app](http://w.kwantu.net/display/CON/User+app)|
 |[Community scorecard application](http://w.kwantu.net/display/CON/Community+scorecard+application)|
-|[Reports app](http://w.kwantu.net/display/CON/Reports+app)|
-|Live|
+|[Reports app](http://w.kwantu.net/display/CON/Reports+app)|Live|
 |[Outcome harvesting app](http://w.kwantu.net/display/CON/Outcome+harvesting+app)|Four versions|Live|
 
 
