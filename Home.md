@@ -20,7 +20,7 @@ Welcome to our configuration documentation for the Kwantu platform.
 
 * [Community](https://github.com/kwantu/platformconfiguration/wiki/Community)
 * [Roles](https://github.com/kwantu/platformconfiguration/wiki/Community-roles)
-* Permissions
+* [Permissions](https://github.com/kwantu/platformconfiguration/wiki/Community-permissions)
 * Languages
 * Taxonomies
 * Logos
