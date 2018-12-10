@@ -4,7 +4,7 @@ This page provides an entry point for configuration specifications for Municipal
 
 |App|Version|UUID|Spec|Test cases|User guide|Adoption name|Demo data|Marketing|Status|Next action|
 |---|-------|----|----|----------|----------|-------------|---------|---------|------|-----------|
-|Performance|2|407b6ee2-c682-41e0-a165-e7d9bc566a31|[Partial](http://w.kwantu.net/display/CON/Performance)|[Completed](https://docs.google.com/spreadsheets/d/1hD1OlwWLtVBDYE8RQSyseFxUf3RTNDj6afphgiVV3nw/edit#gid=1519503712)|Partial|Done|Pending|Pending|Ready|Set up demo data|
+|Performance|2|407b6ee2-c682-41e0-a165-e7d9bc566a31|[Partial](http://w.kwantu.net/display/CON/Performance)|{set:cellbgcolor:red} [Completed](https://docs.google.com/spreadsheets/d/1hD1OlwWLtVBDYE8RQSyseFxUf3RTNDj6afphgiVV3nw/edit#gid=1519503712)|Partial|Done|Pending|Pending|Ready|Set up demo data|
 |Activities|1|8b38a95b-9f65-4d6a-eab9-98c23aab6534|[Partial](https://docs.google.com/document/d/1SMJjBe1wUAXH71zu2OCWcsuCJArGFqQvuA_RFKRPVrY/edit#heading=h.lc6vg437a0kq)|Pending|Ready|Done|Pending|Pending|Ready|Set up demo data|
 |Municipal Projects|1|2e16ef80-7620-4912-9884-c4e2ef9220b6|[Completed](https://docs.google.com/document/d/16dMge_KLV14Eh3Zs_-Yefnx7FI_XM9D0IdsdnxEjcn4/edit?ts=5b4ded0a#heading=h.gjdgxs)|Pending|Pending|Done|Pending|Pending|Review|Get monthly progress working
 |EPWP Projects|1|ea0ffbdb-fd6e-46bf-b691-8b4d57b7f4c3|[Completed](https://docs.google.com/document/d/1qdwbd5XrgSJvUlr9bITAlrJP1YlS-YIgqJqwRyBQumk/edit)|Pending|Pending|Done|Pending|Pending|Ready|None|
