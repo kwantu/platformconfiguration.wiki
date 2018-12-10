@@ -1,6 +1,6 @@
 Created by Rob Worthington, last modified on Sep 17, 2018. Copied from Kwantu [wiki](http://w.kwantu.net/pages/viewpage.action?spaceKey=CON&title=Municipal+performer) 2018-12-10. 
 
-This page provides an entry point for configuration specifications for Municipal Performer apps.
+**This page provides an entry point for configuration specifications for Municipal Performer apps.**
 
 |App|Version|UUID|Spec|Test cases|User guide|Adoption name|Demo data|Marketing|Status|Next action|
 |---|-------|----|----|----------|----------|-------------|---------|---------|------|-----------|
