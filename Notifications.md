@@ -16,11 +16,33 @@ Acceptance and re-assignment notifications may only be configured at the process
 
 The following parameters may be used when configuring notifications.
 
-| Parameter        | Explanation           | Example           |
+| Parameter        | Explanation           | Option           |
 | ------------- |:-------------:|:-------------:|
 | notificationAction | This determines the action that will be taken when the user clicks on the link in the notification.  It may either call a specific URL or open the workflow. | URL (opens a URL you specify), "goto": "profile" (opens the default page for the profile in which the workflow is located), "goto": "processListing" (opens the workflow page for the profile), "goto": "subProcessInstance" (opens the sub process instance for the workflow), "goto": "subProfile" (used in cases where the workflow is at the sub profile level), "goto": "subProfileListing" (used in cases where the workflow is at the sub profile level), "goto": "subProfileSubProcessInstance" (used in cases where the workflow is at the sub profile level) |
-| Acceptance | Triggered when the workflow advances to a step for which there are multiple users assigned the role for the step | Process |
-| Re-assignment | Triggered when the workflow is manually re-assigned to another user | Process |
+| messageType | Notifications may be to inform or to request an action | info or action |
+| priority | Specifies the priority of the notification.  Critical notifications are presented on an overlay which blocks the page until an action is taken. | normal, action or critical |
+| variables | You may personalise notifications using one or more of the variables. | Please see below for a list of variables |
+| recipients | Workflow may either be assigned directly to the user assigned the workflow for a step or to all users with the role associated with the step.  In the latter case replace "Capturer" with the relevant role ID | stepAssignee or role":"Capturer" |
+
+Variables:
+
+* "#PROFILE_ID#"
+* "#PROFILE_NAME#"
+* "#COMMUNITY_ID#"
+* "#COMMUNITY_NAME#"
+* "#APPLICATION_ID#"
+* "#APPLICATION_NAME#"
+* "#CURRENT_USER_ID#"
+* "#CURRENT_USER_NAME#"
+* "#SUB_PROCESS_ID#"
+* "#SUB_PROCESS_NAME#"
+* "#VALID_DATE#"
+* "#NODE_TITLE#"
+* "#STEP_ID#"
+* "#STEP_NAME#"
+* "#STEP_CREATED_DATE_TIME#" 
+* "#NOTIFICATION_DATE_TIME#"
+* "#DUE_DATE#"
 
 # Process level notifications
 
