@@ -1,4 +1,4 @@
-Created by Rob Worthington, last modified by Liza Tuliza on Sep 10, 2018 Copied from the Kwantu wiki to Github 2018-12-10
+Created by Rob Worthington, last modified by Liza Tuliza on Sep 10, 2018 Copied from the Kwantu [wiki](http://w.kwantu.net/display/CON/Taxonomies) to Github 2018-12-10
 
 **Taxonomies are used to manage lists of data.**  Examples include a list of provinces or districts or a list of users on a community.  BetterData uses the following different types of taxonomies:
 
