@@ -1,10 +1,6 @@
 # Introduction
 
-The Kwantu platform includes a fully configurable workflow engine.  This is used to define the business logic in a workflow configuration file for the app.  All communities adopting and using an app will use the same workflow.  By editing this configuration file you can define the workflow followed in the app.
-
-# Workflow configuration file
-
-Please see [this article](https://github.com/kwantu/platformconfiguration/wiki/Workflow-configuration-file) for an overview of the workflow configuration file.  This file is used to configure the workflow and enables you to model your own business processes.
+The Kwantu platform includes a fully configurable workflow engine.  This is used to define the business logic in a workflow configuration file for the app.  All communities adopting and using an app will use the same workflow.  By editing this [configuration](https://github.com/kwantu/platformconfiguration/wiki/Workflow-configuration-file) file you can define the workflow followed in the app.
 
 # Key concepts
 
