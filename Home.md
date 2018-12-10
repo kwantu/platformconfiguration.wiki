@@ -6,7 +6,7 @@ Welcome to our configuration documentation for the Kwantu platform.
 | -------------------- |:--------------------:| ------------:|
 | Creating a community | Build XXX            | Example apps |
 | Creating an app      |                      | Templates    |
-| Adopting an app      |                      |              |
+| Adopting an app      |                      | Core apps    |
 
 # Reference documentation
 
