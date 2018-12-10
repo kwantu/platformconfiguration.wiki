@@ -2,7 +2,7 @@ Actions are instructions to workflow to perform a particular task.  Multiple act
 
 | Category        | Action           | Explanation  |
 | ------------- |:-------------:| -----:|
-| Data object | create | Creates a instance of a data object and the first sequence|
+| Data object | [create | Creates a instance of a data object and the first sequence|
 | Data object | authorise | Copies data from the pending block to the approved block in the data object instances associated with the workflow sub process |
 | Data object | draft | Sets the status of the data objects in the workflow sub process to draft |
 | Data object | undraft | Sets the status of the data objects in the workflow sub process to undraft |
