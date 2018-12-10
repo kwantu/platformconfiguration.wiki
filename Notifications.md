@@ -88,7 +88,7 @@ The following example code is for a process level assignment notification.  This
 
 The following example code is for a process level acceptance notifications.  This will trigger a notification each time a step in the workflow process is assigned to a role.  All users with that role will receive the notification.  This alerts users that a workflow is waiting for one of them to accept it.  Once one person accepts it, an assignment notification will then be sent (if configured).
 
-````
+```
 "assignmentAcceptance": {
                     "message": {
                         "i18n": {
@@ -150,5 +150,68 @@ The following example code is for a process level re-assignment notifications.  
                         }
                     }
                 }
+```
+# Step level notifications
+
+Following is an example of a step level notification.  These are configured as a pre or post action on the step to which they apply.
+
+## Assignment notification
+
+The following example code is for a step level assignment notification.  This will trigger a notification each time a step in the workflow process is assigned to a user.  The main difference to the process level acceptance notification is that this code also specifies if the workflow is assigned to a user role or the assigned user.
+
+```
+{
+    "_id": "wfNotificationEmailNew",
+    "_seq": 2,
+    "description": {
+        "i18n": {
+            "_id": "uuid",
+            "en": "test"
+        }
+    },
+    "method": {
+        "notification": {
+            "message": {
+                "default": {
+                    "i18n": {
+                        "_id": "en",
+                        "en": "The outcome #SUB_PROCESS_NAME# has been assigned to you for review"
+                    }
+                },
+                "rtf": {
+                    "markup": {
+                        "i18n": {
+                            "_id": "en",
+                            "en": "The outcome #SUB_PROCESS_NAME# has been assigned to you for review"
+                        }
+                    }
+                },
+                "title": {
+                    "i18n": {
+                        "_id": "en",
+                        "en": "Harvest transition - Outcome #SUB_PROCESS_NAME# waiting for review"
+                    }
+                }
+            },
+            "messageType": "action",
+            "notificationAction": {
+                "action": {
+                    "goto": "subProcessInstance"
+                },
+                "label": {
+                    "i18n": {
+                        "_id": "en",
+                        "en": "Open outcome"
+                    }
+                }
+            },
+            "notificationType": "workflow",
+            "priority": "normal",
+            "recipients": {
+                "role": "projectmanager"
+            }
+        }
+    }
+}
 ```
 
