@@ -9,3 +9,68 @@ The following table summarises the different types of notifications and at which
 | Assignment | Triggered when the workflow is assigned to a new user in a step | Process and step |
 | Acceptance | Triggered when the workflow advances to a step for which there are multiple users assigned the role for the step | Process |
 | Re-assignment | Triggered when the workflow is manually re-assigned to another user | Process |
+
+Acceptance and re-assignment notifications may only be configured at the process level.  Assignment notifications may be configured at either the process or step level.  In practice configuring assignment notifications at the step level gives more flexibility over the messaging and the steps on which they are associated.
+
+# Workflow parameters
+
+The following parameters may be used when configuring notifications.
+
+| Parameter        | Explanation           | Example           |
+| ------------- |:-------------:|:-------------:|
+| notificationAction | This determines the action that will be taken when the user clicks on the link in the notification.  It may either call a specific URL or open the workflow. | URL
+
+"goto": "profile"
+
+"goto": "processListing"
+
+"goto": "subProcessInstance"
+
+"goto": "subProfile"
+
+"goto": "subProfileListing"
+
+"goto": "subProfileSubProcessInstance" |
+| Acceptance | Triggered when the workflow advances to a step for which there are multiple users assigned the role for the step | Process |
+| Re-assignment | Triggered when the workflow is manually re-assigned to another user | Process |
+
+# Process level notifications
+
+Following are examples of process level notifications.  These are configured at the root level of the workflow process.
+
+## Assignment notification
+
+
+
+```
+"assignment": {
+                    "message": {
+                        "i18n": {
+                            "_id": "en",
+                            "en": "\u003cdiv\u003eHi #CURRENT_USER_NAME#,\u003cbr/\u003e A new workflow is assigned to you. Please follow below link to move to subprocess\u003c/div\u003e",
+                            "pt": "Workflow is assigned to you. Please follow action."
+                        }
+                    },
+                    "messageType": "action",
+                    "notificationAction": {
+                        "action": {
+                            "goto": "subProcessInstance"
+                        },
+                        "label": {
+                            "i18n": {
+                                "_id": "en",
+                                "en": "Open subprocess",
+                                "pt": "Open subprocess(pt)"
+                            }
+                        }
+                    },
+                    "priority": "normal",
+                    "title": {
+                        "i18n": {
+                            "_id": "en",
+                            "en": "Workflow acceptance #SUB_PROCESS_NAME# Test",
+                            "pt": "Workflow acceptance"
+                        }
+                    }
+                }
+```
