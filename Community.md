@@ -1,0 +1,1 @@
+A community has it's own set of users, apps and data.
