@@ -6,7 +6,7 @@ Workflow processes may have one of three types.  Adhoc, periodic or cover page. 
 
 Following is an example periodic workflow:
 
-`"periodType": {
+```"periodType": {
                         "periodic": {
                             "duration": {
                                 "periods": 999
@@ -34,7 +34,7 @@ Following is an example periodic workflow:
                                 "static": "month"
                             }
                         }
-                    },`
+                    },```
 
 
 To add this replace the 'ad hoc' periodType with the code below.  This code has the following parameters:
@@ -51,12 +51,12 @@ Once you've defined the periodic section you must then set a couple of other par
 
 "isEditable": false, - This value must be set to false.  This will prevent users from editing an existing sequence.
 
-`"initiate": {
+```"initiate": {
 "user": {
 "create": {
 "i18n": {
 "_id": "uuid",
-"en": "Capture monthly progress"`
+"en": "Capture monthly progress"```
 
 The label for the 'create' action should be set to something meaningful for both initiating the first period and for starting the next period.  The same button will show each time.
 
