@@ -36,8 +36,8 @@ Each time a user starts (instantiates) a new workflow sub process, a new instanc
 
 Each workflow process may be configured either as a newInstance or newSequence type.  Please see the table below for details of these options.
 
-| Type        | Explanation           | Guidance  |
-| ------------- |:-------------:| -----:|
+| Type        | Explanation           |
+| ------------- |:-------------:|
 | newInstance      | Each time the workflow for this process is instantiated, a new instance is created - and a the first sequence of that instance.  You may define the maximum number of instances and sequences allowed.  Users may create additional instances up to the limit specified. |
 | newSequence      | The first time the workflow for this process is instantiated, a new instance and sequence is created.  Thereafter, a new sequence is created for that instance.  No additional instances are allowed. |
 
