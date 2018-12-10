@@ -10,7 +10,7 @@ The workflow for an app may have one or more processes.  Each process has it's o
 
 Each process must have one or more sub processes.  Each sub process specifies one or more data objects that will be used in that sub process.  These data objects must also be included in the app config file.  
 
-Each sub process must have one or more steps.  Each step may either be an action step (in which the workflow carries out one or more actions) or a task step (in which a specific user role is assigned one or more data objects).  Steps may include transitions, that determine which step (or steps) follow.  They may also include pre or post actions for the step.  The step may also reference one or data objects (limited to those specified in the sub process) and a specific view of the data object.
+Each sub process must have one or more steps.  Each step may either be an [action](https://github.com/kwantu/platformconfiguration/wiki/Workflow-actions) step (in which the workflow carries out one or more actions) or a task step (in which a specific user role is assigned one or more data objects).  Steps may include transitions, that determine which step (or steps) follow.  They may also include pre or post actions for the step.  The step may also reference one or data objects (limited to those specified in the sub process) and a specific view of the data object.
 
 ## Apex, profile and sub profile level workflow processes
 
