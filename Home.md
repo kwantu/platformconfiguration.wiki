@@ -19,7 +19,7 @@ Welcome to our configuration documentation for the Kwantu platform.
 ## Communities
 
 * [Community](https://github.com/kwantu/platformconfiguration/wiki/Community)
-* Roles
+* [Roles](https://github.com/kwantu/platformconfiguration/wiki/Community-roles)
 * Permissions
 * Languages
 * Taxonomies
