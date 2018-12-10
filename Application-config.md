@@ -17,6 +17,9 @@ The application config file defines the following parameters for each applicatio
 
 The following file shows an example of the app config.
 Code example:
-`Expand source`
+
+`Expand source here please...`
+
 [How to automatically start the workflow when the user clicks the profile creation button](http://w.kwantu.net/display/CON/How+to+automatically+start+the+workflow+when+the+user+clicks+the+profile+creation+button)
+
 [How to update the adoption profile title](http://w.kwantu.net/display/CON/How+to+update+the+adoption+profile+title)
