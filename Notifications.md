@@ -83,6 +83,7 @@ The following example code is for a process level assignment notification.  This
                     }
                 }
 ```
+
 ## Acceptance notifications
 
 The following example code is for a process level acceptance notifications.  This will trigger a notification each time a step in the workflow process is assigned to a role.  All users with that role will receive the notification.  This alerts users that a workflow is waiting for one of them to accept it.  Once one person accepts it, an assignment notification will then be sent (if configured).
@@ -116,6 +117,7 @@ The following example code is for a process level acceptance notifications.  Thi
                     }
                 },
 ```
+
 ## Re-assignment notifications
 
 The following example code is for a process level re-assignment notifications.  This will trigger a notification each time a step in the workflow process is manually re-assigned to a role.
@@ -149,3 +151,4 @@ The following example code is for a process level re-assignment notifications.  
                     }
                 }
 ```
+
