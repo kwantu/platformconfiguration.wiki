@@ -1,10 +1,11 @@
 Created by Rob Worthington, last modified on Aug 23, 2018.  Copied from Kwantu wiki 2018-12-10. (todo: update links to link to Github wiki)
 
+# Data objects preview 
 [This tool](http://staging1.kwantu.org/#!/testIndicator) allows you to preview data objects as you configure them:
 
-username: rob
+username: **rob**
 
-password: test
+password: **test**
 
 # Widgets
 [This article](http://w.kwantu.net/display/CON/Widget+overview# ) summarises which widgets are available and known issues related to them.
