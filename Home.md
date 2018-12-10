@@ -18,7 +18,7 @@ Welcome to our configuration documentation for the Kwantu platform.
 
 ## Communities
 
-* Community
+* [Community](https://github.com/kwantu/platformconfiguration/wiki/Community)
 * Roles
 * Permissions
 * Languages
