@@ -38,8 +38,10 @@ Each workflow process may be configured either as a newInstance or newSequence t
 
 | Type        | Explanation           | Guidance  |
 | ------------- |:-------------:| -----:|
-| newInstance      | Each time the workflow for this process is instantiated, a new instance is created - and a the first sequence of that instance.  You may define the maximum number of instances and sequences allowed.  Users may create additional instances up to the limit specified. | See this article for more guidance |
-| newSequence      | The first time the workflow for this process is instantiated, a new instance and sequence is created.  Thereafter, a new sequence is created for that instance.  No additional instances are allowed. | See this article for more guidance |
+| newInstance      | Each time the workflow for this process is instantiated, a new instance is created - and a the first sequence of that instance.  You may define the maximum number of instances and sequences allowed.  Users may create additional instances up to the limit specified. |
+| newSequence      | The first time the workflow for this process is instantiated, a new instance and sequence is created.  Thereafter, a new sequence is created for that instance.  No additional instances are allowed. |
+
+[See this article for more guidance](https://github.com/kwantu/platformconfiguration/wiki/How-to-configure-the-workflow-instanceType)
 
 ## Periodic, ad hoc and cover page workflows
 
