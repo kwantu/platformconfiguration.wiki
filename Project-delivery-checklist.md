@@ -1,7 +1,7 @@
 Created by Rob Worthington, last modified on Feb 28, 2018. Copied from Kwantu [wiki](http://w.kwantu.net/display/CON/Project+delivery+checklist) 2018-12-10. 
 Go to start of metadata
 
-This page aims to provide a checklist for managing and delivering projects.
+**This page aims to provide a checklist for managing and delivering projects.**
 
 # Proposal stage
 
