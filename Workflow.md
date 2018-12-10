@@ -6,7 +6,7 @@ The Kwantu platform includes a fully configurable workflow engine.  This is used
 
 ## Process, sub processes and steps
 
-The workflow for an app may have one or more processes.  Each process has it's own set of business rules.  For example, one process may deal with creating a new project.  Another may cover registration of the project business plan and another reporting monthly on progress against the business plan.  In this way you can define multiple workflow processes that collectively define the business logic needed for your app.  Process may include requisites that must be met before the process can start.  They may also include pre or post actions.
+The workflow for an app may have one or more processes.  Each process has it's own set of business rules.  For example, one process may deal with creating a new project.  Another may cover registration of the project business plan and another reporting monthly on progress against the business plan.  In this way you can define multiple workflow processes that collectively define the business logic needed for your app.  The process may also include requisites that must be met before the process can start.  They may also include pre or post actions.
 
 Each process must have one or more sub processes.  Each sub process specifies one or more data objects that will be used in that sub process.  These data objects must also be included in the app config file.  
 
