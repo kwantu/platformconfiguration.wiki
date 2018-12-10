@@ -83,3 +83,69 @@ The following example code is for a process level assignment notification.  This
                     }
                 }
 ```
+## Acceptance notifications
+
+The following example code is for a process level acceptance notifications.  This will trigger a notification each time a step in the workflow process is assigned to a role.  All users with that role will receive the notification.  This alerts users that a workflow is waiting for one of them to accept it.  Once one person accepts it, an assignment notification will then be sent (if configured).
+
+````
+"assignmentAcceptance": {
+                    "message": {
+                        "i18n": {
+                            "_id": "en",
+                            "en": "The workflow to approve outcome #SUB_PROCESS_NAME# is waiting for you or other users with your role to accept.  Please click the link below to open the workflow and accept it."
+                        }
+                    },
+                    "messageType": "action",
+                    "notificationAction": {
+                        "action": {
+                            "goto": "subProcessInstance"
+                        },
+                        "label": {
+                            "i18n": {
+                                "_id": "en",
+                                "en": "Open outcome"
+                            }
+                        }
+                    },
+                    "priority": "normal",
+                    "title": {
+                        "i18n": {
+                            "_id": "en",
+                            "en": "Acceptance - Workflow acceptance"
+                        }
+                    }
+                },
+```
+## Re-assignment notifications
+
+The following example code is for a process level re-assignment notifications.  This will trigger a notification each time a step in the workflow process is manually re-assigned to a role.
+
+```
+"reAssignment": {
+                    "message": {
+                        "i18n": {
+                            "_id": "en",
+                            "en": "The workflow to approve outcome #SUB_PROCESS_NAME# has been assigned to you."
+                        }
+                    },
+                    "messageType": "action",
+                    "notificationAction": {
+                        "action": {
+                            "goto": "subProcessInstance"
+                        },
+                        "label": {
+                            "i18n": {
+                                "_id": "en",
+                                "en": "Open outcome"
+                            }
+                        }
+                    },
+                    "priority": "normal",
+                    "title": {
+                        "i18n": {
+                            "_id": "en",
+                            "en": "Re-assignment - Workflow reassignment"
+                        }
+                    }
+                }
+```
