@@ -7,10 +7,10 @@ An App is an instance of the Kwantu Platform applied to a real-world problem in 
 * Searches
 * Taxonomies
 
-Apps are **adopted **by communities to create a suite of solutions that solve their real-world problems.
+Apps are **adopted **by communities to create a suite of solutions that solve their real-world problems.  Conversely, when communities create new Apps, or new Versions of existing Apps, then other members of the root-community may adopt those new (Apps and Versions).
 
 # Community
-A community is a group of users who all have similar real-world problems and the solutions to their problems will likely be very similar or even identical.  For that reason, a community is likely to adopt the same apps.
+A community is a group of users who all have similar real-world problems and the solutions to their problems will likely be very similar or even identical.  For that reason, a community is likely to adopt the same apps.  A community always belongs to a [Root-community](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#Root-Community). 
 
 # Config-file
 A config-file is a configuration file of the Kwantu Platform. There are two kinds of config-file: 1) **XML **(eXtensible Markup Language); and 2) **JASON **(Java Script Object Notation.   The config-file is the mechanism by which the Kwantu Platform provides control over the apps that are configured in the platform. By design these files contain a structured declarative language which contain organised key-value pairs. The structures possible within these files are simultaneously elaborate and simple, allowing almost anyone with the aptitude to grasp hierarchical document models, to adopt and adapt existing apps and also to develop new apps. The following is a list of config-files used in the Kwantu Platform:
@@ -20,7 +20,7 @@ A config-file is a configuration file of the Kwantu Platform. There are two kind
 
 
 # Data-Objects
-Data-objects are the mechanism by which the Kwantu Platform persists data, ensuring that once data has been captured, it will be available in the future for maintenance and processing.  The data-objects are processed into information through [searches](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#search), queries, reports and dashboards.  The data-object is also referred to as an SDO (self-aware data object). It is tightly associated with the definition of the [forms](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#forms) of the app, such that a change in the form will provide a corresponding change in the data-object, keeping both the form and data structurally in-sync and conformant to the same data-type and validation constraints, thus ensuring data integrity.
+Data-objects are the mechanism by which the Kwantu Platform persists data, ensuring that once data has been captured, it will be available in the future for maintenance and processing.  The data-objects are processed into information through [searches](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#search), queries, reports and dashboards.  The data-object is also referred to as an SDO (self-aware data object). It is tightly associated with the definition of the [forms](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#forms) of the app, such that a change in the form will provide a corresponding change in the data-object, keeping both the form and data structurally in-sync and conformant with the same data-type and validation constraints, thus ensuring data integrity.
 
 # Profile
 There is a set of data-objects which are known as core-data-objects.  A profile is a set of data that relates to and characterises a core-data-object.  The following is a list of core-data-objects:
