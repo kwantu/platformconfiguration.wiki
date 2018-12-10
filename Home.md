@@ -12,7 +12,7 @@ Welcome to our configuration documentation for the Kwantu platform.
 
 ## General architecture and concepts
 
-* [What is the Kwantu platform?] (https://github.com/kwantu/platformconfiguration/wiki/What-is-the-Kwantu-platform%3F)
+* [What is the Kwantu platform?](https://github.com/kwantu/platformconfiguration/wiki/What-is-the-Kwantu-platform%3F)
 * [Key concepts and terms](https://github.com/kwantu/platformconfiguration/wiki/Entity-list)
 * Entity relationships
 
