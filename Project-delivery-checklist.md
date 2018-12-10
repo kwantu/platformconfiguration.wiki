@@ -18,10 +18,10 @@ This page aims to provide a checklist for managing and delivering projects.
 * Create client in financial system
 * Add contract to project folder on Google Drive
 * Create new page for project on Project Tracking sheet
-* Link to contract
-* Add payment schedule and milestones
+   * Link to contract
+   * Add payment schedule and milestones
 * Send email with introduction to our process to client
-* Request logo file
+   * Request logo file
 * Invoice for first payment
 
 # Process mapping stage
@@ -48,8 +48,8 @@ This page aims to provide a checklist for managing and delivering projects.
       * Apex?
       * Sub profile?
       * Profile labels and defaults
-* Workflow
-   * DOs
+   * Workflow
+      * DOs
       * Roles
       * Labels
       * Pre-requisitives
