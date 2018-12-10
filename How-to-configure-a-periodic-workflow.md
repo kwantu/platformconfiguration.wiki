@@ -34,8 +34,8 @@ Following is an example periodic workflow:
                                 "static": "month"
                             }
                         }
-                    },```
-
+                    },
+```
 
 To add this replace the 'ad hoc' periodType with the code below.  This code has the following parameters:
 
@@ -49,7 +49,9 @@ The duration and frequency are combined to determine how long the workflow will 
 
 Once you've defined the periodic section you must then set a couple of other parameters.  These are:
 
-"isEditable": false, - This value must be set to false.  This will prevent users from editing an existing sequence.
+```"isEditable": false,```
+
+This value must be set to false.  This will prevent users from editing an existing sequence.
 
 ```"initiate": {
 "user": {
@@ -60,4 +62,6 @@ Once you've defined the periodic section you must then set a couple of other par
 
 The label for the 'create' action should be set to something meaningful for both initiating the first period and for starting the next period.  The same button will show each time.
 
-"maxInstances": 999, - This value must be set to how many periods you defined in the periodic section.  This element determines how many times the button to start a new period will show.  If you set it to 1, then the button will appear only for the first period, after which it wont be visible.
+```"maxInstances": 999,```
+
+This value must be set to how many periods you defined in the periodic section.  This element determines how many times the button to start a new period will show.  If you set it to 1, then the button will appear only for the first period, after which it wont be visible.
