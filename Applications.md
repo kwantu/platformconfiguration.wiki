@@ -5,15 +5,15 @@ This page links to configuration documentation for core applications.  Client sp
 
 |Application name|Description|Status|
 |----------------|-----------|------|
-|Performance|Manages a library of performance indicators and tracks performance against them|Live|
-|Participant|Manages a registry of participants in a programme|Development|
+|[Performance](http://w.kwantu.net/display/CON/Performance)|Manages a library of performance indicators and tracks performance against them|Live|
+|[Participant](http://w.kwantu.net/display/CON/Participant)|Manages a registry of participants in a programme|Development|
 |District|
 |Facility|
-|User app|
-|Community scorecard application|
-|Reports app|
+|[User app](http://w.kwantu.net/display/CON/User+app)|
+|[Community scorecard application](http://w.kwantu.net/display/CON/Community+scorecard+application)|
+|[Reports app](http://w.kwantu.net/display/CON/Reports+app)|
 |Live|
-|Outcome harvesting app|Four versions|Live|
+|[Outcome harvesting app](http://w.kwantu.net/display/CON/Outcome+harvesting+app)|Four versions|Live|
 
 
 # Application permissions
