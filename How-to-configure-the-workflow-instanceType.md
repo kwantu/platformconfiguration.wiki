@@ -26,16 +26,21 @@ newInstance example:
 
 The option to choose depends on the purpose of the workflow.  The following examples may help decide which to use.
 
-| Example        | Explanation           | Configuration  |
-| ------------- |:-------------:| -----:|
-| Workflow process to create a new profile | The workflow will create a new instance.  It has a maximum of one instance for the process (ie there can be only one profile).  Multiple sequences are allowed.  Deletion of sub profile instances is not allowed. | ```"instanceType": {
+## Workflow process to create a new profile
+
+In this example the workflow will create a new profile in your app.  In this case it must be limited to once instance only.  However, we can allow multiple sequences, as the data associated with the profile may need to be updated.
+
+
+The workflow will create a new instance.  It has a maximum of one instance for the process (ie there can be only one profile).  Multiple sequences are allowed.  Deletion of sub profile instances is not allowed.
+
+```
+"instanceType": {
 "newSequence": {
 "maxSequences": 1
 }
 }
-``` |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+``` 
+
 
 
 newSequence type workflows should never specify the maximum number of instances.  Only one is ever allowed.
