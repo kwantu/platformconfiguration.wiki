@@ -1,4 +1,4 @@
-Created by Liza Tuliza, last modified on Dec 04, 2017. Copied from KWantu wiki 2018-12-10. (todo: update links to link to Github wiki)
+Created by Liza Tuliza, last modified on Dec 04, 2017. Copied from Kwantu wiki 2018-12-10. (todo: update links to link to Github wiki)
 
 **Internal admin account login details  for both staging and production servers**
 
