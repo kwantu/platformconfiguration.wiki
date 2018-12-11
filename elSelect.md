@@ -34,8 +34,8 @@ The taxonomy is referred to in the following format.
 | ref | Is the reference of the taxonomy file. This is the taxonomy file that points to the application and community profile lists of taxonomies  |
 | baseExpr | is standard and is the filter on the taxonomy file |
 | sortExpr | is standard |
-| CodePath | Xpath used to extract the code element from the taxonomy. Note that the value will be stored in the SDO datamodel with the tag name in the 'name' attribute. 'code' in this case. |
-| LabelPath | Xpath used to extract the label element from the taxonomy. Note that the value will be stored in the SDO datamodel with the tag name in the 'name' attribute. 'label' in this case. |
+| codePath | Xpath used to extract the code element from the taxonomy. Note that the value will be stored in the SDO data model with the tag name in the 'name' attribute. 'code' in this case. |
+| labelPath | Xpath used to extract the label element from the taxonomy. Note that the value will be stored in the SDO datamodel with the tag name in the 'name' attribute. 'label' in this case. |
 
 So, an array of all the items are created, and displayed in the selectable list view in combobox. On selection the code and label portions will be assigned to the data model code and label property.
 
