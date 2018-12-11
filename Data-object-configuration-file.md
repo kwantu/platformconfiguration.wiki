@@ -6,7 +6,7 @@ Data objects are defined using an XML configuration file.
 Data objects may include the following widgets:
 
 | Widget        | Explanation           |
-| ------------- |:-------------:|
+| ------------- |:-------------|
 | elSelect | Displays a drop down menu.  May be connected to a taxonomy or search to select from a list of terms |
 | text | A text field |
 | radio | Radio buttons |
