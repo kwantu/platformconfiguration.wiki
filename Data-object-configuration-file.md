@@ -1,4 +1,31 @@
-Data objects are defined using an XML configuration file.  Following is an example of this file.
+Data objects are defined using an XML configuration file.  This defines the data model, how data is stored, the user interface that how it will be displayed and functionality that how it will behave. 
+
+The DO configuration file format is defined by a configuration schema using the standard XML schema definition (.xsd). This document should be read with that schema file only.  The DO file has a given structure, using an atom type wrapper, and then a content section that manages the configuration data for the specific SDO.
+
+This configuration file follows [atom specifications](https://tools.ietf.org/html/rfc4287) and uses standard XML rules and notation. For example, text can be commented by placing it inside Content inside <!-- --> tags, after which it will be treated as comments and ignored from a processing perspective. In the example below, the <address>221/B N Street</address> will be ignored.
+
+```
+<test>
+  <name>John</name>
+  <!-- <address>221/B N Street</address>-->
+</test>
+```
+
+# Structure of the configuration file
+
+The configuration file is made up of the following sections.
+
+| Section        | Explanation           |
+| ------------- |:-------------|
+| uiLayouts | This section defines one or more user interface layouts and the elements available in each layout |
+| rules | This section defines rules that are executed when the data object instance is saved |
+| elements | This section defines the elements used in the data model |
+
+Please follow the links above for more information on each of these sections.
+
+
+
+Following is an example of this file.
 
 ```
 <entry xmlns="http://www.w3.org/2005/Atom" xmlns:kwantu="http://www.kwantumedia.com/2012/AtomExtension" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2005/Atom http://kwantu9data.kwantu.net:8080/exist/rest/db/kwantu-resource/schemas/indicatorConfigSchema/xml/kwantuSDOConfig.xsd">
@@ -284,6 +311,8 @@ Data objects are defined using an XML configuration file.  Following is an examp
     <kwantu:likes/>
 </entry>
 ```
+
+
 
 # Widgets
 
