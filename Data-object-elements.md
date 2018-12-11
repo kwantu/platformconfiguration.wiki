@@ -4,12 +4,11 @@ Elements are the building blocks of the DO data model. They hold the information
 
 Each element has an id, and this is used to refer to the element in the layout section. So you define different elements within <elements> section in any order, but the order in which they are placed in layout under Step 8 will be displayed here on interface. However, in the XML data model, the order in which the elements are specified determines the order in the model. Typically, the id of the element is used to become the elements tag in the data model.
 
-There are four basic types of element types:
+There are three basic types of element types:
 
 * [elField](https://github.com/kwantu/platformconfiguration/wiki/elField)
 * [elSelect](https://github.com/kwantu/platformconfiguration/wiki/elSelect)
 * [elRepeat](https://github.com/kwantu/platformconfiguration/wiki/elRepeat)
-* elUpload
 
 # Widgets
 
@@ -20,13 +19,43 @@ The element types above may be used to render many user interface elements. The 
 | 1 | elField | link |Displays a hyperlink |
 | 2 | elField  | textbox |Normal text box |
 | 3 | elField | textarea |Memo area |
-| 4 | elField | richbox |Memo area |
-| 5 | elField | fileUpload |Memo area |
-| 6 | elField | checkbox |Memo area |
-| 7 | elField | datePicker |Memo area |
-| 8 | elField | label |Memo area |
-| 9 | elField | richlabel |Memo area |
-| 10 | elField | combobox |Memo area |
+| 4 | elField | richbox |Rich text area |
+| 5 | elField | fileUpload |Displays a file upload link or photo button |
+| 6 | elField | checkbox |Checkbox |
+| 7 | elField | datePicker |Date chooser |
+| 8 | elField | label |Label |
+| 9 | elField | richlabel |Rich text label |
+| 10 | elSelect | combobox |Drop down combobox |
+| 11 | elRepeat | repeat |Table |
+| 12 | elField | video_edit |Video object |
+| 13 | elField | video_object |Video object |
+| 14 | elField | preview |Document preview |
+| 15 | elField | iframe |iframe |
+| 16 | elField | radio |Radio button |
+| 17 | elField | image |Image |
 
 # Validations
 
+Possible cases for type attribute in the validation tag are below. Each case has different datatype requirement.
+
+| Number        | Type           | Data type  | Value  |
+| :------------- |:-------------| :-----|:-----|
+| 1 | required | boolean |BOOLEAN |
+| 2 | eq  | string |ANY STRING |
+| 3 | ge | number |ANY NUMBER |
+| 4 | le | number |ANY NUMBER |
+| 5 | minLength | number |ANY NUMBER |
+| 6 | maxLength | number |ANY NUMBER |
+| 7 | email | | |
+| 8 | pattern | ||
+| 9 | ne | string |ANY STRING |
+| 10 | date | date | |
+| 11 | number | boolean |BOOLEAN |
+| 12 | dateLessThan | date |DATE |
+| 13 | dateGreaterThan | date |DATE|
+| 14 | dateLessThanEqualTo | date |DATE |
+| 15 | dateGreaterThanEqualTo | date |DATE |
+| 16 | dateLessThanCurrent | | |
+| 17 | dateGreaterThanCurrent | ||
+| 18 | dateLessThanEqualToCurrent | ||
+| 19 | dateGreaterThanEqualToCurrent | ||
