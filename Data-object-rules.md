@@ -29,7 +29,7 @@ Each of these rules are described in more detail in the following sections.
 The following example has two parameters:
 
 | Parameter        | Explanation           | Values  |
-| ------------- |:-------------| -----:|
+| ------------- |:-------------|:-----|
 | update source= | This is the id of the element from which the value used to update the DO instance title is taken | Any element id |
 | target= | This is the id of the DO envelope element that will be updated by the source | Any wrapper id |
 
