@@ -11,7 +11,7 @@ Data Objects (DOs) are a way of defining planning or monitoring data in a standa
 
 # Creating data objects
 
-Each DO is defined using an XML configuration file.  This document describes the rules, data models, schemas, language, dependencies and references of the SDO.  It also has a generic description of the view, edit and list models.  This configuration file is then transformed to create the following files:
+Each DO is defined using an [XML configuration file](https://github.com/kwantu/platformconfiguration/wiki/Data-object-configuration-file).  This document describes the rules, data models, schemas, language, dependencies and references of the SDO.  It also has a generic description of the view, edit and list models.  This configuration file is then transformed to create the following files:
 
 * Data model (JSON)
 * View model (JavaScript)
