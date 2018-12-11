@@ -31,16 +31,9 @@ Once transformed, data objects must then be referenced in the app configuration 
 
 As the workflow is instantiated, a new instance of the data object (or data objects) in that workflow processes are created.  The data associated with that data object instance is saved in the data object instance file.  As other users interact with the data object through subsequent workflow steps, additional sequences of the same data object instance are created.
 
+# Updating and versioning data objects
 
-
-
-
-
-
-
-
-
-
+Once you have created a data object and started using it to store data, you may need to make changes.  Data objects may be versioned as you make updates.  This separates the data entered by version to avoid in-consistencies.
 
 # How to guides
 
