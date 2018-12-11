@@ -64,7 +64,7 @@ uiLayouts may include the following elements.
 |  | calculated      | Use a calculation to specify a label| |
 | [element](https://github.com/kwantu/platformconfiguration/wiki/Data-object-element-tag) |      | Place one or more elements in the order specified on the UI| |
 |  | Ref      | Id of the element that should be displayed at this position| |
-| panelSet |      | Groups a list of elements into an accordion or tab type or wizard structure| |
+| [panelSet](https://github.com/kwantu/platformconfiguration/wiki/Data-object-PanelSet-tag) |      | Groups a list of elements into an accordion or tab type or wizard structure| |
 |  | PanelType      | May be tabs, accordion, wizard| |
 |  | Panel      | The container to add a display or any of the other display types| |
 |button  |      | Places a button| |
