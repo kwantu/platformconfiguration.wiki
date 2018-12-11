@@ -8,5 +8,5 @@ There are four basic types of element types:
 
 * [elField](https://github.com/kwantu/platformconfiguration/wiki/elField)
 * [elSelect](https://github.com/kwantu/platformconfiguration/wiki/elSelect)
-* elRepeat
+* [elRepeat](https://github.com/kwantu/platformconfiguration/wiki/elRepeat)
 * elUpload
