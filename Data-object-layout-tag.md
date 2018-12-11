@@ -21,3 +21,4 @@ The following example shows a user interface with elements and text for informat
 
 The order in which you place the tags in layout will be displayed on interface.
 
+![Layout tag schema](https://github.com/kwantu/platformconfiguration/blob/master/layouttag.png)
