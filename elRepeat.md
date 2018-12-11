@@ -1,12 +1,12 @@
 The elRepeat is a far more complicated control, that manages the definition of a grid with rows, columns, a header and footer row.
 
-IMAGE
+![](https://github.com/kwantu/platformconfiguration/blob/master/elRepeat.png)
 
 The repeat configuration has two core elements, the definition section (repeatDef) and the details section (repeatColumn).
 
 ## Definition: repeatDef
 
-IMAGE
+![](https://github.com/kwantu/platformconfiguration/blob/master/repeatDef.png)
 
 The definition section manages the overall behaviour of the grid, what is allowed etc.
 
@@ -23,11 +23,19 @@ The definition section manages the overall behaviour of the grid, what is allowe
 
 ## Details: repeatColumn
 
-IMAGE
+![](https://github.com/kwantu/platformconfiguration/blob/master/repeatColumn.png)
 
 The repeat column defines each column in the grid one by one, ordered by the seq attribute. Optionally, the width of the column can be specified as a percentage. Within the column, there are three basic tags, each which acts as a container for other elements.
 
-TABLE
+| Tag        | Attributes / Sub-elements           | Function  | Notes  |
+| :------------- |:-------------| :-----|:-----|
+| repeatHeader | LabelsFromData | Yes/No |If Yes, then the header row is populated with the label from the elements in the data row definition. |
+|  | Span      | Default 1 | Ability to group columns together for specific columns |
+| | One of Label | Specify a label for the column directly as a label | |
+| | ElField | Specify a field to capture data in the header row | |
+| repeatData | Span | Default 1 | Ability to group columns together for specific columns|
+| | ElField/elSelect/elRepeat | The elements to show in the data grid cell | |
+| repeatSummary | ElField | Specify a field to capture  / show data in the summary row | This will usually be calculated data|
 
 # Taxonomies
 
