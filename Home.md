@@ -55,3 +55,4 @@ Welcome to our configuration documentation for the Kwantu platform.
 * Server requirements
 * Installation
 * Upgrade
+* Developer tools
