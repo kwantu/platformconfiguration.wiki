@@ -60,9 +60,9 @@ uiLayouts may include the following elements.
 | [label](https://github.com/kwantu/platformconfiguration/wiki/Data-object-label-tag) |  | Place a label specified anywhere in the layout. |  |
 |   | Show      | Ability to hide the label if required | |
 |  | i18n      | Specify the label in text in a language| |
-|  | [Element](https://github.com/kwantu/platformconfiguration/wiki/Data-object-element-tag) | Read the label value from another element| |
+|  | Element | Read the label value from another element| |
 |  | calculated      | Use a calculation to specify a label| |
-| element |      | Place one or more elements in the order specified on the UI| |
+| [element](https://github.com/kwantu/platformconfiguration/wiki/Data-object-element-tag) |      | Place one or more elements in the order specified on the UI| |
 |  | Ref      | Id of the element that should be displayed at this position| |
 | panelSet |      | Groups a list of elements into an accordion or tab type or wizard structure| |
 |  | PanelType      | May be tabs, accordion, wizard| |
