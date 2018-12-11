@@ -1,8 +1,8 @@
 Created by Mark Besaans on 2018-12-11 at 8:55 SAST.
 
-This page describes the **relationships between** the list of [Entities](https://github.com/kwantu/platformconfiguration/wiki/Entity-list) that constitute the Kwantu Platform.
+This page describes the **relationships between** the [list of Entities](https://github.com/kwantu/platformconfiguration/wiki/Entity-list) that constitute the Kwantu Platform.
 
-The following table lists the relationships:
+The following table lists the relationships of the [ERD](https://drive.google.com/open?id=1th0L7YWti1COsTS9X8AL2J0sdpOXr6DS):
 
 | Entity | Relationship | Entity |
 |--------|--------------|--------|
@@ -18,7 +18,7 @@ The following table lists the relationships:
 | Community | is in a | Root-Community |
 | Community-Config-file | defines a | Community |
 | Data-Objects | are defined in a | App-Config-file |
-| Profile | On a |  Server |
+| Profile | on a |  Server |
 | Roles | of | Users |
 | Roles | are associated with | Views / Permissions |
 | Root-Community | has many | Community |
