@@ -8,7 +8,7 @@ Following is an example of when this may be useful.  In a project tracking app, 
 
 # Defining uiLayouts
 
-
+In the example below, the configuration file has a uiLayout with the id 'edit'.  The elements referenced in this uiLayout must also be included in the data model section of the configuration file.
 
 ```
 <uiLayout id="edit">
