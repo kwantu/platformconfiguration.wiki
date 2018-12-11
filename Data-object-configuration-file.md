@@ -1,6 +1,5 @@
 Data objects are defined using an XML configuration file.  
 
-
 # Widgets
 
 Data objects may include the following widgets:
