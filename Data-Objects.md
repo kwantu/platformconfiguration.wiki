@@ -26,11 +26,7 @@ Each DO is defined using an [XML configuration file](https://github.com/kwantu/p
 
 
 
-# Data objects preview 
-[This tool](http://staging1.kwantu.org/#!/testIndicator) allows you to preview data objects as you configure them:
 
-username: **rob**
-password: **test**
 
 # How to guides
 
