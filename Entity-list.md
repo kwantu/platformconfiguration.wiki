@@ -10,7 +10,7 @@ An App is an instance of the Kwantu platform applied to a real-world problem in 
 Apps are **adopted **by communities to create a suite of solutions that solve their real-world problems.  Conversely, when communities create new Apps, or new Versions of existing Apps, then other members of the root-community may adopt those new (Apps and Versions).
 
 # Community
-A community is a group of users who all have similar real-world problems and the solutions to their problems will likely be very similar or even identical.  For that reason, a community is likely to adopt the same Apps.  A community always belongs to a [Root-community](https://github.com/kwantu/platformconfiguration/wiki/Entity-list#root-community). 
+A community is a group of users who all have similar real-world problems and the solutions to their problems will likely be very similar or even identical.  For that reason, a community is likely to adopt the same Apps.  A community always belongs to a [Root-community](https://github.com/kwantu/platformconfiguration/wiki/Entity-list#root-community). [More](https://github.com/kwantu/platformconfiguration/wiki/Community)
 
 # Config-file
 A config-file is a configuration file of the Kwantu platform. There are two kinds of config-file, both containing hierarchical data: 
