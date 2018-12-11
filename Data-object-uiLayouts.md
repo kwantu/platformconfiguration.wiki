@@ -8,7 +8,7 @@ Following is an example of when this may be useful.  In a project tracking app, 
 
 # Defining uiLayouts
 
-In the example below, the configuration file has a uiLayout with the id 'edit'.  The elements referenced in this uiLayout must also be included in the data model section of the configuration file.
+In the example below, the configuration file has a uiLayout with the id 'edit'.  The elements referenced in this uiLayout must also be included in the data model section of the configuration file.  Following is an example of a uiLayout
 
 ```
 <uiLayout id="edit">
@@ -51,7 +51,52 @@ In the example below, the configuration file has a uiLayout with the id 'edit'. 
                                             </layout>
                                         </uiLayout>
 ```
+# uiLayout elements
+
+uiLayouts may include the following elements.
+
+| Tag        | Attributes / sub-elements           | Function  | Notes  |
+| ------------- |:-------------| -----|-----|
+| label |  | Place a label specified anywhere in the layout. |  |
+|   | Show      | Ability to hide the label if required | |
+|  | i18n      | Specify the label in text in a language| |
+|  | Element     | Read the label value from another element| |
+|  | calculated      | Use a calculation to specify a label| |
+| element |      | Place one or more elements in the order specified on the UI| |
+|  | Ref      | Id of the element that should be displayed at this position| |
+| panelSet |      | Groups a list of elements into an accordion or tab type or wizard structure| |
+|  | PanelType      | May be tabs, accordion, wizard| |
+|  | Panel      | The container to add a display or any of the other display types| |
+|button  |      | Places a button| |
+|  | Action      | Specifies the action of the button|May be linked to the form rules. |
+| layout |      | Places a group of related elements |  |
+|  | Id      | Id of the layout group|  |
+|  | Orientation      | Way elements are structured in the layout|May be vertical / horizontal |
+|  | Align      | Identifies the alignment|May be left or right. |
+
+Each of these layout components have their own specific rules.
+
+
 
 # Referencing uiLayouts
 
-uiLayouts are referenced at the step level in the workflow configuration file.
+uiLayouts are referenced at the step level in the workflow configuration file.  In the example below the uiLayouts with the id "validation" for the data object with the id "sdoOutcome" will be displayed.
+
+```
+"formView": [
+    {
+        "views": [
+            {
+                "viewId": "validation",
+                "label": {
+                    "i18n": {
+                        "pt": "Editar",
+                        "_id": "uuid"
+                    }
+                }
+            }
+        ],
+        "setId": "sdoOutcome"
+    }
+]
+```
