@@ -14,7 +14,8 @@ Welcome to our configuration documentation for the Kwantu platform.
 
 * [What is the Kwantu platform?](https://github.com/kwantu/platformconfiguration/wiki/What-is-the-Kwantu-platform%3F)
 * [Key concepts and terms](https://github.com/kwantu/platformconfiguration/wiki/Entity-list)
-* [Entity relationship diagram](https://drive.google.com/open?id=1th0L7YWti1COsTS9X8AL2J0sdpOXr6DS) --> [Edit](https://www.draw.io/#Wfcdd6e41e2558ad4%2FFCDD6E41E2558AD4!104) in draw.io
+* [Entity list](https://github.com/kwantu/platformconfiguration/wiki/Entity-list)
+* [Entity relationship diagram](https://drive.google.com/open?id=1th0L7YWti1COsTS9X8AL2J0sdpOXr6DS) --> [Edit in draw.io](https://www.draw.io/#Wfcdd6e41e2558ad4%2FFCDD6E41E2558AD4!104)
 * Entity relationships
 
 ## Communities
