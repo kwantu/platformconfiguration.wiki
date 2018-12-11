@@ -11,11 +11,25 @@ Data Objects (DOs) are a way of defining planning or monitoring data in a standa
 
 # Creating data objects
 
-Each DO is defined using an [XML configuration file](https://github.com/kwantu/platformconfiguration/wiki/Data-object-configuration-file).  This document describes the rules, data models, schemas, language, dependencies and references of the SDO.  It also has a generic description of the view, edit and list models.  This configuration file is then transformed to create the following files:
+Each DO is defined using an [XML configuration file](https://github.com/kwantu/platformconfiguration/wiki/Data-object-configuration-file).  This document describes the rules, data models, schemas, language, dependencies and references of the SDO.  It also has a generic description of the view, edit and list models.  
+
+# Transforming data objects
+
+Once a data object configuration file has been created, it is then transformed to create the following files:
 
 * Data model (JSON)
 * View model (JavaScript)
-* View (HTML and CSS).
+* View (HTML and CSS)
+
+Configuration files are transformed by making a call to the transformer service.  This saves the data and view models into the config bucket on the server.  More on transforming data objects.
+
+# Referencing data objects
+
+Once transformed, data objects must then be referenced in the app configuration file for the app (or apps) in which they will be used.  They must also be referenced in the workflow configuration file for the sub process and step(s) in which they will be accessed.
+
+# Data object instances
+
+As the workflow is instantiated, a new instance of the data object (or data objects) in that workflow processes are created.  The data associated with that data object instance is saved in the data object instance file.  As other users interact with the data object through subsequent workflow steps, additional sequences of the same data object instance are created.
 
 
 
