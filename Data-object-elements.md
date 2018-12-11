@@ -7,6 +7,6 @@ Each element has an id, and this is used to refer to the element in the layout s
 There are four basic types of element types:
 
 * [elField](https://github.com/kwantu/platformconfiguration/wiki/elField)
-* elSelect
+* [elSelect](https://github.com/kwantu/platformconfiguration/wiki/elSelect)
 * elRepeat
 * elUpload
