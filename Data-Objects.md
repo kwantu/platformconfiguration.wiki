@@ -32,9 +32,6 @@ Each DO is defined using an [XML configuration file](https://github.com/kwantu/p
 username: **rob**
 password: **test**
 
-# Widgets
-[This article](http://w.kwantu.net/display/CON/Widget+overview# ) summarises which widgets are available and known issues related to them.
-
 # How to guides
 
 * [How to configure searches in data objects](http://w.kwantu.net/display/CON/How+to+configure+searches+in+data+objects)
