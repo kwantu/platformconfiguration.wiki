@@ -60,7 +60,7 @@ uiLayouts may include the following elements.
 | [label](https://github.com/kwantu/platformconfiguration/wiki/Data-object-label-tag) |  | Place a label specified anywhere in the layout. |  |
 |   | Show      | Ability to hide the label if required | |
 |  | i18n      | Specify the label in text in a language| |
-|  | Element     | Read the label value from another element| |
+|  | [Element](https://github.com/kwantu/platformconfiguration/wiki/Data-object-element-tag) | Read the label value from another element| |
 |  | calculated      | Use a calculation to specify a label| |
 | element |      | Place one or more elements in the order specified on the UI| |
 |  | Ref      | Id of the element that should be displayed at this position| |
