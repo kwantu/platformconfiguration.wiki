@@ -9,6 +9,7 @@ The following table lists the relationships:
 | App | defined by an | App-Config-file |
 | App | Is adopted by| Community |
 | App-Config-file | contains definitions of | Data-Objects |
+| App-Config-file | contains definitions of | Forms |
 | App-Config-file | contains definitions of | Searches |
 | App-Config-file | contains definitions of | Taxonomies 
 | App-Config-file | defines an | App |
@@ -18,18 +19,17 @@ The following table lists the relationships:
 | Community-Config-file | defines a | Community |
 | Data-Objects | are defined in a | App-Config-file |
 | Profile | On a |  Server |
+| Roles | of | Users |
+| Roles | are associated with | Views / Permissions |
 | Root-Community | has many | Community |
 | Root-Community | is hosted on a | Server |
 | Searches | are defined in a | App-Config-file |
 | Server | has a | Root-Community |
 | Server | Has a | Profile |
 | Taxonomies | are defined in a | App-Config-file |
-| App-Config-file | contains definitions of | Forms |
 | Forms | are defined in an | App-Config-file |
 | Forms | are defined in an | Views / Permissions |
+| Users | have |  Roles |
 | Views / Permissions | are defined in | Forms |
-| Views / Permissions | are associated with | Roles |
-| Roles | have many | Views / Permissions |
-| Roles | have many | Users |
-| Users | in |  Roles |
+| Views / Permissions | have many | Roles |
  
