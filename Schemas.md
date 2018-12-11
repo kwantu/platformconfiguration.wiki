@@ -1,9 +1,8 @@
 Created by Rob Worthington on Jan 23, 2017. Copied from the Kwantu wiki to Github 2018-12-10 By Mark Besaans.
 
+Schemas are used in the Kwantu Platform to apply validity constraints to documents, which are the the persistent unit of storage in the Kwantu Platform.
+
 The following schemas are used to validate configurations:
-
-
-
 
 | Context | Schema link |
 | ------------- | ------------- |
