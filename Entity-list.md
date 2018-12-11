@@ -1,7 +1,7 @@
-Note: It's important for the developer, using the Kwantu Platform, to distinguish between entities belonging to the Kwantu Platform itself and entities of the Apps which are being developed in the Kwantu Platform. The following is a list of entities of the Kwantu Platform and their descriptions:
+Note: It's important for the developer, using the Kwantu platform, to distinguish between entities belonging to the Kwantu platform itself and entities of the Apps which are being developed in the Kwantu platform. The following is a list of entities of the Kwantu platform and their descriptions:
 
 # App
-An App is an instance of the Kwantu Platform applied to a real-world problem in order to record and process relevant data from that real-world problem.  It is what users think of as "their business system". The App is everything that the users see and interact with while using their computerised business system. An App is defined in the App-[config-file](https://github.com/kwantu/platformconfiguration/wiki/Entity-list#config-file).  In this file are all the following features of the App:
+An App is an instance of the Kwantu platform applied to a real-world problem in order to record and process relevant data from that real-world problem.  It is what users think of as "their business system". The App is everything that the users see and interact with while using their computerised business system. An App is defined in the App-[config-file](https://github.com/kwantu/platformconfiguration/wiki/Entity-list#config-file).  In this file are all the following features of the App:
 * Forms
 * Data-objects (SDOs)
 * Searches
@@ -13,18 +13,18 @@ Apps are **adopted **by communities to create a suite of solutions that solve th
 A community is a group of users who all have similar real-world problems and the solutions to their problems will likely be very similar or even identical.  For that reason, a community is likely to adopt the same Apps.  A community always belongs to a [Root-community](https://github.com/kwantu/platformconfiguration/wiki/Entity-list#root-community). 
 
 # Config-file
-A config-file is a configuration file of the Kwantu Platform. There are two kinds of config-file, both containing hierarchical data: 
+A config-file is a configuration file of the Kwantu platform. There are two kinds of config-file, both containing hierarchical data: 
 1. **XML **(eXtensible Markup Language); and 
 1. **JASON **(Java Script Object Notation.
 
-The config-file is the mechanism by which the Kwantu Platform provides control over the functionality offered by the Apps that are developed on the platform. By design these files contain a structured declarative language, which consists of structurally organised key-value pairs. The structures possible within these files are simultaneously elaborate and simple, allowing almost anyone with the aptitude to grasp hierarchical document models, to adopt and adapt existing Apps and also to develop new Apps. The following is a list of config-files used in the Kwantu Platform:
+The config-file is the mechanism by which the Kwantu platform provides control over the functionality offered by the Apps that are developed on the platform. By design these files contain a structured declarative language, which consists of structurally organised key-value pairs. The structures possible within these files are simultaneously elaborate and simple, allowing almost anyone with the aptitude to grasp hierarchical document models, to adopt and adapt existing Apps and also to develop new Apps. The following is a list of config-files used in the Kwantu platform:
 * App-config-file
 * Community-config-file
 * Adoption-config-file
 
 
 # Data-Objects
-Data-objects are the mechanism by which the Kwantu Platform persists data, ensuring that once data has been captured, it will be available in the future for maintenance and processing.  The data-objects are processed into information through [searches](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#search), queries, reports and dashboards.  The data-object is also referred to as an SDO (self-aware data object). It is tightly associated with the definition of the [forms](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#forms) of the App, such that a change in the form will provide a corresponding change in the data-object, keeping both the form and data structurally in-sync and conformant with the same data-type and validation constraints, thus ensuring data integrity.
+Data-objects are the mechanism by which the Kwantu platform persists data, ensuring that once data has been captured, it will be available in the future for maintenance and processing.  The data-objects are processed into information through [searches](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#search), queries, reports and dashboards.  The data-object is also referred to as an SDO (self-aware data object). It is tightly associated with the definition of the [forms](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#forms) of the App, such that a change in the form will provide a corresponding change in the data-object, keeping both the form and data structurally in-sync and conformant with the same data-type and validation constraints, thus ensuring data integrity.
 
 # Profile
 There is a set of data-objects which are known as core-data-objects.  A profile is a set of data that relates to and characterises a core-data-object.  The following is a list of core-data-objects:
@@ -33,7 +33,7 @@ There is a set of data-objects which are known as core-data-objects.  A profile 
 * User-profile.
 
 # Role
-Users have roles.  A user has responsibilities and  accountabilities which determine what they can and cannot do in the Apps.  This is the user's role.  The role governs the permissions required by specific functional features of the [App](https://github.com/kwantu/platformconfiguration/wiki/Entity-list#app)that is being developed in the Kwantu Platform.  The roles and permissions in the Kwantu Platform are specified in a specific type of config-file called the App-config-file (not to be confused with the App-profile which is a Data-object).
+Users have roles.  A user has responsibilities and accountabilities which determine what they can and cannot do in the Apps.  This is the user's role.  The role governs the permissions required by specific functional features of the [App](https://github.com/kwantu/platformconfiguration/wiki/Entity-list#app)that is being developed in the Kwantu platform.  The roles and permissions in the Kwantu platform are specified in a specific type of config-file called the App-config-file (not to be confused with the App-profile which is a Data-object).
 
 # Root-Community
 A root-community is a single [community](https://github.com/kwantu/platformconfiguration/wiki/Entity-list#community) in the top level of a two-level-hierarchy of communities.  The concept exists to provide a mechanism for disparate communities to contribute data to a single centre, in a standardised way, for consolidation into an aggregated form.  Conversely, the communities can inherit a portion of data from the centre, which is in proportion to a contribution which they make.  Root-communities and their Communities all exist on a single server infrastructure.  For this reason for server infrastructures to scale, the Root-community server should be a virtual server consisting of multiple physical servers.
