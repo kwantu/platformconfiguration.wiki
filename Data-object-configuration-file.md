@@ -2,7 +2,7 @@ Data objects are defined using an XML configuration file.  This defines the data
 
 The DO configuration file format is defined by a configuration schema using the standard XML schema definition (.xsd). This document should be read with that schema file only.  The DO file has a given structure, using an atom type wrapper, and then a content section that manages the configuration data for the specific SDO.
 
-This configuration file follows [atom specifications](https://tools.ietf.org/html/rfc4287) and uses standard XML rules and notation. For example, text can be commented by placing it inside Content inside <!-- --> tags, after which it will be treated as comments and ignored from a processing perspective. In the example below, the <address> tag will be ignored.
+This configuration file follows [atom specifications](https://tools.ietf.org/html/rfc4287) and uses standard XML rules and notation. For example, text can be commented by placing it inside Content inside <!-- --> tags, after which it will be treated as comments and ignored from a processing perspective. In the example below, the second tag will be ignored.
 
 ```
 <test>
