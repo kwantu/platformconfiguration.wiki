@@ -67,7 +67,7 @@ uiLayouts may include the following elements.
 | [panelSet](https://github.com/kwantu/platformconfiguration/wiki/Data-object-PanelSet-tag) |      | Groups a list of elements into an accordion or tab type or wizard structure| |
 |  | PanelType      | May be tabs, accordion, wizard| |
 |  | Panel      | The container to add a display or any of the other display types| |
-|button  |      | Places a button| |
+|[button](https://github.com/kwantu/platformconfiguration/wiki/Data-object-button-tag)  |      | Places a button| |
 |  | Action      | Specifies the action of the button|May be linked to the form rules. |
 | [layout](https://github.com/kwantu/platformconfiguration/wiki/Data-object-layout-tag) |      | Places a group of related elements |  |
 |  | Id      | Id of the layout group|  |
