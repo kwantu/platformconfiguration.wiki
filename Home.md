@@ -25,7 +25,7 @@ Welcome to our configuration documentation for the Kwantu platform.
 * [Permissions](https://github.com/kwantu/platformconfiguration/wiki/Community-permissions)
 * [Languages](https://github.com/kwantu/platformconfiguration/wiki/Languages)
 * Taxonomies
-* Users
+* [Users](https://github.com/kwantu/platformconfiguration/wiki/Entity-list#user)
 * Logos
 * Core apps
 
