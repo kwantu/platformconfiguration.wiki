@@ -69,7 +69,7 @@ uiLayouts may include the following elements.
 |  | Panel      | The container to add a display or any of the other display types| |
 |button  |      | Places a button| |
 |  | Action      | Specifies the action of the button|May be linked to the form rules. |
-| layout |      | Places a group of related elements |  |
+| [layout](https://github.com/kwantu/platformconfiguration/wiki/Data-object-layout-tag) |      | Places a group of related elements |  |
 |  | Id      | Id of the layout group|  |
 |  | Orientation      | Way elements are structured in the layout|May be vertical / horizontal |
 |  | Align      | Identifies the alignment|May be left or right. |
