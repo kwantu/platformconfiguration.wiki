@@ -33,7 +33,7 @@ As the workflow is instantiated, a new instance of the data object (or data obje
 
 # Updating and versioning data objects
 
-Once you have created a data object and started using it to store data, you may need to make changes.  Data objects may be versioned as you make updates.  This separates the data entered by version to avoid in-consistencies.
+Once you have created a data object and started using it to store data, you may need to make changes.  Data objects may be versioned as you make updates.  This separates the data entered by version to avoid inconsistencies.
 
 # How to guides
 
