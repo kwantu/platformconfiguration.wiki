@@ -34,7 +34,7 @@ Welcome to our configuration documentation for the Kwantu platform.
 * [Modules](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology)
 * Versioning
 * Pages
-* Roles
+* [Roles](https://github.com/kwantu/platformconfiguration/wiki/Roles)
 * Permissions
 * [Workflow](https://github.com/kwantu/platformconfiguration/wiki/Workflow)
 * [Data objects](https://github.com/kwantu/platformconfiguration/wiki/Data-Objects)
