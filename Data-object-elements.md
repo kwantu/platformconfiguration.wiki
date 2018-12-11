@@ -10,3 +10,23 @@ There are four basic types of element types:
 * [elSelect](https://github.com/kwantu/platformconfiguration/wiki/elSelect)
 * [elRepeat](https://github.com/kwantu/platformconfiguration/wiki/elRepeat)
 * elUpload
+
+# Widgets
+
+The element types above may be used to render many user interface elements. The table below shows the user interface widgets and their required data model element types.
+
+| Number        | Type           | Widget  | Notes  |
+| :------------- |:-------------| :-----|:-----|
+| 1 | elField | link |Displays a hyperlink |
+| 2 | elField  | textbox |Normal text box |
+| 3 | elField | textarea |Memo area |
+| 4 | elField | richbox |Memo area |
+| 5 | elField | fileUpload |Memo area |
+| 6 | elField | checkbox |Memo area |
+| 7 | elField | datePicker |Memo area |
+| 8 | elField | label |Memo area |
+| 9 | elField | richlabel |Memo area |
+| 10 | elField | combobox |Memo area |
+
+# Validations
+
