@@ -57,7 +57,7 @@ uiLayouts may include the following elements.
 
 | Tag        | Attributes / sub-elements           | Function  | Notes  |
 | ------------- |:-------------| -----|-----|
-| label |  | Place a label specified anywhere in the layout. |  |
+| [label](https://github.com/kwantu/platformconfiguration/wiki/Data-object-label-tag) |  | Place a label specified anywhere in the layout. |  |
 |   | Show      | Ability to hide the label if required | |
 |  | i18n      | Specify the label in text in a language| |
 |  | Element     | Read the label value from another element| |
