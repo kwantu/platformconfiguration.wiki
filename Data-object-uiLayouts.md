@@ -76,7 +76,7 @@ uiLayouts may include the following elements.
 
 Each of these layout components have their own specific rules.
 
-
+![Schema for uiLayouts](https://github.com/kwantu/platformconfiguration/blob/master/uiLayouts.png)
 
 # Referencing uiLayouts
 
