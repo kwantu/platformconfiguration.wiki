@@ -19,7 +19,7 @@ The configuration file is made up of the following sections.
 | ------------- |:-------------|
 | [uiLayouts](https://github.com/kwantu/platformconfiguration/wiki/Data-object-uiLayouts) | This section defines one or more user interface layouts and the elements available in each layout |
 | [rules](https://github.com/kwantu/platformconfiguration/wiki/Data-object-rules) | This section defines rules that are executed when the data object instance is saved |
-| elements | This section defines the elements used in the data model |
+| [elements](https://github.com/kwantu/platformconfiguration/wiki/Data-object-elements) | This section defines the elements used in the data model |
 
 Please follow the links above for more information on each of these sections.
 
