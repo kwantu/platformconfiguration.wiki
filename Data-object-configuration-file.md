@@ -25,7 +25,7 @@ Please follow the links above for more information on each of these sections.
 
 
 
-Following is an example of this file.    -->   [Get XML Notepad 2007 free](https://www.microsoft.com/en-za/download/details.aspx?id=7973)
+Following is an example of this file.    -->   You can cut and paste the code below into [XML Notepad 2007 free](https://www.microsoft.com/en-za/download/details.aspx?id=7973)  to help you read it.
 
 ```
 <entry xmlns="http://www.w3.org/2005/Atom" xmlns:kwantu="http://www.kwantumedia.com/2012/AtomExtension" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2005/Atom http://kwantu9data.kwantu.net:8080/exist/rest/db/kwantu-resource/schemas/indicatorConfigSchema/xml/kwantuSDOConfig.xsd">
