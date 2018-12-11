@@ -9,6 +9,19 @@ Data Objects (DOs) are a way of defining planning or monitoring data in a standa
 | Standard data envelope | Each SDO includes a standard data envelope.  This provides metadata to assist with exception and status reporting.  This includes: (1) Who created the data and when? (2) Who last updated the data and when? (3) Longitude and latitude coordinates for the data (4) A globally unique ID for the data (5) Tags that code the data by pre-defined taxonomies (6) Is the SDO reported in an ad-hoc manner or periodically? (7) Is this part of a series or the final data in a series? (8) Which other SDO instances is this linked to? |
 | Offline first architecture | DOs store data in JSON files, which can be synchronised between a client device and a server. This approach enables data to be collected offline and synchronised as and when Internet is available |
 
+# Creating data objects
+
+Each DO is defined using an XML configuration file.  This document describes the rules, data models, schemas, language, dependencies and references of the SDO.  It also has a generic description of the view, edit and list models.  This configuration file is then transformed to create the following files:
+
+* Data model (JSON)
+* View model (JavaScript)
+* View (HTML and CSS).
+
+
+
+
+
+
 
 
 
