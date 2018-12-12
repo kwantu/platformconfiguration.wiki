@@ -52,4 +52,6 @@ Kwantu have created the following core apps, which are available for all communi
 
 The reports app enables you to access and use data from any of your apps.  It enables you to create views that extract data for any data object in any app.  These may be combined to create comprehensive reports.  These may be requested and downloaded as Excel or PDF files.  Reports also generate JSON data feed URLs, which you can use to push data into other databases.
 
+[More on the Reports app](https://github.com/kwantu/platformconfiguration/wiki/Reports-app)
+
 ## Adopting other Apps
