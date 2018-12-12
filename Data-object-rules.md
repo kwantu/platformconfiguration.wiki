@@ -10,7 +10,7 @@ Each of these rules are described in more detail in the following sections.
 
 # saveModel
 
-```
+```XML
 <rule id="saveModel" event="onClick">
    <action>saveModel</action>
 </rule>
