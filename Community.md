@@ -4,7 +4,11 @@ Each community has it's own database that contains all data created by apps adop
 
 # Creating a community
 
+
+
 # Managing a community
+
+The following sections cover different aspects of managing a community.
 
 ## Defining community roles
 
