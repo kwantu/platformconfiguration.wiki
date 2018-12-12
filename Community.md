@@ -4,7 +4,7 @@ Each community has it's own database that contains all data created by apps adop
 
 # Creating a community
 
-
+Placeholder for guidance
 
 # Managing a community
 
@@ -55,3 +55,5 @@ The reports app enables you to access and use data from any of your apps.  It en
 [More on the Reports app](https://github.com/kwantu/platformconfiguration/wiki/Reports-app)
 
 ## Adopting other Apps
+
+Placeholder for guidance
