@@ -16,6 +16,8 @@ Permissions may be defined at the community level.  See [this article](https://g
 
 ## Setting community languages
 
+Each community may provide a user interface in multiple languages.  At least one language must be set as the default.  For the user interface to render in other languages, the apps and their configuration files must be translated into the language.  See [this article](https://github.com/kwantu/platformconfiguration/wiki/Languages) for more details.
+
 ## Referencing community taxonomies
 
 ## Managing users
