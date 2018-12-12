@@ -11,7 +11,7 @@ After panelSet you can see that there is one layout again to contain the button 
 </layout>
 ```
 Here is an example of a uiLayout from an actual SDO in use.
-```
+```XML
 <uiLayout id="edit">
   <panelSet id="accCepFifteen">
   <panelType>
