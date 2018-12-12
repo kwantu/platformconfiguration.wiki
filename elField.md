@@ -15,7 +15,7 @@ Defines that the model created is a single valued property for example if the id
 <testBox></testBox>
 ```
 Below is example of a elField
-```
+```XML
 <elField id="testBox">
   <displays>
   <display show="true" mode="edit" widget="textbox">
@@ -35,7 +35,7 @@ Below is example of a elField
 </elField>
 ```
 The display of an elField is managed by is its display tag
-```
+```XML
 <display show="true" mode="edit" widget="textbox">
   <label show="true">
     <i18n xml:lang="en">This is Textbox</i18n>
@@ -47,7 +47,7 @@ Show="true" says this is displayed and visible, making it to false will hide thi
 
 In the same context, the way the control displays in read-only mode is also defined. In this case the mode is 'readonly'. As in the section below, it states that the read-only mode displays the field as a label, by choosing the widget as a 'label'. So if you need to render a radio button, create a elField element and within display of the mode (edit/readonly whichever you want) place widget = "radio". It will display the radio on specified elField.
 
-```
+```XML
 <display show="true" mode="readonly" widget="label">
   <label show="true">
     <i18n xml:lang="en">This is Textbox</i18n>
@@ -56,11 +56,12 @@ In the same context, the way the control displays in read-only mode is also defi
 </display>
 ```
 The data characteristics are defined by the fieldData tag:
-```
+```XML
 <fieldData dataType="string"/>
 ```
 In this fieldData tag we can define one or more field level validations to employ. In the example below the type="required" specifies that the field is required, and may not be left empty. If the validation fails, the error message specified will be generated. See the annexure for the possible values for the validation type
-```
+
+```XML
 <validations>
   <validation seq="1">
     <simple type="required" dataType="boolean" value="true"/>
@@ -73,7 +74,7 @@ In this fieldData tag we can define one or more field level validations to emplo
 ```
 ## Full elField example
 
-```
+```XML
 <elField id="testBox">
   <displays>
   <display show="true" mode="edit" widget="textbox">
