@@ -20,6 +20,8 @@ Each community may provide a user interface in multiple languages.  At least one
 
 ## Referencing community taxonomies
 
+Communities may reference core taxonomies that you wish to share across all apps.  This is useful for referencing common taxonomies (such as location taxonomies) that are common to all apps.  See [this article](https://github.com/kwantu/platformconfiguration/wiki/Taxonomies) for more information on taxonomies.
+
 ## Managing users
 
 ## Adding a logo
