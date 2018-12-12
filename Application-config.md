@@ -20,6 +20,6 @@ Code example:
 
 `Expand source here please...`
 
-[How to automatically start the workflow when the user clicks the profile creation button](http://w.kwantu.net/display/CON/How+to+automatically+start+the+workflow+when+the+user+clicks+the+profile+creation+button)
+[How to automatically start the workflow when the user clicks the profile creation button](https://github.com/kwantu/platformconfiguration/wiki/How-to-automatically-start-the-workflow-when-the-user-clicks-the-profile-creation-button)
 
-[How to update the adoption profile title](http://w.kwantu.net/display/CON/How+to+update+the+adoption+profile+title)
+[How to update the adoption profile title](https://github.com/kwantu/platformconfiguration/wiki/How-to-update-the-adoption-profile-title)
