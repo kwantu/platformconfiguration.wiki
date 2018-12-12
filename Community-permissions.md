@@ -2,7 +2,7 @@ Permissions may be defined at the community level to manage access by user role.
 
 The following code example shows how to define which roles may view the user management area.  Add additional roles with other role IDs to grant additional roles access to view this area.
 
-```
+```JSON
     "permissions": [
         {
             "module": "System",
