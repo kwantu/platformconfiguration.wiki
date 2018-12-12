@@ -5,7 +5,10 @@ An app is a profile with a collection of data objects, workflows, taxonomies and
 
 # Creating an app
 
-Apps are created using the application app.  This is adopted by and available in the root community on the server.  To create a new app follow these steps:
+Apps are created using the application app.  This is adopted by and available in the root community on the server. 
+ Note that new apps should be created on your staging server.  Once configured they can then be replicated to the production server.
+
+To create a new app follow these steps:
 
 1. Open the root community
 2. Open the application app
@@ -14,6 +17,6 @@ Apps are created using the application app.  This is adopted by and available in
 5. Wait for the server process to complete
 6. The app profile is created and the application configuration file
 
-# App configuration file
+# Configuring an app
 
-https://github.com/kwantu/platformconfiguration/wiki/Application-config
+Your new app initially consists only of a profile and an [app configuration file](https://github.com/kwantu/platformconfiguration/wiki/Application-config) and a [workflow configuration file].  For the app to meet your requirements it must be further configured.
