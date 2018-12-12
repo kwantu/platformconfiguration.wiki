@@ -2,7 +2,7 @@
 
 The elSelect provides for a component that selects a code and a label (as well as other elements) from a taxonomy. The data model created is a multi-valued property for example. In the below example of elSelect the data model which is created is:
 
-```
+```XML
 <testCombo>
   <code></code>
   <label></label>
@@ -21,7 +21,7 @@ The most important in it is data element which holds:
 
 The taxonomy is referred to in the following format.
 
-```
+```XML
 <taxonomy id="UserLookupTaxonomy" ref="UserLookupTaxonomy" name="UserLookupTaxonomy" baseExpr="TaxonomyItems/Item" sortExpr="Name/Int[@xml:lang = 'en']">
     <codePath name="code">@Code</codePath>
     <labelPath name="label">Name/Int[@xml:lang = 'en']</labelPath>
@@ -43,14 +43,14 @@ So, an array of all the items are created, and displayed in the selectable list 
 
 The subElements refer to additional data elements on the taxonomy that might need to be stored to the data model, other than only the code and the label. The assignSubElement.id will be added to the data model, and populated with data from the sourcePath – xPath statement to read a value from the taxonomy.
 
-```
+```XML
   <subElements>
     <assignSubElement id="code" dataType="" sourcePath="code"/>
     <assignSubElement id="label" dataType="" sourcePath="label"/>
   </subElements>
 ```
 
-```
+```XML
 <elSelect id="testCombo">
   <displays>
   <display show="true" mode="edit" widget="combobox">
