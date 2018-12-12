@@ -10,6 +10,8 @@ Each community has it's own database that contains all data created by apps adop
 
 ## Setting community permissions
 
+Permissions may be defined at the community level.  See [this article](https://github.com/kwantu/platformconfiguration/wiki/Community-permissions) for more details.
+
 ## Setting community languages
 
 ## Referencing community taxonomies
