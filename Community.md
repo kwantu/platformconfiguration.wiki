@@ -26,8 +26,22 @@ Communities may reference core taxonomies that you wish to share across all apps
 
 ## Adding a logo
 
+Each community may include a logo.  This is displayed in the top right corner.  To add or update a logo you can use the following URL:
+
+/exist/rest/db/test/uploadImage.html
+
+This will prompt you with a page in which you must enter the UIID of your community and attach the file for your logo.  Currently on PNG files are supported.
+
 # Adopting Apps
 
+Your community may adopt one or more apps.  Each app extends the functionality of your community and typically cover different business processes or programme processes.
+
 ## Core Apps
+
+Kwantu have created the following core apps, which are available for all communities to use.
+
+### Reports
+
+The reports app enables you to access and use data from any of your apps.  It enables you to create views that extract data for any data object in any app.  These may be combined to create comprehensive reports.  These may be requested and downloaded as Excel or PDF files.  Reports also generate JSON data feed URLs, which you can use to push data into other databases.
 
 ## Adopting other Apps
