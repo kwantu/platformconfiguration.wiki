@@ -90,9 +90,9 @@ http://couchp03.kwantu.net:8001/kwantu_configs/search_f0085098-7d5a-4a23-db3c-7a
 
 |Option|Description|Notes|
 |------|-----------|-----|
-|model|This can be field or array inside model. To filter on wrapper elements use: “#ROOT.” as suffix eg: #ROOT.meta-data.applicationId; If this search is to fetch repeat data, i.e if this search have defined base-path then the current context of filter will be repeat element so you can filter out on the repeat elements. E.g If repeat have one column named groupType and you want rows only have groupType = something then you just need to use model groupType. If in the same case of fetching repeat data you want to filter atom entries on some field outside repeat, like you want repeat data of only those atom entries where one field outside repeat say type is equal to A then you need to use #MODEL. as suffix. Like #MODEL.type|
-|operator|Supported operators are: equals; contains (works on field and array both); In to check value in given set of values|
-|value|This can be static value or can have some special value: **#COMMUNITY_ID** = current community id; **#APPLICATION_ID** = current application id; **#PROFILE_ID** = current profile id; **#VARIABLE.abc** = Match with abc variable in current profile variables|
+|model|This can be a field or an array inside a model. To filter on wrapper elements use: “**#ROOT.**” as suffix eg: **#ROOT.meta-data.applicationId**;  If this search is to fetch repeat data, i.e if this search have defined base-path then the current context of filter will be repeat element so you can filter out on the repeat elements.  E.g If the repeat element has one column named _groupType_ and you want rows only have _groupType_ = _something_ then you just need to use model _groupType_. If, in the same case of fetching data repeatedly, and you want to filter atom entries on some field outside of the repeat, like you want repeat data of only those atom entries where one field is outside of the repeat, (say _type_ is equal to _A_) then you need to use **#MODEL**. as suffix. Like **#MODEL.type**|
+|operator|Supported operators are: equals; contains (works on field and array both);  In to check value in given set of values|
+|value|This can be static value or can have some special value:  **#COMMUNITY_ID** = current community id;  **#APPLICATION_ID** = current application id;  **#PROFILE_ID** = current profile id;  **#VARIABLE.abc** = Match with abc variable in current profile variables|
 
 #### 2.3.1.3 sort
 
