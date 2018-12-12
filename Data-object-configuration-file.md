@@ -11,6 +11,10 @@ This configuration file follows [atom specifications](https://tools.ietf.org/htm
 </test>
 ```
 
+# Schema
+
+The XML configuration file has an XSD schema that validates the configuration.  It can be accessed [here](https://drive.google.com/open?id=0B1d75FKNqsh7S0J4YVMtWVFvUFk).
+
 # Structure of the configuration file
 
 The configuration file is made up of the following sections.
