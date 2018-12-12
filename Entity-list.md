@@ -1,4 +1,11 @@
-**Note**: It's important for the developer, using the Kwantu platform, to distinguish between entities belonging to the Kwantu platform itself and entities of the Apps which are being developed in the Kwantu platform. The following is a list of entities of the Kwantu platform and their descriptions:
+# Introduction
+It's important for the developer, using the Kwantu platform, to distinguish between entities belonging to the Kwantu platform itself and entities of the Apps which are being developed in the Kwantu platform.  Kwantu platform metadata is a layer of abstraction expressed in the form of config-files, which are conform to the DOM (document object model) class of file structures. These config files will be _transformed_ by an automated process (like a compiler) into yet other DOM target files. For that reason, those familiar with HTML and XML should not be confused when the _actual data_ (inside the metadata of the config-files) contain words commonly used in the transformed target DOM files.  Take a moment to grasp this concept of a _layer_ that _transforms_ into yet another _layer_. The target DOM file types are:
+* XML schema files with a [.XSD](https://en.wikipedia.org/wiki/XML_Schema_(W3C)) file extension
+* JSON lightweight javascript object notation hierarchical data files
+* HTML files
+* CSS (cascading style sheet) files
+
+The following is a list of entities of the Kwantu platform and their descriptions:
 
 # App
 An App is an instance of the Kwantu platform applied to a real-world problem in order to record and process relevant data from that real-world problem.  It is what users think of as "their business system". The App is everything that the users see and interact with while using their computerised business system. An App is defined in the App-[config-file](https://github.com/kwantu/platformconfiguration/wiki/Entity-list#config-file).  In this file are all the following features of the App:
