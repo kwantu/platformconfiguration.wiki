@@ -1,3 +1,25 @@
 A community has it's own set of users, apps and data.  The community administrator may create accounts for new users or grant permissions for users on other communities to also access their community.  They may adopt apps from the app registry into their community.  Once released, users on the community may use the app to create and use data.
 
 Each community has it's own database that contains all data created by apps adopted on the community.  Communities may have one or more roles and may specify the languages available to users.  The community may also reference taxonomies that are then available to all apps using the community.
+
+# Creating a community
+
+# Managing a community
+
+## Defining community roles
+
+## Setting community permissions
+
+## Setting community languages
+
+## Referencing community taxonomies
+
+## Managing users
+
+## Adding a logo
+
+# Adopting Apps
+
+## Core Apps
+
+## Adopting other Apps
