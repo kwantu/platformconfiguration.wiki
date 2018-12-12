@@ -1,6 +1,6 @@
 Created by Liza Tuliza, last modified on Oct 31, 2017. Copied from Kwantu [Wiki](http://w.kwantu.net/pages/viewpage.action?pageId=9011331) on 2018-12-12.
 
-**Currently, bank account numbers are validated by their length in Kwantu platform apps as follows:**
+**Though the banks provide a more elaborate and effective validation scheme, currently, bank account numbers are validated by their length in Kwantu platform apps as follows:**
 
 |Bank | Number of digits | Example |
 |-----|------------------|---------|
