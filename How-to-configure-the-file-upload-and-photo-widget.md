@@ -1,5 +1,7 @@
 Created by Rob Worthington on Oct 10, 2017. Copied from Kwantu [Wiki](http://w.kwantu.net/display/CON/How+to+configure+the+file+upload+and+photo+widget) on 2018-12-12.
 
+This capability has to be in the [app-config-file](https://github.com/kwantu/platformconfiguration/wiki/Application-config) because it is an optional UI (user interface) feature. It is part of the `<element>` tag which contains the [fields](https://github.com/kwantu/platformconfiguration/wiki/elField) of a [form](https://github.com/kwantu/platformconfiguration/wiki/Entity-list#form).  The tags inside the `<elements>` tag relate to the nature of the fields on the form and the `<elUpload>` tag specifically defines this kind of field.
+
 Example:
 
 ```XML
