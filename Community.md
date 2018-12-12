@@ -30,7 +30,7 @@ Communities may reference core taxonomies that you wish to share across all apps
 
 User management is done via the user interface for the community.  You can access this area by logging into your community and opening the settings page.  The user management section is visible only to users with a role that have been [assigned permission](https://github.com/kwantu/platformconfiguration/wiki/Community-permissions) to view this area.
 
-User accounts are created on the root community for your server.  This enables users to use one account to access more than one community.  Users with existing accounts are given access to your community by allocating them the community member role.
+User accounts are created on the root community for your server.  This enables users to use one account to access more than one community.  Users with existing accounts are given access to your community by allocating them the community member role.  View [this article](https://github.com/kwantu/platformconfiguration/wiki/User-management) for more on user management.
 
 ## Adding a logo
 
