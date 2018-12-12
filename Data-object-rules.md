@@ -18,7 +18,7 @@ Each of these rules are described in more detail in the following sections.
 
 # closeForm
 
-```
+```XML
 <rule id="closeForm" event="onClick">
    <action>closeForm</action>
 </rule>
