@@ -1,6 +1,6 @@
 After panelSet you can see that there is one layout again to contain the button on the user interface. This button will be treated as Save button on the interface and used to save the contents captured on the form. You can mix any number of labels, elements and buttons under layout.
 
-```
+```XML
 <layout id="buttonBar" orientation="horizontal" align="left">
   <button id="saveButton" type="app.save" assignName="$root">
     <label>
