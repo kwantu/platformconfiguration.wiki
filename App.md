@@ -19,4 +19,4 @@ To create a new app follow these steps:
 
 # Configuring an app
 
-Your new app initially consists only of a profile and an [app configuration file](https://github.com/kwantu/platformconfiguration/wiki/Application-config) and a [workflow configuration file].  For the app to meet your requirements it must be further configured.
+Your new app initially consists only of a profile and an [app configuration file](https://github.com/kwantu/platformconfiguration/wiki/Application-config) and a [workflow configuration file](https://github.com/kwantu/platformconfiguration/wiki/Workflow-configuration-file).  For the app to meet your requirements it must be further configured.
