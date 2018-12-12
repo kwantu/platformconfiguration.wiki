@@ -1,4 +1,3 @@
-# How to configure an apex profile
 Created by Rob Worthington on Oct 11, 2017. Copied from Kwantu [Wiki](http://w.kwantu.net/display/CON/How+to+hide+the+appProfile+data+object) on 2018-12-12.
 
 An apex profile (or adoption profile) exists at the app level.  We can use this to separate out workflow that should apply across all profiles.
