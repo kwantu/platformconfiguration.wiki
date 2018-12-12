@@ -35,9 +35,9 @@ User accounts are created on the root community for your server.  This enables u
 ## Adding a logo
 
 Each community may include a logo.  This is displayed in the top right corner.  To add or update a logo you can use the following URL:
-
+```
 /exist/rest/db/test/uploadImage.html
-
+```
 This will prompt you with a page in which you must enter the UIID of your community and attach the file for your logo.  Currently on PNG files are supported.
 
 # Adopting Apps
