@@ -82,7 +82,7 @@ Each of these layout components have their own specific rules.
 
 uiLayouts are referenced at the step level in the workflow configuration file.  In the example below the uiLayouts with the id "validation" for the data object with the id "sdoOutcome" will be displayed.
 
-```JSON
+```javascript
 "formView": [
     {
         "views": [
