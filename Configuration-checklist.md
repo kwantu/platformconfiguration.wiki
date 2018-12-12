@@ -1,6 +1,5 @@
-Created by Rob Worthington on Jan 09, 2018.  Copied from Kwantu wiki 2018-12-10. 
+# Configuration checklist
 
-# Community Configuration checklist
 This checklist is the start of a standard operating procedure for creating new client communities and apps.  It will be expanded as the Data Registry tools develop:
 1. Create the community in the Data Registry
 1. Create the app(s) in the Data Registry
