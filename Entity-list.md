@@ -22,10 +22,12 @@ The config-file is the mechanism by which the Kwantu platform provides control o
 * Community-config-file
 * Adoption-config-file
 
-
 # Data-Objects
 Data-objects are the meta-data mechanism by which the Kwantu platform maps and persists instances of data, ensuring that once data has been captured, it will be available in the future for maintenance and processing.  The data instances of data-objects are processed into information through [searches](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#search), queries, reports and dashboards.  The data-object is also referred to as an SDO (self-aware data object). It is tightly associated with the definition of the [forms](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#forms) of the App, such that a change in the form will provide a corresponding change in the data-object, keeping both the form and data structurally in-sync and conformant with the same data-type and validation constraints, thus ensuring data integrity. 
 [More](https://github.com/kwantu/platformconfiguration/wiki/Data-Objects)
+
+# Form
+A form is a screen which contains input fields which can be completed by a user. The forms are specified in the app-config file.  The fields in the form are grouped under the `<element>` tag and are labelled as `<elField>` tags. [More..](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#forms)
 
 # Profile
 There is a set of data-objects which are known as core-data-objects.  A profile is a set of data that relates to and characterises a core-data-object.  The following is a list of core-data-objects:
