@@ -10,6 +10,44 @@ There are three basic types of element types:
 * [elSelect](https://github.com/kwantu/platformconfiguration/wiki/elSelect)
 * [elRepeat](https://github.com/kwantu/platformconfiguration/wiki/elRepeat)
 
+# Data Types
+
+Following are the data types used in the platform.  The choice of the data type affects the validations and calculations that can be applied.  It also affects layout in reporting.
+
+* <xs:enumeration value="string"/> 
+* <xs:enumeration value="integer"/> 
+* <xs:enumeration value="float"/> 
+* <xs:enumeration value="decimal"/>
+* <xs:enumeration value="memo"/> 
+* <xs:enumeration value="date"/> 
+* <xs:enumeration value="dateTime"/>
+* <xs:enumeration value="boolean"/> 
+* <xs:enumeration value="number"/>
+
+# Data Formats
+
+The following data formats are used.  This determine how to interpret the data correctly.  For example, dates may be formatted in different ways.  The same applies to currencies.
+
+* <xs:enumeration value="string"/>
+* <xs:enumeration value="integer"/>
+* <xs:enumeration value="float"/>
+* <xs:enumeration value="email"/>
+* <xs:enumeration value="URI"/>
+* <xs:enumeration value="date"/>
+* <xs:enumeration value="coordinateDMS"/>
+* <xs:enumeration value="geoPoint"/>
+* <xs:enumeration value="yesNo"/>
+* <xs:enumeration value="boolean"/>
+* <xs:enumeration value="text"/>
+* <xs:enumeration value="html"/>
+* <xs:enumeration value="richText"/>
+* <xs:enumeration value="currency"/>
+* <xs:enumeration value="#,##0"/>
+* <xs:enumeration value="memo"/>
+* <xs:enumeration value="Rmil #,##0.0"/>
+* <xs:enumeration value="#,##0.00"/>
+* <xs:enumeration value="R #,##0.00"/>
+
 # Widgets
 
 The element types above may be used to render many user interface elements. The table below shows the user interface widgets and their required data model element types.
