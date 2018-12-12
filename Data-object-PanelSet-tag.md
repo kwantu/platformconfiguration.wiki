@@ -12,11 +12,11 @@ So in the snippet below you can see that under panelType accordion is enabled (n
 
 A panel has an id which has to any text but unique across the configuration file. The panel may be hidden, or visible with a show attribute.
 
-```
+```XML
 <display show="true">
 ```
 The label of panel which is the term / label on the accordion panel can be specified.
-```
+```XML
 <label>
       <i18n xml:lang="en">General Information</i18n>
       <i18n xml:lang="pt">General Information</i18n>
