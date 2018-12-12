@@ -1,6 +1,5 @@
-# Configuration checklist
-
 This checklist is the start of a standard operating procedure for creating new client communities and apps.  It will be expanded as the Data Registry tools develop:
+
 1. Create the community in the Data Registry
 1. Create the app(s) in the Data Registry
 1. Create the XML configuration files for each data object
