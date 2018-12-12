@@ -4,7 +4,7 @@ Each community has it's own database that contains all data created by apps adop
 
 # Creating a community
 
-Please refer to [this article] on creating communities.
+Please refer to [this article](https://github.com/kwantu/platformconfiguration/wiki/Creating-a-community) on creating communities.
 
 # Managing a community
 
