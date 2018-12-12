@@ -10,7 +10,7 @@ Following is an example of when this may be useful.  In a project tracking app, 
 
 In the example below, the configuration file has a uiLayout with the id 'edit'.  The elements referenced in this uiLayout must also be included in the data model section of the configuration file.  Following is an example of a uiLayout
 
-```
+```XML
 <uiLayout id="edit">
                                             <panelSet id="accCepFifteen">
                                                 <panelType>
@@ -82,7 +82,7 @@ Each of these layout components have their own specific rules.
 
 uiLayouts are referenced at the step level in the workflow configuration file.  In the example below the uiLayouts with the id "validation" for the data object with the id "sdoOutcome" will be displayed.
 
-```
+```JSON
 "formView": [
     {
         "views": [
