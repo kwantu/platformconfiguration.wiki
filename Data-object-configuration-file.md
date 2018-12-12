@@ -4,7 +4,7 @@ The DO configuration file format is defined by a configuration schema using the 
 
 This configuration file follows [atom specifications](https://tools.ietf.org/html/rfc4287) and uses standard XML rules and notation. For example, text can be commented by placing it inside Content inside <!-- --> tags, after which it will be treated as comments and ignored from a processing perspective. In the example below, the second tag will be ignored.
 
-```
+```XML
 <test>
   <name>John</name>
   <!-- <address>221/B N Street</address>-->
@@ -31,7 +31,7 @@ Please follow the links above for more information on each of these sections.
 
 Following is an example of this file.    -->   _If you use Windows, you can cut and paste the code below into [XML Notepad 2007 free](https://www.microsoft.com/en-za/download/details.aspx?id=7973)  to help you read it. It looks like [this](https://drive.google.com/open?id=1cx_BwErxulNtTp1GDWQ8JOtLeCQoglln)._
 
-```
+```XML
 <entry xmlns="http://www.w3.org/2005/Atom" xmlns:kwantu="http://www.kwantumedia.com/2012/AtomExtension" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2005/Atom http://kwantu9data.kwantu.net:8080/exist/rest/db/kwantu-resource/schemas/indicatorConfigSchema/xml/kwantuSDOConfig.xsd">
     <id>urn:uuid:config_1_LevelofInfluence</id>
     <title type="text">LevelofInfluence details</title>
