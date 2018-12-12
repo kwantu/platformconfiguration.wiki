@@ -2,7 +2,7 @@ Roles may be defined at the community level.  Provision is made to map community
 
 Community roles are defined in the community configuration file.  The following example shows the role name (displayed to users) and id (used to reference the role in other configuration files).
 
-```
+```JSON
     "roles": [
         {
             "name": "Administrator",
