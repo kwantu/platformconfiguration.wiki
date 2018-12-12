@@ -1,4 +1,4 @@
-Note: It's important for the developer, using the Kwantu platform, to distinguish between entities belonging to the Kwantu platform itself and entities of the Apps which are being developed in the Kwantu platform. The following is a list of entities of the Kwantu platform and their descriptions:
+**Note**: It's important for the developer, using the Kwantu platform, to distinguish between entities belonging to the Kwantu platform itself and entities of the Apps which are being developed in the Kwantu platform. The following is a list of entities of the Kwantu platform and their descriptions:
 
 # App
 An App is an instance of the Kwantu platform applied to a real-world problem in order to record and process relevant data from that real-world problem.  It is what users think of as "their business system". The App is everything that the users see and interact with while using their computerised business system. An App is defined in the App-[config-file](https://github.com/kwantu/platformconfiguration/wiki/Entity-list#config-file).  In this file are all the following features of the App:
