@@ -8,6 +8,8 @@ Each community has it's own database that contains all data created by apps adop
 
 ## Defining community roles
 
+One or more roles can be defined at the community level.  These can be mapped to roles at the app level.  See [this article](https://github.com/kwantu/platformconfiguration/wiki/Community-roles) for details.
+
 ## Setting community permissions
 
 Permissions may be defined at the community level.  See [this article](https://github.com/kwantu/platformconfiguration/wiki/Community-permissions) for more details.
