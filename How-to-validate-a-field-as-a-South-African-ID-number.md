@@ -1,5 +1,7 @@
 Created by Rob Worthington, last modified on Sep 27, . Copied from Kwantu [Wiki](http://w.kwantu.net/display/CON/How+to+validate+a+field+as+a+South+African+ID+number) on 2018-12-12.
 
+The Kwantu platform uses document and the DOM (document object model) everywhere.  For that reason the [Xpath](https://en.wikipedia.org/wiki/XPath) functionality is supported extensively to query and process any data that may be in such a document.  So it is that the `<xpathFunction>` tag is available in [configuration-file](https://github.com/kwantu/platformconfiguration/wiki/Entity-list#config-file) syntax to achieve these ends, (such as when it is necessary to validate the relationships between individual fields on a [form](https://github.com/kwantu/platformconfiguration/wiki/Entity-list#form)... as below.)
+  
 Example code to validate the gender in a South African ID number with some commented sections as possible responses:
 
 ```XML
