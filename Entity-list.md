@@ -1,11 +1,17 @@
 # Introduction
-It's important for the developer, using the Kwantu platform, to distinguish between entities belonging to the Kwantu platform itself and entities of the Apps which are being developed in the Kwantu platform.  Kwantu platform metadata is a layer of abstraction expressed in the form of config-files, which are conform to the DOM (document object model) class of file structures. These config files will be _transformed_ by an automated process (like a compiler) into yet other DOM target files. For that reason, those familiar with HTML and XML should not be confused when the _actual data_ (inside the metadata of the config-files) contain words commonly used in the transformed target DOM files.  Take a moment to grasp this concept of a _layer_ that _transforms_ into yet another _layer_. The target DOM file types are:
-* XML schema files with a [.XSD](https://en.wikipedia.org/wiki/XML_Schema_(W3C)) file extension
-* JSON lightweight javascript object notation hierarchical data files
-* HTML files
-* CSS (cascading style sheet) files
+It's important for the developer, using the Kwantu platform, to distinguish between: 
+1. entities belonging to the Kwantu platform itself; and 
+1. entities of the Apps which are being developed in the Kwantu platform.  
 
-The following is a list of entities of the Kwantu platform and their descriptions:
+Kwantu platform _configuration metadata_ is a layer of abstraction expressed in the form of config-files, which describe the Application being developed in terms of now-familiar-concepts (like: forms; fields; pick lists; validations; panels; buttons; and similar App-entities) and conform to the DOM (document object model) class of file structures. These config-files will be _transformed_ by an automated process (imagine a compiler) into yet other DOM target files. The DOM target files contain only application entities. For that reason, those familiar with HTML and XML should not be confused when the _actual data_ (inside the metadata of the Kwantu platform config-files) contain words commonly used in the transformed target DOM files containing the entities of the application being developed on the Kwantu platform.  Take a moment to grasp this concept of a _layer_ that _transforms_ into yet another _layer_. 
+
+The target DOM file types, containing the "_application entities_" after the transformation process of the "_Kwantu platform entities_" is complete, are listed as follows:
+* **XML** schema files with a [.XSD](https://en.wikipedia.org/wiki/XML_Schema_(W3C)) file extension
+* **JSON** lightweight javascript object notation hierarchical data files
+* **HTML** files
+* **CSS** (cascading style sheet) files
+
+**The following is a list of entities of the Kwantu platform and their descriptions:**
 
 # App
 An App is an instance of the Kwantu platform applied to a real-world problem in order to record and process relevant data from that real-world problem.  It is what users think of as "their business system". The App is everything that the users see and interact with while using their computerised business system. An App is defined in the App-[config-file](https://github.com/kwantu/platformconfiguration/wiki/Entity-list#config-file).  In this file are all the following features of the App:
