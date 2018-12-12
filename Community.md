@@ -4,7 +4,7 @@ Each community has it's own database that contains all data created by apps adop
 
 # Creating a community
 
-Placeholder for guidance
+Please refer to [this article] on creating communities.
 
 # Managing a community
 
