@@ -16,6 +16,6 @@ This page links to configuration documentation for core applications.  Client sp
 
 
 # Application permissions
-[How to hide the appProfile data object](http://w.kwantu.net/display/CON/How+to+hide+the+appProfile+data+object)
+[How to hide the appProfile data object](https://github.com/kwantu/platformconfiguration/wiki/How-to-hide-the-appProfile-data-object)
 
-[How to configure an apex profile](http://w.kwantu.net/display/CON/How+to+configure+an+apex+profile)
+[How to configure an apex profile](https://github.com/kwantu/platformconfiguration/wiki/How-to-configure-an-apex-profile)
