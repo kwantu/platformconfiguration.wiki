@@ -23,10 +23,17 @@ Your new app initially consists only of a profile and an [app configuration file
 
 Your app functions as a container in which you can assemble the following components.  These may be (and ideally are) re-used across different apps.
 
+## Versions
+
+All apps are versioned.  This starts with version 1 and increments to 2 and on as you release a new version.  All the configuration files associated with the app may also be versioned.
+
 ## Data objects
 
+Your app can reference multiple data objects.  These may be unique to your app or shared with other apps.  Sharing data objects across apps allows for data interoperability.  The data objects used by an app are referenced in the application configuration file and also in the workflow configuration file.
 
 ## Taxonomies
+
+
 
 ## Workflow
 
@@ -34,4 +41,7 @@ Your app functions as a container in which you can assemble the following compon
 
 ## Roles
 
-## 
+## Pages
+
+
+## Languages
