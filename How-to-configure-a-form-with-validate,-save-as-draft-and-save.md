@@ -38,7 +38,7 @@ The following is an example of the configuration for each of these.
         </label>
     </button>
 </layout>
-```XML
+```
 
 The save option may be combined with the automatic workflow transition to save and transition the workflow.
 
