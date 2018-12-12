@@ -4,7 +4,7 @@ The layout is used to group elements and text to provide a vertical rendering on
 
 The following example shows a user interface with elements and text for informative purposes.
 
-```
+```XML
 <layout id="vbPanel2" orientation="vertical">
   <label>
     <i18n xml:lang="en">Some text</i18n>
