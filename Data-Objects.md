@@ -15,13 +15,13 @@ Each DO is defined using an [XML configuration file](https://github.com/kwantu/p
 
 # Transforming data objects
 
-Once a data object configuration file has been created, it is then transformed to create the following files:
+Once a data object configuration file has been created, it is then [transformed](https://github.com/kwantu/platformconfiguration/wiki/Transforming-data-object-configuration-files) to create the following files:
 
 * Data model (JSON)
 * View model (JavaScript)
 * View (HTML and CSS)
 
-Configuration files are transformed by making a call to the transformer service.  This saves the data and view models into the config bucket on the server.  More on transforming data objects.
+Configuration files are transformed by making a call to the [transformer service](https://github.com/kwantu/platformconfiguration/wiki/Transforming-data-object-configuration-files).  This saves the data and view models into the config bucket on the server.  More on transforming data objects.
 
 # Referencing data objects
 
