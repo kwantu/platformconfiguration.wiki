@@ -24,7 +24,7 @@ Welcome to our configuration documentation for the Kwantu platform.
 * [Roles](https://github.com/kwantu/platformconfiguration/wiki/Community-roles)
 * [Permissions](https://github.com/kwantu/platformconfiguration/wiki/Community-permissions)
 * [Languages](https://github.com/kwantu/platformconfiguration/wiki/Languages)
-* Taxonomies
+* [Taxonomies](https://github.com/kwantu/platformconfiguration/wiki/Taxonomies)
 * [Users](https://github.com/kwantu/platformconfiguration/wiki/Entity-list#user)
 * Logos
 * Core apps
@@ -39,7 +39,7 @@ Welcome to our configuration documentation for the Kwantu platform.
 * Permissions
 * [Workflow](https://github.com/kwantu/platformconfiguration/wiki/Workflow)
 * [Data objects](https://github.com/kwantu/platformconfiguration/wiki/Data-Objects)
-* Taxonomies
+* [Taxonomies](https://github.com/kwantu/platformconfiguration/wiki/Taxonomies)
 * Searches
 * Languages
 
@@ -56,3 +56,4 @@ Welcome to our configuration documentation for the Kwantu platform.
 * Installation
 * Upgrade
 * Developer tools
+* Configuration tools
