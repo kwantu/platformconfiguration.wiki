@@ -61,7 +61,7 @@ Welcome to our configuration documentation for the Kwantu platform.
 
 ## Apps
 
-This section of the documentation covers [Apps](https://github.com/kwantu/platformconfiguration/wiki/App).  Apps are containers with includes their own [pages], [roles](https://github.com/kwantu/platformconfiguration/wiki/Roles), [permissions] and [workflow](https://github.com/kwantu/platformconfiguration/wiki/Workflow).  They reference shared [data objects](https://github.com/kwantu/platformconfiguration/wiki/Data-Objects) and [taxonomies](https://github.com/kwantu/platformconfiguration/wiki/Taxonomies).  Apps may be configured in multiple [languages].
+This section of the documentation covers [Apps](https://github.com/kwantu/platformconfiguration/wiki/App).  Apps are containers with includes their own [pages], [roles](https://github.com/kwantu/platformconfiguration/wiki/Roles), [permissions](https://github.com/kwantu/platformconfiguration/wiki/App-permissions) and [workflow](https://github.com/kwantu/platformconfiguration/wiki/Workflow).  They reference shared [data objects](https://github.com/kwantu/platformconfiguration/wiki/Data-Objects) and [taxonomies](https://github.com/kwantu/platformconfiguration/wiki/Taxonomies).  Apps may be configured in multiple [languages].
 
 Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 
