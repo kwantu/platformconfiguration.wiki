@@ -1,46 +1,50 @@
-Created by Rob Worthington, last modified on Jul 06, 2018 Go to start of metadata
-Introduction
+Created by Rob Worthington, last modified on Jul 06, 2018. Copied from Kwantu [Wiki](http://w.kwantu.net/display/CON/How+to+configure+bulk+linkages+in+the+workflow) on 2018-12-13.
+
+## Introduction
 This article explains how to configure the workflow to link a data object.  It interacts with three data objects:
 
-Link source	This is the object that is being linked. It must have a field that is a unique identifier.	Participant, Farm or Facility
-ID	This object allows the user to paste in a list of unique identifiers for the link source data object	
-Link destination	This object has a repeat structure that is populated by the service with data from the link source object instances	Monthly progress
-Guidance
+|Type|Function|Example|
+|----|--------|-------|
+|Link source	|This is the object that is being linked. It must have a field that is a unique identifier.	|Participant, Farm or Facility|
+|ID	|This object allows the user to paste in a list of unique identifiers for the link source data object|	
+|Link destination	|This object has a repeat structure that is populated by the service with data from the link source object instances	|Monthly progress|
+## Guidance
 The configuration is split into three sections.
 
-Indicators
-In this section we specify the set IDs of the data objects that will be used:
+1. Indicators
 
-sdoListUUID - this is the link destination.  This data object will be used to populate a repeat with data from the link source
-sdoBulkLinkUUID - this is the ID.  This data object will receive a list of IDs that are used to link
-Fixed
+In this section we specify the set IDs of the data objects that will be used:
+* sdoListUUID - this is the link destination.  This data object will be used to populate a repeat with data from the link source
+* sdoBulkLinkUUID - this is the ID.  This data object will receive a list of IDs that are used to link
+
+1. Fixed
+
 In this section we specify parameters used by the linking service.  These are:
 
-"masterfileCommunityId":	UUID of the master community	 "962dd628-36b5-4a41-b959-a6e8827b6a7e"
-"masterfileRegistryAppId":	UUID of the master app	"7c2772b3-838e-45c5-a5c2-ee9495239585"
-"sdoSetId": 	The link source set ID	"drParticipant"
-"sdoSearchPath": 	The path for the link source in which the unique identifier is found	"model.pending.data.drParticipant.IDnumber"
-"participant:links":	
-"TODO"
-"sdoListSetId":	The link destination set ID	"EPWPActiveParticipants"
-"sdoBulkLinkSetId": 	The link ID set ID	"EPWPLinkParticipantsInBulk"
-"sdoElement": 	The element ID in the link ID data object	"model.pending.data.EPWPLinkParticipantsInBulk.IDnumbers"
-"sdoSuccessElement": 	The element ID of the field where the success message will be set	"model.pending.data.EPWPLinkParticipantsInBulk.IDNumbersSuccessfullyLinked"
-"sdoErrorElement": 	The element ID of the field where the error message will be set	"model.pending.data.EPWPLinkParticipantsInBulk.IDNumbersNotLinked"
-"mustMoveToCurrent":	
-true
-"sdoListCSV": 	The element ID where the CSV file must be set	"model.pending.data.EPWPActiveParticipants.linkParticipantCSVDownload"
-"sdoListRepeatDataRow":	The ID of the repeat in the link destination that will be populated with linked data	"model.pending.data.EPWPActiveParticipants.monthlyActiveParticipantsRepeat.participantsDef.participants"
+|Parameter|Explanation|Example|
+|----|--------|-------|
+|"masterfileCommunityId":	|UUID of the master community	 |"962dd628-36b5-4a41-b959-a6e8827b6a7e"|
+|"masterfileRegistryAppId":	|UUID of the master app	|"7c2772b3-838e-45c5-a5c2-ee9495239585"|
+|"sdoSetId": 	|The link source set ID	|"drParticipant"|
+|"sdoSearchPath": 	|The path for the link source in which the unique identifier is found	|"model.pending.data.drParticipant.IDnumber"|
+|"participant:links":	|"TODO"|
+|"sdoListSetId":	|The link destination set ID	|"EPWPActiveParticipants"|
+|"sdoBulkLinkSetId": 	|The link ID set ID	|"EPWPLinkParticipantsInBulk"|
+|"sdoElement": 	|The element ID in the link ID data object	|"model.pending.data.EPWPLinkParticipantsInBulk.IDnumbers"|
+|"sdoSuccessElement": 	|The element ID of the field where the success message will be set	|"model.pending.data.EPWPLinkParticipantsInBulk.IDNumbersSuccessfullyLinked"|
+|"sdoErrorElement": 	|The element ID of the field where the error message will be set	|"model.pending.data.EPWPLinkParticipantsInBulk.IDNumbersNotLinked"|
+|"mustMoveToCurrent":	|true|
+"sdoListCSV": 	|The element ID where the CSV file must be set	|"model.pending.data.EPWPActiveParticipants.linkParticipantCSVDownload"|
+|"sdoListRepeatDataRow":	|The ID of the repeat in the link destination that will be populated with linked data	|"model.pending.data.EPWPActiveParticipants.monthlyActiveParticipantsRepeat.participantsDef.participants"|
 
-Data fields
+1. Data fields
+
 This section is used to specify which elements from the link source are used to populate which rows in the link destination
 
-
+**Code example**
+The following example shows a new `serverAction` code block.  This is placed in the workflow config-file, in the step in which the bulk linking takes place.  It is placed above the step `preActions`.
 
 Code example
-The following example shows a new serverAction code block.  This is placed in the workflow config in the step in which the bulk linking takes place.  It is placed above the step preActions.
-
-Code example  Expand source
 
 ```javascript
                                     "serverAction": [
