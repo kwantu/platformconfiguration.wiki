@@ -10,13 +10,16 @@ Each repeat has five separate element IDs.  However, four of these should always
 
 Only the actual repeat ID should be distinct.  In this example unlinkedIssuesRepeat. This must always be a meaningful name that describes the repeat and it's contents.
 
-See example of naming conventions below as follows:
+See examples of naming conventions below as follows:
+
+**XML**
 ```XML
 <repeatDef id="repeatDef">
     <headerRow id="header" show="false"/>
     <dataRow id="data" show="true"/>
     <summaryRow id="summary" show="false"/>
 ```
+**JSON**
 ```javascript
         "unlinkedIssuesRepeat": {
           "summary": "",
