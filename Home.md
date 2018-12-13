@@ -67,7 +67,7 @@ Welcome to our configuration documentation for the Kwantu platform.
 
 ## Installation and upgrade
 
-* Server requirements
+* [Server requirements](https://github.com/kwantu/platformconfiguration/wiki/Server-requirements)
 * Installation
 * Upgrade and maintenance
 * Developer environment
