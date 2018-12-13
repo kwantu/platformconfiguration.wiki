@@ -51,6 +51,6 @@ Code example:
 ```
 Do not use this with cover page workflow. 
 This type of workflow authorises and creates a new sequence. 
-This refer back will a conflict, as it allows you to refer the workflow back while the DO does not have the updated status.
+This "refer back" will result in a conflict, as it allows the workflow refer back while the DO does not have the updated status.
 ```
 
