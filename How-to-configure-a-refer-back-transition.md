@@ -49,8 +49,10 @@ Code example:
 ```
 # Caution!
 ```
-Do not use this with cover page workflow. 
-This type of workflow authorises and creates a new sequence. 
-This "refer back" will result in a conflict, as it allows the workflow refer back while the DO does not have the updated status.
+Do not use this with "cover page workflow", as
+this type of workflow authorises and creates a new sequence. 
+This "refer back" will result in a conflict, as it allows the 
+workflow refer back, while the DO (data object) does not have 
+the updated status.
 ```
 
