@@ -61,17 +61,7 @@ Welcome to our configuration documentation for the Kwantu platform.
 
 ## Apps
 
-* Apps
-* [Modules](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology)
-* Versioning
-* Pages
-* [Roles](https://github.com/kwantu/platformconfiguration/wiki/Roles)
-* Permissions
-* [Workflow](https://github.com/kwantu/platformconfiguration/wiki/Workflow)
-* [Data objects](https://github.com/kwantu/platformconfiguration/wiki/Data-Objects)
-* [Taxonomies](https://github.com/kwantu/platformconfiguration/wiki/Taxonomies)
-* Searches
-* Languages
+This section of the documentation covers [Apps](https://github.com/kwantu/platformconfiguration/wiki/App).  Apps are containers with includes their own [pages], [roles](https://github.com/kwantu/platformconfiguration/wiki/Roles), [permissions] and [workflow](https://github.com/kwantu/platformconfiguration/wiki/Workflow).  They reference shared [data objects](https://github.com/kwantu/platformconfiguration/wiki/Data-Objects) and [taxonomies](https://github.com/kwantu/platformconfiguration/wiki/Taxonomies).  Apps may be configured in multiple [languages].
 
 ## Data registry
 
