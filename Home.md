@@ -36,7 +36,7 @@ Welcome to our configuration documentation for the Kwantu platform.
 * Is there a path for me to benefit from enhancements and improvements that have been made to my app by others?
 * How can I keep my data private from others who use my apps?
 * What are the licensing implications of using apps developed by other people?
-* How am I be protected from changes that other people make to apps that I develop?
+* How am I protected from changes that other people make to apps that I develop?
 * How do I cope with performance and scaleability issues?
 * How do I ensure availability of my apps to my organisation?
 * How am I protected from large workload impact of other users, or peak load usage?
