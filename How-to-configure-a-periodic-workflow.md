@@ -6,7 +6,8 @@ Workflow processes may have one of three types.  Adhoc, periodic or cover page. 
 
 Following is an example periodic workflow:
 
-```"periodType": {
+```javaScript
+                    "periodType": {
                         "periodic": {
                             "duration": {
                                 "periods": 999
