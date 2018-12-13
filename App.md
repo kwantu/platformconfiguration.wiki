@@ -31,6 +31,8 @@ All apps are versioned.  This starts with version 1 and increments to 2 and on a
 
 Your app can reference multiple data objects.  These may be unique to your app or shared with other apps.  Sharing data objects across apps allows for data interoperability.  The data objects used by an app are referenced in the application configuration file and also in the workflow configuration file.
 
+[More on data objects](https://github.com/kwantu/platformconfiguration/wiki/Data-Objects)
+
 ## Taxonomies
 
 
