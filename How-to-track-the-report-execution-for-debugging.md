@@ -11,18 +11,19 @@ This is a basic first step to find the data you need to debug the report.  To st
 
 ```
 http://<hostname><port>/kwantu_apps_<communityId>/<profileId>
-where <hostname> is kwantu.support / kwantu.me / kwantu.biz / kwantu.org depending on the server you are working on
-      <port> is :6984 but in most cases it is opptional, because nginx will redirect
-      <communityId> is the communityId for the community you are working in
-      <profileId> is the profileId for the report
- 
+```
+where:
+* `<hostname>` is kwantu.support / kwantu.me / kwantu.biz / kwantu.org depending on the server you are working on
+* `<port>` is :6984 but in most cases it is opptional, because nginx will redirect
+* `<communityId>` is the communityId for the community you are working in
+* `<profileId>` is the profileId for the report
+``` 
 http://kwantu.me:6984/kwantu_apps_051a4973-d2fa-475d-ef66-e80b27c576f0/175cd946-4153-49dd-8804-b84809d122f7
 ```
 
-Please note that you will need to get a login to access the database on couchdb for the server on which you are looking.
-This returns the appProfile SDO for the report profile: Use the links section to find the report configuration SDO that was created.
+Please note that you will need a login Id to access the couchdb database on the server you are looking into.
+This returns the `appProfile` SDO for the report profile. Use the links section to find the report configuration SDO that was created.
 
- Expand source
 In that document, find the UUID of the SDOreport: "uuid". In the example above it is:
 
 `SDOReportCreation-93592dbe-0078-4444-d8dc-08a91747bb02`
@@ -33,29 +34,35 @@ This is the ID for the DO used to create the report and is the key file you need
 If you want to check the Report definition, use the following URL:
 ```
 https://<hostname><port>/kwantu_apps_<communityId>/<UUID of the report creation SDO>
-where <hostname> is kwantu.support / kwantu.me / kwantu.biz / kwantu.org depending on the server you are working on
-      <port> is :6984 but in most cases it is opptional, because nginx will redirect
-      <communityId> is the communityId for the community you are working in
-      <UUID of the report creation SDO> is the UUID for the report creation SDO: SDOReportCreation-93592dbe-0078-4444-d8dc-08a91747bb02
- 
-https://kwantu.me:6984/kwantu_apps_051a4973-d2fa-475d-ef66-e80b27c576f0/SDOReportCreation-93592dbe-0078-4444-d8dc-08a91747bb0
-This confirms how the report was defined and allows you to see if any mistakes were made.
 ```
+where 
+* `<hostname>` is kwantu.support / kwantu.me / kwantu.biz / kwantu.org depending on the server you are working on
+* `<port>` is :6984 but in most cases it is opptional, because nginx will redirect
+* `<communityId>` is the communityId for the community you are working in
+* `<UUID of the report creation SDO>` is the UUID for the report creation `SDO: SDOReportCreation-93592dbe-0078-4444-d8dc-08a91747bb02`
+
+```
+https://kwantu.me:6984/kwantu_apps_051a4973-d2fa-475d-ef66-e80b27c576f0/SDOReportCreation-93592dbe-0078-4444-d8dc-08a91747bb0
+```
+This confirms how the report was defined and allows you to see if any mistakes were made.
+
 ### (4). Checking the report configuration
-When submitted, the webhook generates a reportConfig file that can be accessed with the following URL
+When submitted, the webhook generates a `reportConfig` file that can be accessed with the following URL
 ```
 https://<hostname><port>/kwantu_configs/<UUID of the report creation SDO>
-where <hostname> is kwantu.support / kwantu.me / kwantu.biz / kwantu.org depending on the server you are working on
-      <port> is :6984 but in most cases it is opptional, because nginx will redirect
-      <UUID of the report creation SDO> is the UUID for the report creation SDO: SDOReportCreation-93592dbe-0078-4444-d8dc-08a91747bb02
- 
-https://kwantu.me:6984/kwantu_configs/SDOReportCreation-93592dbe-0078-4444-d8dc-08a91747bb0
-This is the file that will be executed, when the report runs.  It is useful to see the structure of the report config.
 ```
+where:
+* `<hostname` is kwantu.support / kwantu.me / kwantu.biz / kwantu.org depending on the server you are working on
+* `<port>` is :6984 but in most cases it is opptional, because nginx will redirect
+* `<UUID of the report creation SDO>` is the UUID for the report creation SDO: SDOReportCreation-93592dbe-0078-4444-d8dc-08a91747bb02
+```
+https://kwantu.me:6984/kwantu_configs/SDOReportCreation-93592dbe-0078-4444-d8dc-08a91747bb0
+```
+This is the file that will be executed, when the report runs.  It is useful to see the structure of the report config.
 This shows you how different views were joined and is useful to see if any mistakes were made.  It shows more information than the report definition.
 
-### (5). Check to see if the report shows data. This allows you to view the cached reports.
-Click on the Datasource url in the report definition workflow.(See the image above). This will execute the data source query in a new browser window.
+### (5). Check to see if the report contains data. This allows you to view the cached reports.
+Click on the Datasource url in the report definition workflow. (See the image above). This will execute the data source query in a new browser window.
 
 If the report has data, it will be returned with this URL.
 
@@ -67,7 +74,7 @@ https://kantu.me/exist/rest/db/cache
 ```
 Edit this link to put the view ID after it
 
-To find those files, the UUID of the SDOreport configuration file must be used. Here is a screen shot of these files for the current report:
+To find those files, the UUID of the `SDOreport` configuration file must be used. Here is a screen shot of these files for the current report:
 
 
 ![SDOreport configuration file screen shot for the current report](https://github.com/kwantu/platformconfiguration/blob/master/SDOreport%20configuration%20file%20screen%20shot%20for%20the%20current%20report.png)
