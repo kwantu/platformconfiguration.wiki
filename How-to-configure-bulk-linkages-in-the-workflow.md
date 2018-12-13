@@ -9,15 +9,15 @@ This article explains how to configure the workflow to link a data object.  It i
 |ID	|This object allows the user to paste in a list of unique identifiers for the link source data object|	
 |Link destination	|This object has a repeat structure that is populated by the service with data from the link source object instances	|Monthly progress|
 ## Guidance
-The configuration is split into three sections.
+The configuration is split into the following three sections:
 
-1. Indicators
+### 1. Indicators
 
 In this section we specify the set IDs of the data objects that will be used:
 * sdoListUUID - this is the link destination.  This data object will be used to populate a repeat with data from the link source
 * sdoBulkLinkUUID - this is the ID.  This data object will receive a list of IDs that are used to link
 
-1. Fixed
+### 2. Fixed
 
 In this section we specify parameters used by the linking service.  These are:
 
@@ -37,7 +37,7 @@ In this section we specify parameters used by the linking service.  These are:
 "sdoListCSV": 	|The element ID where the CSV file must be set	|"model.pending.data.EPWPActiveParticipants.linkParticipantCSVDownload"|
 |"sdoListRepeatDataRow":	|The ID of the repeat in the link destination that will be populated with linked data	|"model.pending.data.EPWPActiveParticipants.monthlyActiveParticipantsRepeat.participantsDef.participants"|
 
-1. Data fields
+### 3. Data fields
 
 This section is used to specify which elements from the link source are used to populate which rows in the link destination
 
