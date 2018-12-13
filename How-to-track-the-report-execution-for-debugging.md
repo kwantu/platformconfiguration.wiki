@@ -23,7 +23,9 @@ Please note that you will need to get a login to access the database on couchdb 
 This returns the appProfile SDO for the report profile: Use the links section to find the report configuration SDO that was created.
 
  Expand source
-In that document, find the UUID of the SDOreport: "uuid". In the example above it is: "SDOReportCreation-93592dbe-0078-4444-d8dc-08a91747bb02"
+In that document, find the UUID of the SDOreport: "uuid". In the example above it is:
+
+`SDOReportCreation-93592dbe-0078-4444-d8dc-08a91747bb02`
 
 This is the ID for the DO used to create the report and is the key file you need to investigate other areas.
 
