@@ -1,4 +1,6 @@
-# Introduction
+Created by Rob Worthington on Aug 03, 2017. Copied from Kwantu [Wiki](http://w.kwantu.net/display/CON/How+to+configure+a+periodic+workflow) on 2018-12-13.
+
+## Introduction
 
 Workflow processes may have one of three types.  Adhoc, periodic or cover page.  Periodic workflows are processes that repeat according to a specific frequency.  This may be monthly, quarterly or annually.  Periodic workflows will create a new sequence of both the sub process instance and the data object instance for each period.  This is useful if you need to monitor a project each month.
 
