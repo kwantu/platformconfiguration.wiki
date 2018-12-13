@@ -29,7 +29,6 @@ Welcome to our configuration documentation for the Kwantu platform.
 * The example reference implementation: **the Knowledge Management App**
 * What about backing up my environments?
 * Getting help and support
-* Getting help and support
 * What about the next version of my app and what happens to the old version and its data?
 * How do I integrate my app with other apps Kwantu platform apps?
 * How do I integrate my app with other systems internal and external to my organisation?
