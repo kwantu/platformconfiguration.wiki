@@ -95,8 +95,9 @@ If you open it, you can see the data results returned. Here is a small screensho
 
 ![actual query that runs against the Couchdb database](https://github.com/kwantu/platformconfiguration/blob/master/actual%20query%20that%20runs%20against%20the%20Couchdb%20database.png)
 
-**Primary View 2:** `SDOreport-a5f8ad32-d62d-46b5-bc09-121743fdbe1f-ViewConfig-b916d9e0-9efd-475f-c543-472368fd40ae-1.json`
-The second primary view is the one that is causing the error in this case. The full result is returned below as follows:
+### Primary View 2
+ `SDOreport-a5f8ad32-d62d-46b5-bc09-121743fdbe1f-ViewConfig-b916d9e0-9efd-475f-c543-472368fd40ae-1.json`
+The second primary view causes the error in this case. The full result is returned below as follows:
 ```javascript
 {
   "query" : {
