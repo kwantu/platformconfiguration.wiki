@@ -14,7 +14,7 @@ Welcome to our configuration documentation for the Kwantu platform.
 * The stack
 * Installing the stack from scratch
 * Testing the stack
-* Development tools
+* [Development tools](https://github.com/kwantu/platformconfiguration/wiki/Developer-tools)
 * What core data must exist before an app can be developed?
 * What is a complete App configuration composed of?
 * What is the most basic "hello world" app that can be developed?
