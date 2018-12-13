@@ -29,6 +29,22 @@ Welcome to our configuration documentation for the Kwantu platform.
 * The example reference implementation: **the Knowledge Management App**
 * What about backing up my environments?
 * Getting help and support
+* Getting help and support
+* What about the next version of my app and what happens to the old version and its data?
+* How do I integrate my app with other apps Kwantu platform apps?
+* How do I integrate my app with other systems internal and external to my organisation?
+* How can other people use and change my application to suit their needs?
+* Is there a path for me to benefit from enhancements and improvements that have been made to my app by others?
+* How can I keep my data private from others who use my apps?
+* What are the licensing implications of using apps developed by other people?
+* How am I be protected from changes that other people make to apps that I develop?
+* How do I cope with performance and scaleability issues?
+* How do I ensure availability of my apps to my organisation?
+* How am I protected from large workload impact of other users, or peak load usage?
+* How do I calculate the relative cost to benefit ratio of using the Kwantu platform?
+* How am I protected from redevelopment shock caused by obsolescence of components of the stack? 
+
+
 
 # Reference documentation
 
