@@ -4,10 +4,10 @@ In the context of an [app-config](https://github.com/kwantu/platformconfiguratio
 
 **Example 1:**  Form configured with an accordion  section
 
-See image below
+![See image below](https://github.com/kwantu/platformconfiguration/blob/master/How%20to%20configure%20a%20form%20without%20an%20accordion%20Example%201.png)
 
 **Example 2:**  Form configured without  an accordion section
 
-See image below  
+![See image below](https://github.com/kwantu/platformconfiguration/blob/master/How%20to%20configure%20a%20form%20without%20an%20accordion%20Example%202.png) 
 
 NB: This will only work if you fully remove the entire panel set section and reference direct elements in the layout as shown above.
