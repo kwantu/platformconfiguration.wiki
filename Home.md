@@ -8,6 +8,28 @@ Welcome to our configuration documentation for the Kwantu platform.
 | Creating an app      |                      | Templates    |
 | Adopting an app      |                      | Core apps    |
 
+## The Kwantu platform application development process User Guide
+* Introduction to the concept of developing Apps on the Kwantu platform
+* Establishing a server environment for: (development, testing and production)
+* The stack
+* Installing the stack from scratch
+* Testing the stack
+* Development tools
+* What core data must exist before an app can be developed?
+* What is a complete App configuration composed of?
+* What is the most basic "hello world" app that can be developed?
+* How do I test a new app?
+* Can sub-components of the app be tested to ensure that they are working?
+* What does an example app specification look like?
+* How does an app specification translate into app configuration?
+* How does a App configuration transform into a working App?
+* Where will the data, that is processed by the app, be stored?
+* How can I see the app's data?
+* Transporting a working app from the **dev** environment into **test** and from **test** into **prod**?
+* The example reference implementation: **the Knowledge Management App**
+* What about backing up my environments?
+* Getting help and support
+
 # Reference documentation
 
 ## General architecture and concepts
