@@ -1,6 +1,6 @@
 Created by Rob Worthington on Nov 22, 2017. Copied from Kwantu [Wiki](http://w.kwantu.net/display/CON/How+to+configure+a+repeat+with+zero+rows) on 2018-12-13.
 
-In some cases, you may need to set a [repeat](https://github.com/kwantu/platformconfiguration/wiki/elRepeat), to show with zero rows.  For example, when the user may or may not need to complete the repeat, but if they do, then certain fields must be completed.
+In the context of the [app-config file](https://github.com/kwantu/platformconfiguration/wiki/Application-config) and the [forms](https://github.com/kwantu/platformconfiguration/wiki/Entity-list#form) defined in it, in some cases, you may need to set a [repeat](https://github.com/kwantu/platformconfiguration/wiki/elRepeat), to show with zero rows.  For example, when the user may or may not need to complete the repeat, but if they do, then certain fields must be completed.
 
 The following code sample shows how to do this:
 ```XML
