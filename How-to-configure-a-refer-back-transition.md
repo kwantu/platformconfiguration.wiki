@@ -1,6 +1,6 @@
 Created by Rob Worthington, last modified on Jul 24, 2018. Copied from Kwantu [Wiki](http://w.kwantu.net/display/CON/How+to+configure+a+refer+back+transition) on 2018-12-13.
 
-Refer back transitions are used when the authoriser needs to refer a workflow back to the capturer.  In this case it is important that the authoriser can do this without having to edit the form first.
+"Refer back transitions" are used when the authoriser needs to refer a workflow back to the capturer.  In this case it is important that the authoriser can do this without having to edit the form first.
 
 In this case we can add the following to the transition:
 
