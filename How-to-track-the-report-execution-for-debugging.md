@@ -52,7 +52,7 @@ When submitted, the webhook generates a `reportConfig` file that can be accessed
 https://<hostname><port>/kwantu_configs/<UUID of the report creation SDO>
 ```
 where:
-* `<hostname` is kwantu.support / kwantu.me / kwantu.biz / kwantu.org depending on the server you are working on
+* `<hostname>` is kwantu.support / kwantu.me / kwantu.biz / kwantu.org depending on the server you are working on
 * `<port>` is :6984 but in most cases it is opptional, because nginx will redirect
 * `<UUID of the report creation SDO>` is the UUID for the report creation SDO: SDOReportCreation-93592dbe-0078-4444-d8dc-08a91747bb02
 ```
