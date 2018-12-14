@@ -26,9 +26,9 @@ As time passed, the versions of the machine became more sophisticated and more a
 ***
 Now, holding that metaphor in mind, begin to see some of the parts differently... ...as the concept apples to the problem of creating applications that solve business problems.
 
-![Insert picture to be developed by Mark]()
+![Insert picture to be developed by Mark](https://github.com/kwantu/platformconfiguration/blob/master/Kwantu%20app%20generation%20engine.png)
 
-The inputs of the Kwantu app generation engine are a few configurations of the following 2 kinds of hierarchical declarative languages: XML; and Json files.
+The inputs of the Kwantu app generation engine are a few configuration files of XML and Json hierarchical declarative languages.
 
 The transformer is the Kwantu Application generation engine. It is the machine: the mechanism by which configurations become applications when the metaphorical handle is turned or he button is pressed.
 
