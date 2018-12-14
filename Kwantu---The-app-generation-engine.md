@@ -12,9 +12,11 @@ using tools specific to the task at hand.
 Imagine a machine. The machine has a handle that you turn.  The machine takes very specific inputs and transforms them 
 into very specific outputs, every time you turn the handle. In essence, that is the metaphor for the Kwantu *app generation engine* of the Kwantu platform.
 
-![Mangle2](https://github.com/kwantu/platformconfiguration/blob/master/Mangle%202.jpg) ![Mangle 3](https://github.com/kwantu/platformconfiguration/blob/master/Mangle%203.jpg)
+![Mangle2](https://github.com/kwantu/platformconfiguration/blob/master/Mangle%202.jpg)
 
-In the picture above we see a girl putting some paper into the machine while the boy turns the handle on the flywheel. the machine has two rollers that are set against each other. When the paper goes through between the rollers, pressure is put on the paper, making the folds into creases. The creased paper is the output on the other side of the rollers.
+In the picture above we see a girl putting some paper into the machine while the boy turns the handle on the flywheel. The machine has two rollers that are set against each other. When the paper goes through between the rollers, pressure is put on the paper, making the folds into creases. The creased paper is the output on the other side of the rollers.
+
+![Mangle 3](https://github.com/kwantu/platformconfiguration/blob/master/Mangle%203.jpg)
 
 As time passed, the versions of the machine became more sophisticated and more automated,
 
@@ -22,15 +24,14 @@ As time passed, the versions of the machine became more sophisticated and more a
 
  so that they could be applied to other similar problems and required less people to operate while they were easier and faster to operate, with better results.
 ***
-Now, holding that metaphor in your mind, begin to see some of the parts differently... ...as the concept apples to the problem of creating applications that solve business problems.
+Now, holding that metaphor in mind, begin to see some of the parts differently... ...as the concept apples to the problem of creating applications that solve business problems.
 
 ![Insert picture to be developed by Mark]()
 
-**The inputs** of the Kwantu app generation engine are sub-assemblies of user interface and data persistence configurations consisting of the following 2 kinds of hierarchical declarative languages: 
-* XML; and 
-* Json 
-files.
+The inputs of the Kwantu app generation engine are a few configurations of the following 2 kinds of hierarchical declarative languages: XML; and Json files.
 
-The output of the Kwantu app generation engine is a business (app or application).   The app in turn consists of a list of: <br>
-**visible** UI (user interface) objects like: _Input-screens with Pick-lists, Buttons, View-screens, Reports, Dashboards_ and various other on-screen features;  There are also <br>
-**invisible** components like: _Data Objects_ (the data maps that tie the components of the app and the persistence layer together) and _interfaces_ which allows apps to share data with other apps or outside applications and systems).
+The transformer is the Kwantu Application generation engine. It is the machine: the mechanism by which configurations become applications when the metaphorical handle is turned or he button is pressed.
+
+The output of the Kwantu app generation engine is a business (app or application).   The app in turn consists of a list of: **visible** UI (user interface) objects like: _Input-screens with Pick-lists, Buttons, View-screens, Reports, Dashboards_ and various other on-screen features;  There are also **invisible** components like: _Data Objects_ (the data maps that tie the components of the app and the persistence layer together) and _interfaces_ which allows apps to share data with other apps or outside applications and systems).
+
+***
