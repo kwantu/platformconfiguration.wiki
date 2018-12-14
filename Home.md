@@ -4,7 +4,7 @@ Welcome to our configuration documentation for the Kwantu platform.
 
 | Get started          | What's new           | Examples     |
 | -------------------- |:--------------------:| ------------:|
-| Creating a community | Build XXX            | Example apps |
+| [Creating a community](https://github.com/kwantu/platformconfiguration/wiki/Creating-a-community) | Build XXX            | Example apps |
 | Creating an app      |                      | Templates    |
 | Adopting an app      |                      | Core apps    |
 
