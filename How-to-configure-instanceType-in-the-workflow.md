@@ -46,7 +46,7 @@ Process to create multiple locations, outcomes or other data objects	| * The wor
 ```
 |Example|Explanation|
 |-------|-----------|
-|Process that repeat each month, quarter or year| * This workflow will create a new sequence <br> * Multiple sequences are allowed|
+|Process that repeat each month, quarter or year| * This workflow will create a new sequence <br> * Multiple sequences are allowed <br> |
 
 **Configuration**
 ```javascript
