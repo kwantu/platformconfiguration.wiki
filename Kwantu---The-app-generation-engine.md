@@ -10,7 +10,7 @@ Up until recently, creating applications for businesses has been a labour intens
 using tools specific to the task at hand.
 
 Imagine a machine. The machine has a handle that you turn.  The machine takes very specific inputs and transforms them 
-into very specific outputs, every time you turn the handle. In essence, that is the metaphor for the Kwantu *app generation engine* of the Kwantu platform.
+into very specific outputs every time the handle turns. In essence, that is the metaphor for the Kwantu **app generation engine**.
 
 ![Mangle2](https://github.com/kwantu/platformconfiguration/blob/master/Mangle%202.jpg)
 
@@ -24,14 +24,14 @@ As time passed, the versions of the machine became more sophisticated and more a
 
  so that they could be applied to other similar problems and required less people to operate while they were easier and faster to operate, with better results.
 ***
-Now, holding that metaphor in mind, begin to see some of the parts differently... ...as the concept apples to the problem of creating applications that solve business problems.
+Now, holding that metaphor in mind, begin to see some of the parts differently... ...as the concept applies to the problem of creating applications that solve business problems.
 
 ![Insert picture to be developed by Mark](https://github.com/kwantu/platformconfiguration/blob/master/Kwantu%20app%20generation%20engine.png)
 
 The inputs of the Kwantu app generation engine are a few configuration files of XML and Json hierarchical declarative languages.
 
-The transformer is the Kwantu Application generation engine. It is the machine: the mechanism by which configurations become applications when the metaphorical handle is turned or he button is pressed.
+The transformer is the Kwantu Application generation engine. It is the machine: the mechanism by which configurations become applications when the metaphorical handle is turned or the button is pressed.
 
-The output of the Kwantu app generation engine is a business (app or application).   The app in turn consists of a list of: **visible** UI (user interface) objects like: _Input-screens with Pick-lists, Buttons, View-screens, Reports, Dashboards_ and various other on-screen features;  There are also **invisible** components like: _Data Objects_ (the data maps that tie the components of the app and the persistence layer together) and _interfaces_ which allows apps to share data with other apps or outside applications and systems).
+The output of the Kwantu app generation engine is a business (app or application).   The app in turn consists of a list of: **visible** UI (user interface) objects like: _Input-screens with Pick-lists, Buttons, View-screens, Reports, Dashboards_ and various other on-screen features;  There are also **invisible** components like: _Data Objects_ (the data maps that tie the components of the app and the persistence layer together) and _interfaces_ which allow apps to share data with other apps or with outside applications and systems).
 
 ***
