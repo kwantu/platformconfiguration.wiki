@@ -9,7 +9,7 @@ Each workflow process must be defined as either a `newSequence` or a `newInstanc
 |-------|-----------|
 |Process to create a new profile	|* The workflow will create a new instance. <br> * It has a maximum of one instance for the process (ie there can be only one profile). <br> * Multiple sequences are allowed. <br> * Deletion of sub profile instances is not allowed.<br> |
 
-**code**
+**Configuration**
 ```javascript
 "instanceType": {
     "newSequence": {
@@ -22,7 +22,7 @@ Each workflow process must be defined as either a `newSequence` or a `newInstanc
 |-------|-----------|
 |Process to update a profile	|* This workflow will create a new sequence. <br> * Multiple sequences are allowed.|
 
-**code**
+**Configuration**
 ```javascript
 "instanceType": {
     "newSequence": {
@@ -34,7 +34,7 @@ Each workflow process must be defined as either a `newSequence` or a `newInstanc
 |-------|-----------|
 Process to create multiple locations, outcomes or other data objects	| * The workflow will create a new instance. <br> * Multiple instances are allowed. <br> * Multiple sequences of the same instance are allowed. <br> * Deletion of sub profile instances is allowed.|
 
-**code**
+**Configuration**
 ```javascript
 "instanceType": {
     "newInstance": {
@@ -48,7 +48,7 @@ Process to create multiple locations, outcomes or other data objects	| * The wor
 |-------|-----------|
 |Process that repeat each month, quarter or year| * This workflow will create a new sequence <br> * Multiple sequences are allowed|
 
-**code**
+**Configuration**
 ```javascript
 "instanceType": {
     "newSequence": {
