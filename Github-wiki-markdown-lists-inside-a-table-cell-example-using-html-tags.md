@@ -1,0 +1,9 @@
+**This page describes how to maintain table cell lists in the Kwantu platform github markdown wiki.**
+
+This functionality is achieved by embedding some HTML tags in the text copied from [here](https://stackoverflow.com/questions/19950648/how-to-write-lists-inside-a-markdown-table).
+The following two examples demonstrate: an unnumbered list; and a list of new lines:
+
+|Example|List|
+|-------|----|
+|Unnumbered list of 2 items| <ul><li> Item1 </li><li> Item2 </li></ul>|
+|List of 3 items|  NewLine1 <br/> NewLine2 <br/> NewLine2 <br/>|
