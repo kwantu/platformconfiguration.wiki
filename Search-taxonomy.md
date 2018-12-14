@@ -1,6 +1,8 @@
 Created by Rob Worthington on Oct 25, 2017. Copied from the Kwantu [wiki](http://w.kwantu.net/display/CON/Search+taxonomy) to Github 2018-12-10
 Go to start of metadata
 
+Also to integrate - https://docs.google.com/document/d/11dhg3hiPFDFsDCnqrjtwVx_CVhZsOG3TlsLnB7r6STE/edit
+
 
 Search taxonomies may be defined to search on other data objects or profiles.  They may apply filters to limit the results set.
 1. URL where the search is stored
