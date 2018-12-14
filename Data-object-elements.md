@@ -97,3 +97,7 @@ Possible cases for type attribute in the validation tag are below. Each case has
 | 17 | dateGreaterThanCurrent | ||
 | 18 | dateLessThanEqualToCurrent | ||
 | 19 | dateGreaterThanEqualToCurrent | ||
+
+# Calculations
+
+See https://docs.google.com/document/d/1_-czXKjBnixFUOksBhn2w7uUXE1D1BERZMMdGQo8OGI/edit?ts=5c13690d#heading=h.nyoir32r967q
