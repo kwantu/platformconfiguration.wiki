@@ -3,6 +3,10 @@ An app is a profile with a collection of data objects, workflows, taxonomies and
 * application configuration file
 * workflow configuration file
 
+# Overview of an app
+
+Same needed for community...
+
 # Creating an app
 
 Apps are created using the application app.  This is adopted by and available in the root community on the server. 
