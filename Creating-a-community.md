@@ -1,3 +1,5 @@
+See also https://docs.google.com/document/d/1aM47Md9esnVoY9qosGp2jXhg3Osrf200R1XGvY4DTjA/edit
+
 Use the following service to create a new community.  This will create the community profile and community configuration file.
 
 | Parameter        | Explanation           | Values  |
