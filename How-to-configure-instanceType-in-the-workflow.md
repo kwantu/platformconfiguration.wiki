@@ -7,7 +7,7 @@ Each workflow process must be defined as either a `newSequence` or a `newInstanc
 
 |Example|Explanation|
 |-------|-----------|
-|Process to create a new profile	|The workflow will create a new instance. It has a maximum of one instance for the process (ie there can be only one profile). Multiple sequences are allowed. Deletion of sub profile instances is not allowed.|
+|Process to create a new profile	|<ul><li>The workflow will create a new instance. </li><li> It has a maximum of one instance for the process (ie there can be only one profile). </li><li> Multiple sequences are allowed. </li><li> Deletion of sub profile instances is not allowed.</li></ul>|
 
 **code**
 ```javascript
@@ -31,7 +31,7 @@ Each workflow process must be defined as either a `newSequence` or a `newInstanc
 ```
 |Example|Explanation|
 |-------|-----------|
-Process to create multiple locations, outcomes or other data objects	|The workflow will create a new instance. Multiple instances are allowed. Multiple sequences of the same instance are allowed. Deletion of sub profile instances is allowed.
+Process to create multiple locations, outcomes or other data objects	|<ul><li> The workflow will create a new instance. </li><li> Multiple instances are allowed. </li><li> Multiple sequences of the same instance are allowed. </li><li> Deletion of sub profile instances is allowed. </li></ul>|
 
 **code**
 ```javascript
