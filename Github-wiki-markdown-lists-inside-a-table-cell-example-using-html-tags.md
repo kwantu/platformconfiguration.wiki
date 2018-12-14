@@ -7,3 +7,5 @@ The following two examples demonstrate: an unnumbered list; and a list of new li
 |-------|----|
 |Unnumbered list of 2 items| <ul><li> Item1 </li><li> Item2 </li></ul>|
 |List of 3 items|  NewLine1 <br/> NewLine2 <br/> NewLine2 <br/>|
+
+See first implementation [here](https://github.com/kwantu/platformconfiguration/wiki/How-to-configure-instanceType-in-the-workflow).
