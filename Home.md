@@ -75,7 +75,7 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 ## Installation and upgrade
 
 * [Server requirements](https://github.com/kwantu/platformconfiguration/wiki/Server-requirements)
-* Installation
+* [Installation](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 * Upgrade and maintenance
 * Developer environment
 * [Configuration environment](https://github.com/kwantu/platformconfiguration/wiki/Configuration-environment)
