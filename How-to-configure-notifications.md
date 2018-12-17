@@ -53,12 +53,13 @@ All these three implicit notifications are configurable can contain actions to g
 
 **Note**
 ```
-In case of email links it will only open the subprocess if the current user has access to specific subprocess
+In case of email links it will only open the subprocess 
+if the current user has access to specific subprocess
 ```
 
 Example configurations:
 
-1.1.1 Assignment
+### 1.1.1 Assignment
 
 ```javascript
                 "assignment": {
@@ -93,7 +94,7 @@ Example configurations:
                 }
 ```
 
-1.1.2 Acceptance
+### 1.1.2 Acceptance
 
                 "assignmentAcceptance": {
                     "message": {
@@ -124,7 +125,7 @@ Example configurations:
                 },
 ```
 
-1.1.3 Re-assignment
+### 1.1.3 Re-assignment
 
 ```javascript
                 "reAssignment": {
@@ -156,7 +157,7 @@ Example configurations:
                 }
 ```
 
-1.2 Step level notifications
+## 1.2 Step level notifications
 These are notifications configured in the pre-action block for the step in which you want them to trigger.
 
 ```javascript
