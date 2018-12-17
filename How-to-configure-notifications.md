@@ -1,4 +1,4 @@
-Created by Rob Worthington, last modified on Aug 28, 2018 . Copied from Kwantu [Wiki]() on 2018-12-17.
+Created by Rob Worthington, last modified on Aug 28, 2018 . Copied from Kwantu [Wiki](http://w.kwantu.net/display/CON/How+to+configure+notifications) on 2018-12-17.
 
 Notifications can be configured in the workflow to alert users to information or request that they take an action.  Notifications will appear on the notifications page for the relevant users.  Users will also receive notifications by email unless they turn this feature off.  This is currently managed from the languages page.
 
