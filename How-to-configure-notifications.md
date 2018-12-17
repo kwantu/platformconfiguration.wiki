@@ -8,7 +8,7 @@ A working example of workflow definition file is [http://kwantu8.kwantu.net:8001
 
 Notification test cases are [documented here](https://docs.google.com/spreadsheets/d/13hg5FTI581GnES79voNLBwhr7_jKaJglABYcyrut5R0/edit#gid=1519503712).
 
-See also [How to configure overdue notifications](http://w.kwantu.net/display/CON/How+to+configure+overdue+notifications).
+See also [How to configure overdue notifications](https://github.com/kwantu/platformconfiguration/wiki/How-to-configure-overdue-notifications.).
 
 Parameters
 
