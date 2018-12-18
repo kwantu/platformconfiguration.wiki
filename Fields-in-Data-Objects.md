@@ -1,5 +1,7 @@
 This page describes what a Data Object **Field** is in the context of a Kwantu platform [**data object**](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-Entity-list#data-objects).
 
+In the Kwantu platform, the fields in DOs and the fields on forms are all specified in the same place. There's a very specific reason for this, which relates to an abstraction layer that separates business rules from technical constraints, such that a field only ever needs to be configured once, in order for it to manifest wherever it is implemented.
+
 
 **The following lists the attributes of a field:**
 * Fields are components of the metadata of a DO, in the same way that columns are components of tables of a schema in a relational database. 
