@@ -9,38 +9,21 @@ This problem is caused by an action in the first step of the workflow to update 
 
 from the code sequence below:
 ```javascript
-
                                     {
- 
                                         "_id": "form.create",
- 
                                         "_seq": 1,
- 
                                         "description": {
- 
                                             "i18n": {
- 
                                                 "_id": "uuid",
- 
                                                 "en": "test",
- 
                                                 "pt": "teste"
- 
                                             }
- 
                                         },
- 
                                         "method": {
- 
                                             "form": {
- 
                                                 "create": "indicatorConfig"
- 
                                             }
- 
                                         },
- 
                                         "setWorkflowLabelInField": "appProfile.Name"
- 
                                     }
 ```
