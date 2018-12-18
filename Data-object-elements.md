@@ -2,9 +2,9 @@ Elements are the building blocks of the DO data model. They hold the information
 
 ![](https://github.com/kwantu/platformconfiguration/blob/master/dataobjectElements.png)
 
-Each element has an id, and this is used to refer to the element in the layout section. So you define different elements within <elements> section in any order, but the order in which they are placed in layout under Step 8 will be displayed here on interface. However, in the XML data model, the order in which the elements are specified determines the order in the model. Typically, the id of the element is used to become the elements tag in the data model.
+Each element has an id, which is used to refer to the element in the layout section. Different elements are defined within the <elements> section, in any order, but the order in which they are placed in the layout under Step 8, will be displayed here in the interface. However, in the **XML data model**, the order in which the elements are specified determines the order in the model. Typically, the id of the element is used to become the `<elements>` tag in the data model.
 
-There are three basic types of element types:
+There are three basic element types:
 
 * [elField](https://github.com/kwantu/platformconfiguration/wiki/elField)
 * [elSelect](https://github.com/kwantu/platformconfiguration/wiki/elSelect)
@@ -14,63 +14,63 @@ There are three basic types of element types:
 
 Following are the data types used in the platform.  The choice of the data type affects the validations and calculations that can be applied.  It also affects layout in reporting.
 
-* <xs:enumeration value="string"/> 
-* <xs:enumeration value="integer"/> 
-* <xs:enumeration value="float"/> 
-* <xs:enumeration value="decimal"/>
-* <xs:enumeration value="memo"/> 
-* <xs:enumeration value="date"/> 
-* <xs:enumeration value="dateTime"/>
-* <xs:enumeration value="boolean"/> 
-* <xs:enumeration value="number"/>
+* `<xs:enumeration value="string"/>` 
+* `<xs:enumeration value="integer"/>` 
+* `<xs:enumeration value="float"/>` 
+* `<xs:enumeration value="decimal"/>`
+* `<xs:enumeration value="memo"/>` 
+* `<xs:enumeration value="date"/>` 
+* `<xs:enumeration value="dateTime"/>`
+* `<xs:enumeration value="boolean"/>` 
+* `<xs:enumeration value="number"/>`
 
 # Data Formats
 
 The following data formats are used.  This determine how to interpret the data correctly.  For example, dates may be formatted in different ways.  The same applies to currencies.
 
-* <xs:enumeration value="string"/>
-* <xs:enumeration value="integer"/>
-* <xs:enumeration value="float"/>
-* <xs:enumeration value="email"/>
-* <xs:enumeration value="URI"/>
-* <xs:enumeration value="date"/>
-* <xs:enumeration value="coordinateDMS"/>
-* <xs:enumeration value="geoPoint"/>
-* <xs:enumeration value="yesNo"/>
-* <xs:enumeration value="boolean"/>
-* <xs:enumeration value="text"/>
-* <xs:enumeration value="html"/>
-* <xs:enumeration value="richText"/>
-* <xs:enumeration value="currency"/>
-* <xs:enumeration value="#,##0"/>
-* <xs:enumeration value="memo"/>
-* <xs:enumeration value="Rmil #,##0.0"/>
-* <xs:enumeration value="#,##0.00"/>
-* <xs:enumeration value="R #,##0.00"/>
+* `<xs:enumeration value="string"/>`
+* `<xs:enumeration value="integer"/>`
+* `<xs:enumeration value="float"/>`
+* `<xs:enumeration value="email"/>`
+* `<xs:enumeration value="URI"/>`
+* `<xs:enumeration value="date"/>`
+* `<xs:enumeration value="coordinateDMS"/>`
+* `<xs:enumeration value="geoPoint"/>`
+* `<xs:enumeration value="yesNo"/>`
+* `<xs:enumeration value="boolean"/>`
+* `<xs:enumeration value="text"/>`
+* `<xs:enumeration value="html"/>`
+* `<xs:enumeration value="richText"/>`
+* `<xs:enumeration value="currency"/>`
+* `<xs:enumeration value="#,##0"/>`
+* `<xs:enumeration value="memo"/>`
+* `<xs:enumeration value="Rmil #,##0.0"/>`
+* `<xs:enumeration value="#,##0.00"/>`
+* `<xs:enumeration value="R #,##0.00"/>`
 
 # Widgets
 
 The element types above may be used to render many user interface elements. The table below shows the user interface widgets and their required data model element types.
 
-| Number        | Type           | Widget  | Notes  |
+| Number         | Type         | Widget  | Notes  |
 | :------------- |:-------------| :-----|:-----|
-| 1 | elField | link |Displays a hyperlink |
-| 2 | elField  | textbox |Normal text box |
-| 3 | elField | textarea |Memo area |
-| 4 | elField | richbox |Rich text area |
-| 5 | elField | fileUpload |Displays a file upload link or photo button |
-| 6 | elField | checkbox |Checkbox |
-| 7 | elField | datePicker |Date chooser |
-| 8 | elField | label |Label |
-| 9 | elField | richlabel |Rich text label |
-| 10 | elSelect | combobox |Drop down combobox |
-| 11 | elRepeat | repeat |Table |
-| 12 | elField | video_edit |Video object |
-| 13 | elField | video_object |Video object |
-| 14 | elField | preview |Document preview |
-| 15 | elField | iframe |iframe |
-| 16 | elField | radio |Radio button |
-| 17 | elField | image |Image |
+|  1 | `elField`  | `link` |Displays a hyperlink |
+|  2 | `elField`  | `textbox` |Normal text box |
+|  3 | `elField`  | `textarea` |Memo area |
+|  4 | `elField`  | `richbox` |Rich text area |
+|  5 | `elField`  | `fileUpload` |Displays a file upload link or photo button |
+|  6 | `elField`  | `checkbox` |Checkbox |
+|  7 | `elField`  | `datePicker` |Date chooser |
+|  8 | `elField`  | `label` |Label |
+|  9 | `elField`  | `richlabel` |Rich text label |
+| 10 | `elSelect` | `combobox` |Drop down combobox |
+| 11 | `elRepeat` | `repeat` |Table |
+| 12 | `elField`  | `video_edit` |Video object |
+| 13 | `elField`  | `video_object` |Video object |
+| 14 | `elField`  | `preview` |Document preview |
+| 15 | `elField`  | `ifram`e |iframe |
+| 16 | `elField`  | `radio` |Radio button |
+| 17 | `elField`  | `image` |Image |
 
 # Validations
 
