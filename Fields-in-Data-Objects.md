@@ -9,5 +9,5 @@ In the Kwantu platform, (the fields in **DOs** and the fields on **forms**) are 
 * Fields are also constrained to (specific ranges and/or instances of) values, in the same way as happens in an [RDBMS](https://en.wikipedia.org/wiki/Relational_database_management_system). 
 * Fields appear as components of screen-forms of apps, where users are required to capture actual values into the fields, which are then stored as part of instances of the DOs in the database.
 ![Sample_web_form](https://github.com/kwantu/platformconfiguration/blob/master/Sample_web_form.png) Notice the **Sex** key and the **Female** value on this HTML form example.
-* This example also leads us to understand that the values permissible in fields can be controlled on a form via widgets like pick lists and radio buttons.
+* This example also leads us to understand that the values permissible in fields can be controlled on a form via screen widgets like **pick lists** and **radio buttons**.
 * Fields are the basic **key value pair** building block of data in a DO of the Kwantu platform. (_A key-value pair (KVP) is a set of two linked data items: a key, which is a unique identifier for some item of data, and the value, which is either the data that is identified or a pointer to the location of that data. Key-value pairs are frequently used in lookup tables, hash tables and configuration files._)
