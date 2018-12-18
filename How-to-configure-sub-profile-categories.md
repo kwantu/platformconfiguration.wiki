@@ -24,7 +24,7 @@ Following is an example of the config used in the app config file.  The array ma
 |`cancelLabel`	|The label for the cancel button	|`Text`|
 |`subprofileLevel`	|Determines if you can create a sub profile of a sub profile	|`true` <br> `false`|
 |`profileLevel`	|Determines if you can create a sub profile of a profile	|`true` <br> `false`|
-setId	The set ID for the data object associated with the category instance	|A valid _set ID_|
+|`setId`	|The set ID for the data object associated with the category instance	|A valid _set ID_|
 
 ### Example of app config file
 
