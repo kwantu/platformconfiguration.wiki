@@ -9,6 +9,16 @@ Data Objects (DOs) are a way of defining planning or monitoring data in a standa
 | [Standard data envelope](https://github.com/kwantu/platformconfiguration/wiki/Standard-data-envelope) | Each SDO includes a standard data envelope.  This provides metadata to assist with exception and status reporting. |
 | Offline first architecture | DOs store data in JSON files, which can be synchronised between a client device and a server. This approach enables data to be collected offline and synchronised as and when Internet is available |
 
+The  data object (DO) paradigm is analogous to the [metadata](https://en.wikipedia.org/wiki/Metadata) of a table in an [RDBMS](https://en.wikipedia.org/wiki/Relational_database_management_system), as well as to the actual table and the data inside of the table.  The DO is defined by metadata. Unlike a data-model in a RDBMS, the DO is not relational, it is [hierarchical](https://en.wikipedia.org/wiki/Hierarchy). 
+
+The theoretical picture below illustrates _The Hierarchy of Website Needs_ as follows:
+
+![The Hierarchy of Website Needs](https://github.com/kwantu/platformconfiguration/blob/master/The%20Hierarchy%20of%20Website%20Needs.png)
+
+A hierarchy can be pictured as a pyramid of layers stacked on top of each other. 
+
+ The [metadata](https://en.wikipedia.org/wiki/Metadata) of the DO is also stored in the database, just like the metadata of a table and its data-model (of which the table is a part). Instances of data then conform to the metadata of the DO and are stored in the database. in this regard tables in data-models and DOs are very similar. The difference is that a hierarchical data structure does not need to be joined, while the tables of the relational data-model do... and that makes a **big** difference to scaleability of applications using them.
+
 # Creating data objects
 
 Each DO is defined using an [XML configuration file](https://github.com/kwantu/platformconfiguration/wiki/Data-object-configuration-file).  This document describes the rules, data models, schemas, language, dependencies and references of the DO.  It also has a generic description of the view, edit and list models.  
