@@ -44,7 +44,7 @@ Below `getNodeValue` is to bring data from:
 **(2) A fixed value**
 
 ```javascript
-"data": {
+                "data": {
                     "value": {
                         "datatype": "number",
                         "data": "10"
