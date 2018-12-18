@@ -1,12 +1,14 @@
 Welcome to our configuration documentation for the Kwantu platform.
 
-# Process documentation
+# App development process documentation
 
 | Get started          | What's new           | Examples     |
 | -------------------- |:--------------------:| ------------:|
 | [Creating a community](https://github.com/kwantu/platformconfiguration/wiki/Creating-a-community) | Build XXX            | Example apps |
 | Creating an app      |                      | Templates    |
 | Adopting an app      |                      | Core apps    |
+| [Analyst guide](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-Analyst-guide)    |                      |              |
+| [Developer guide](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-application-development-process-User-Guide)      |||
 
 # Reference documentation
 
