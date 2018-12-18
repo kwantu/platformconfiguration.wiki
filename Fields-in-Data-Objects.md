@@ -1,4 +1,4 @@
-This page describes what a Data Object **Field** is, in the context of a Kwantu platform [**data object**](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-Entity-list#data-objects).
+This page describes conceptually what a Data Object **Field** is, in the context of a Kwantu platform [**data object**](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-Entity-list#data-objects).
 
 In the Kwantu platform, (the fields in **DOs** and the fields on **forms**) are all specified in the same place (ie. the data object configuration file). There's a very specific reason for this, which relates to an abstraction layer that separates business rules from technical constraints, such that a field only ever needs to be configured once, in order for it to manifest wherever it is implemented. There are of course more than one configuration file and it is possible for a constraint in one configuration file to override a constraint inherited from another configuration file.
 
@@ -11,3 +11,5 @@ In the Kwantu platform, (the fields in **DOs** and the fields on **forms**) are 
 ![Sample_web_form](https://github.com/kwantu/platformconfiguration/blob/master/Sample_web_form.png) Notice the **Sex** key and the **Female** value on this HTML form example.
 * This example also leads us to understand that the values permissible in fields can be controlled on a form via screen widgets like **pick lists** and **radio buttons**.
 * Fields are the basic **key value pair** building block of data in a DO of the Kwantu platform. (_A key-value pair (KVP) is a set of two linked data items: a **key**, which is a unique identifier for some item of data, and the **value**, which is either the data that is identified or a pointer to the location of that data. Key-value pairs are frequently used in lookup tables, hash tables and **configuration files**._)
+
+Other documents in this wiki explore the anatomy of a Data Object from a developers perspective and from a Business Process Analyst's perspective.
