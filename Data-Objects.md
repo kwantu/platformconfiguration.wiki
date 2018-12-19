@@ -9,17 +9,17 @@ Data Objects (DOs) are a way of defining planning or monitoring data in a standa
 | [Standard data envelope](https://github.com/kwantu/platformconfiguration/wiki/Standard-data-envelope) | Each SDO includes a standard data envelope.  This provides metadata to assist with exception and status reporting. |
 | Offline first architecture | DOs store data in JSON files, which can be synchronised between a client device and a server. This approach enables data to be collected offline and synchronised as and when Internet is available |
 
-The  data object (DO) paradigm is analogous to the [metadata](https://en.wikipedia.org/wiki/Metadata) of a table in an [RDBMS](https://en.wikipedia.org/wiki/Relational_database_management_system), as well as to the actual table and the data inside of the table.  The DO is defined by metadata. Unlike a data-model in a RDBMS, the DO is not relational, it is [hierarchical](https://en.wikipedia.org/wiki/Hierarchy). 
+The  data object (DO) paradigm is analogous to the [metadata](https://en.wikipedia.org/wiki/Metadata) of a table in an [RDBMS](https://en.wikipedia.org/wiki/Relational_database_management_system). The DO "_definition meta data_" is stored in a "_configuration_" file. The DO metadata instances are stored in the database along with their actual data.  This is analogous to a data-model and its data inside of an RDBMS.  The DO is defined by metadata in a "_configuration file_". Unlike a data-model in a RDBMS, the DO is not relational, it is [hierarchical](https://en.wikipedia.org/wiki/Hierarchy). The "_DO configuration files_" themselves are hierarchical too. Developing apps on the Kwantu platform involves editing "_configuration files_". Configuration files "_tranformed_" into the various app files used in the execution of the app.
 
-The picture below illustrates a logical hierarchy of three layers of subordination to the apex:
+The picture below illustrates a logical hierarchy of three layers of subordinate "_nodes_" to the apex "_node_":
 
 ![Hierarchy Logical 1.jpeg](https://github.com/kwantu/platformconfiguration/blob/master/Hierarchy%20Logical%201.jpeg)
 
-A hierarchy can be pictured as a pyramid of layers stacked on top of each other. 
+A hierarchy can be pictured as a pyramid of layers stacked on top of each other, or as in the screenshot below as a collapsible _inverted tree_. 
 
 ![Hierarchy Config file.PNG](https://github.com/kwantu/platformconfiguration/blob/master/Hierarchy%20Config%20file.PNG)
 
-The picture above is a screenshot of an example DO configuration file as seen in XMLnotepad.
+The picture above is a screenshot of an example DO configuration file as seen in XMLnotepad. It presents the hierarchy in the classic two(2) panel "_Norton Utilities user interface layout_" in which the hierarchy is represented as a "_collapsible tree_" in the left panel and details of the "_nodes_" are displayed  in the right hand panel.
 
  The [metadata](https://en.wikipedia.org/wiki/Metadata) of the DO is also stored in the database, (just like the metadata of a set of tables in a data-model of an RDBMS). Instances of data then conform to the metadata of the DO and are stored in the database. In this regard, (tables in data-models and DOs) are very similar. The difference is that a hierarchical data structure does not need to be joined, while the tables of the relational data-model do... and that makes a **big** difference to scaleability of applications using them.
 
