@@ -1,5 +1,19 @@
 **This page describes how to maintain the Kwantu platform github markdown wiki.**
 
+# Notational conventions
+
+Notational conventions are important to agree upon among the authors and maintainers of wiki pages, because users of the pages become accustomed to style and they infer meaning from it. However to have conflicting notational conventions from various authors or to have a single author randomly employ text styling can reduce the efficacy of the wiki and thus be counter to its purpose. 
+
+**Notational conventions employed in the wiki are as follows:**
+
+| Kind of text | Format | Description of reason |
+|-------------:|:------:|:----------------------|
+| camelCase | `camelCase` | This is the way text that can be found in a configuration file must appear. That includes  when it appears inside the cell of a table or a regular paragraph. This highlights the fact that it is a piece of code and not a natural language word that has been misspelled or incorrectly quoted or explained. |
+| Concept | "_A conceptual thing_" | This allows the reader to easily distinguish a concept made up of several words as a single idea.|
+| Bold | **Something important** | The bolding of certain important text helps to orientate a user in a sea of text by anchoring their focus on the central most important word or phrase and allows them to locate that bit of text easily when they re-read it, perhaps after returning from a hyperlink.|
+
+**Note** that tables and pictures should be introduced with bolded text as per the example of the table above.
+
 # Lists inside a markdown table cell example using html tags
 
 This functionality is achieved by embedding some HTML tags in the text copied from [here](https://stackoverflow.com/questions/19950648/how-to-write-lists-inside-a-markdown-table).
@@ -13,4 +27,8 @@ The following two examples demonstrate: an unnumbered list; and a list of new li
 
 See first implementation [here](https://github.com/kwantu/platformconfiguration/wiki/How-to-configure-instanceType-in-the-workflow).
 
-# Next subject
+# Chunks of Code
+The Kwantu app is configured with XML and JSON configuration files.  The wiki is laced with examples from these files.
+Precede a code block on a new line with three back-ticks: ```.
+
+Immediately follow the three back-ticks by **XML** or **javaScript** as appropriate for each type of code block and then complete the code block with three more back-ticks on a new line: ```.
