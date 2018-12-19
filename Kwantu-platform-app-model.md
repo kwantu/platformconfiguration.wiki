@@ -11,9 +11,10 @@ This "_app model_" will be extended progressively with further versions of this 
 ![Application model Set of Elements.jpg](https://github.com/kwantu/platformconfiguration/blob/master/Application%20model%20Set%20of%20Elements.jpg)
 
 In the picture above, there are red arrows pointing at **Element fields**.  These are the **set of elements** that will make up the app, listed as follows:
+
 |Element field number| Element field type | Name in Configuration| Element field description|
-|--------------------|--------------------|----------------------|--------------------------|
-| 1 | Pick list | `elField` | When this field is activated by the user clicking on it, a drop down box or pick list appears and the user is able to select items from the pick list as needed.|
+|--------------------:|--------------------:|:----------------------:|:--------------------------|
+| 1 | Pick list | `elField` | When this field is activated by the user clicking on it, a "_drop down box_" or "_pick list_" appears and the user is able to select items from the pick list as needed. <br> The user is unable to capture anything that is not in the "_Pick List_". <br> The contents may originate from either a **`Taxonomy`** or a **`Search`**|
 | 2 | Radio button | `elField` | When this field is activated by the user clicking on it, the button that has been depressed by the user is dark, while any other options remain light.|
 | 3 | Repeat | `elRepeat` | A repeat field is a table. <br> The table may have a **table heading**. <br> A table footer. <br> and multiple **rows** and **columns**. <br> Each column may have a **column heading* <br> In the table footer, each column may have a **column footer** |
 | 4 | Text or number | `elField` | Some thing that the user has to capture. It s usually constrained in some way, like being numeric or text in nature|
