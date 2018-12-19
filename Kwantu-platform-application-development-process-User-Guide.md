@@ -1,23 +1,35 @@
-#
-Introduction
-This page describes what the developer needs to do to develop a _process management app_ on the Kwantu platform. All Kwantu apps are essentially _process management apps_ though the platform can be applied to other problems that lend themselves to the Kwantu platform solution anatomy.
+# Introduction
+
+This page describes what the developer needs to do to develop a typical "_business process management app_" on the Kwantu platform. All Kwantu apps are essentially "_process management apps_", though the platform can be applied to other problems that lend themselves to the Kwantu platform solution anatomy as well.
+
+**Prerequisites for developing an app**
+
+(ie. what must be in place first before an app development begins)
 
 The development process or SDLC (systems development life cycle) begins when the following list of things is in place:
-1. The business (ie. organisation or enterprise) includes the Kwantu platform in its solution architecture.
+1. The business uses the Kwantu platform as part of its solution architecture.
 1. The Kwantu platform software is installed on a server belonging to the organisation or enterprise.
-1. A problem, which fits with the Kwantu platform and which the business needs to be solved with a computerised solution.
-1. Analysis of the business problem must be done and the specification for the development of an app must be written.
+1. The business has a problem which needs to be solved with a computerised solution, and fits the Kwantu platform app template.
+1. Analysis of the business problem must be done and a specification for the app development must be written.
 1. There is at least one developer / administrator available to do the configuration work.
-1. The developer / administrator is familiar with the configuration files required for the development.
-1. The developer configures the DO (data objects) configurations file.
-1. The developer configures the workflow configurations file.
-1. The developer configures the Application configurations file.
-1. The developer configures the Taxonomies and searches configurations file.
-1. The developer transforms configurations files.
-1. The developer tests the app.
+1. The developer / administrator is familiar with the configuration of files required for the development.
 
+# The Kwantu platform application development-process User Guide
 
-## The Kwantu platform application development-process User Guide
+The following table lists the steps involved in creating a Kwantu platform app.
+
+| Process steps                    | What's new           | Examples     |
+| :-------------------             |:--------------------:| ------------:|
+|  1) [Create a community](https://github.com/kwantu/platformconfiguration/wiki/Creating-a-community) | Build XXX | Example apps |
+|  2) Create an app                 |                      | Templates    |
+|  3) Create a DO                   |                      | Templates    |
+|  4) Create a Taxonomy             |                      | Templates    |
+|  5) Create a Search               |                      | Templates    |
+|  6) Create a Workflow             |                      | Templates    |
+|  7) Create a Server based actions |                      | Templates    |
+|  8) Test the app                  |                      |              |
+|  9) Versioning the next generation|                      | Templates    |
+| 10) Adopting an app               |                      | Core apps    |
 
 * Introduction to the concept of developing Apps on the Kwantu platform
 * Establishing a server environment for: (development, testing and production)
