@@ -17,6 +17,10 @@ The picture below illustrates a logical hierarchy of three layers of subordinati
 
 A hierarchy can be pictured as a pyramid of layers stacked on top of each other. 
 
+![Hierarchy Config file.PNG](https://github.com/kwantu/platformconfiguration/blob/master/Hierarchy%20Config%20file.PNG)
+
+The picture above is a screenshot of an example DO configuration file as seen in XMLnotepad.
+
  The [metadata](https://en.wikipedia.org/wiki/Metadata) of the DO is also stored in the database, (just like the metadata of a set of tables in a data-model of an RDBMS). Instances of data then conform to the metadata of the DO and are stored in the database. In this regard, (tables in data-models and DOs) are very similar. The difference is that a hierarchical data structure does not need to be joined, while the tables of the relational data-model do... and that makes a **big** difference to scaleability of applications using them.
 
 [Data objects contain fields](https://github.com/kwantu/platformconfiguration/wiki/Fields-in-Data-Objects)
