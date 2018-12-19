@@ -11,13 +11,13 @@ Data Objects (DOs) are a way of defining planning or monitoring data in a standa
 
 The  data object (DO) paradigm is analogous to the [metadata](https://en.wikipedia.org/wiki/Metadata) of a table in an [RDBMS](https://en.wikipedia.org/wiki/Relational_database_management_system), as well as to the actual table and the data inside of the table.  The DO is defined by metadata. Unlike a data-model in a RDBMS, the DO is not relational, it is [hierarchical](https://en.wikipedia.org/wiki/Hierarchy). 
 
-The picture below illustrates _The **theoretical** Hierarchy of Website Needs_ as follows:
+The picture below illustrates a logical hierarchy of three layers of subordination to the apex:
 
-![The Hierarchy of Website Needs](https://github.com/kwantu/platformconfiguration/blob/master/The%20Hierarchy%20of%20Website%20Needs.png)
+![Hierarchy Logical 1.jpeg](https://github.com/kwantu/platformconfiguration/blob/master/Hierarchy%20Logical%201.jpeg)
 
 A hierarchy can be pictured as a pyramid of layers stacked on top of each other. 
 
- The [metadata](https://en.wikipedia.org/wiki/Metadata) of the DO is also stored in the database, just like the metadata of a table and its data-model (of which the table is a part). Instances of data then conform to the metadata of the DO and are stored in the database. In this regard, (tables in data-models and DOs) are very similar. The difference is that a hierarchical data structure does not need to be joined, while the tables of the relational data-model do... and that makes a **big** difference to scaleability of applications using them.
+ The [metadata](https://en.wikipedia.org/wiki/Metadata) of the DO is also stored in the database, (just like the metadata of a set of tables in a data-model of an RDBMS). Instances of data then conform to the metadata of the DO and are stored in the database. In this regard, (tables in data-models and DOs) are very similar. The difference is that a hierarchical data structure does not need to be joined, while the tables of the relational data-model do... and that makes a **big** difference to scaleability of applications using them.
 
 [Data objects contain fields](https://github.com/kwantu/platformconfiguration/wiki/Fields-in-Data-Objects)
 
