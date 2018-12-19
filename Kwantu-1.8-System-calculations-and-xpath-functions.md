@@ -762,7 +762,7 @@ ix. `numofItemsReceived` is the value in the #external object, filtered by the `
 d. 
  
  
-**20. ​Access the repeat column values*
+**20. ​Access the repeat column values**
 
 ```XML 
                                                            <calculated seq="1"> 
@@ -781,9 +781,9 @@ and xs:integer(/current/englishthirdLevelScore) ge 22) then ('Level 3') else (''
                                                            </calculated> 
 ```
  
-**21. Element atomic with the search*
+**21. Element atomic with the search**
 
-``
+```XML
                                                            <calculated> 
                                                                <xpathFunction function="#external?/value[./code eq 
 /current/Title/code]/initial"> 
