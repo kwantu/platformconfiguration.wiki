@@ -246,7 +246,7 @@ then (model/customModel/cepEvaluationHealth/menCount + model/customModel/cepEval
                                                 </calculated>
 ```
 
-11. Calculate Unique ID
+**11. Calculate Unique ID**
 
 ```XML
 <calculated type="init">
@@ -270,7 +270,7 @@ then (model/customModel/cepEvaluationHealth/menCount + model/customModel/cepEval
 </calculated>
 ```
 
-**14.   Count number of repeat**
+**14. Count number of repeat**
 
 ```XML
                         <calculated seq="1">
@@ -345,7 +345,7 @@ then (model/customModel/cepEvaluationHealth/menCount + model/customModel/cepEval
 `materialName/code` is the xpath to the data in the current model to use in the comparison.
 `numofItemsReceived` is the value in the #external object, filtered by the [ x eq y ] that will be returned.
 
-**20. Access the repeat column values **
+**20. Access the repeat column values**
 
 ```XML
                                                             <calculated seq="1">
@@ -470,15 +470,16 @@ Scope="linkType" dataType="string" SearchDataId="beneficiarySearch">
                                                                    </elementAtomic> 
                                                                </xpathFunction> 
                                                            </calculated> 
+ ```
  
- 
-**Scope:**  
+**Scope :**  
 1. `atomicLinkType` - external model 
 1. `currentUUID` - current model 
 1. `linkTyp`e - Seems that this is specific to search … if link to a search. 
  
 **1. ​Calculate sum in repeat with XPATH**
- 
+
+```XML
     <fieldData dataType="string"> 
         <calculated> 
             <xpathFunction 
@@ -486,12 +487,12 @@ function="sum((model/customModel/BudgetInformation/BudgetAmountMunRepeat/Budgets
 [. ne '']))"/> 
          </calculated> 
     </fieldData> 
-  
+```
  
-**2.​ ​Sum total of 'yes' responses to previous**
-question. If total is five or greater then set label 
+**2.​ ​Sum total of 'yes' responses to previous question**. If total is five or greater then set label 
 to true. If not then set label to false 
- 
+
+```XML
 <fieldData​ ​dataType​=​"string"> 
        ​<calculated> 
            ​<xpathFunction​ ​function​=​" 
@@ -503,8 +504,7 @@ else ('False')
 "​/> 
       ​</calculated> 
 </fieldData> 
-  
- 
+```
  
 **3.​ Calculate  sum of two fields - Xpath**
 
@@ -609,7 +609,7 @@ xs:dateTime('1970-01-01T00:00:00-00:00')) div xs:dayTimeDuration('PT0.001S') )">
                                                </calculated> 
 ```
 
-**9.​ ​Calculate duration between dates **
+**9.​ ​Calculate duration between dates**
 
 ```XML
 <calculated> 
@@ -633,8 +633,9 @@ te?,1,2)))))else('')">
                                                </calculated> 
 ```
  
-**10 ​Calculate Percentage using multiply and divide**
-  
+**10. ​Calculate Percentage using multiply and divide**
+
+```XML
 <calculated seq="1"> 
                                                    <xpathFunction function="(#from? * #by?) div 100"> 
                                       <elementAtomic dataType="integer" id="from"> 
@@ -649,55 +650,65 @@ te?,1,2)))))else('')">
                                                        </elementAtomic> 
                                         </xpathFunction> 
                                                </calculated> 
-  
+```
  
-11.​   ​Calculate Unique ID 
-  
+**11.​   ​Calculate Unique ID**
+
+```XML
 <calculated type="init"> 
 <xpathFunction function="(current-dateTime() - xs:dateTime('1970-01-01T00:00:00-00:00')) div 
 xs:dayTimeDuration('PT0.001S')"/> 
 </calculated> 
   
- 
-12.​   ​Calculate Year from the date 
+ ```
+**12.​   ​Calculate Year from the date **
   
- 
+```XML
 <calculated type="init"> 
                                                    <xpathFunction function="(substring-before(xs:string(current-date()),'-'))"/> 
-                                               </calculated> 
-  
+                                               </calculated>
+``` 
  
-13.​   ​Calculate Auto increment  number 
+**13.​ ​Calculate Auto increment  number**
+
+```XML
 <calculated> 
    <xpathFunction function="/parent/*[_uuid eq /current/_uuid]/position()"/> 
                                                       </calculated> 
-  
+```
  
-14.​   ​Count number of repeat 
+**14.​ ​Count number of repeat**
+
+```XML
 <calculated seq="1"> 
                          <xpathFunction 
 function="count(model/customModel/IJRManualattendance/attendanceRepeat/attendancedef/attendanceData/Name)
 "/> 
                        </calculated> 
+ ```
  
- 
-15.​   ​Conditional visibility 
+**15.​ Conditional visibility**
+
+```XML
 <showIf operator="Equal" value="Informal Settlement Register /Upgrade" datatype="string"> 
 <Element global="true" ElementID="ProjectType"/> 
-                                                       </showIf> 
- 
- 
-16.​   ​Multiple Conditional visibility (Join with And operator) 
+                                                       </showIf>
+```
+
+**16.​   ​Multiple Conditional visibility (Join with And operator)**
+
+```XML
 <showIf  operator="Equal" value="Yes" datatype="string"> 
                                                        <Element  ElementID="Target"/> 
                                           </showIf> 
                                                    <showIf join="and" operator="Equal" value="Yes" datatype="string"> 
                                                        <Element  ElementID="Varification"/> 
                                                    </showIf> 
- 
- 
- 
-17.​   ​Multiple Conditional visibility (Join with OR operator) 
+```
+
+**17.​   ​Multiple Conditional visibility (Join with OR operator)**
+
+```XML
 <showIf  operator="Equal" value="Yes" datatype="string"> 
                                                        <Element  ElementID="Target"/> 
                                           </showIf> 
@@ -705,11 +716,11 @@ function="count(model/customModel/IJRManualattendance/attendanceRepeat/attendanc
                                                        <Element  ElementID="Varification"/> 
                                                    </showIf> 
  
-  
+```
  
-18. Comparison different elements and generate certain thing 
-based on the condition 
- 
+**18. Comparison different elements and generate certain thing based on the condition **
+
+```XML
 <calculated seq="1"> 
    <xpathFunction function="if(/current/levelEvs1 != '' and xs:integer(/current/levelEvs1) lt 24) then ('Level 
 0') else if(/current/levelEvs1 != '' and xs:integer(/current/levelEvs1) ge 24 and  /current/SecondEvs != '' 
@@ -717,13 +728,11 @@ and xs:integer(/current/SecondEvs) lt 42)  then ('Level 1') else if(/current/lev
 xs:integer(/current/levelEvs1) ge 24 and /current/SecondEvs != '' and xs:integer(/current/SecondEvs) ge 
 42) then ('Level 2')   else ('')"/> 
 </calculated> 
- 
- 
- 
-19. Retrieve a value from a taxonomy / search after selecting the 
-key in the elSelect. 
- 
- 
+```
+
+**19. Retrieve a value from a taxonomy / search after selecting the key in the `elSelect`.**
+
+```XML
 <calculated seq="1"> 
    <xpathFunction function="#external?/value[./documentId eq  
  /current/materialName/code]/numofItemsReceived"> 
@@ -735,39 +744,28 @@ SearchDataId="materialnamedoSearch">
        </elementAtomic> 
    </xpathFunction> 
 </calculated> 
+```
  
- 
- 
-a.<elementAtomic dataType="element" id="nameOfDoc"> points to the external file 
-to be read.  ElementAtomic always returns a single result. The id is what is used to 
-refer to it in the xpath statement. 
-b.<xpathFunction  function="xxx"> the xxx represents the xpath statement that will 
-be executed when the calc is executed. 
-c.#external?/value[./documentId eq 
-/current/materialName/code]/numofItemsReceived 
-i.#nameOfDoc is the pointer to some single external document. It points to 
-the id int the elementAtomic tag. 
- 
-ii.? points to the end of the document, and the referencing of its content. 
-iii./value points to a path in the document. (all the searches have a /value I 
-think .. to be confirmed. 
-iv.[ ,,, ] points to some filter condition in expath. Ie. return the value where the 
-condition in the [ ] are true. 
-v../documentId is the pointer to the field /documentId in the external 
-document. 
-vi.eq is the operator that says is equal to in xpath 
-vii./current points the current data model, either the current row if you are in a 
-table, or the datamodel below the <setId> 
-viii.materialName/code is the xpath to the data in the current model to use in 
-the comparison. 
-ix.numofItemsReceived is the value in the #external object, filtered by the [ x 
-eq y ] that will be returned. 
+a. `<elementAtomic dataType="element" id="nameOfDoc">` points to the external file to be read.  `ElementAtomic` always returns a single result. The id is what is used to refer to it in the xpath statement. 
+b. `<xpathFunction  function="xxx">` the xxx represents the xpath statement that will be executed when the calc is executed. 
+c. `#external?/value[./documentId eq 
+/current/materialName/code]/numofItemsReceived`
+i. `#nameOfDoc` is the pointer to some single external document. It points to the id int the `elementAtomic` tag. 
+ii. `?` points to the end of the document, and the referencing of its content. 
+iii. `/value` points to a path in the document. (all the searches have a /value I think .. to be confirmed. 
+iv. `[ ,,, ]` points to some filter condition in `expath`. Ie. return the value where the condition in the `[ ]` is true. 
+v. `./documentId` is the pointer to the field `/documentId` in the external document. 
+vi. `eq` is the operator that says is equal to in xpath 
+vii. `/current` points the current data model, either the current row if you are in a table, or the datamodel below the `<setId>` 
+viii. `materialName/code` is the xpath to the data in the current model to use in the comparison. 
+ix. `numofItemsReceived` is the value in the #external object, filtered by the `[ x eq y ]` that will be returned. 
 d. 
  
  
-20. ​Access the repeat column values  
- 
-<calculated seq="1"> 
+**20. ​Access the repeat column values*
+
+```XML 
+                                                           <calculated seq="1"> 
                                                                <xpathFunction 
 function="if(/current/englishLevel1Score != '' and xs:integer(/current/englishLevel1Score) lt 5) 
 then ('Level 0') else if(/current/englishLevel1Score != '' and 
@@ -781,12 +779,12 @@ xs:integer(/current/englishLevel1Score) ge 5 and /current/englishsecondLevelScor
 xs:integer(/current/englishsecondLevelScore) ge 12 and /current/englishthirdLevelScore != '' 
 and xs:integer(/current/englishthirdLevelScore) ge 22) then ('Level 3') else ('')"/> 
                                                            </calculated> 
+```
  
- 
- 
-21. Element atomic with the search 
- 
-<calculated> 
+**21. Element atomic with the search*
+
+``
+                                                           <calculated> 
                                                                <xpathFunction function="#external?/value[./code eq 
 /current/Title/code]/initial"> 
  
@@ -798,53 +796,38 @@ Scope="linkType" dataType="string" SearchDataId="beneficiarySearch">
                                                                    </elementAtomic> 
                                                                </xpathFunction> 
                                                            </calculated> 
+```
+
+**22. Finding the minimum date from a list of dates in a repeat**
  
+The issue is that we need to convert the `date` or `dateTime` to "_date or dateTime value_" before we 
+do the function. `xs:dateTime(xxxx)` will expect a single value of `xxxx`. If this reads from a repeat, 
+then it will get a list of `xxxx` values. Then we need to tell it how to convert each `xxxx` to 
+`dateTime`. This is done inside a for loop: 
  
- 
-22. Finding the minimum date from a list of dates in a repeat 
- 
-The issue is that we need to convert th date or dateTime to date or dateTime value before we 
-do the function. xs:dateTime(xxxx) will expect a single value of xxxx. If this reads from a repeat, 
-then it will get a list of xxxx values. Then we need to tell it how to convert each xxxx to 
-dateTime. This is done inside a for loop: 
- 
-"min( for $i in <model with pointer to the field holding the date time> return 
-xs:dateTime($i/date))" 
+`"min( for $i in <model with pointer to the field holding the date time> return 
+xs:dateTime($i/date))"` 
 Where: 
-$i is a user chosen variable name 
+`$i` is a user chosen variable name 
  
- 
- 
- 
-<calculated seq="1" type="init"> 
+```XML
+
+                                                           <calculated seq="1" type="init"> 
                                                                <xpathFunction function="(current-dateTime() - 
 xs:dateTime('1970-01-01T00:00:00-00:00')) div xs:dayTimeDuration('PT0.001S')"/> 
                                                            </calculated> 
+```
  
- 
-23. Using the current workflow process sequence or valid date in 
-a form calculation 
+**23. Using the current workflow process sequence or valid date in a form calculation**
  
 To access this use: 
-/model/defaultModel/latestSeq 
-/model/defaultModel/validDate 
+`/model/defaultModel/latestSeq 
+/model/defaultModel/validDate`
  
+Note that even while opening any older approved sequence this variable will bring latest pending seq. So it is recommended to use it with `"type"="init"` in the form in some other field to get its value once then do not change further. 
  
- 
-Note that even while opening any older approved sequence this variable will bring latest 
-pending seq. So it is recommended to use it with "type"="init" in the form in some other field to 
-get its value once then do not change further 
- 
-In order to get the latest when initiating a form, we can do the following: when we open a new 
-instance we can use the workflow to set the current value to "". Then the form calculation will 
-call with the latest sequence and lock it using the init attribute. 
- 
- 
+In order to get the latest value when initiating a form, we can do the following: when we open a new instance, we can use the workflow to set the current value to `""`. Then the form calculation will call with the latest sequence and lock it using the init attribute. 
 
-Assigned to
-Hasan Abbas
-
-
-
+Assigned to Hasan Abbas
 Willem van der Westhuizen
 Jan 4, 2018
