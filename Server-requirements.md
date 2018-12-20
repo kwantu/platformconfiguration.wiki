@@ -54,3 +54,6 @@ The Kwantu platform is based on the following stack.
 | Apache Lucene |  | 7.6.0|[Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)|
 | Git |  | 1.7.1 ||
 
+# Notes
+
+Reference https://hackernoon.com/running-a-couchdb-2-0-cluster-in-production-on-aws-with-docker-50f745d4bdbc
