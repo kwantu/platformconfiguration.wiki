@@ -1,6 +1,6 @@
 # Introduction
 
-This page describes what the developer needs to do to develop a typical "_business process management app_" on the Kwantu platform. All Kwantu apps are essentially "_process management apps_", though the platform can be applied to other problems that lend themselves to the Kwantu platform solution anatomy as well.
+This page describes what the developer of apps on the Kwantu platform needs to do, to develop a typical "_business process management app_". All Kwantu apps are essentially "_process management apps_", though the platform can be applied to other problems that lend themselves to the Kwantu platform solution anatomy as well.
 
 **Prerequisites for developing an app**
 
