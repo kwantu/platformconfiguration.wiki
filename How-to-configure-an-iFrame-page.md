@@ -11,6 +11,8 @@ You can add an iFrame at the app, profile or subprofile level in any app.  The f
 }
 ]
 ```
+You may repeat this to add an iFrame page at each of the three levels.  However, only one iFrame page may be shown at each level.
+
 | Parameter        | Explanation           | Values  |
 | :------------- |:-------------| :-----|
 | label | Enter the page name in one or more languages. | Any string |
