@@ -13,7 +13,7 @@ The application config file defines the following parameters for each applicatio
 | `permissions` | Permissions for the app |
 | `profileSettings` | Definitions for the apex, profile and sub profile, including default names and translations for labels |
 | `roles` | The roles used in the app and their levels |
-| `taxonomies | Taxonomies used in the app, their IDs and UUIDs |
+| `taxonomies` | Taxonomies used in the app, their IDs and UUIDs |
 
 The following file shows an example of the app config.
 Code example:
