@@ -1,1 +1,24 @@
- d
+ ### App level pages
+
+App level pages are displayed when you first open an app.
+
+| Page        | Function           | Status  |
+| :------------- |:-------------| :-----|
+| Profiles | This displays the profile search and filters | Required|
+| Roles | This displays the roles at the app level | Required |
+| Apex | This displays the apex workflow.  Multiple pages may be created to separate different workflows | Optional |
+| Dashboard | This is an optional page that can be added to show a dashboard |Optional |
+| iFrame | This is an optional page that can be added to show an iFrame | Optional |
+
+### Profile level pages
+
+| Page        | Function           | Status  |
+| :------------- |:-------------| :-----|
+| Roles | This displays the profile level roles | Required|
+| Workflow | This displays the profile level workflow | Required |
+| Data | This provides access to instances of data objects for a profile | Required |
+| Actions | This displays pending actions for a profile |Required |
+| Dashboard | This is an optional page that can be added to show a dashboard |Optional |
+| iFrame | This is an optional page that can be added to show an iFrame | Optional |
+
+### Sub profile level pages
