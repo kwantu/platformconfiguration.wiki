@@ -20,7 +20,7 @@ App level pages are displayed when you first open an app.  Please refer to [perm
 | Actions | This displays pending actions for a profile |Required |
 | Dashboard | This is an optional page that can be added to show a dashboard |Optional |
 | [iFrame](https://github.com/kwantu/platformconfiguration/wiki/How-to-configure-an-iFrame-page) | This is an optional page that can be added to show an iFrame | Optional |
-| [New instance](https://github.com/kwantu/platformconfiguration/wiki/How-to-configure-an-iFrame-page) | This creates a page to navigate directly to an instance type workflow | Optional |
+| [New instance](https://github.com/kwantu/platformconfiguration/wiki/How-to-configure-an-instance-type-workflow-page) | This creates a page to navigate directly to an instance type workflow | Optional |
 
 ### Sub profile level pages
 
