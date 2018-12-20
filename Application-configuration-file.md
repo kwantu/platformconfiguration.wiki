@@ -4,16 +4,16 @@ The application config file defines the following parameters for each applicatio
 
 | Parameter | Significance | Example |
 | --------- | ------------ | ------- |
-| _id | The application ID |
-| channels | The application channel, which is used to tag any other config files associated with this app |
-| childApps | Other apps which will be linked to this one. The parent app links to the child app |
-| indicators | The data objects which will be referenced in the app  |
-| languages | Languages in which the app is available |
-| name | The app name | 
-| permissions | Permissions for the app |
-| profileSettings | Definitions for the apex, profile and sub profile, including default names and translations for labels |
-| roles | The roles used in the app and their levels |
-| taxonomies | Taxonomies used in the app, their IDs and UUIDs |
+| `_id` | The application ID |
+| `channels` | The application channel, which is used to tag any other config files associated with this app |
+| `childApps` | Other apps which will be linked to this one. The parent app links to the child app |
+| `indicators` | The data objects which will be referenced in the app  |
+| `languages` | Languages in which the app is available |
+| `name` | The app name | 
+| `permissions` | Permissions for the app |
+| `profileSettings` | Definitions for the apex, profile and sub profile, including default names and translations for labels |
+| `roles` | The roles used in the app and their levels |
+| `taxonomies | Taxonomies used in the app, their IDs and UUIDs |
 
 The following file shows an example of the app config.
 Code example:
