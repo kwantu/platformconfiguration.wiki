@@ -49,7 +49,7 @@ Your app can reference multiple data objects.  These may be unique to your app o
 
 ## Pages
 
-Apps are created with a core set of pages.  These may be hidden from users with page level permissions.  There are also optional pages that may be added to your app.
+Apps are created with a core set of [pages](https://github.com/kwantu/platformconfiguration/wiki/App-pages).  These may be hidden from users with page level permissions.  There are also optional pages that may be added to your app.  [Learn more about pages](https://github.com/kwantu/platformconfiguration/wiki/App-pages)
 
 ### App level pages
 
