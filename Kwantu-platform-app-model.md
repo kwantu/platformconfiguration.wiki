@@ -19,5 +19,7 @@ In the picture above, there are red arrows pointing at **Element fields**.  Thes
 | 3 | Repeat | [`elRepeat`](https://github.com/kwantu/platformconfiguration/wiki/elRepeat) | A repeat field is a table. <br> The table may have a **table heading**. <br> A table footer. <br> and multiple **rows** and **columns**. <br> Each column may have a **column heading* <br> In the table footer, each column may have a **column footer** |
 | 4 | Text or number | [`elField`](https://github.com/kwantu/platformconfiguration/wiki/elField) | Some thing that the user has to capture. It s usually constrained in some way, like being numeric or text in nature|
 
+Refer to the list of [Widgets](https://github.com/kwantu/platformconfiguration/wiki/Data-object-configuration-file#widgets) in the [Data object configuration file](https://github.com/kwantu/platformconfiguration/wiki/Data-object-configuration-file) page.
+
 
 
