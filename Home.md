@@ -1,10 +1,10 @@
 Welcome to our configuration documentation for the Kwantu platform.
 
-# Business process documentation required for developing an app
+## Business process Analyst guide
 
-Before an app can be developed, there is business process analysis required in order to understand and document a specification for the app.  Refer to the [Analyst guide here](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-Analyst-guide).
+Before an app can be developed, business process analysis is required in order to understand and document a specification for an app.  Refer to the [Analyst guide here](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-Analyst-guide).
 
-# App development process documentation
+## App development Guide
 
 The app development process has a recommended sequence of steps. Refer to the app [Developer guide here](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-application-development-process-User-Guide) where these steps are summarised and detailed.
 
