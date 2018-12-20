@@ -17,7 +17,7 @@ This "_app model_" picture will be extended progressively with further detail de
 
 In the picture above, there are red arrows pointing at **Element fields**.  These are the **set of elements** that will make up the app, listed as follows:
 
-| [Fig. 2 Element](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-app-model/_edit#fig-2) | Element field type | Name in Configuration| Element field description|
+| [Fig. 2 Element](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-app-model/_edit#fig-2) | Element Field type | Name in Configuration| Element field description|
 |-------------------:|-------------------:|:--------------------:|:-------------------------|
 | Element Field 1 | Pick list | [`elSelect`](https://github.com/kwantu/platformconfiguration/wiki/elSelect) | When this field is activated by the user clicking on it, a "_drop down box_" or "_pick list_" appears and the user is able to select items from the pick list as needed. <br> The user is unable to capture anything that is not in the "_Pick List_". <br> The contents may originate from either a **`Taxonomy`** or a **`Search`**|
 | Element Field 2 | Radio button | [`elField`](https://github.com/kwantu/platformconfiguration/wiki/elField) | When this field is activated by the user clicking on it, the button that has been depressed by the user is dark, while any other options remain light.|
