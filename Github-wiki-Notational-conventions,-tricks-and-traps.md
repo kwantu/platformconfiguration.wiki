@@ -12,7 +12,7 @@ Notational conventions are important to agree upon among the authors and maintai
 | Concept | "_A conceptual thing_" | This allows the reader to easily distinguish a concept made up of several words as a single idea.|
 | Bold | **Something important** | The bolding of certain important text helps to orientate a user in a sea of text by anchoring their focus on the central most important word or phrase and allows them to locate that bit of text easily when they re-read it, perhaps after returning from a hyperlink.|
 
-**Note** that tables and pictures should be introduced with bolded text as per the example of the table above.
+**Note** that tables and pictures should be introduced with bolded text as per the example of the table above. Text can be <b> bolded with the bold HTML tag \<b\> and </b> unbolded with the HTML tag \<\/b\>. Notice how the backslash is used to escape the special meaning of HTML tag characters when they must appear in the text.
 
 # Lists inside a markdown table cell example using html tags
 
