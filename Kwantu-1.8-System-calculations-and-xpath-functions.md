@@ -4,30 +4,30 @@ Copied from Kwantu [Google docs](https://docs.google.com/document/d/1_-czXKjBnix
 # Calculations
 
 
-## Index 2
+## Index 1
 
-1. Calculate sum in repeat with XPATH	3
-1. Sum total of 'yes' responses to previous question. If total is five or greater then set label to true. If not then set label to false	4
-1. Calculate  sum of two fields - Xpath	4
-1. Calculate  sum of two fields – element atomic	4
-1. Calculate  Subtract  of two fields – element atomic	5
-1. Calculate  Subtract  of two fields – Xpath	5
-1. Read Element form the other Indicator	6
-1. Calculate duration between dates	6
-1. Calculate Percentage using multiply and divide	7
-1. Calculate Unique ID	7
-1. Calculate Year from the date	8
-1. Calculate Auto increment  number	8
-1. Count number of repeat	8
-1. Conditional visibility	8
-1. Multiple Conditional visibility (Join with And operator)	8
-1. Multiple Conditional visibility (Join with OR operator)	9
-1. Comparison different elements and generate certain thing based on the condition	9
-1. Retrieve a value from a taxonomy / search after selecting the key in the elSelect.	9
-1. Access the repeat column values	10
-1. Element atomic with the search	11
-1. Finding the minimum date from a list of dates in a repeat	11
-1. Using the current workflow process sequence in a form calculation	12
+1. Calculate sum in repeat with XPATH	
+1. Sum total of 'yes' responses to previous question. If total is five or greater then set label to true. If not then set label to false	
+1. Calculate  sum of two fields - Xpath	
+1. Calculate  sum of two fields – element atomic	
+1. Calculate  Subtract  of two fields – element atomic	
+1. Calculate  Subtract  of two fields – Xpath	
+1. Read Element form the other Indicator	
+1. Calculate duration between dates	
+1. Calculate Percentage using multiply and divide	
+1. Calculate Unique ID	
+1. Calculate Year from the date	
+1. Calculate Auto increment  number	
+1. Count number of repeat	
+1. Conditional visibility	
+1. Multiple Conditional visibility (Join with And operator)	
+1. Multiple Conditional visibility (Join with OR operator)	
+1. Comparison different elements and generate certain thing based on the condition	
+1. Retrieve a value from a taxonomy / search after selecting the key in the elSelect.	
+1. Access the repeat column values	
+1. Element atomic with the search	
+1. Finding the minimum date from a list of dates in a repeat	
+1. Using the current workflow process sequence in a form calculation	
 
 ## Overview
 
@@ -395,30 +395,30 @@ In order to get the latest value when initiating a form, we can do the following
 ## ​Calculations 
  
  
-### Overview​2 
-1. Calculate sum in repeat with XPATH​3 
+### Index 2​
+1. Calculate sum in repeat with XPATH​
 1. Sum total of 'yes' responses to previous question. If total is five or greater then set 
-label to true. If not then set label to false​4 
-1. Calculate  sum of two fields - Xpath​4 
-1. Calculate  sum of two fields – element atomic​4 
-1. Calculate  Subtract  of two fields – element atomic​5 
-1. Calculate  Subtract  of two fields – Xpath​5 
-1. Read Element form the other Indicator​6 
-1. Calculate duration between dates​6 
-1. Calculate Percentage using multiply and divide​7 
-1. Calculate Unique ID​7 
-1. Calculate Year from the date​8 
-1. Calculate Auto increment  number​8 
-1. Count number of repeat​8 
-1. Conditional visibility​8 
-1. Multiple Conditional visibility (Join with And operator)​8 
-1. Multiple Conditional visibility (Join with OR operator)​9 
-1. Comparison different elements and generate certain thing based on the condition​9 
-1. Retrieve a value from a taxonomy / search after selecting the key in the `elSelect.​9`
-1. Access the repeat column values​10 
-1. Element atomic with the search​11 
-1. Finding the minimum date from a list of dates in a repeat​11 
-1. Using the current workflow process sequence in a form calculation​12 
+label to true. If not then set label to false​
+1. Calculate  sum of two fields - Xpath​
+1. Calculate  sum of two fields – element atomic​
+1. Calculate  Subtract  of two fields – element atomic​
+1. Calculate  Subtract  of two fields – Xpath​
+1. Read Element form the other Indicator​
+1. Calculate duration between dates​
+1. Calculate Percentage using multiply and divide​
+1. Calculate Unique ID​
+1. Calculate Year from the date​
+1. Calculate Auto increment  number​
+1. Count number of repeat​
+1. Conditional visibility​
+1. Multiple Conditional visibility (Join with And operator)​
+1. Multiple Conditional visibility (Join with OR operator)​
+1. Comparison different elements and generate certain thing based on the condition​
+1. Retrieve a value from a taxonomy / search after selecting the key in the `elSelect`.
+1. Access the repeat column values​
+1. Element atomic with the search​
+1. Finding the minimum date from a list of dates in a repeat​
+1. Using the current workflow process sequence in a form calculation​
  
 ## Overview 
  
