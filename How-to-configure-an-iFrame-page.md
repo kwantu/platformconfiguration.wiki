@@ -12,7 +12,7 @@ You can add an iFrame at the app, profile or subprofile level in any app.  The f
 ]
 ```
 | Parameter        | Explanation           | Values  |
-| ------------- |:-------------:| -----:|
+| :------------- |:-------------| :-----|
 | label | Enter the page name in one or more languages. | Any string |
-| type | Specify if the page displays at the app, profile or sub profile level | adoption, instance or subprofile |
+| type | Specify if the page displays at the app, profile or sub profile level | adoption, instance or sub profile |
 | url | The URL which you wish to display in the iFrame | Any valid, public URL|
