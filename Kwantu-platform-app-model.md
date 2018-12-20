@@ -1,23 +1,28 @@
 This page describes the Kwantu platform app model. This model is an abstract of the capabilities delivered by the platform in the form of an app.
 
 
-**The following diagram conveys a picture of the Kwantu platform app model.** ![Application model](https://github.com/kwantu/platformconfiguration/blob/master/Application%20model.jpg) 
+**The following diagram conveys a picture of the Kwantu platform app model.** 
+
+### Fig. 1
+
+![Application model](https://github.com/kwantu/platformconfiguration/blob/master/Application%20model.jpg) 
 
 In the picture above, we see a basic Teal area with the words "_Community stuff_" surrounding a set of rectangles. This picture represents what the user of an app will see on the screen of their (Web or Mobile) device. The model consists of a **`panelSet`**, which is a **set of `elements`** called **fields**.  The "_set of `elements`_" can consist of a large number of "_fields_", but in this simplistic model example, the app contains four(4) fields which represent the four basic "_types of fields_". We will refer to them as **Element Fields** in the following pictures for the sake clarity.
 
 This "_app model_" picture will be extended progressively with further detail describing the components of this picture.  Each new picture shows how the model is described by entries in a few configuration files. The pictures help to identify the names of each capability of the app model. The "_types of fields_" which are the components of the app model are defined in a DO configuration file. **Note:** The configuration files must first be transformed into the actual "app run-time files" before the app can actually be run.
 
+### Fig. 2
 
 ![Application model Set of Elements.jpg](https://github.com/kwantu/platformconfiguration/blob/master/Application%20model%20Set%20of%20Elements.jpg)
 
 In the picture above, there are red arrows pointing at **Element fields**.  These are the **set of elements** that will make up the app, listed as follows:
 
-|Element field number| Element field type | Name in Configuration| Element field description|
-|--------------------:|--------------------:|:----------------------:|:--------------------------|
-| 1 | Pick list | [`elSelect`](https://github.com/kwantu/platformconfiguration/wiki/elSelect) | When this field is activated by the user clicking on it, a "_drop down box_" or "_pick list_" appears and the user is able to select items from the pick list as needed. <br> The user is unable to capture anything that is not in the "_Pick List_". <br> The contents may originate from either a **`Taxonomy`** or a **`Search`**|
-| 2 | Radio button | [`elField`](https://github.com/kwantu/platformconfiguration/wiki/elField) | When this field is activated by the user clicking on it, the button that has been depressed by the user is dark, while any other options remain light.|
-| 3 | Repeat | [`elRepeat`](https://github.com/kwantu/platformconfiguration/wiki/elRepeat) | A repeat field is a table. <br> The table may have a **table heading**. <br> A table footer. <br> and multiple **rows** and **columns**. <br> Each column may have a **column heading* <br> In the table footer, each column may have a **column footer** |
-| 4 | Text or number | [`elField`](https://github.com/kwantu/platformconfiguration/wiki/elField) | Some thing that the user has to capture. It s usually constrained in some way, like being numeric or text in nature|
+| [Fig. 2 Element](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-app-model/_edit#fig-2) | Element field type | Name in Configuration| Element field description|
+|-------------------:|-------------------:|:--------------------:|:-------------------------|
+| Element Field 1 | Pick list | [`elSelect`](https://github.com/kwantu/platformconfiguration/wiki/elSelect) | When this field is activated by the user clicking on it, a "_drop down box_" or "_pick list_" appears and the user is able to select items from the pick list as needed. <br> The user is unable to capture anything that is not in the "_Pick List_". <br> The contents may originate from either a **`Taxonomy`** or a **`Search`**|
+| Element Field 2 | Radio button | [`elField`](https://github.com/kwantu/platformconfiguration/wiki/elField) | When this field is activated by the user clicking on it, the button that has been depressed by the user is dark, while any other options remain light.|
+| Element Field 3 | Repeat | [`elRepeat`](https://github.com/kwantu/platformconfiguration/wiki/elRepeat) | A repeat field is a table. <br> The table may have a **table heading**. <br> A table footer. <br> and multiple **rows** and **columns**. <br> Each column may have a **column heading* <br> In the table footer, each column may have a **column footer** |
+| Element Field 4 | Text or number | [`elField`](https://github.com/kwantu/platformconfiguration/wiki/elField) | Some thing that the user has to capture. It s usually constrained in some way, like being numeric or text in nature|
 
 Refer to the list of [Widgets](https://github.com/kwantu/platformconfiguration/wiki/Data-object-configuration-file#widgets) in the [Data object configuration file](https://github.com/kwantu/platformconfiguration/wiki/Data-object-configuration-file) page.
 
