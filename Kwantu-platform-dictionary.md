@@ -2,11 +2,13 @@ This page is a dictionary of Kwantu platform terminology.
 
 | Term              | Description | Place in User interface | Place in Configuration |Link|
 |-------------------|-------------|-------------------------|------------------------|----|
+|adoption profile   | | | | |
 |app                |An app is a profile with a collection of data objects, workflows, taxonomies and reports that relate to one specific business process. | | |
 |button             | | | | |
-|community          | | | | |
-|configuration      | | | | |
-|configuration file | | | | |
+|channel            | The application channel, which is used to tag any other config files associated with an app | | |[link]() |
+|community          | A group of people living in the same place or having a particular characteristic in common. | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Community) |
+|configuration      | An arrangement of elements in a particular form, figure, or combination. | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Configuration-checklist) |
+|configuration file | This is a file of hierarchical data and meta data in the form of XML or JSON | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Transforming-data-object-configuration-files) |
 |data object        | | | | |
 |element            | | | | |
 |field              | | | | |
