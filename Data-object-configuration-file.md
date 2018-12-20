@@ -1,3 +1,5 @@
+In order to understand how a DO config file relates to it's app, refer to the [Kwantu platform app model](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-app-model) page.
+
 Data objects are defined using an XML configuration file.  This defines the data model, how data is stored, the user interface that how it will be displayed and functionality that how it will behave. 
 
 The DO configuration file format is defined by a configuration schema using the standard XML schema definition (.xsd). This document should be read with that schema file only.  The DO file has a given structure, using an atom type wrapper, and then a content section that manages the configuration data for the specific SDO.
