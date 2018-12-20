@@ -1,11 +1,11 @@
 This page is a dictionary of Kwantu platform terminology.
 
-| Term              | Description | Place in UI view model | Place in Configuration |Link|
-|-------------------|-------------|------------------------|------------------------|----|
+| Term              | Description | Place in UI view model | Place in Config file |Link|
+|-------------------|-------------|------------------------|----------------------|----|
 |accordion          | An accordion is a collapsible panel containing a form | | |[link](https://github.com/kwantu/platformconfiguration/wiki/How-to-configure-a-form-without-an-accordion) |
 |adoption profile   | | | | |
 |app                |An app is a profile with a collection of data objects, workflows, taxonomies and reports that relate to one specific business process. | | |
-|button             | | | | |
+|button             | A button is a user interface Widget, like: `radio` or a event trigger `button`. | | |[link](https://github.com/kwantu/platformconfiguration/wiki/How-to-automatically-start-the-workflow-when-the-user-clicks-the-profile-creation-button) |
 |channel            | The application channel, which is used to tag any other config files associated with an app | | |[link]() |
 |community          | A group of people living in the same place or having a particular characteristic in common. | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Community) |
 |configuration      | An arrangement of elements in a particular form, figure, or combination. | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Configuration-checklist) |
