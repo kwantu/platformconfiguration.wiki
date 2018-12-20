@@ -1,7 +1,8 @@
 This page is a dictionary of Kwantu platform terminology.
 
-| Term              | Description | Place in User interface | Place in Configuration |Link|
-|-------------------|-------------|-------------------------|------------------------|----|
+| Term              | Description | Place in UI view model | Place in Configuration |Link|
+|-------------------|-------------|------------------------|------------------------|----|
+|accordion          | An accordion is a collapsible panel containing a form | | |[link](https://github.com/kwantu/platformconfiguration/wiki/How-to-configure-a-form-without-an-accordion) |
 |adoption profile   | | | | |
 |app                |An app is a profile with a collection of data objects, workflows, taxonomies and reports that relate to one specific business process. | | |
 |button             | | | | |
@@ -9,10 +10,10 @@ This page is a dictionary of Kwantu platform terminology.
 |community          | A group of people living in the same place or having a particular characteristic in common. | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Community) |
 |configuration      | An arrangement of elements in a particular form, figure, or combination. | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Configuration-checklist) |
 |configuration file | This is a file of hierarchical data and meta data in the form of XML or JSON | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Transforming-data-object-configuration-files) |
-|data object        | | | | |
-|element            | | | | |
-|field              | | | | |
-|form               | | | | |
+|data object        | A Data Object is abbreviated to (DO or SDO) in this wiki | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Data-Objects)|
+|element            | Elements are the building blocks of views, but they originate in the DO | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Data-object-elements) |
+|field              | Fields originate in the DO. A DO mostly has multiple views (at least an "edit" and a "readonly" view) on it and the number is unlimited. Elements in the view model can contain one field each. In the case of the `elRepeat` which defines a table, each cell in the table is a field within the element| | | [link](https://github.com/kwantu/platformconfiguration/wiki/Fields-in-Data-Objects) |
+|form               | When an Element has multiple fields in it, it  is often referred to as a form from the user interface perspective, because the element's fields are rendered in a collapsible panel called an accordion| | | |
 |pages              | Apps are created with a core set of pages. These may be hidden from users with page level permissions. There are also optional pages that may be added to your app. | | | [link](https://github.com/kwantu/platformconfiguration/wiki/App#pages)|
 |panel              | | | | |
 |permissions        | | | | |
@@ -26,7 +27,6 @@ This page is a dictionary of Kwantu platform terminology.
 |version            | All apps are versioned. This starts with version 1 and increments to 2 and on as you release a new version. All the configuration files associated with the app may also be versioned. | | | [link](https://github.com/kwantu/platformconfiguration/wiki/App#versions) |
 |widget             | | | | |
 |workflow           | | | | |
-|                   | | | | |
 |                   | | | | |
 |                   | | | | |
 |                   | | | | |
