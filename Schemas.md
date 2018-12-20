@@ -4,10 +4,10 @@ Schemas are used in the Kwantu Platform to apply validity constraints to documen
 
 The following schemas are used to validate configurations:
 
-| Context | Schema link |
-| ------: | :---------- |
-| Application configuration | http://kwantu7.kwantu.net:8180/exist1-4/rest/db/json/applicationConfigSchema.json |
-| Community configuration | http://kwantu7.kwantu.net:8180/exist1-4/rest/db/json/communityConfigSchema.json |
-| Workflow | http://kwantu7.kwantu.net:8180/exist1-4/rest/db/json/processDefinitionSchema.json |
-| Data Object configuration | |
+| Context | Schema link | Comment |
+| ------: | :---------- | :------ |
+| Application configuration | [**`applicationConfigSchema.json`**](http://kwantu7.kwantu.net:8180/exist1-4/rest/db/json/applicationConfigSchema.json) | Broken link |
+| Community configuration | [**`communityConfigSchema.json`**](http://kwantu7.kwantu.net:8180/exist1-4/rest/db/json/communityConfigSchema.json) | Broken link |
+| Workflow | [**`processDefinitionSchema.json`**](http://kwantu7.kwantu.net:8180/exist1-4/rest/db/json/processDefinitionSchema.json) | Broken link |
+| Data Object configuration |[**`kwantuSDOConfig.xsd`**](https://github.com/kwantu/platformconfiguration/blob/master/kwantuSDOConfig.xsd). | File uploaded to wiki |
 
