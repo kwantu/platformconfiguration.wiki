@@ -1,5 +1,7 @@
 This page describes the Kwantu platform [app](https://github.com/kwantu/platformconfiguration/wiki/App) model. This model is an abstract of the capabilities delivered by the platform in the form of an app.
 
+In the picture below, we see a basic Teal area with the words "_Community stuff_" surrounding a set of rectangles. This implies that the app does not exist in a vacuum, but rather as part of other stuff like [communities](https://github.com/kwantu/platformconfiguration/wiki/Community).  To get to an app,   a user must first have a valid user name and password on a server and navigate to the community of which they are a member and select the app they wish to run. This is an outer layer, part of the anatomy of an app and it all happens in the teal section of the app window.
+
 
 **The following diagram conveys a picture of the Kwantu platform app model.** 
 
@@ -7,7 +9,8 @@ This page describes the Kwantu platform [app](https://github.com/kwantu/platform
 
 ![Application model](https://github.com/kwantu/platformconfiguration/blob/master/Application%20model.jpg) 
 
-In the picture above, we see a basic Teal area with the words "_Community stuff_" surrounding a set of rectangles. This picture represents what the user of an app will see on the screen of their (Web or Mobile) device. The model consists of a **`panelSet`**, which is a **set of `elements`** called **fields**.  The "_set of `elements`_" can consist of a large number of "_fields_", but in this simplistic model example, the app contains four(4) fields which represent the four basic "_types of fields_". We will refer to them as **Element Fields** in the following pictures for the sake clarity.
+
+This picture represents what the user of an app will see on the screen of their (Web or Mobile) device. The model consists of a **`panelSet`**, which is a **set of `elements`** called **fields**.  The "_set of `elements`_" can consist of a large number of "_fields_", but in this simplistic model example, the app contains four(4) fields which represent the four basic "_types of fields_". We will refer to them as **Element Fields** in the following pictures for the sake clarity.
 
 This "_app model_" picture will be extended progressively with further detail describing the components of this picture.  Each new picture shows how the model is described by entries in a few configuration files. The pictures help to identify the names of each capability of the app model. The "_types of fields_" which are the components of the app model are defined in a DO configuration file. **Note:** The configuration files must first be transformed into the actual "app run-time files" before the app can actually be run.
 
