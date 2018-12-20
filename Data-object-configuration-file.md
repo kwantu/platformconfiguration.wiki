@@ -13,7 +13,9 @@ This configuration file follows [atom specifications](https://tools.ietf.org/htm
 
 # Schema
 
-The XML configuration file has an XSD schema that validates the configuration.  It can be accessed [here](https://drive.google.com/open?id=0B1d75FKNqsh7S0J4YVMtWVFvUFk).
+The XML DO (Data Object) configuration file has an **`XSD`** schema file that validates the configuration called [**`kwantuSDOConfig.xsd`**](https://github.com/kwantu/platformconfiguration/blob/master/kwantuSDOConfig.xsd). 
+
+_(**Note:** the Kwantu legacy code and documentation interchangeably refer to an **SDO** and an **DO**, which are the same thing!)_
 
 # Structure of the configuration file
 
@@ -29,7 +31,9 @@ Please follow the links above for more information on each of these sections.
 
 
 
-Following is an example of this file.    -->   _If you use Windows, you can cut and paste the code below into [XML Notepad 2007 free](https://www.microsoft.com/en-za/download/details.aspx?id=7973)  to help you read it. It looks like [this](https://drive.google.com/open?id=1cx_BwErxulNtTp1GDWQ8JOtLeCQoglln)._
+Following is an example of this file.    -->   _If you use Windows, you can cut and paste the [code](https://github.com/kwantu/platformconfiguration/wiki/Data-object-configuration-file/_edit#code) below into [XML Notepad 2007 free](https://www.microsoft.com/en-za/download/details.aspx?id=7973)  to help understand the structure. It would look like this._ ![Kwantu Platform config file view in XMLnotepad 2007.png](https://github.com/kwantu/platformconfiguration/blob/master/Kwantu%20Platform%20config%20file%20view%20in%20XMLnotepad%202007.png)
+
+### code
 
 ```XML
 <entry xmlns="http://www.w3.org/2005/Atom" xmlns:kwantu="http://www.kwantumedia.com/2012/AtomExtension" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2005/Atom http://kwantu9data.kwantu.net:8080/exist/rest/db/kwantu-resource/schemas/indicatorConfigSchema/xml/kwantuSDOConfig.xsd">
@@ -324,13 +328,13 @@ Data objects may include the following widgets:
 
 | Widget        | Explanation           |
 | ------------- |:-------------|
-| elSelect | Displays a drop down menu.  May be connected to a taxonomy or search to select from a list of terms |
-| text | A text field |
-| radio | Radio buttons |
-| checkbox | A check box |
-| datepicker | A date chooser |
-| memo | A text field allowing for a sentence or more |
-| fileupload | A file upload or photo |
+| `elSelect` | Displays a drop down menu.  May be connected to a taxonomy or search to select from a list of terms |
+| `text` | A text field |
+| `radio` | Radio buttons |
+| `checkbox` | A check box |
+| `datepicker` | A date chooser |
+| `memo` | A text field allowing for a sentence or more |
+| `fileupload` | A file upload or photo |
 
 
 
