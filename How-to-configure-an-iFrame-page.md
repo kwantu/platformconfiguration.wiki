@@ -1,4 +1,4 @@
-You can add an iFrame at the app, profile or subprofile level in any app.  The following code provides an example.  This is added at the root level in the application configuration file.
+You can add an iFrame at the app, profile or subprofile level in any app.  The following code provides an example.  This is added at the root level in the [application configuration file](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file).
 
 ```
 "externalPages":[
