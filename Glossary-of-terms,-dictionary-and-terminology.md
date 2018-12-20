@@ -4,7 +4,7 @@ Created by Rob Worthington on Nov 12, 2016. Copied from the Kwantu [wiki](http:/
 |-------------------|-------------|------------------------|----------------------|----|
 |accordion          | An accordion is a collapsible panel containing a form and is part of a `panelSet`.| | |[link](https://github.com/kwantu/platformconfiguration/wiki/How-to-configure-a-form-without-an-accordion) |
 |Action| An automated action performed by the workflow. May include API calls to external systems as well as internal actions.| | |[toLink]() |
-|adoption profile   | | | |[link](https://github.com/kwantu/platformconfiguration/wiki/How-to-update-the-adoption-profile-title) |
+|adoption profile   |Is the core data inherited by an app when it is adopted within a community | | |[link](https://github.com/kwantu/platformconfiguration/wiki/How-to-update-the-adoption-profile-title) |
 |app                |An app is a higher-level profile that contains **core data** and a set of lower-level profiles and every profile contains a (set or collection) of indicator sets, data objects, workflows, taxonomies and reports, that relate to one specific business process.| | |[toLink]() |
 |breadcrumbs        | | | | [link](https://github.com/kwantu/platformconfiguration/wiki/How-to-update-the-adoption-profile-title)|
 |button             | A button is a user interface Widget, like: `radio` or a event trigger `button`. | | |[link](https://github.com/kwantu/platformconfiguration/wiki/How-to-automatically-start-the-workflow-when-the-user-clicks-the-profile-creation-button) |
@@ -13,7 +13,7 @@ Created by Rob Worthington on Nov 12, 2016. Copied from the Kwantu [wiki](http:/
 |community          | A group of people living in the same place or having a particular characteristic in common. | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Community) |
 |community| A password protected site. Can adopt one or more apps and create accounts and roles for users| | |[toLink]() |
 |component| A functional module in the platform.  Examples include the workflow component, taxonomy component, search component and reports component| | |[toLink]() |
-|components         | | |[toLink]() |
+|components         | | | |[toLink]() |
 |configuration      | An arrangement of elements in a particular form, figure, or combination. | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Configuration-checklist) |
 |configuration file | This is a file of hierarchical data and meta data in the form of XML or JSON | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Transforming-data-object-configuration-files) |
 |data object        | A Data Object is abbreviated to (DO or SDO) in this wiki | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Data-Objects)|
@@ -32,19 +32,18 @@ Created by Rob Worthington on Nov 12, 2016. Copied from the Kwantu [wiki](http:/
 |process            | Key concepts for a workflow are: (Process; sub processes; and steps). A process is instantiated by a user in a workflow at run-time. Each workflow process must be defined as either a `newSequence` or a `newInstance`| | | [link](https://github.com/kwantu/platformconfiguration/wiki/Workflow)|
 |Process| Workflow may contain one or more processes. Each process deals with a specific set of steps. Processes may be interdependent.| | |[toLink]() |
 |Profile| An instance of an app. Depending on the process that the app models, this may be a project, a site or a facility.| | |[toLink]() |
-|radio              | | |[toLink]() |
-|report             | | |[toLink]() |
+|radio              | | | |[toLink]() |
+|report             | | | |[toLink]() |
 |Sequence| Each indicator set, taxonomy and workflow sub process instance creates a new sequence each time it is edited. This keeps a record of who edited what and when| | |[toLink]() |
 |Step| Each sub process instance may have one or more steps. These can contain user tasks or systems actions| | |[toLink]() |
 |Sub Process Instance| Each process may have one or more sub process instance. Each instance is assigned to a specific user and tracks their version of the process.| | |[toLink]() |
-|sub-process        | | |[toLink]() |
+|sub-process        | | | |[toLink]() |
 |tabs               | A tab is part of a `panelSet`.| | | [link](https://github.com/kwantu/platformconfiguration/wiki/Data-object-PanelSet-tag)|
-|Task| A task assigned to a user in a workflow step. For example to complete a form or approve data entered on a form|  | | |[toLink]() |
-|taxonomy           | | |[toLink]() |
+|Task| A task assigned to a user in a workflow step. For example to complete a form or approve data entered on a form|  | |[toLink]() |
 |Taxonomy| A set of keywords used to code or cross reference data on an indicator set | | |[toLink]() |
 |user               |A User is a person who has a valid user-name and pawword on the Kwantu platform and has been assigned at least one role and is part of a community and has access to at least one app | | |[link](https://github.com/kwantu/platformconfiguration/wiki/User-management) |
 |version            | All apps are versioned. This starts with version 1 and increments to 2 and on as you release a new version. All the configuration files associated with the app may also be versioned. | | | [link](https://github.com/kwantu/platformconfiguration/wiki/App#versions) |
-|widget             | | |[toLink]() |
+|widget             | | | |[toLink]() |
 |wizard             | A Wizard is part of a `panelSet`. | | | [link](https://github.com/kwantu/platformconfiguration/wiki/Data-object-PanelSet-tag)|
-|workflow           | | | | |
+|workflow           | | | |[toLink]() |
 |Workflow| One or more processes and sub-processes that manage a set of tasks and actions.| | |[toLink]() |
