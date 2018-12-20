@@ -1,4 +1,4 @@
-This page describes the Kwantu platform app model. This model is an abstract of the capabilities delivered by the platform in the form of an app.
+This page describes the Kwantu platform [app](https://github.com/kwantu/platformconfiguration/wiki/App) model. This model is an abstract of the capabilities delivered by the platform in the form of an app.
 
 
 **The following diagram conveys a picture of the Kwantu platform app model.** 
