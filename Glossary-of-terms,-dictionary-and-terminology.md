@@ -1,0 +1,51 @@
+Created by Rob Worthington on Nov 12, 2016. Copied from the Kwantu [wiki](http://w.kwantu.net/display/CON/Terminonology) to Github 2018-12-10
+
+| Term              | Explanation | Place in UI view model | Place in Config file |Link|
+|-------------------|-------------|------------------------|----------------------|----|
+|accordion          | An accordion is a collapsible panel containing a form and is part of a `panelSet`.| | |[link](https://github.com/kwantu/platformconfiguration/wiki/How-to-configure-a-form-without-an-accordion) |
+|Action| An automated action performed by the workflow. May include API calls to external systems as well as internal actions.| | | | |
+|adoption profile   | | | |[link](https://github.com/kwantu/platformconfiguration/wiki/How-to-update-the-adoption-profile-title) |
+|app                |An app is a profile with a collection of data objects, workflows, taxonomies and reports that relate to one specific business process. | | |
+|App| A collection of indicator sets, workflows, taxonomies and reports that relate to one specific business process| | | | |
+|breadcrumbs        | | | | [link](https://github.com/kwantu/platformconfiguration/wiki/How-to-update-the-adoption-profile-title)|
+|button             | A button is a user interface Widget, like: `radio` or a event trigger `button`. | | |[link](https://github.com/kwantu/platformconfiguration/wiki/How-to-automatically-start-the-workflow-when-the-user-clicks-the-profile-creation-button) |
+|channel            | The application channel, which is used to tag any other config files associated with an app | | |[link]() |
+|community          | A group of people living in the same place or having a particular characteristic in common. | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Community) |
+|Community| A password protected site. Can adopt one or more apps and create accounts and roles for users| | | | |
+|Component| A functional module in the platform.  Examples include the workflow component, taxonomy component, search component and reports component| | | | |
+|components         | | | | |
+|configuration      | An arrangement of elements in a particular form, figure, or combination. | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Configuration-checklist) |
+|configuration file | This is a file of hierarchical data and meta data in the form of XML or JSON | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Transforming-data-object-configuration-files) |
+|data object        | A Data Object is abbreviated to (DO or SDO) in this wiki | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Data-Objects)|
+|Data Registry| A list of apps created by different organisations that may be shared with specific communities. Communities using a shared app may also share data collected using that app back to the Data Registry to aggregate across communities | | | | |
+|display objects    | Yet to be described here.| | | [link](https://github.com/kwantu/platformconfiguration/wiki/How-to-specify-the-order-of-data-objects-and-which-are-displayed-in-each-step) |
+|element            | Elements are the building blocks of views, but they originate in the DO | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Data-object-elements) |
+|Element| A type of fields in an indicator set (for example a date picker, bio-metric identification element or drop down menu)| | | | |
+|field              | Fields originate in the DO. A DO mostly has multiple views (at least an "edit" and a "readonly" view) on it and the number is unlimited. Elements in the view model can contain one field each. In the case of the `elRepeat` which defines a table, each cell in the table is a field within the element| | | [link](https://github.com/kwantu/platformconfiguration/wiki/Fields-in-Data-Objects) |
+|form               | When an Element has multiple fields in it, it  is often referred to as a form from the user interface perspective, because the element's fields are rendered in a collapsible panel called an accordion| | | |
+|Indicator Set Category| This is a type of data collection form. For example a meeting form, a participant form or a project form| | | | |
+|Indicator Set Instance| This is an instance of a category of an indicator set. For example, a meeting form may be completed multiple times by different people. Each person will create a new instance. If the same instance is edited it will create a new sequence.| | | | |
+|Indicator set| A data collection form that can be used across multiple apps| | | | |
+|pages              | Apps are created with a core set of pages. These may be hidden from users with page level permissions. There are also optional pages that may be added to your app. | | | [link](https://github.com/kwantu/platformconfiguration/wiki/App#pages)|
+|panel              | The `panelSet` is a more advanced layout concept that allows for the grouping of components and display objects into a single visual UI feature. It can be configured in accordions, tabs or wizard structure | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Data-object-PanelSet-tag) |
+|permissions        | Apps and communities each have permissions associated with them | | |[app](https://github.com/kwantu/platformconfiguration/wiki/App-permissions) [community](https://github.com/kwantu/platformconfiguration/wiki/Community-permissions) |
+|process            | Key concepts for a workflow are: (Process; sub processes; and steps). A process is instantiated by a user in a workflow at run-time. Each workflow process must be defined as either a `newSequence` or a `newInstance`| | | [link](https://github.com/kwantu/platformconfiguration/wiki/Workflow)|
+|Process| Workflow may contain one or more processes. Each process deals with a specific set of steps. Processes may be interdependent.| | | | |
+|profile            | Needs to be defined  | | |
+|Profile| An instance of an app. Depending on the process that the app models, this may be a project, a site or a facility.| | | | |
+|radio              | | | | |
+|report             | | | | |
+|Sequence| Each indicator set, taxonomy and workflow sub process instance creates a new sequence each time it is edited. This keeps a record of who edited what and when| | | | |
+|Step| Each sub process instance may have one or more steps. These can contain user tasks or systems actions| | | | |
+|Sub Process Instance| Each process may have one or more sub process instance. Each instance is assigned to a specific user and tracks their version of the process.| | | | |
+|sub-process        | | | | |
+|tabs               | A tab is part of a `panelSet`.| | | [link](https://github.com/kwantu/platformconfiguration/wiki/Data-object-PanelSet-tag)|
+|Task| A task assigned to a user in a workflow step. For example to complete a form or approve data entered on a form|  | | | |
+|taxonomy           | | | | |
+|Taxonomy| A set of keywords used to code or cross reference data on an indicator set| | | | |
+|user               |A User is a person who has a valid user-name and pawword on the Kwantu platform and has been assigned at least one role and is part of a community and has access to at least one app | | |[link](https://github.com/kwantu/platformconfiguration/wiki/User-management) |
+|version            | All apps are versioned. This starts with version 1 and increments to 2 and on as you release a new version. All the configuration files associated with the app may also be versioned. | | | [link](https://github.com/kwantu/platformconfiguration/wiki/App#versions) |
+|widget             | | | | |
+|wizard             | A Wizard is part of a `panelSet`. | | | [link](https://github.com/kwantu/platformconfiguration/wiki/Data-object-PanelSet-tag)|
+|workflow           | | | | |
+|Workflow| One or more processes and sub-processes that manage a set of tasks and actions.| | | | |
