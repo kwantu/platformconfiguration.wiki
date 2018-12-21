@@ -18,7 +18,7 @@ The application config file defines the following parameters for each applicatio
 The following file shows an example of the app config.
 Code example:
 
-`Expand source here please...`
+`Source to be inserted here please...`
 
 [How to automatically start the workflow when the user clicks the profile creation button](https://github.com/kwantu/platformconfiguration/wiki/How-to-automatically-start-the-workflow-when-the-user-clicks-the-profile-creation-button)
 
