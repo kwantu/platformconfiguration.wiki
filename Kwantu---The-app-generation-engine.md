@@ -35,7 +35,8 @@ The Kwantu Application generation engine is the  "transformer", or the machine: 
 The output of the Kwantu app generation engine is a business (app or application).   The app in turn consists of a list of: **visible** UI (user interface) objects like: _Input-screens with Pick-lists, Buttons, View-screens, Reports, Dashboards_ and various other on-screen features;  There are also **invisible** components like: _Data Objects_ (the data maps that tie the components of the app and the persistence layer together) and _interfaces_ which allow apps to share data with other apps or with outside applications and systems).
 
 ***
-Features and benefits.
+
+## Features and benefits.
 
 The benefits of this approach are a reduction in the level of skill and experience required to set up configurations with the corresponding improvement in speed to get it done.  It is not just a once off benefit but propagates into the maintenance life-cycle of the app as well.
 
