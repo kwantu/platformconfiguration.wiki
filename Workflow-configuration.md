@@ -42,7 +42,7 @@ Hasan has produced two documents to cover the workflow overall: <br>
 * [How to assign a user a role using the worlflow](https://github.com/kwantu/platformconfiguration/wiki/How-to-assign-a-user-a-role-using-the-worlflow)
 * [Workflow actions](https://github.com/kwantu/platformconfiguration/wiki/Workflow-actions)
 
-Following is a list of available and pending workflow actions.  These are documented in the schema.
+The following is a list of available and pending workflow actions on the development roadmap.  These are documented in the schema.
 
 | Method | Action | Description | Status | Questions / Comments | Clients needing |
 |--------|--------|-------------|--------|----------------------|-----------------|
