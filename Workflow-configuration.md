@@ -96,9 +96,9 @@ How can participant ID be checked against list on server?
 |Number of process instances|May not start if process X does not have at least Y SP instances|Implemented|
 |Variable confirm|Confirm if a specified variable is in place|Implemented|
 |Is process visible||Pending|
-|numberProcessInstances|`"Complete",` <br> `"InProgress",` <br> `"NotStarted",` <br> `"Created",` <br> `"Submitted"`|Implemented
+|`numberProcessInstances`|`"Complete",` <br> `"InProgress",` <br> `"NotStarted",` <br> `"Created",` <br> `"Submitted"`|Implemented
 
-## numberProcessInstances
+## `numberProcessInstances`
 ```javascript
 "prerequisites": [
     {
