@@ -13,33 +13,33 @@ http://kwantu7.kwantu.net:8180/exist1-4/rest/db/json/workFlowDefinitionSchema.js
 
 # How to guides
 
-* How to set the title for a sub process instance
-* How to configure a periodic workflow
-* How to set the title for a sub process instance
-* How to fix problem where workflow to update a profile name hangs when you make approve transition
-* How to take the name entered in the profile creation field and set this for a field in a data object used in profile creation
-* How to take the name entered in the profile creation field and set this as the sub process instance name
-* How to update the profile name based on the atom title field for a data object
-* How to take the name entered as the sub process instance title and set this for a field in a data object in that process
-* How to configure workflow for multiple categories
-* How to configure notifications
-* How to use the workflow to set a label in a data object
-* How to debug profile level workflow
-* How to configure sub profile categories
-* How to configure an automatic transition
-* How to configure instanceType in the workflow
-* How to configure prerequisites
-* How to configure user interface messages in the workflow
-* How to configure overdue notifications
-* How to specify the order of data objects and which are displayed in each step
-* How to configure the button style for workflow
-* How to configure bulk linkages in the workflow
-* How to configure a refer back transition
-* How to use a profile variable to store and set values in a data object
-* How to configure an XLSX import
-* How to configure conditional transitions
-* How to assign a user a role using the worlflow
-* Workflow actions
+* [How to set the title for a sub process instance](https://github.com/kwantu/platformconfiguration/wiki/How-to-set-the-title-for-a-sub-process-instance)
+* [How to configure a periodic workflow]()
+* [How to set the title for a sub process instance]()
+* [How to fix problem where workflow to update a profile name hangs when you make approve transition]()
+* [How to take the name entered in the profile creation field and set this for a field in a data object used in profile creation]()
+* [How to take the name entered in the profile creation field and set this as the sub process instance name]()
+* [How to update the profile name based on the atom title field for a data object]()
+* [How to take the name entered as the sub process instance title and set this for a field in a data object in that process]()
+* [How to configure workflow for multiple categories]()
+* [How to configure notifications]()
+* [How to use the workflow to set a label in a data object]()
+* [How to debug profile level workflow]()
+* [How to configure sub profile categories]()
+* [How to configure an automatic transition]()
+* [How to configure instanceType in the workflow]()
+* [How to configure prerequisites]()
+* [How to configure user interface messages in the workflow]()
+* [How to configure overdue notifications]()
+* [How to specify the order of data objects and which are displayed in each step]()
+* [How to configure the button style for workflow]()
+* [How to configure bulk linkages in the workflow]()
+* [How to configure a refer back transition]()
+* [How to use a profile variable to store and set values in a data object]()
+* [How to configure an XLSX import]()
+* [How to configure conditional transitions]()
+* [How to assign a user a role using the worlflow]()
+* [Workflow actions]()
 
 Following is a list of available and pending workflow actions.  These are documented in the schema.
 
