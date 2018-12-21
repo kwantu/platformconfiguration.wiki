@@ -2,14 +2,15 @@ Created by Rob Worthington, last modified on Sep 14, 2018. Copied from the Kwant
 
 
 # Documentation
-Hasan has produced two documents to cover the workflow overall:
-https://docs.google.com/document/d/1GWXEgHGEZeLKmrICv3TwlUCi7_6DGD-6Na2gl5Aj42A/edit#heading=h.8h4ayduc9lco
-https://docs.google.com/document/d/1e6ip7aiZYRBFohdMNO8-7nSdm9F644CgiSABXAXpF8c/edit?ts=594b63fb#
+Hasan has produced two documents to cover the workflow overall: <br>
+[one here.](https://docs.google.com/document/d/1GWXEgHGEZeLKmrICv3TwlUCi7_6DGD-6Na2gl5Aj42A/edit#heading=h.8h4ayduc9lco) <br>
+[two here.](https://docs.google.com/document/d/1e6ip7aiZYRBFohdMNO8-7nSdm9F644CgiSABXAXpF8c/edit?ts=594b63fb#)
+
 1. Manguang Project config file, that show three example processes. The overall workflow remains the same with minor changes and some additions in functionality but config and code is majorly changed to match the schema in more logical and schema oriented way. Still the basic workflow navigation , assignment, transition is same. You can access the updated schema from 
-Config File Location: http://kwantu8.kwantu.net:8001/kwantu_configs/1004:1:processDefinition
+[Config File Location:](http://kwantu8.kwantu.net:8001/kwantu_configs/1004:1:processDefinition)
 2. Workflow2.0 schema file handles the config file creation and validation. You can use Visual studio and associate the schema and validate. 
-Schema Location: https://github.com/kwantu/workflow/blob/Workflow2.0/schemas/workFlowDefinitionSchema.json
-http://kwantu7.kwantu.net:8180/exist1-4/rest/db/json/workFlowDefinitionSchema.json
+[Schema Location:](https://github.com/kwantu/workflow/blob/Workflow2.0/schemas/workFlowDefinitionSchema.json) <br> 
+[and in the DB...](http://kwantu7.kwantu.net:8180/exist1-4/rest/db/json/workFlowDefinitionSchema.json)
 
 # How to guides
 
@@ -100,25 +101,25 @@ How can participant ID be checked against list on server?
 ## numberProcessInstances
 ```javascript
 "prerequisites": [
-{
-"_id": "regLockedIfComplete",
-"_seq": 1,
-"check": {
-"numberProcessInstances": {
-"count": 0,
-"operator": "equalTo",
-"processId": "profileRegistration",
-"subProcessId": "spProfileRegistration",
-"type": "Completed"
-}
-},
-"message": {
-"i18n": {
-"_id": "",
-"en": "Only one instance of project registration can be created."
-}
-}
-}
+    {
+        "_id": "regLockedIfComplete",
+        "_seq": 1,
+        "check": {
+            "numberProcessInstances": {
+                "count": 0,
+                "operator": "equalTo",
+                "processId": "profileRegistration",
+                "subProcessId": "spProfileRegistration",
+                "type": "Completed"
+            }
+        },
+        "message": {
+            "i18n": {
+                "_id": "",
+                "en": "Only one instance of project registration can be created."
+            }
+        }
+    }
 ],
 
 ```
