@@ -1,4 +1,4 @@
-Kwantu modules include the following [components]():
+A module is also known as a 'functional module', which is a component in the platform. Kwantu modules include the following [components]() as examples: the workflow component, taxonomy component, search component and reports component.
 
 # Forms 
 Kwantu forms can be created in multiple languages, enabling users to switch language as they choose.  They can include complex calculations and validations.  Different forms may be linked to enable connections between data.  Users may comment on form data saved.  Forms may also be linked to workflow, which defines what action is taken after the form is saved or edited.  This could include notifying a user of an action that they need to take.
