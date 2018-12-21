@@ -50,6 +50,6 @@ Created by Rob Worthington on Nov 12, 2016. Copied from the Kwantu [wiki](http:/
 |user               |A User is a person who has a valid user-name and password on the Kwantu platform and has been assigned at least one role and is part of a community and has access to at least one app | | |[link](https://github.com/kwantu/platformconfiguration/wiki/User-management) |
 |user roles         | | | |[link](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#user-roles)|
 |version            | All apps are versioned. This starts with version 1 and increments to 2 and on as you release a new version. All the configuration files associated with the app may also be versioned. | | | [link](https://github.com/kwantu/platformconfiguration/wiki/App#versions) |
-|widget             | | | |[toLink]() |
+|widget             |Are a user interface feature which is associated with a field, like for example a combobox. | | |[link](https://github.com/kwantu/platformconfiguration/wiki/How-to-configure-the-file-upload-and-photo-widget) <br> [link](https://github.com/kwantu/platformconfiguration/wiki/elSelect) |
 |wizard             | A Wizard is part of a `panelSet`. | | | [link](https://github.com/kwantu/platformconfiguration/wiki/Data-object-PanelSet-tag)|
 |Workflow| One or more processes, sub-processes and steps that manage a set of tasks and actions required to complete a business function.| | |[link](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-modules-terminology#workflow) |
