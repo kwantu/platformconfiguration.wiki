@@ -22,3 +22,15 @@ There is also a brown box at the bottom. This represents the **Community databas
 The picture above represents the way in which an application, which is a generic concept, is adopted by a community.   In the adoption process, the app adoption profile is instantiated.   This is actual data that customises any parameterisable aspects of the app, specially designated for the community that is adopting it.  For that reason, the app profile is described in an "**SDO data object**" meta data file, which is stored as an instance of the SDO data object in the third database: (ie. the "**config database**".)
 
 A community is defined as a unique name with a unique identifier in an instance of the community SDO data object.  The Set ID is the unique identifier of any SDO in the config database.  All SDOs are stored in the config database and all SDOs are available globally to be used in apps.  In fact an app is simply a list of SDOs linked together with a workflow.   It is the workflow that controls how the SDO views are presented to the user.
+
+The adoption profile is a file in the config database.  There are two "**levels**" of adoption file in the config database, which are the following:
+* Apex level; and
+* Instance level
+
+See that there is a profile in each level. Inside of each profile is or can be a sub-profile.
+
+Notice that on the left hand side of this diagram there is a brown dividing line. On the left of the line are three brown rectangles arranged vertically on top of each other, followed by a green rectangle beneath, which represent the following 4 things:
+1. App configuration
+1. Community configuration
+1. Adoption
+1. Profile
