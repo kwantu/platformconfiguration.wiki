@@ -50,7 +50,7 @@ The purpose of this page is to provide context for the app config file or [Appli
 The steps in this chart represent the recommended sequence required for putting the set of configuration files required to define an app, into the Config DB and are as follows:
 1. Define SDOs with Viud. (Configure or else use what is there)
 1. Create the app UUID.
-1. Create app ([Application configuration file](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file); mapping: (SDO's; Taxonomies; and Searches).
+1. Create app [Application configuration file](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file); mapping: (SDO's; Taxonomies; and Searches).
 1. Define Permission and Roles.
 1. Define workflow; Create references to: (The SDO; and the views of the SDO)
 1. Workflow will use Roles
