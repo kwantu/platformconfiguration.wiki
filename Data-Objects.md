@@ -1,6 +1,8 @@
 # Introduction
 
-Data Objects (DOs) are a way of defining planning or monitoring data in a standardised and re-usable way. DOs differ from other approaches to developing data standards in four key ways:
+**NOTE!** An **indicator**; an **SDO**; a **DO**; a **data object** and a **Set Id** are all the same thing. 
+
+Data objects are a way of defining (planning or monitoring) data in a standardised and re-usable way. DOs differ from other approaches to developing data standards in four key ways:
 
 | Difference        | Explanation |
 | ------------- |:-------------|
@@ -9,7 +11,7 @@ Data Objects (DOs) are a way of defining planning or monitoring data in a standa
 | [Standard data envelope](https://github.com/kwantu/platformconfiguration/wiki/Standard-data-envelope) | Each SDO includes a standard data envelope.  This provides metadata to assist with exception and status reporting. |
 | Offline first architecture | DOs store data in JSON files, which can be synchronised between a client device and a server. This approach enables data to be collected offline and synchronised as and when Internet is available |
 
-The  data object (DO) paradigm is analogous to the [metadata](https://en.wikipedia.org/wiki/Metadata) of a table in an [RDBMS](https://en.wikipedia.org/wiki/Relational_database_management_system). The DO "_definition meta data_" is stored in a "_configuration_" file. The DO metadata instances are stored in the database along with their actual data.  This is analogous to a data-model and its data inside of an RDBMS.  The DO is defined by metadata in a "_configuration file_". Unlike a data-model in a RDBMS, the DO is not relational, it is [hierarchical](https://en.wikipedia.org/wiki/Hierarchy). The "_DO configuration files_" themselves are hierarchical too. Developing apps on the Kwantu platform involves editing "_configuration files_". Configuration files "_tranformed_" into the various app files used in the execution of the app.
+The  data object (DO) paradigm is analogous to the [metadata](https://en.wikipedia.org/wiki/Metadata) of a table in an [RDBMS](https://en.wikipedia.org/wiki/Relational_database_management_system). The DO "_definition meta data_" is stored in a "_configuration_" file. The DO metadata instance files are in turn stored in the database along with their actual data.  This is analogous to a data-model and its data inside of an RDBMS.  The DO is defined by metadata in a "_configuration file_". Unlike a data-model in a RDBMS, the DO is not relational, it is [hierarchical](https://en.wikipedia.org/wiki/Hierarchy). The "_DO configuration files_" themselves are hierarchical too. Developing apps on the Kwantu platform involves editing "_configuration files_". Configuration files "_tranformed_" into the various app files used in the execution of the app.
 
 The picture below illustrates a logical hierarchy of three layers of subordinate "_nodes_" to the apex "_node_":
 
