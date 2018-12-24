@@ -1,0 +1,24 @@
+This page describes the process of completing the structures required in the app config file ([Application configuration file](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file)) as part of the [Kwantu platform application development process User Guide](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-application-development-process-User-Guide). This page provides the context for the creating app config file.
+
+***
+
+The following diagrams explain the context of the app config file and how it is used by the Kwantu platform administrators of a Kwantu platform community when an app is adopted by the community.
+
+###  The 3 top-level databases of the Kwantu platform:
+
+![Kwantu Application Profile system](https://github.com/kwantu/platformconfiguration/blob/master/Kwantu%20Application%20Profile%20system.jpg)
+Notice the brown boxes at the top. They represent the 3 top-level databases of the Kwantu platform. 
+**They are as follows:**
+* The root community
+* Taxonomies
+* Configs
+
+There is also a brown box at the bottom. This represents the **Community database**.  The [community](https://github.com/kwantu/platformconfiguration/wiki/Community) concept is important. Communities adopt apps.  Therefore apps must first be configured before they can be adopted. The app config file has a taxonomy section and each taxonomy that may be needed by the app is linked to "**taxonomies database**" through the **UUID** of the taxonomy. The **UUID** is a unique identifier of a JSON document in the database, which describes the taxonomy. The "**taxonomy database**" is one of the tree top-level databases and it uses the **UUID** to identify a taxonomy uniquely. Part of the taxonomy-entry in the taxonomy-section in the app config file is another identifier called the "**Set Id**".  The "**Set Id**" is also a unique identifier which links a single taxonomy-entry with an "**SDO data object**" stored in the third system-wide-database called the config database. represented by the third brown rectangle in the picture above.  
+
+### Kwantu Application Profile System:
+
+![Kwantu databases](https://github.com/kwantu/platformconfiguration/blob/master/Kwantu%20databases.jpg)
+
+The picture above represents the way in which an application, which is a generic concept, is adopted by a community.   In the adoption process, the app adoption profile is instantiated.   This is actual data that customises any parameterisable aspects of the app, specially designated for the community that is adopting it.  For that reason, the app profile is described in an "**SDO data object**" meta data file, which is stored as an instance of the SDO data object in the third database: (ie. the "**config database**".)
+
+A community is defined as a unique name with a unique identifier in an instance of the community SDO data object.  The Set ID is the unique identifier of any SDO in the config database.  All SDOs are stored in the config database and all SDOs are available globally to be used in apps.  In fact an app is simply a list of SDOs linked together with a workflow.   It is the workflow that controls how the SDO views are presented to the user.
