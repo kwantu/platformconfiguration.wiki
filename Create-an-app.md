@@ -2,7 +2,7 @@ This page describes the files of the environment of an app as a prerequisite to 
 
 ***
 
-The important insight to take with you from this page is that all configurations and instances of configurations are uniquely identified in the Kwantu platform. The two vitally important identifiers mentioned here are the `**UUID**` and the `**setID**`. These identifiers are used to link the configuration files and the data instances of SDO (data objects) together in an app. An app is a workflow liked together with SDO (data objects).
+The important insight to take with you from this page is that all configurations and instances of configurations are uniquely identified in the Kwantu platform. The two vitally important identifiers mentioned here are the `**UUID**` and the set`**_Id**`. These identifiers are used to link the configuration files and the data instances of SDO (data objects) together in an app. An app is a workflow linked together with SDO (data objects).
 
 The following diagrams explain the context of the app config file and how it is used by the Kwantu platform administrators of a Kwantu platform community when an app is adopted by the community.
 
@@ -15,7 +15,7 @@ Notice the brown boxes at the top. They represent the 3 top-level databases of t
 * Taxonomies
 * Configs
 
-There is also a brown box at the bottom. This represents the **Community database**.  The [community](https://github.com/kwantu/platformconfiguration/wiki/Community) concept is important. Communities adopt apps.  Therefore apps must first be configured before they can be adopted. The app config file has a taxonomy section and each taxonomy that may be needed by the app is linked to "**taxonomies database**" through the **UUID** of the taxonomy. The **UUID** is a unique identifier of a JSON document in the database, which describes the taxonomy. The "**taxonomy database**" is one of the tree top-level databases and it uses the **UUID** to identify a taxonomy uniquely. Part of the taxonomy-entry in the taxonomy-section in the app config file is another identifier called the "**Set Id**".  The "**Set Id**" is also a unique identifier which links a single taxonomy-entry with an "**SDO data object**" stored in the third system-wide-database called the config database. represented by the third brown rectangle in the picture above.  
+There is also a brown box at the bottom. This represents the **Community database**.  The [community](https://github.com/kwantu/platformconfiguration/wiki/Community) concept is important. Communities adopt apps.  Therefore apps must first be configured before they can be adopted. The app config file has a taxonomy section and each taxonomy that may be needed by the app is linked to "**taxonomies database**" through the **UUID** of the taxonomy. The **UUID** is a unique identifier of a JSON document in the database, which describes the taxonomy. The "**taxonomy database**" is one of the tree top-level databases and it uses the **UUID** to identify a taxonomy uniquely. Part of the taxonomy-entry in the taxonomy-section in the app config file is another identifier called the "**Set Id**".  The "**Set Id**" is also a unique identifier which links a single taxonomy-entry with an "**SDO data object**" stored in the third system-wide-database called the config database, represented by the third brown rectangle in the picture above.  
 
 ### Kwantu Application Profile System:
 
@@ -23,7 +23,7 @@ There is also a brown box at the bottom. This represents the **Community databas
 
 The picture above represents the way in which an application, which is a generic concept, is adopted by a community.   In the adoption process, the app adoption profile is instantiated.   This is actual data that customises any parameterisable aspects of the app, specially designated for the community that is adopting it.  For that reason, the app profile is described in an "**SDO data object**" meta data file, which is stored as an instance of the SDO data object in the third database: (ie. the "**config database**".)
 
-A community is defined as a unique name with a unique identifier in an instance of the community SDO data object.  The Set ID is the unique identifier of any SDO in the config database.  All SDOs are stored in the config database and all SDOs are available globally to be used in apps.  In fact an app is simply a list of SDOs linked together with a workflow.   It is the workflow that controls how the SDO views are presented to the user.
+A community is defined as a unique name with a unique identifier in an instance of the community SDO data object.  The **Set ID** is the unique identifier of any SDO in the config database.  All SDOs are stored in the config database and all SDOs are available globally to be used in apps.  In fact an app is simply a list of SDOs linked together with a workflow.   It is the workflow that controls how the SDO views are presented to the user.
 
 The adoption profile is a file in the config database.  There are two "**levels**" of adoption file in the config database, which are the following:
 * Apex level; and
