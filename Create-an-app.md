@@ -34,3 +34,7 @@ Notice that on the left hand side of this diagram there is a brown dividing line
 1. Community configuration
 1. Adoption
 1. Profile
+
+To the left of the app config brown rectangle is another green rectangle labelled Root app configuration profile. 
+
+The purpose of this page is to provide context for the app config file or [Application configuration file](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file), which we will explore in more detail on [it's own page](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file).
