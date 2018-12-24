@@ -1,5 +1,19 @@
 Created by Rob Worthington, last modified on Sep 17, 2018 copied from Kwantu Wiki on 2018-12-10.
 
+***
+
+This page describes an app configuration file. 
+* There is a JSON [code example below](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file/_edit#code-example). 
+* a [table of parameters](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file/_edit#table-of-parameters) in the following section. and 
+* A process diagram from Willem the chief architect and concept originator.
+
+
+### Configuration process steps
+
+![Willems App Config diagram](https://github.com/kwantu/platformconfiguration/blob/master/Willems%20App%20Config%20diagram.jpg)
+
+
+### Table of parameters
 The application config file defines the following parameters for each application
 
 | Parameter | Significance | Example |
@@ -15,10 +29,653 @@ The application config file defines the following parameters for each applicatio
 | `roles` | The roles used in the app and their levels |
 | `taxonomies` | Taxonomies used in the app, their IDs and UUIDs |
 
-The following file shows an example of the app config.
-Code example:
+### Code example:
 
-`Source to be inserted here please...`
+
+**The following file shows an example of the app config.**
+```javascript
+{
+    "_id": "applicationConfig_c5d4b0b9-2fc3-4259-96a5-95c8fb232f88:1",
+    "_rev": "173-e48092dd28900eb14676f8bd9ed6ed0c",
+    "indicators": [
+        {
+            "name": "App Profile",
+            "cardinality": "single",
+            "desc": "App Profile",
+            "version": "1",…
+        },
+        {
+            "name": "Course modules config",
+            "cardinality": "multiple",
+            "desc": "Course modules config",…
+        },
+        {
+            "name": "Profile Update -Course config",
+            "cardinality": "single",
+            "desc": "Profile Update - Course config",…
+        },
+        {
+            "name": "Profile Update - Course config subject dependencies",
+            "cardinality": "single",
+            "desc": "Profile Update - Course config subject dependencies",…
+        },
+        {
+            "name": "Course config dependencies",
+            "cardinality": "single",
+            "desc": "Course config dependencies",…
+        },
+        {
+            "name": "Config subject module",
+            "cardinality": "single",
+            "desc": "Config subject module",…
+        },
+        {
+            "name": "Config Practical module",
+            "cardinality": "multiple",
+            "desc": "Config Practical module",…
+        },
+        {
+            "name": "Config duty",
+            "cardinality": "multiple",
+            "desc": "Config duty",
+            "version": "1",…
+        },
+        {
+            "name": "Define a duty",
+            "cardinality": "multiple",
+            "desc": "Define duty",
+            "version": "1",…
+        },
+        {
+            "name": "Define apex config OJT Module",
+            "cardinality": "multiple",
+            "desc": "Define apex config OJT Module",…
+        },
+        {
+            "name": "Config Knowledge module Details",
+            "cardinality": "single",
+            "desc": "Config Knowledge module Details",…
+        },
+        {
+            "name": "Config Knowledge module Assessment",
+            "cardinality": "multiple",
+            "desc": "Config Knowledge module Assessment",…
+        },
+        {
+            "name": "Config Knowledge module Questions",
+            "cardinality": "multiple",
+            "desc": "Config Knowledge module Questions",…
+        },
+        {
+            "name": "Config Knowledge module Assessment Dependencies",
+            "cardinality": "multiple",
+            "desc": "Config Knowledge module Assessment Dependencies",…
+        },
+        {
+            "name": "Config Knowledge module Module Dependencies",
+            "cardinality": "multiple",
+            "desc": "Config Knowledge module Module Dependencies",…
+        },
+        {
+            "name": "Define apex course",
+            "cardinality": "single",
+            "desc": "Define apex course",…
+        },
+        {
+            "name": "Subprofile Define Knowledge module",
+            "cardinality": "single",
+            "desc": "Subprofile Define Knowledge module",…
+        },
+        {
+            "name": "Subprofile Define Practical module",
+            "cardinality": "single",
+            "desc": "Subprofile Define Practical module",…
+        },
+        {
+            "name": "Subprofile Define OJT Modules",
+            "cardinality": "single",
+            "desc": "Subprofile Define OJT Modules",…
+        },
+        {
+            "name": "Profile registration -Define Course",
+            "cardinality": "single",
+            "desc": "Profile registration - Define Course",…
+        },
+        {
+            "name": "Subprofile Define apex course subjects",
+            "cardinality": "single",
+            "desc": "Subprofile Define apex course subjects",…
+        },
+        {
+            "name": "Config Subject",
+            "cardinality": "single",
+            "desc": "Config Subject",
+            "version": "1",…
+        },
+        {
+            "name": "Config Subject module dependencies",
+            "cardinality": "multiple",
+            "desc": "Config Subject module dependencies",…
+        },
+        {
+            "name": "TDM OJT Control Object",
+            "cardinality": "multiple",
+            "desc": "TDM OJT Control Object",…
+        },
+        {
+            "name": "Define a folder for the Knowledge module",
+            "cardinality": "single",
+            "desc": "Define a folder for the Knowledge module",…
+        }
+    ],
+    "permissions": [
+        {
+            "module": "Profile",
+            "elements": [
+                {
+                    "page": "ProfileDetails",
+                    "actions": {
+                        "view": [
+                            "*"
+                        ]…
+                    ]
+                },
+                {
+                    "module": "Application",
+                    "elements": [
+                        {
+                            "box": "MemberDetails",
+                            "actions": {
+                                "add": [
+                                    "CourseConfigVerifier"
+                                ],
+                                "view": [
+                                    "*"…
+                                },
+                                {
+                                    "button": "follow",
+                                    "actions": {
+                                        "view": [
+                                            "CourseConfigVerifier"
+                                        ]
+                                    }…
+                                }
+                            ]
+                        },
+                        {
+                            "module": "System",
+                            "elements": [
+                                {
+                                    "actions": {
+                                        "view": []
+                                    },
+                                    "menu": "Settings"
+                                },
+                                {
+                                    "actions": {
+                                        "view": []
+                                    },
+                                    "menu": "CommunityRoles"
+                                }
+                            ]
+                        },
+                        {
+                            "module": "Workflow",
+                            "elements": [
+                                {
+                                    "page": "WorkflowDetails",
+                                    "actions": {
+                                        "view": [
+                                            "*"
+                                        ]…
+                                    ]
+                                },
+                                {
+                                    "module": "Indicator",
+                                    "elements": [
+                                        {
+                                            "page": "Registry",
+                                            "actions": {
+                                                "view": [
+                                                    "*"
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "indicator": "*",
+                                            "actions": {
+                                                "view": [
+                                                    "*"
+                                                ],
+                                                "edit": []…
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "module": "Linkages",
+                                        "elements": [
+                                            {
+                                                "page": "ProfileLinkages",
+                                                "actions": {
+                                                    "view": [
+                                                        "*"
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "box": "Linkages",
+                                                "actions": {
+                                                    "add": [
+                                                        "CourseConfigurator",
+                                                        "CourseConfigVerifier"…
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "module": "Subprofile",
+                                                "elements": [
+                                                    {
+                                                        "box": "MemberDetails",
+                                                        "actions": {
+                                                            "view": [
+                                                                "*"
+                                                            ]
+                                                        }
+                                                    },
+                                                    {
+                                                        "actions": {
+                                                            "add": [
+                                                                "CourseConfigurator",
+                                                                "CourseConfigVerifier"
+                                                            ],
+                                                            "edit": [
+                                                                "CourseConfigurator",…
+                                                            },
+                                                            {
+                                                                "button": "ClearNode",
+                                                                "actions": {}
+                                                            }
+                                                        ]
+                                                    }
+                                                ],
+                                                "name": {
+                                                    "i18n": {
+                                                        "en": "Course builder app"
+                                                    }
+                                                },
+                                                "applicationId": "c5d4b0b9-2fc3-4259-96a5-95c8fb232f88",
+                                                "profileCreationLabel": "Add new course",
+                                                "profileSettings": {
+                                                    "listWorkflows": [
+                                                        {
+                                                            "label": "Assessments",
+                                                            "processId": "KnowledgeModuleUnitWF",
+                                                            "subprocessId": "spKnowledgeModuleUnitWF",…
+                                                        }
+                                                    ],
+                                                    "apex": {
+                                                        "available": true,
+                                                        "subprofiles": true
+                                                    },
+                                                    "profile": {
+                                                        "profileCreationLabel": {
+                                                            "en": "Add a course profile"
+                                                        },
+                                                        "createProfile": true,
+                                                        "defaultTitle": false,…
+                                                    },
+                                                    "subprofiles": {
+                                                        "available": true,
+                                                        "categories": [
+                                                            {
+                                                                "label": {
+                                                                    "en": "Knowledge Modules"
+                                                                },
+                                                                "id": "Modules",
+                                                                "create": {
+                                                                    "maskLabel": {
+                                                                        "en": "Please enter a folder name for this knowledge module"…
+                                                                    ]
+                                                                },
+                                                                "tab": [
+                                                                    {
+                                                                        "default": false,
+                                                                        "label": {
+                                                                            "i18n": {
+                                                                                "en": "Roles"…
+                                                                            ]
+                                                                        },
+                                                                        "childApps": [],
+                                                                        "taxonomies": [
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPprogrammeTaxonomy",
+                                                                                    "uuid": "NTIPprogrammeTaxonomy"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPSubjectModuleType",
+                                                                                    "uuid": "NTIPSubjectModuleType"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPCourseList",
+                                                                                    "uuid": "NTIPCourseList"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPSubjectList",
+                                                                                    "uuid": "NTIPSubjectList"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPSAQACourseIDList",
+                                                                                    "uuid": "NTIPSAQACourseIDList"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPOJTBookList",
+                                                                                    "uuid": "NTIPOJTBookList"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPOJTBookCodeList",
+                                                                                    "uuid": "NTIPOJTBookCodeList"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPQCTOmoduleCodes",
+                                                                                    "uuid": "NTIPQCTOmoduleCodes"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPPracticalUUIDANDCodes",
+                                                                                    "uuid": "NTIPPracticalUUIDANDCodes"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPOJTCredentialUUIDANDCodes",
+                                                                                    "uuid": "NTIPOJTCredentialUUIDANDCodes"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPSubjectUUIDANDCodes",
+                                                                                    "uuid": "NTIPSubjectUUIDANDCodes"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPDemoList",
+                                                                                    "uuid": "NTIPDemoList"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPCourseDependencyType",
+                                                                                    "uuid": "NTIPCourseDependencyType"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPSubjectDependencyType",
+                                                                                    "uuid": "NTIPSubjectDependencyType"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPSubjectModuleUUIDANDCode",
+                                                                                    "uuid": "NTIPSubjectModuleUUIDANDCode"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPSubjectModuleSelector",
+                                                                                    "uuid": "NTIPSubjectModuleSelector"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPDependentModule",
+                                                                                    "uuid": "NTIPDependentModule"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPSubjectModulesType",
+                                                                                    "uuid": "NTIPSubjectModulesType"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPSubjectModulesFind",
+                                                                                    "uuid": "NTIPSubjectModulesFind"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPSubjectModulesRepeated",
+                                                                                    "uuid": "NTIPSubjectModulesRepeated"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPSectionsDocumentFind",
+                                                                                    "uuid": "NTIPSectionsDocumentFind"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPCourseDependencyRules",
+                                                                                    "uuid": "NTIPCourseDependencyRules"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPworkPieces",
+                                                                                    "uuid": "NTIPworkPieces"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPBooks",
+                                                                                    "uuid": "NTIPBooks"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "search": {
+                                                                                    "version": "",
+                                                                                    "id": "PracticalsDoSearch",
+                                                                                    "uuid": "d7b8bc0b-dcbe-4ec2-b641-3e143263dbc9"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "search": {
+                                                                                    "version": "",
+                                                                                    "id": "usersearch",
+                                                                                    "uuid": "f06282fe-68e8-4f6d-ac25-1f2b1b01109c"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "search": {
+                                                                                    "version": "",
+                                                                                    "id": "FindGlobalCurrentKM",
+                                                                                    "uuid": "ae66263b-49c1-41ca-d038-90175953c287"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "search": {
+                                                                                    "version": "",
+                                                                                    "id": "FindMainApexRigisteredCourses",
+                                                                                    "uuid": "6b4a3d66-9a70-4c30-e3e9-22985095591f"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "search": {
+                                                                                    "version": "",
+                                                                                    "id": "FindProfileRigisteredCourses",
+                                                                                    "uuid": "0ada63c8-fb57-4425-b7c1-fb7c63f39846"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "search": {
+                                                                                    "version": "",
+                                                                                    "id": "FindGlobalknowledgeModules",
+                                                                                    "uuid": "37b6693c-a7f6-4aac-a27b-3deab427b512"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "search": {
+                                                                                    "version": "",
+                                                                                    "id": "FindGlobalOJTModules",
+                                                                                    "uuid": "5486892a-dc8c-4701-ed9d-3c8d3fab7186"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "search": {
+                                                                                    "version": "",
+                                                                                    "id": "FindGlobalPracticalModules",
+                                                                                    "uuid": "446aa12c-ab2d-49ff-b9e0-5e8dbd471f78"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "search": {
+                                                                                    "version": "",
+                                                                                    "id": "FindGlobalSubjects",
+                                                                                    "uuid": "e0db51a7-d88a-4cf3-e0e3-244b5b188b80"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "search": {
+                                                                                    "version": "",
+                                                                                    "id": "FindCurrentKMList",
+                                                                                    "uuid": "48499c02-20f6-4acd-8949-404516219ec7"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "search": {
+                                                                                    "version": "",
+                                                                                    "id": "FindCurrentPMList",
+                                                                                    "uuid": "56000d62-b341-43dc-d2f3-f4ec8c2a5f85"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "search": {
+                                                                                    "version": "",
+                                                                                    "id": "FindCurrentOJTList",
+                                                                                    "uuid": "27149d1d-4491-14eb-f164-628f4101043a"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "search": {
+                                                                                    "version": "",
+                                                                                    "id": "FindProfileSubject",
+                                                                                    "uuid": "efdfe0c3-d26e-4512-8ed4-5490fa9a8164"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "search": {
+                                                                                    "version": "",
+                                                                                    "id": "FindCredentialDuties",
+                                                                                    "uuid": "ef99ba3e-2854-2772-9c0f-5fe0fa01cc93"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "search": {
+                                                                                    "version": "",
+                                                                                    "id": "FindGlobalSubjectsList",
+                                                                                    "uuid": "5329de2e-6e12-4273-8cde-d384d567bcab"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "search": {
+                                                                                    "version": "",
+                                                                                    "id": "NTIPSectionsinRepeat",
+                                                                                    "uuid": "f79d272a-936b-436d-f09d-fe5cf258032e"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPQuestionType",
+                                                                                    "uuid": "NTIPQuestionType"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "search": {
+                                                                                    "version": "",
+                                                                                    "id": "NTIPFindAssessmentUnitsTestExam",
+                                                                                    "uuid": "2b3c12f7-d82b-4b2a-f8aa-507bd375f973"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "global": {
+                                                                                    "version": "1",
+                                                                                    "id": "NTIPIsPrepType",
+                                                                                    "uuid": "NTIPIsPrepType"
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "search": {
+                                                                                    "version": "",
+                                                                                    "id": "NTIPFindPrepTasks",
+                                                                                    "uuid": "cfc14bc9-d54d-44f9-b96c-53e177aca890"
+                                                                                }
+                                                                            }
+                                                                        ],
+                                                                        "channels": [
+                                                                            "config_a_c5d4b0b9-2fc3-4259-96a5-95c8fb232f88"
+                                                                        ],
+                                                                        "version": "1",
+                                                                        "languages": [],
+                                                                        "subscription": "community",
+                                                                        "roles": [
+                                                                            {
+                                                                                "name": "Course verifier",
+                                                                                "type": "adoption",
+                                                                                "id": "CourseVerifier"
+                                                                            },
+                                                                            {
+                                                                                "name": "Course configurator",
+                                                                                "type": "adoption",
+                                                                                "id": "CourseConfigurator"
+                                                                            }
+                                                                        ]
+                                                                    }
+```
 
 [How to automatically start the workflow when the user clicks the profile creation button](https://github.com/kwantu/platformconfiguration/wiki/How-to-automatically-start-the-workflow-when-the-user-clicks-the-profile-creation-button)
 
