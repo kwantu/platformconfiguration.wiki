@@ -45,4 +45,4 @@ The purpose of this page is to provide context for the app config file or [Appli
 
 **A process diagram from Willem the chief architect and concept originator.**
 
-![Willems App Config diagram](https://github.com/kwantu/platformconfiguration/blob/master/Willems%20App%20Config%20diagram.jpg)
+![Willems App Config diagram landscape](https://github.com/kwantu/platformconfiguration/blob/master/Willems%20App%20Config%20diagram%20landscape.jpg)
