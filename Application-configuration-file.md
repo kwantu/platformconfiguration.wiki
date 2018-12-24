@@ -4,13 +4,7 @@ Created by Rob Worthington, last modified on Sep 17, 2018 copied from Kwantu Wik
 
 This page describes an app configuration file. 
 * There is a JSON [code example below](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file/_edit#code-example). 
-* a [table of parameters](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file/_edit#table-of-parameters) in the following section. and 
-* A process diagram from Willem the chief architect and concept originator.
-
-
-### Configuration process steps
-
-![Willems App Config diagram](https://github.com/kwantu/platformconfiguration/blob/master/Willems%20App%20Config%20diagram.jpg)
+* a [table of parameters](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file/_edit#table-of-parameters) in the following section. 
 
 
 ### Table of parameters
