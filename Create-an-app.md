@@ -1,6 +1,8 @@
-This page describes the process of completing the structures required in the app config file ([Application configuration file](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file)) as part of the [Kwantu platform application development process User Guide](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-application-development-process-User-Guide). This page provides the context for the creating app config file.
+This page describes the files of the environment of an app as a prerequisite to understanding the app config file ([Application configuration file](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file)) as a component-page of the [Kwantu platform application development process User Guide](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-application-development-process-User-Guide). This page provides some context for creating the app config file.
 
 ***
+
+The important insight to take with you from this page is that all configurations and instances of configurations are uniquely identified in the Kwantu platform. The two vitally important identifiers mentioned here are the `**UUID**` and the `**setID**`. These identifiers are used to link the configuration files and the data instances of SDO (data objects) together in an app. An app is a workflow liked together with SDO (data objects).
 
 The following diagrams explain the context of the app config file and how it is used by the Kwantu platform administrators of a Kwantu platform community when an app is adopted by the community.
 
