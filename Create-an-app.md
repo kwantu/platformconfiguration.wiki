@@ -43,6 +43,15 @@ The purpose of this page is to provide context for the app config file or [Appli
 
 ### Configuration process steps
 
-**A process diagram from Willem the chief architect and concept originator.**
+**A process diagram for **creating an app** from Willem the chief architect and concept originator.**
 
 ![Willems App Config diagram landscape](https://github.com/kwantu/platformconfiguration/blob/master/Willems%20App%20Config%20diagram%20landscape.jpg)
+
+The steps in this chart represent the recommended sequence required for putting the set of configuration files required to define an app, into the Config DB and are as follows:
+1. Define SDOs with Viud. (Configure or else use what is there)
+1. Create the app UUID.
+1. Create app config file: URL to app config file; mapping: (SDO's; Taxonomies; and Searches).
+1. Define Permission and Roles.
+1. Define workflow; Create references to: (The SDO; and the views of the SDO)
+1. Workflow will use Roles
+1. Define notifications, which are the mechanism by which users are informed of an action that is required from them.
