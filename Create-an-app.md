@@ -40,3 +40,9 @@ Notice that on the left hand side of this diagram there is a brown dividing line
 To the left of the app config brown rectangle is another green rectangle labelled Root app configuration profile. 
 
 The purpose of this page is to provide context for the app config file or [Application configuration file](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file), which we will explore in more detail on [it's own page](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file).
+
+### Configuration process steps
+
+**A process diagram from Willem the chief architect and concept originator.**
+
+![Willems App Config diagram](https://github.com/kwantu/platformconfiguration/blob/master/Willems%20App%20Config%20diagram.jpg)
