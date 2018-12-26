@@ -1,6 +1,6 @@
 # Introduction
 
-**NOTE!** An **indicator**; an **SDO**; a **DO**; a **data object** and a **Set Id** are all the same thing. 
+**NOTE!** An **indicator**; an **SDO**; a **DO**; a **data object** and a **Set Id** all refer to the same thing. 
 
 Data objects are a way of defining (planning or monitoring) data in a standardised and re-usable way. DOs differ from other approaches to developing data standards in four key ways:
 
