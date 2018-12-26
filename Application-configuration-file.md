@@ -25,16 +25,16 @@ The application config file defines the following parameters for each applicatio
 |11| `profileSettings` | Is at the same level as permissions. The profile settings section contains some **on/off** control parameters like: <br> `"apex": {`, <br> `"profile": {`, <br> `"subprofiles": {` <br> and an array of tabs, eg.: `"tab": [`. Definitions for the apex, profile and sub profile, including default names and translations for labels. An example from the code below looks like this: `"profileSettings": {`
 |12| <ul><li> `apex` | The `apex` is the **level** of the adoption profile and the profile level below **apex** is the **instance** level. An example from the code below looks like this: `"apex": {`. It contains a simple JSON object, eg.: `"available": true` or `"available": false`, which is the same as having no such entry. |
 |13| <ul><li> `profile` | Profiles are created by users in the `apex` level. An example from the code below looks like this: `"profile": {` |
-|14| <ul><li> `subprofiles` | A subprofile is a category of possibilities, like for example: _a locality category with a list of locations in it_. A profile category can have its own workflows associated with it. Inside the subprofile category is a workflow category, which is a single workflow which forms the third layer of depth in the hierarchy of profile; subprofile and workflow-category. An example from the code below looks like this: `"subprofiles": {` |
-|15| <ul><li> `tab` | An example from the code below looks like this: ``
-|15| `categories` | An example from the code below looks like this: ``
-|16| `` | An example from the code below looks like this: `` |
-|17| `` | An example from the code below looks like this: `` |
-|18| `` | An example from the code below looks like this: `` |
-|19| `` | An example from the code below looks like this: `` |
-|20| `` | An example from the code below looks like this: `` |
-|9| `` | An example from the code below looks like this: `` |
-|9| `` | An example from the code below looks like this: `` |
+|14| <ul><li> `subprofiles` | A subprofile is a category of possibilities, like for example: _a locality category with a list of locations in it_. A profile category can have its own workflows associated with it. Inside the subprofile category is a workflow category, which is a single workflow which forms the third layer of depth in the hierarchy of profile; subprofile and workflow-category. An example from the code below looks like this: `"subprofiles": {` <br> <br> subprofiles have a number of entries nested within them. They are: <br> `"available": true` <br> `"categories": [`|
+|15| `categories` | Categories is a JSON array of 4 complex objects, surrounded by `[` `]` square brackets inside of `subprofile`. Those objects are as follows: <br> `"label": {` _A natural language button instruction_ <br> `"okLabel": {` _a natural language button instruction_ <br> `"cancelLabel": {` _A natural language button description_ <br> `"subprofileLevel": true,` _Indicates whether this `category` is at the sub profile level or not_ <br> `"profileLevel": true` _Indicates whether this `category` is at the profile level or not_ <br> An example from the code below looks like this: `"categories": [`
+|16| <ul><li> `tab` | A `tab` is a JSON array of single complex objects each containing the following three objects: <br> "default" which can be `true` or `false`<br> `"label`" which has font size and language entries for each language of the user community <br> `"id"` which is a unique word in the config file. <br> . An example from the code below looks like this: `"tab": [`|
+|1| `` | An example from the code below looks like this: `` |
+|1| `` | An example from the code below looks like this: `` |
+|1| `` | An example from the code below looks like this: `` |
+|1| `` | An example from the code below looks like this: `` |
+|2| `` | An example from the code below looks like this: `` |
+|2| `` | An example from the code below looks like this: `` |
+|2| `` | An example from the code below looks like this: `` |
 |9| `` | An example from the code below looks like this: `` |
 |9| `` | An example from the code below looks like this: `` |
 |9| `` | An example from the code below looks like this: `` |
