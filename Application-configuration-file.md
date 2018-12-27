@@ -107,10 +107,10 @@ Each `module` is nested inside of the `permissions` JSON object and is associate
 * `"module": "Linkages",`
 * `"module": "Subprofile",` <br> **Note** that the list above is the complete list of possible modules.
 
-**elements** 
-The `elements` JSON object occurs once is inside each `module` JSON object. The `elements` JSON object is an array  between square brackets `[`  `]`.  Nested inside of the `elements` JSON object array are user interface **widget**s. Widget array entries appear inside of curly braces like `{...},` and consist of two JSON objects: 
+**elements** <br> 
+The `elements` JSON object occurs once is inside each `module` JSON object. The `elements` JSON object is an array  between square brackets `[{...},{...},...]`.  Nested inside of the `elements` JSON object array are user interface **widget**s. Widget array entries appear inside of curly braces like `{...},` and consist of two JSON objects: 
 1. one simple JSON object like for example: `"list": "Instances"` ; and 
-1. another JSON object called `"actions": {...}`, as can be seen in the code example below.  
+1. another JSON object called `"actions": {...}`, as can be seen in Code example 4 below.  
 Notice that this pair of entries is not in any specific order nor do they need to be, though sticking to a convention makes it easy to read, debug and maintain.
 
 The widget JSON object has an appropriate user defined  `"description"` in quotes and it may only be one of the following list of widgets:
@@ -131,7 +131,7 @@ Users are assigned roles that govern what permissions are granted in the functio
 * `"modify": [...]` <rob> ?
 Notice that in the example at the bottom of this page, each of the `"actions"` is followed immediately by a JSON array of **user roles** which indicates which roles may perform the action.  A user who does not have the role may not perform the action and therefore will not even see the widget on screen. See code example 3:
 
-Code example 3:
+**Code example 3:**
 ```javascript
 [
     "Projectcreator",
@@ -139,6 +139,279 @@ Code example 3:
 ]
 ```
 
+**Code example 4:**
+```javascript
+    "permissions": [
+        {
+            "module": "Profile",
+            "elements": [
+                {
+                    "page": "ProfileDetails",
+                    "actions": {
+                        "add": [
+                            "Projectcreator",
+                            "Administrator"
+                        ],
+                        "view": [
+                            "*"
+                        ],
+                        "delete": [
+                            "Projectcreator",
+                            "Administrator"
+                        ]
+                    }
+                },
+                {
+                    "list": "Instances",
+                    "actions": {
+                        "add": [
+                            "Projectcreator",
+                            "Administrator"
+                        ],
+                        "view": [
+                            "*"
+                        ],
+                        "delete": [
+                            "Administrator",
+                            "Projectcreator"
+                        ]
+                    }
+                },
+                {
+                    "box": "GeneralDetails",
+                    "actions": {
+                        "view": [
+                            "*"
+                        ]
+                    }
+                },
+                {
+                    "box": "MemberDetails",
+                    "actions": {
+                        "add": [
+                            "Administrator",
+                            "Projectcreator",
+                            "Capturer"
+                        ],
+                        "view": [
+                            "*"
+                        ],
+                        "delete": [
+                            "Administrator",
+                            "Projectcreator",
+                            "Capturer"
+                        ]
+                    }
+                },
+                {
+                    "box": "Instruction",
+                    "actions": {
+                        "add": [
+                            "Projectcreator"
+                        ],
+                        "view": [
+                            "Projectauthoriser",
+                            "Authoriser",
+                            "Capturer",
+                            "Projectcreator",
+                            "Monitor"
+                        ]
+                    }
+                },
+                {
+                    "box": "Linkages",
+                    "actions": {
+                        "view": [
+                            "Projectauthoriser",
+                            "Authoriser",
+                            "Capturer",
+                            "Projectcreator",
+                            "Monitor"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "module": "Application",
+            "elements": [
+                {
+                    "box": "MemberDetails",
+                    "actions": {
+                        "add": [
+                            "Administrator",
+                            "Projectcreator"
+                        ],
+                        "view": [
+                            "Projectcreator",
+                            "Projectauthoriser",
+                            "Administrator",
+                            "Monitor"
+                        ],
+                        "delete": [
+                            "Administrator",
+                            "Projectcreator"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "module": "System",
+            "elements": [
+                {
+                    "actions": {
+                        "view": [
+                        ]
+                    },
+                    "menu": "Settings"
+                },
+                {
+                    "actions": {
+                        "view": [
+                        ]
+                    },
+                    "menu": "CommunityRoles"
+                }
+            ]
+        },
+        {
+            "module": "Workflow",
+            "elements": [
+                {
+                    "page": "WorkflowDetails",
+                    "actions": {
+                        "view": [
+                            "*"
+                        ]
+                    }
+                },
+                {
+                    "process": "KMcreateUserlist",
+                    "actions": {
+                        "add": [
+                            "Owner",
+                            "Projectcreator",
+                            "Administrator"
+                        ],
+                        "view": [
+                            "*"
+                        ],
+                        "edit": [
+                            "Projectcreator"
+                        ]
+                    }
+                },
+                {
+                    "process": "spProfileRegistration",
+                    "actions": {
+                        "add": [
+                            "Owner",
+                            "Projectcreator",
+                            "Administrator"
+                        ],
+                        "view": [
+                            "*"
+                        ],
+                        "edit": [
+                        ]
+                    }
+                },
+                {
+                    "process": "spDocCategory",
+                    "actions": {
+                        "add": [
+                            "Capturer",
+                            "Projectcreator"
+                        ],
+                        "view": [
+                            "*"
+                        ],
+                        "edit": [
+                            "Projectcreator",
+                            "Capturer"
+                        ],
+                        "delete": [
+                            "Projectcreator"
+                        ]
+                    }
+                },
+                {
+                    "box": "reassign",
+                    "actions": {
+                        "view": [
+                            "Administrator",
+                            "Projectcreator"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "module": "Indicator",
+            "elements": [
+                {
+                    "page": "Registry",
+                    "actions": {
+                        "view": [
+                            "*"
+                        ]
+                    }
+                },
+                {
+                    "indicator": "*",
+                    "actions": {
+                        "add": [
+                        ],
+                        "view": [
+                            "*"
+                        ],
+                        "edit": [
+                        ]
+                    }
+                },
+                {
+                    "indicator": "appProfile",
+                    "actions": {
+                        "view": [
+                        ],
+                        "edit": [
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "module": "Linkages",
+            "elements": [
+                {
+                    "page": "ProfileLinkages",
+                    "actions": {
+                        "view": [
+                            "*"
+                        ]
+                    }
+                },
+                {
+                    "box": "Linkages",
+                    "actions": {
+                        "add": [
+                            "Owner",
+                            "Authoriser",
+                            "Capturer",
+                            "Projectcreator",
+                            "Projectauthoriser",
+                            "Monitor"
+                        ],
+                        "view": [
+                            "*"
+                        ]
+                    }
+                }
+            ]
+        }
+    ],
+```
 
 ### Profile Settings for Apex, Profile and sub-profile level settings
 | # | Attribute | Description and effect in the app|
@@ -147,7 +420,7 @@ Code example 3:
 
 Profile Settings is a JSON object which contains four attributes to manage the application navigation as in the example below.
 
-Code example 4:
+**Code example 5:**
 ```javascript
 "profileSettings": {
     "apex": {...},
@@ -294,9 +567,9 @@ in the `apex` level. An example from the code below looks like this:  <br> `"pro
 
 ***
 
-### Code example complete:
+### Complete code example :
 
-**The following file shows an example of the app config. file of the knowledge management app**
+**The following file shows an example of the app config. file of the knowledge management app, but has been augmented with code snippets from the course management app because the former does not provide such examples. Thus this file can not actually be used. **
 ```javascript
 {
     "_id": "applicationConfig_c5d4b0b9-2fc3-4259-96a5-95c8fb232f88:1",
