@@ -7,7 +7,7 @@ There is a JSON [code example below](https://github.com/kwantu/platformconfigura
 ## Configuring an application
 
 This page describes an app configuration file contents and how the contents configures an app.  The application config file defines attributes for each application. There are 16 JSON objects in the root of the configuration file. This page has grouped them into the following main sections:
-* [General attributes that define the app uniquely](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file#general-attributes)
+* [General attributes which define the app uniquely](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file#general-attributes)
 * [Indicators which reference "data objects" in the Data Object Registry](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file#list-of-data-objects)
 * [Roles that users may have when using the app](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file#roles-that-users-may-have-when-using-the-app)
 * [Permissions which provide fine grained control over the user interface and the functionality available to each role](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file#permissions-provide-fine-grained-control-over-access)
