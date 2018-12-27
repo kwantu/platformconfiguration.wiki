@@ -95,25 +95,59 @@ Code example 2:
 |--:| --------- | -------------------------------- |
 |9.0| `permissions` | See below |
 
-Permissions for the app consist of one or more `modules`.  Inside of the `modules` JSON object, all the "User Interface widgets" are linked with permissions that determine which role can perform specific functionality. The permissions JSON object contains the following "module JSON objects":
+Permissions for the app consist of one or more `modules`.  Inside of the `modules` JSON object, all the required "User Interface widgets" needed in the app are linked with permissions that determine which role can perform specific functionality. The following collapsed code reveals the structure:
 
-**Module**
-Each `module` is nested inside of the `permissions` JSON object and is associated with an array of JSON object `elements`. The example file below has 5 modules, which are as follows:
+**Code structure example:**
+```javascript
+"permissions": {
+    "module": "moduledescription",
+        "elements": [{
+            "widget": "widgetdescription",
+            "actions": {
+                "add": [
+                     "Projectcreator",
+                     "Administrator",
+                      ... ,
+                     "Role-N",
+                 ],
+                 "view": [
+                      "*"
+                 ],
+                 "delete": [
+                     "Projectcreator",
+                     "Administrator",
+                      ... ,
+                     "Role-N",
+                 ]
+            }
+        },{...}...],
+    "module": "description" {...},
+    "module": "description" {...},
+     ... ,
+    "module": "description" {...}]
+}
+```
+Notice in the `view` action above that the list of roles are represented by **"*"** which means "all roles".
+
+The `permissions` JSON object contains the following possible list of `module` JSON objects:
+
+**Available modules**
+Each `module` is nested inside of the `permissions` JSON object and is paired with an 'array JSON object' called `elements`. The 7 possible modules are as follows:
 * `"module": "Profile",`
 * `"module": "Application",`
 * `"module": "System",`
 * `"module": "Workflow",`
 * `"module": "Indicator",`
 * `"module": "Linkages",`
-* `"module": "Subprofile",` <br> **Note** that the list above is the complete list of possible modules.
+* `"module": "Subprofile",` <br> **Note** that the list above is the complete list of possible modules. <rob> ?
 
 **elements** <br> 
-The `elements` JSON object occurs once is inside each `module` JSON object. The `elements` JSON object is an array  between square brackets `[{...},{...},...]`.  Nested inside of the `elements` JSON object array are user interface **widget**s. Widget array entries appear inside of curly braces like `{...},` and consist of two JSON objects: 
-1. one simple JSON object like for example: `"list": "Instances"` ; and 
-1. another JSON object called `"actions": {...}`, as can be seen in Code example 4 below.  
-Notice that this pair of entries is not in any specific order nor do they need to be, though sticking to a convention makes it easy to read, debug and maintain.
+The `elements` JSON array object occurs once inside each `module` JSON object. The `elements` JSON array object is an array  between square brackets `[{...},{...},...]`.  Nested inside of the `elements` JSON array object are user interface **widget**s. Widget array entries appear inside of curly braces like `{...},` and consist of pairs of JSON objects: 
+1. A simple JSON object like for example: `"list": "Instances"` identifying the user interface **Widget** to instantiate; and 
+1. Another JSON object called `"actions": {...}`, defining what the Widget can do, as can be seen in Code example 4 below.  
+Notice that this pair of JSON objects is not in any specific order, nor do they need to be, though sticking to a convention makes it easier to read, understand, debug and maintain.
 
-The widget JSON object has an appropriate user defined  `"description"` in quotes and it may only be one of the following list of widgets:
+The UI **Widget** JSON object has an appropriate user defined  `"description"` in quotes and it may only be one of the following list of widgets:
 * page
 * process
 * box
