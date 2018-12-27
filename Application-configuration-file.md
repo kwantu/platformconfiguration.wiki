@@ -32,18 +32,9 @@ The application config file defines the following parameters for each applicatio
 |11.0| `taxonomies` | These are the `taxonomies` used in the app, their IDs and UUIDs, linked via a comma separated JSON array. |
 |12.0| `channels` | The revision number, which is used to differentiate this file from any other version of this file. An example from the code below looks like this: `    "channels": [` <br> `        "config_a_fa8644f6-0aef-415c-9e84-1cd4902447e3"` <br> `    ],`|
 |13.0| `version` | The version of this app, which increments every time new fuctionality is completed and is ready to be released. An example from the code below looks like this: `"version": "2",` |
-|14.0| `languages` | An example from the code below looks like this: `"languages": [` <br> `    ],` |
+|14.0| `languages` | Languages in which the app is availableAn example from the code below looks like this: `"languages": [` <br> `    ],` |
 |15.0| `subscription` | An example from the code below looks like this: `"subscription": "community"` |
-|16.0| `roles` | The roles of the "community" that has adopted the app. The roles JSON object is an array of any number of objects, each with 3 simple objects nested inside of it.  An example from the code below looks like this: <br> `        {` <br> `            "name": "Knowledge manager",` <br> `            "type": "adoption",` <br> `            "id": "Projectcreator"` <br> `        },` |
-
-|2| `` | An example from the code below looks like this: `` |
-|2| `` | An example from the code below looks like this: `` |
-|9| `` | An example from the code below looks like this: `` |
-|9| `` | An example from the code below looks like this: `` |
-|9| `` | An example from the code below looks like this: `` |
-
-|0| `languages` | Languages in which the app is available |
-|0| `roles` | The roles used in the app and their levels |
+|16.0| `roles` | The roles used in the app and their levels. The roles of the "community" that has adopted the app. The roles JSON object is an array of any number of objects, each with 3 simple objects nested inside of it.  An example from the code below looks like this: <br> `        {` <br> `            "name": "Knowledge manager",` _The role name._<br> `            "type": "adoption",` _The role type._<br> `            "id": "Projectcreator"` _The role identifier which must be unique in this file._<br> `        },` <br> This is just a list of key-value pairs  |
 
 ### Code example:
 
