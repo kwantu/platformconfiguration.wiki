@@ -62,7 +62,12 @@ The application config file lists the indicators from the Data Object Registry t
 |--:| --------- | -------------------------------- |
 |16.0| `roles` | See below as follows |
 
-Roles refers to the roles used in an app and the roles' levels of access. The roles of the "community" that has adopted the app. The roles JSON object is an array of any number of objects, each with 3 simple objects nested inside of it.   <br> `        {` <br> `            "name": "Knowledge manager",` _The role name._<br> `            "type": "adoption",` _The role type._<br> `            "id": "Projectcreator"` _The role identifier which must be unique in this file._<br> `        },` <br> This is just a list of key-value pairs.
+Roles refers to the roles used in an app and levels of access of each role. They are the roles of the "community" that has adopted the app. The roles JSON object is an array of any number of JSON objects, each with 3 JSON objects nested inside of it:
+* name : The name of the role which is a natural language string of characters.
+* type : The role type, which can be "adoption" or <rob>.
+* id : The role identifier which must be unique in this file, like "Projectcreator".
+
+This is just a list of key-value pairs.
 
 Code example 2:
 ```javascript
@@ -97,7 +102,9 @@ Code example 2:
 |--:| --------- | -------------------------------- |
 |10.0| `profileSettings` | see below as follows |
 
-Profile Settings is a JSON object which contains four attributes to manage the application navigation as in the example below:
+Profile Settings is a JSON object which contains four attributes to manage the application navigation as in the example below.
+
+Code example 4:
 ```javascript
 "profileSettings": {
     "apex": {...},
@@ -128,7 +135,7 @@ in the `apex` level. An example from the code below looks like this:  <br> `"pro
 * `categories` : Categories is a JSON array of 4 "_complex objects_", surrounded by `[` `]` square brackets inside of `subprofile`. Those objects are as follows: <br> `"label": {` _A natural language button lable_ <br> `"okLabel": {` _a natural language button instruction_ <br> `"cancelLabel": {` _A natural language button description_ <br> `"subprofileLevel": true,` _Indicates whether this `category` is at the sub profile level or not_ <br> `"profileLevel": true` _Indicates whether this `category` is at the profile level or not_ <br> An example from the code below looks like this: <br>  `"categories": [`
 * `tab` : A `tab` is a JSON array of single JSON objects, each containing the following three JSON objects: <br> `"default"` which can be `true` or `false`<br> `"label`" which has a JSON object called `"i18n"` and language entries for each language of the user community <br> `"id"` which is a unique word in the config file. <br> See example as follows: 
 
-**Code example 3:**
+**Code example 5:**
 ```javascript
     "profileSettings": {
       "listWorkflows": [
@@ -244,7 +251,7 @@ in the `apex` level. An example from the code below looks like this:  <br> `"pro
 
 ***
 
-### Complete code example
+### Code example complete:
 
 **The following file shows an example of the app config. file of the knowledge management app**
 ```javascript
