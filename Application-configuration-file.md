@@ -1,38 +1,44 @@
 Created by Rob Worthington, last modified on Sep 17, 2018 copied from Kwantu Wiki on 2018-12-10.
+ 
+There is a JSON [code example below](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file/_edit#code-example). In order to understand it, it's worth knowing that `JSON` files contain `JSON objects` nested inside of `JSON objects` in an inverted hierarchical tree structure. The order in which `JSON objects` at the same nested level appear does not matter.
 
 ***
 
 ## Configuring an application
-This page describes an app configuration file and how it is used to configure an app.
- 
-* There is a JSON [code example below](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file/_edit#code-example). In order to understand it, it's worth knowing that `JSON` files contain `JSON objects` nested inside of `JSON objects` in an inverted tree hierarchical structure.
-* a [table of parameters](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file/_edit#table-of-parameters) in the following section. 
 
-The application config file defines the following attributes for each application. The document covers the following main sections:
-* General attributes that defines the app uniquely
-* Indicators that references the data objects from the Data Object Registry
-* Roles that may be used in the app are defined
-* Permissions system allows fine grained control over the user interface and the functionality available to each role
-* Apex, Profile and sub-profile level settings defining how profiles and sub-profiles are created, and defining the framework for the work flow at each level. This defines the navigation within the app, and between levels in the app.
+This page describes an app configuration file contents and how the contents configures an app.  The application config file defines attributes for each application. There are 16 JSON objects in the root of the configuration file. This page covers has grouped them into the following main sections:
+* General attributes that define the app uniquely
+* Indicators which reference "data objects" in the Data Object Registry
+* Roles that users may have when using the app
+* Permissions which provide fine grained control over the user interface and the functionality available to each role
+* Apex, Profile and sub-profile level settings, which define: how profiles and sub-profiles are created, and the framework for the work flow at each of these levels, which defines the navigation within the app, and between these levels in the app.
 
 ### General attributes
 
-
-| # | Parameter | Significance |
-|--:| --------- | ------------ |
+| # | Attribute | Description and effect in the app|
+|--:| --------- | -------------------------------- |
 |1.0| `_id` | The application ID is a unique identity assigned to the app. The app id is created in the **root community** when the developer creates an instance of a **new** app. Unit the app to do this is complete, it must be done manually by editing the root community profile. Example from code below: <br> `"_id": "applicationConfig_c5d4b0b9-2fc3-4259-96a5-95c8fb232f88:1",` |
 |2.0| `_rev` | The application channel, which is used to tag any other config files associated with this app. In our example file below we see the entry: <br> `"_rev": "9-2560beb98c5b9575c6f93e7a60a2e9f8",`.|
+|3.0| `migrationId` | The migration Id is at the same level as permissions. It is always unique and changes every time a config file is released into production.  the migration Id is available immediately when the migration is done and it must be copied into the local version of the config file from the REST Services client. An example from the code below looks like this: `"migrationId": "77d1885b-ac0b-440e-8754-5266a0071b83",`|
+|4.0| `name` | The app name. Is at the same level as permissions. This is a name for the app displayed in the app. An example from the code below looks like this: `"name": "DESTEA Project Tracking",` |
+|5.0| `applicationId` | Is at the same level as permissions. This is a unique identifier of the app. An example from the code below looks like this: `"applicationId": "fa8644f6-0aef-415c-9e84-1cd4902447e3",
+|6.0| `profileCreationLabel` | Is at the same level as permissions. This is a label which will be displayed in the app on the button to create an new instance of a data object. An example from the code below looks like this: `"profileCreationLabel": "add new",` |
+|7.0| `subscription` | An example from the code below looks like this: `"subscription": "community"` |
 
 
 ### List of data objects
+| # | Attribute | Description and effect in the app|
+|--:| --------- | -------------------------------- |
+|8.0| `indicators` | see as follows |
 
 The application config file lists the indicators from the Data Object Registry that will be used in this app. In the app config file, the tag `indicators` is an array of data object references. Each "data object reference" in the array is a JSON object with 5 tags:
 * setId : This is the unique reference to the data object in the Data Object Registry
 * version : The data object version number that is included in this app
-* cardinality: This may have .... value of single/multiple. If the object cardinality is "single" then that data object may only be instantiated once per profile or sub-profile category instance. This means that if the workflow edits the data object multiple times, then only one data object will be created. If the data object cardinality is multiple then each new new workflow that updates the data object will create a new instance.
-* name : This is a descriptive name for the data object, as required for this app. It may vary from app to app.
-* desc : A description of the data object for reference purposes.
+* cardinality: This may have the value of "single" or "multiple". If the data object cardinality is "single", then that data object may only be instantiated once per ("profile" or "sub-profile category") instance. This effect is that if the workflow edits the data object repeatedly, then only a single data object will result. If the data object cardinality is "multiple" then each new new workflow that updates the data object will create a new instance of that data object.
+* name : This is a descriptive name for the data object, as as it will be known in this particular app. It may vary from app to app.
+* desc : A description of the data object for reference purposes in the context of this particular app.
 
+**Code example 1:**
 ```javascript
     "indicators": [
         {
@@ -52,32 +58,132 @@ The application config file lists the indicators from the Data Object Registry t
 ]
 ```
 
-| # | Parameter | Significance |
-|--:| --------- | ------------ |
-|3.0| `indicators` | An **indicator**; an **SDO**; a **DO**; **data objects** and a **Set Id** are all the same thing. Indicators is a array of JSON objects. Each ojbect , all containing exactly 4 attributes. This array of object entries is the **list of data objects** which the app will need to function. It is a set of links to DO config files that must be included in the "build" at transform-time. Example contents of one indicator:   There can be one or many SDOs listed under the `indicators` parameter. |
+| # | Attribute | Description and effect in the app|
+|--:| --------- | -------------------------------- |
+|9.0| `permissions` | Permissions for the app consist of one or more `modules`.  Inside of the `modules` element, all the User Interface widgets are linked with permissions to determine which role can perform specific functionality. |
+|9.1| `module` | Each `module` is associated with an array of `elements` which begins at the same level as `module`, both of which are nested inside of `permissions`. The example file below has 5 modules, which are as follows:<ul> <li> `"module": "Profile",` <li> `"module": "Application",` <li> `"module": "System",` <li> `"module": "Workflow",` <li> `"module": "Indicator",` <li> `"module": "Linkages"`,  <br> **Note** that there is a finite number of models, each with its own unique name. This includes the list above plus this additional module <br> <li> `"module": "Subprofile",` |
+|9.2| `elements`| The `elements` "_complex JSON object_" is at the same level as `module`, which is inside `permissions`. The `elements` object is an array of **widgets**, each represented by a "_complex JSON object_" between square brackets `[`  `]` and nested inside of the `elements` object. Each of these **widget** array entries appears inside of its own curly braces `{` `}` separated by commas `,` and consists of one simple object like for example: `"list": "Instances"` and one "_complex object_", as can be seen in the code example below.  Notice that this pair of entries is not in any specific order nor do they need to be..., though sticking to a convention makes it easy to read, debug and maintain. <br> <br> The  `"actions": {` entry, is mandatory for each pair in the array and `"name"` of the module determines what must be inside the `"actions": {` object. For this reason the convention is to precede the `"actions": {` with the widget entry, which looks like this `"list": "Instances"`. <br> <br> The purpose of this section is to specify one, any, or all of the following list of `"actions"` for each widget, the absence of which implies: that "verb" is not available in the widget: <ul><li> `"add": [` <li> `"view": [` <li> `"delete": [` <br> Notice that in the example below, each of the `"actions"` is followed immediately by a JSON array of **user roles**, like for example: <br> `[`  <br> `"Projectcreator",` <br>  `"Administrator"` <br> `]`  . Users are assigned roles govern what permissions are granted in the functionality level. |
 
-|4.0| `permissions` | Permissions for the app consist of one or more `modules`.  Inside of the `modules` element, all the User Interface widgets are linked with permissions to determine which role can perform specific functionality. |
-|4.1| `module` | Each `module` is associated with an array of `elements` which begins at the same level as `module`, both of which are nested inside of `permissions`. The example file below has 5 modules, which are as follows:<ul> <li> `"module": "Profile",` <li> `"module": "Application",` <li> `"module": "System",` <li> `"module": "Workflow",` <li> `"module": "Indicator",` <li> `"module": "Linkages"`,  <br> **Note** that there is a finite number of models, each with its own unique name. This includes the list above plus this additional module <br> <li> `"module": "Subprofile",` |
-|4.2| `elements`| The `elements` "_complex JSON object_" is at the same level as `module`, which is inside `permissions`. The `elements` object is an array of **widgets**, each represented by a "_complex JSON object_" between square brackets `[`  `]` and nested inside of the `elements` object. Each of these **widget** array entries appears inside of its own curly braces `{` `}` separated by commas `,` and consists of one simple object like for example: `"list": "Instances"` and one "_complex object_", as can be seen in the code example below.  Notice that this pair of entries is not in any specific order nor do they need to be..., though sticking to a convention makes it easy to read, debug and maintain. <br> <br> The  `"actions": {` entry, is mandatory for each pair in the array and `"name"` of the module determines what must be inside the `"actions": {` object. For this reason the convention is to precede the `"actions": {` with the widget entry, which looks like this `"list": "Instances"`. <br> <br> The purpose of this section is to specify one, any, or all of the following list of `"actions"` for each widget, the absence of which implies: that "verb" is not available in the widget: <ul><li> `"add": [` <li> `"view": [` <li> `"delete": [` <br> Notice that in the example below, each of the `"actions"` is followed immediately by a JSON array of **user roles**, like for example: <br> `[`  <br> `"Projectcreator",` <br>  `"Administrator"` <br> `]`  . Users are assigned roles govern what permissions are granted in the functionality level. |
-|5.0| `migrationId` | The migration Id is at the same level as permissions. It is always unique and changes every time a config file is released into production.  the migration Id is available immediately when the migration is done and it must be copied into the local version of the config file from the REST Services client. An example from the code below looks like this: `"migrationId": "77d1885b-ac0b-440e-8754-5266a0071b83",`|
-|6.0| `name` | The app name. Is at the same level as permissions. This is a name for the app displayed in the app. An example from the code below looks like this: `"name": "DESTEA Project Tracking",` |
-|7.0| `applicationId` | Is at the same level as permissions. This is a unique identifier of the app. An example from the code below looks like this: `"applicationId": "fa8644f6-0aef-415c-9e84-1cd4902447e3",
-|8.0| `profileCreationLabel` | Is at the same level as permissions. This is a label which will be displayed in the app on the button to create an new instance of a data object. An example from the code below looks like this: `"profileCreationLabel": "add new",`
-|9.0| `profileSettings` | Is at the same level as permissions. The profile settings section contains some **on/off** control parameters like: <br> `"apex": {`, <br> `"profile": {`, <br> `"subprofiles": {` <br> and an array of tabs, eg.: `"tab": [`. Definitions for the apex, profile and sub profile, including default names and translations for labels. An example from the code below looks like this: `"profileSettings": {`
-|9.1| <ul><li> `apex` | The `apex` is the **level** of the adoption profile and the profile level below **apex** is the **instance** level. An example from the code below looks like this: `"apex": {`. It contains a simple JSON object, eg.: `"available": true` or `"available": false`, which is the same as having no such entry. |
-|9.2| <ul><li> `profile` | Profiles are created by users in the `apex` level. An example from the code below looks like this: `"profile": {` |
-|9.3| <ul><li> `subprofiles` | A subprofile is a category of possibilities, like for example: _a locality category with a list of locations in it_. A profile category can have its own workflows associated with it. Inside the subprofile category is a workflow category, which is a single workflow which forms the third layer of depth in the hierarchy of profile; subprofile and workflow-category. An example from the code below looks like this: `"subprofiles": {` <br> <br> subprofiles have 2 objects nested within them. They are: <br> `"available": true` <br> `"categories": [`|
-|9.4| `categories` | Categories is a JSON array of 4 "_complex objects_", surrounded by `[` `]` square brackets inside of `subprofile`. Those objects are as follows: <br> `"label": {` _A natural language button lable_ <br> `"okLabel": {` _a natural language button instruction_ <br> `"cancelLabel": {` _A natural language button description_ <br> `"subprofileLevel": true,` _Indicates whether this `category` is at the sub profile level or not_ <br> `"profileLevel": true` _Indicates whether this `category` is at the profile level or not_ <br> An example from the code below looks like this: `"categories": [`
-|9.5| <ul><li> `tab` | A `tab` is a JSON array of single "_complex objects_", each containing the following three objects: <br> `"default"` which can be `true` or `false`<br> `"label`" which has font size and language entries for each language of the user community <br> `"id"` which is a unique word in the config file. <br> . An example from the code below looks like this: `"tab": [` <br>`            { `<br>`                "default": true, `<br>`                "label": { `<br>`                    "i18n": { ` <br> `                        "en": "Roles" ` <br> `                    } `<br>`                }, `<br>`                "id": "details" _note that the id must be unique on the Kwantu platform instance_`<br>`            }, `<br> |
-|10.0| `childApps` | Other apps which will be linked to this one. The parent app links to the child apps via a JSON array of `app id`s, like the one at the top of this list numbered _1.0_, all listed beneath each other and comma separated.|
-|11.0| `taxonomies` | These are the `taxonomies` used in the app, their IDs and UUIDs, linked via a comma separated JSON array. |
-|12.0| `channels` | The revision number, which is used to differentiate this file from any other version of this file. An example from the code below looks like this: `    "channels": [` <br> `        "config_a_fa8644f6-0aef-415c-9e84-1cd4902447e3"` <br> `    ],`|
-|13.0| `version` | The version of this app, which increments every time new fuctionality is completed and is ready to be released. An example from the code below looks like this: `"version": "2",` |
-|14.0| `languages` | Languages in which the app is availableAn example from the code below looks like this: `"languages": [` <br> `    ],` |
-|15.0| `subscription` | An example from the code below looks like this: `"subscription": "community"` |
+### Profile Settings
+| # | Attribute | Description and effect in the app|
+|--:| --------- | -------------------------------- |
+|10.0| `profileSettings` | see below as follows |
+
+Profile Settings is a JSON object at the same level as the `permissions` object. The profile settings section contains some **on/off** control attributes like: <br> `"apex": {`, <br> `"profile": {`, <br> `"subprofiles": {` <br> and an array of tabs, eg.: `"tab": [`. Definitions for the apex, profile and sub profile, including default names and translations for labels. An example from the code below looks like this: `"profileSettings": {`
+* `apex` : The `apex` is the **level** of the adoption profile and the profile level below **apex** is the **instance** level. An example from the code below looks like this: `"apex": {`. It contains a simple JSON object, eg.: `"available": true` or `"available": false`, which is the same as having no such entry. 
+* `profile` : Profiles are created by users in the `apex` level. An example from the code below looks like this: `"profile": {` 
+* `subprofiles` : A subprofile is a category of possibilities, like for example: _a locality category with a list of locations in it_. A profile category can have its own workflows associated with it. Inside the subprofile category is a workflow category, which is a single workflow which forms the third layer of depth in the hierarchy of profile; subprofile and workflow-category. An example from the code below looks like this: `"subprofiles": {` <br> <br> subprofiles have 2 objects nested within them. They are: <br> `"available": true` <br> `"categories": [`
+* `categories` : Categories is a JSON array of 4 "_complex objects_", surrounded by `[` `]` square brackets inside of `subprofile`. Those objects are as follows: <br> `"label": {` _A natural language button lable_ <br> `"okLabel": {` _a natural language button instruction_ <br> `"cancelLabel": {` _A natural language button description_ <br> `"subprofileLevel": true,` _Indicates whether this `category` is at the sub profile level or not_ <br> `"profileLevel": true` _Indicates whether this `category` is at the profile level or not_ <br> An example from the code below looks like this: `"categories": [`
+* `tab` : A `tab` is a JSON array of single "_complex objects_", each containing the following three objects: <br> `"default"` which can be `true` or `false`<br> `"label`" which has font size and language entries for each language of the user community <br> `"id"` which is a unique word in the config file. <br> . An example from the Code example 2 below looks like this: `"tab": [` <br>`            { `<br>`                "default": true, `<br>`                "label": { `<br>`                    "i18n": { ` <br> `                        "en": "Roles" ` <br> `                    } `<br>`                }, `<br>`                "id": "details" _note that the id must be unique on the Kwantu platform instance_`<br>`            }, `<br> |
+
+
+
+**Code example 2:**
+```javascript
+    "profileSettings": {
+        "apex": {
+            "available": true
+        },
+        "profile": {
+            "profileCreationLabel": "Add knowledge management profile",
+            "createProfile": true
+        },
+        "subprofiles": {
+            "available": true,
+            "categories": [
+                {
+                    "label": {
+                        "en": "Add a new knowledge management profile"
+                    },
+                    "id": "profileRegistration",
+                    "create": {
+                        "maskLabel": {
+                            "en": "Please add knowledge management profile"
+                        },
+                        "createProfile": true,
+                        "label": {
+                            "en": "Add knowledge management profile"
+                        },
+                        "okLabel": {
+                            "en": "OK"
+                        },
+                        "cancelLabel": {
+                            "en": "Cancel"
+                        },
+                        "subprofileLevel": true,
+                        "profileLevel": true
+                    },
+                    "setId": "appProfile"
+                },
+                {
+                    "label": {
+                        "en": "Create user list"
+                    },
+                    "type": "adoption",
+                    "id": "KMcreateUserlist",
+                    "create": {
+                        "maskLabel": {
+                            "en": "Please create a user distribution list"
+                        },
+                        "createProfile": true,
+                        "label": {
+                            "en": "Add a distribution list"
+                        },
+                        "okLabel": {
+                            "en": "OK"
+                        },
+                        "cancelLabel": {
+                            "en": "Cancel"
+                        },
+                        "subprofileLevel": true,
+                        "profileLevel": true
+                    },
+                    "setId": "SDOuserList"
+                }
+            ]
+        },
+        "tab": [
+            {
+                "default": true,
+                "label": {
+                    "i18n": {
+                        "en": "Roles"
+                    }
+                },
+                "id": "details"
+            },
+            {
+                "default": false,
+                "label": {
+                    "i18n": {
+                        "en": "Workflow"
+                    }
+                },
+                "id": "processes"
+            },
+            {
+                "default": false,
+                "label": {
+                    "i18n": {
+                        "en": "Data"
+                    }
+                },
+                "id": "data"
+            }
+        ]
+    },
+```
+
+| # | Attribute | Description and effect in the app|
+|--:| --------- | -------------------------------- |
+|11.0| `childApps` | Other apps which will be linked to this one. The parent app links to the child apps via a JSON array of `app id`s, like the one at the top of this list numbered _1.0_, all listed beneath each other and comma separated.|
+|12.0| `taxonomies` | These are the `taxonomies` used in the app, their IDs and UUIDs, linked via a comma separated JSON array. |
+|13.0| `channels` | The revision number, which is used to differentiate this file from any other version of this file. An example from the code below looks like this: `    "channels": [` <br> `        "config_a_fa8644f6-0aef-415c-9e84-1cd4902447e3"` <br> `    ],`|
+|14.0| `version` | The version of this app, which increments every time new functionality is completed and is ready to be released. An example from the code below looks like this: `"version": "2",` |
+|15.0| `languages` | Languages in which the app is available. An example from the code below looks like this: `"languages": [` <br> `    ],` |
 |16.0| `roles` | The roles used in the app and their levels. The roles of the "community" that has adopted the app. The roles JSON object is an array of any number of objects, each with 3 simple objects nested inside of it.  An example from the code below looks like this: <br> `        {` <br> `            "name": "Knowledge manager",` _The role name._<br> `            "type": "adoption",` _The role type._<br> `            "id": "Projectcreator"` _The role identifier which must be unique in this file._<br> `        },` <br> This is just a list of key-value pairs  |
 
-### Code example:
+### Complete code example
 
 **The following file shows an example of the app config.**
 ```javascript
