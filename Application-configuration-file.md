@@ -103,6 +103,7 @@ Profile Settings is a JSON object which contains four attributes to manage the a
     "apex": {...},
     "profile": {...},
     "subprofiles": {...},
+    "listWorkflows": [{...},{...}...],
     "tabs":[{...},{...}...]
 }
 ```
