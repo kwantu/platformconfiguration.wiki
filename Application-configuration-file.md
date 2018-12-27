@@ -26,11 +26,12 @@ The application config file defines the following attributes for each applicatio
 
 ### List of data objects
 
-The application config file lists the indicators from the Data Object Registry that will be used in this app. In the app config file, the tag `indicators` is an array of data object references. 
-
-A key attribute of each data object reference is the `cardinality` tag. This may have .... value of single/multiple. 
-
-The following code snippet is an example of the data object reference array. Each data object reference has a fixed set of tags that describes it.
+The application config file lists the indicators from the Data Object Registry that will be used in this app. In the app config file, the tag `indicators` is an array of data object references. Each "data object reference" in the array is a JSON object with 5 tags:
+* setId : This is the unique reference to the data object in the Data Object Registry
+* version : The data object version number that is included in this app
+* cardinality: This may have .... value of single/multiple. If the object cardinality is "single" then that data object may only be instantiated once per profile or sub-profile category instance. This means that if the workflow edits the data object multiple times, then only one data object will be created. If the data object cardinality is multiple then each new new workflow that updates the data object will create a new instance.
+* name : This is a descriptive name for the data object, as required for this app. It may vary from app to app.
+* desc : A description of the data object for reference purposes.
 
 ```javascript
     "indicators": [
@@ -53,7 +54,7 @@ The following code snippet is an example of the data object reference array. Eac
 
 | # | Parameter | Significance |
 |--:| --------- | ------------ |
-|3.0| `indicators` | An **indicator**; an **SDO**; a **DO**; **data objects** and a **Set Id** are all the same thing. Indicators is a array of JSON objects. Each ojbect , all containing exactly 4 attributes. This array of object entries is the **list of data objects** which the app will need to function. It is a set of links to DO config files that must be included in the "build" at transform-time. Example contents of one indicator: <ul> <li> `"name": "App Profile",` _The name of the SDO._  <li> `"cardinality": "single",` _How many times the SDO can occur. The alternative is `"multiple"`_ <li> `"desc": "App Profile",` _A description of the SDO_ <li> `"version": "1",` _The version number of the data object that is included in this app_ <br>  There can be one or many SDOs listed under the `indicators` parameter. |
+|3.0| `indicators` | An **indicator**; an **SDO**; a **DO**; **data objects** and a **Set Id** are all the same thing. Indicators is a array of JSON objects. Each ojbect , all containing exactly 4 attributes. This array of object entries is the **list of data objects** which the app will need to function. It is a set of links to DO config files that must be included in the "build" at transform-time. Example contents of one indicator:   There can be one or many SDOs listed under the `indicators` parameter. |
 
 |4.0| `permissions` | Permissions for the app consist of one or more `modules`.  Inside of the `modules` element, all the User Interface widgets are linked with permissions to determine which role can perform specific functionality. |
 |4.1| `module` | Each `module` is associated with an array of `elements` which begins at the same level as `module`, both of which are nested inside of `permissions`. The example file below has 5 modules, which are as follows:<ul> <li> `"module": "Profile",` <li> `"module": "Application",` <li> `"module": "System",` <li> `"module": "Workflow",` <li> `"module": "Indicator",` <li> `"module": "Linkages"`,  <br> **Note** that there is a finite number of models, each with its own unique name. This includes the list above plus this additional module <br> <li> `"module": "Subprofile",` |
