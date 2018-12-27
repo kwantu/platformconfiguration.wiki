@@ -93,9 +93,43 @@ Code example 2:
 ### Permissions provide fine grained control over access
 | # | Attribute | Description and effect in the app|
 |--:| --------- | -------------------------------- |
-|9.0| `permissions` | Permissions for the app consist of one or more `modules`.  Inside of the `modules` element, all the User Interface widgets are linked with permissions to determine which role can perform specific functionality. |
-|9.1| `module` | Each `module` is associated with an array of `elements`, which is nested inside of `permissions`. The example file below has 5 modules, which are as follows:<ul> <li> `"module": "Profile",` <li> `"module": "Application",` <li> `"module": "System",` <li> `"module": "Workflow",` <li> `"module": "Indicator",` <li> `"module": "Linkages"`,  <br> **Note** that there is a finite number of models, each with its own unique name. This includes the list above plus this additional module <br> <li> `"module": "Subprofile",` |
-|9.2| `elements`| The `elements` "_complex JSON object_" is inside `permissions`. The `elements` object is an array of **widgets**, each represented by a "_complex JSON object_" between square brackets `[`  `]` and nested inside of the `elements` object. Each of these **widget** array entries appears inside of its own curly braces `{` `}` separated by commas `,` and consists of one simple object like for example: `"list": "Instances"` and one JSON object, as can be seen in the code example below.  Notice that this pair of entries is not in any specific order nor do they need to be..., though sticking to a convention makes it easy to read, debug and maintain. <br> <br> The  `"actions": {...}` entry, is mandatory for each pair in the array and `"name"` of the module determines what must be inside the `"actions": {` object. For this reason the convention is to precede the `"actions": {` with the widget entry, which looks like this `"list": "Instances"`. <br> Users are assigned roles that govern what permissions are granted in the functionality level.<br> The purpose of this section is to specify (one, any, or all) of the following list of possible `"actions"` for each widget, the absence of any implies that, the missing "verbs" are not available in the widget: <ul><li> `"add": [...]` <li> `"view": [...]` <li> `"delete": [...]` <br> Notice that in the example at the bottom of this page, each of the `"actions"` is followed immediately by a JSON array of **user roles**, like code example 3:  |
+|9.0| `permissions` | See below |
+
+Permissions for the app consist of one or more `modules`.  Inside of the `modules` JSON object, all the "User Interface widgets" are linked with permissions that determine which role can perform specific functionality. The permissions JSON object contains the following "module JSON objects":
+
+**Module**
+Each `module` is nested inside of the `permissions` JSON object and is associated with an array of JSON object `elements`. The example file below has 5 modules, which are as follows:
+* `"module": "Profile",`
+* `"module": "Application",`
+* `"module": "System",`
+* `"module": "Workflow",`
+* `"module": "Indicator",`
+* `"module": "Linkages",`
+* `"module": "Subprofile",` <br> **Note** that the list above is the complete list of possible modules.
+
+**elements** 
+The `elements` JSON object occurs once is inside each `module` JSON object. The `elements` JSON object is an array  between square brackets `[`  `]`.  Nested inside of the `elements` JSON object array are user interface **widget**s. Widget array entries appear inside of curly braces like `{...},` and consist of two JSON objects: 
+1. one simple JSON object like for example: `"list": "Instances"` ; and 
+1. another JSON object called `"actions": {...}`, as can be seen in the code example below.  
+Notice that this pair of entries is not in any specific order nor do they need to be, though sticking to a convention makes it easy to read, debug and maintain.
+
+The widget JSON object has an appropriate user defined  `"description"` in quotes and it may only be one of the following list of widgets:
+* page
+* process
+* box
+* indicator
+* menu
+* list
+* <rob>
+
+The  `"actions": {...}` JSON object, is mandatory for each pair forming the array element. The name of the module determines what must be inside the `"actions": {...}` object. For this reason the convention is to precede the `"actions": {` with the widget entry, which for example looks like this `"list": "Instances"`.
+
+Users are assigned roles that govern what permissions are granted in the functionality level.  The purpose of this section is to specify which of the following list of possible `"actions"` will be included for each widget.  The absence of any implies that, the missing "verbs" are not available in the widget:
+* `"add": [...]`
+* `"view": [...]`
+* `"delete": [...]`
+* `"modify": [...]` <rob> ?
+Notice that in the example at the bottom of this page, each of the `"actions"` is followed immediately by a JSON array of **user roles** which indicates which roles may perform the action.  A user who does not have the role may not perform the action and therefore will not even see the widget on screen. See code example 3:
 
 Code example 3:
 ```javascript
