@@ -92,13 +92,28 @@ Code example 2:
 |9.1| `module` | Each `module` is associated with an array of `elements`, which is nested inside of `permissions`. The example file below has 5 modules, which are as follows:<ul> <li> `"module": "Profile",` <li> `"module": "Application",` <li> `"module": "System",` <li> `"module": "Workflow",` <li> `"module": "Indicator",` <li> `"module": "Linkages"`,  <br> **Note** that there is a finite number of models, each with its own unique name. This includes the list above plus this additional module <br> <li> `"module": "Subprofile",` |
 |9.2| `elements`| The `elements` "_complex JSON object_" is inside `permissions`. The `elements` object is an array of **widgets**, each represented by a "_complex JSON object_" between square brackets `[`  `]` and nested inside of the `elements` object. Each of these **widget** array entries appears inside of its own curly braces `{` `}` separated by commas `,` and consists of one simple object like for example: `"list": "Instances"` and one "_complex object_", as can be seen in the code example below.  Notice that this pair of entries is not in any specific order nor do they need to be..., though sticking to a convention makes it easy to read, debug and maintain. <br> <br> The  `"actions": {` entry, is mandatory for each pair in the array and `"name"` of the module determines what must be inside the `"actions": {` object. For this reason the convention is to precede the `"actions": {` with the widget entry, which looks like this `"list": "Instances"`. <br> <br> The purpose of this section is to specify one, any, or all of the following list of `"actions"` for each widget, the absence of which implies: that "verb" is not available in the widget: <ul><li> `"add": [` <li> `"view": [` <li> `"delete": [` <br> Notice that in the example below, each of the `"actions"` is followed immediately by a JSON array of **user roles**, like for example: <br> `[`  <br> `"Projectcreator",` <br>  `"Administrator"` <br> `]`  . Users are assigned roles govern what permissions are granted in the functionality level. |
 
-### Profile Settings for Apex, Profile and sub-profile level settings
+## Profile Settings for Apex, Profile and sub-profile level settings
 | # | Attribute | Description and effect in the app|
 |--:| --------- | -------------------------------- |
 |10.0| `profileSettings` | see below as follows |
 
-Profile Settings is a JSON object which contains some **on/off** control attributes like: <br> `"apex": {`, <br> `"profile": {`, <br> `"subprofiles": {` <br> and an array of tabs, eg.: `"tab": [`. Definitions for the apex, profile and sub profile, including default names and translations for labels. An example from the code below looks like this:  <br> `"profileSettings": {`
-* `apex` : The `apex` is the **level** of the adoption profile and the profile level below **apex** is the **instance** level. An example from the code below looks like this:  <br> `"apex": {`. It contains a simple JSON object, eg.: `"available": true` or `"available": false`, which is the same as having no such entry. 
+Profile Settings is a JSON object which contains four attributes to manage the application navigation as in the example below:
+```javascript
+"profileSettings": {
+    "apex": {...},
+    "profile": {...},
+    "subprofiles": {...},
+    "tabs":[{...},{...}...]
+```
+### Apex
+When a community adopts an application, the system creates an adoption profile which is at the level of the community, and higher than the level of individual profiles in the app. An example would be a workflow to manage a global list of items that application as a whole. The 'apex' therefore refers to the 'top level' of the application within a community. If any apex level work flows or 'apex level sub-profile categories' are required, they are specified in the apex tag. (Note, if apex level sub-profile categories are defined, then you cannot define apex level workflows directly)
+ 
+The apex seting has two possible tags:
+* available: true or false. If true, then the apex level in app is exposed to the user
+* subprofiles: true or false. If true, then the apex level in app is exposed through sub-profile categories, else via work flows
+
+### Profile
+"
 * `profile` : Profiles are created by users in the `apex` level. An example from the code below looks like this:  <br> `"profile": {` 
 * `subprofiles` : A subprofile is a category of possibilities, like for example: _a locality category with a list of locations in it_. A profile category can have its own workflows associated with it. Inside the subprofile category is a workflow category, which is a single workflow which forms the third layer of depth in the hierarchy of profile; subprofile and workflow-category. An example from the code below looks like this:  <br> `"subprofiles": {` <br> <br> subprofiles have 2 objects nested within them. They are: <br> `"available": true` <br> `"categories": [`
 * `categories` : Categories is a JSON array of 4 "_complex objects_", surrounded by `[` `]` square brackets inside of `subprofile`. Those objects are as follows: <br> `"label": {` _A natural language button lable_ <br> `"okLabel": {` _a natural language button instruction_ <br> `"cancelLabel": {` _A natural language button description_ <br> `"subprofileLevel": true,` _Indicates whether this `category` is at the sub profile level or not_ <br> `"profileLevel": true` _Indicates whether this `category` is at the profile level or not_ <br> An example from the code below looks like this: <br>  `"categories": [`
@@ -107,8 +122,18 @@ Profile Settings is a JSON object which contains some **on/off** control attribu
 **Code example 3:**
 ```javascript
     "profileSettings": {
-        "apex": {
-            "available": true
+      "listWorkflows": [
+            {
+                "label": "Assessments",
+                "processId": "KnowledgeModuleUnitWF",
+                "subprocessId": "spKnowledgeModuleUnitWF",
+                "type": "subprofile",
+                "category": "Modules"
+            }
+        ],
+     "apex": {
+            "available": true,
+            "subprofiles": true
         },
         "profile": {
             "profileCreationLabel": "Add knowledge management profile",
