@@ -97,7 +97,7 @@ Code example 2:
 
 Permissions for the app consist of one or more `modules`.  Inside of the `modules` JSON object, all the required "User Interface widgets" needed in the app are linked with permissions that determine which role can perform specific functionality. The following collapsed code reveals the structure:
 
-**Code structure example:**
+**Code structure example A:**
 ```javascript
 "permissions": {
     "module": "moduledescription",
@@ -156,14 +156,14 @@ The UI **Widget** JSON object has an appropriate user defined  `"description"` i
 * list
 * <rob>
 
-The  `"actions": {...}` JSON object, is mandatory for each pair forming the array element. The name of the module determines what must be inside the `"actions": {...}` object. For this reason the convention is to precede the `"actions": {` with the widget entry, which for example looks like this `"list": "Instances"`.
+The  `"actions": {...}` JSON object, is mandatory for each pair forming the array element. The name of the module determines what must be inside the `"actions": {...}` JSON object. For this reason the convention is to precede the `"actions": {` with the widget entry, which for example looks like this `"list": "Instances"`.
 
-Users are assigned roles that govern what permissions are granted in the functionality level.  The purpose of this section is to specify which of the following list of possible `"actions"` will be included for each widget.  The absence of any implies that, the missing "verbs" are not available in the widget:
+Users are assigned roles that govern what permissions are granted in the actions JSON object.  The purpose of this section is to specify which of the following list of possible `"actions"` will be included for each widget.  The absence of any implies that, the missing "verbs" are not available in the widget:
 * `"add": [...]`
 * `"view": [...]`
 * `"delete": [...]`
 * `"modify": [...]` <rob> ?
-Notice that in the example at the bottom of this page, each of the `"actions"` is followed immediately by a JSON array of **user roles** which indicates which roles may perform the action.  A user who does not have the role may not perform the action and therefore will not even see the widget on screen. See code example 3:
+Notice that in the example at the bottom of this page, each of the `"actions"` is followed immediately by a JSON array of **user roles**, which indicates which roles may perform the action.  A user who does not have the role may not perform the action and therefore will not even see the widget on the screen. See code example 3:
 
 **Code example 3:**
 ```javascript
@@ -454,14 +454,14 @@ Notice that in the example at the bottom of this page, each of the `"actions"` i
 
 Profile Settings is a JSON object which contains four attributes to manage the application navigation as in the example below.
 
-**Code example 5:**
+**Code structure example B:**
 ```javascript
 "profileSettings": {
     "apex": {...},
     "profile": {...},
     "subprofiles": {...},
     "listWorkflows": [{...},{...}...],
-    "tabs":[{...},{...}...]
+    "tab":[{...},{...}...]
 }
 ```
 **Apex**<br>
@@ -472,13 +472,13 @@ The apex setting has two possible tags:
 * subprofiles: true or false. If true, then the apex level in app is exposed through sub-profile categories, else via work flows
 
 **Profile**<br>
-Profiles are the basic containers for work flow and data object instances in an app. They are created by users, according to the specifications given in the `profile` tag. The profile JSON object has a number of attributes that manage the profile creation interface. 
-* profileCreationLabel :  This ... <rob>
-* createProfile": true,
-* defaultTitle": false,
-* style": "prominent"/ "standard",
-* okLabel":
-* cancelLabel": 
+Profiles are the basic containers for work flow and data object instances in an app. They are created by users in the prosess of using an app, according to the specifications given in the `profile` tag. The profile JSON object has a number of attributes that manage the profile creation interface. 
+* profileCreationLabel :  This JSON object ... <rob>
+* createProfile: true, or false,
+* defaultTitle: false, or true
+* style: "prominent" or "standard",
+* okLabel: `{ "en": "OK" }`, This is natural language to be displayed asking the user if they are happy to proceed with their input. It consists of a two character language identifier and the text to be displayed and there can be an entry for every language between the brackets separated by commas.
+* cancelLabel: `{ "en": "Cancel" }`,  This is natural language to be displayed asking the user if they are happy to proceed with their input. It consists of a two character language identifier and the text to be displayed and there can be an entry for every language between the brackets separated by commas.
 
 in the `apex` level. An example from the code below looks like this:  <br> `"profile": {` 
 * `subprofiles` : A subprofile is a category of possibilities, like for example: _a locality category with a list of locations in it_. A profile category can have its own workflows associated with it. Inside the subprofile category is a workflow category, which is a single workflow which forms the third layer of depth in the hierarchy of profile; subprofile and workflow-category. An example from the code below looks like this:  <br> `"subprofiles": {` <br> <br> subprofiles have 2 objects nested within them. They are: <br> `"available": true` <br> `"categories": [`
