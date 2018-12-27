@@ -2,19 +2,59 @@ Created by Rob Worthington, last modified on Sep 17, 2018 copied from Kwantu Wik
 
 ***
 
-This page describes an app configuration file. 
+## Configuring an application
+This page describes an app configuration file and how it is used to configure an app.
+ 
 * There is a JSON [code example below](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file/_edit#code-example). In order to understand it, it's worth knowing that `JSON` files contain `JSON objects` nested inside of `JSON objects` in an inverted tree hierarchical structure.
 * a [table of parameters](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file/_edit#table-of-parameters) in the following section. 
 
+The application config file defines the following attributes for each application. The document covers the following main sections:
+* General attributes that defines the app uniquely
+* Indicators that references the data objects from the Data Object Registry
+* Roles that may be used in the app are defined
+* Permissions system allows fine grained control over the user interface and the functionality available to each role
+* Apex, Profile and sub-profile level settings defining how profiles and sub-profiles are created, and defining the framework for the work flow at each level. This defines the navigation within the app, and between levels in the app.
 
-### Table of parameters
-The application config file defines the following parameters for each application
+### General attributes
+
 
 | # | Parameter | Significance |
 |--:| --------- | ------------ |
 |1.0| `_id` | The application ID is a unique identity assigned to the app. The app id is created in the **root community** when the developer creates an instance of a **new** app. Unit the app to do this is complete, it must be done manually by editing the root community profile. Example from code below: <br> `"_id": "applicationConfig_c5d4b0b9-2fc3-4259-96a5-95c8fb232f88:1",` |
 |2.0| `_rev` | The application channel, which is used to tag any other config files associated with this app. In our example file below we see the entry: <br> `"_rev": "9-2560beb98c5b9575c6f93e7a60a2e9f8",`.|
-|3.0| `indicators` | An **indicator**; an **SDO**; a **DO**; **data objects** and a **Set Id** are all the same thing. Indicators is a JSON array of "_complex objects_", all containing exactly 4 attributes. This array of object entries is the **list of data objects** which the app will need to function. It is a set of links to DO config files that must be included in the "build" at transform-time. Example contents of one indicator: <ul> <li> `"name": "App Profile",` _The name of the SDO._  <li> `"cardinality": "single",` _How many times the SDO can occur. The alternative is `"many"`_ <li> `"desc": "App Profile",` _A description of the SDO_ <li> `"version": "1",` _The version number of the app must change every time the app is released_ <br>  There can be one or many SDOs listed under the `indicators` parameter. |
+
+
+### List of data objects
+
+The application config file lists the indicators from the Data Object Registry that will be used in this app. In the app config file, the tag `indicators` is an array of data object references. 
+
+A key attribute of each data object reference is the `cardinality` tag. This may have .... value of single/multiple. 
+
+The following code snippet is an example of the data object reference array. Each data object reference has a fixed set of tags that describes it.
+
+```javascript
+    "indicators": [
+        {
+            "name": "App Profile",
+            "cardinality": "single",
+            "desc": "App Profile",
+            "version": "1",
+            "setId": "appProfile"
+        },
+        {
+            "name": "Course modules config",
+            "cardinality": "multiple",
+            "desc": "Course modules config",
+            "version": "1",
+            "setId": "NTIPConfigCourseModules"
+        }
+]
+```
+
+| # | Parameter | Significance |
+|--:| --------- | ------------ |
+|3.0| `indicators` | An **indicator**; an **SDO**; a **DO**; **data objects** and a **Set Id** are all the same thing. Indicators is a array of JSON objects. Each ojbect , all containing exactly 4 attributes. This array of object entries is the **list of data objects** which the app will need to function. It is a set of links to DO config files that must be included in the "build" at transform-time. Example contents of one indicator: <ul> <li> `"name": "App Profile",` _The name of the SDO._  <li> `"cardinality": "single",` _How many times the SDO can occur. The alternative is `"multiple"`_ <li> `"desc": "App Profile",` _A description of the SDO_ <li> `"version": "1",` _The version number of the data object that is included in this app_ <br>  There can be one or many SDOs listed under the `indicators` parameter. |
+
 |4.0| `permissions` | Permissions for the app consist of one or more `modules`.  Inside of the `modules` element, all the User Interface widgets are linked with permissions to determine which role can perform specific functionality. |
 |4.1| `module` | Each `module` is associated with an array of `elements` which begins at the same level as `module`, both of which are nested inside of `permissions`. The example file below has 5 modules, which are as follows:<ul> <li> `"module": "Profile",` <li> `"module": "Application",` <li> `"module": "System",` <li> `"module": "Workflow",` <li> `"module": "Indicator",` <li> `"module": "Linkages"`,  <br> **Note** that there is a finite number of models, each with its own unique name. This includes the list above plus this additional module <br> <li> `"module": "Subprofile",` |
 |4.2| `elements`| The `elements` "_complex JSON object_" is at the same level as `module`, which is inside `permissions`. The `elements` object is an array of **widgets**, each represented by a "_complex JSON object_" between square brackets `[`  `]` and nested inside of the `elements` object. Each of these **widget** array entries appears inside of its own curly braces `{` `}` separated by commas `,` and consists of one simple object like for example: `"list": "Instances"` and one "_complex object_", as can be seen in the code example below.  Notice that this pair of entries is not in any specific order nor do they need to be..., though sticking to a convention makes it easy to read, debug and maintain. <br> <br> The  `"actions": {` entry, is mandatory for each pair in the array and `"name"` of the module determines what must be inside the `"actions": {` object. For this reason the convention is to precede the `"actions": {` with the widget entry, which looks like this `"list": "Instances"`. <br> <br> The purpose of this section is to specify one, any, or all of the following list of `"actions"` for each widget, the absence of which implies: that "verb" is not available in the widget: <ul><li> `"add": [` <li> `"view": [` <li> `"delete": [` <br> Notice that in the example below, each of the `"actions"` is followed immediately by a JSON array of **user roles**, like for example: <br> `[`  <br> `"Projectcreator",` <br>  `"Administrator"` <br> `]`  . Users are assigned roles govern what permissions are granted in the functionality level. |
