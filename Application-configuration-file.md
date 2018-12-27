@@ -104,6 +104,7 @@ Profile Settings is a JSON object which contains four attributes to manage the a
     "profile": {...},
     "subprofiles": {...},
     "tabs":[{...},{...}...]
+}
 ```
 ### Apex
 When a community adopts an application, the system creates an adoption profile which is at the level of the community, and higher than the level of individual profiles in the app. An example would be a workflow to manage a global list of items that application as a whole. The 'apex' therefore refers to the 'top level' of the application within a community. If any apex level work flows or 'apex level sub-profile categories' are required, they are specified in the apex tag. (Note, if apex level sub-profile categories are defined, then you cannot define apex level workflows directly)
