@@ -110,12 +110,20 @@ Profile Settings is a JSON object which contains four attributes to manage the a
 **Apex**<br>
 When a community adopts an application, the system creates an adoption profile which is at the level of the community, and higher than the level of individual profiles in the app. An example would be a workflow to manage a global list of items that application as a whole. The 'apex' therefore refers to the 'top level' of the application within a community. If any apex level work flows or 'apex level sub-profile categories' are required, they are specified in the apex tag. (Note, if apex level sub-profile categories are defined, then you cannot define apex level workflows directly)
  
-The apex seting has two possible tags:
+The apex setting has two possible tags:
 * available: true or false. If true, then the apex level in app is exposed to the user
 * subprofiles: true or false. If true, then the apex level in app is exposed through sub-profile categories, else via work flows
 
 **Profile**<br>
-* `profile` : Profiles are created by users in the `apex` level. An example from the code below looks like this:  <br> `"profile": {` 
+Profiles are the basic containers for work flow and data object instances in an app. They are created by users, according to the specifications given in the `profile` tag. The profile JSON object has a number of attributes that manage the profile creation interface. 
+* profileCreationLabel :  This ... <rob>
+* createProfile": true,
+* defaultTitle": false,
+* style": "prominent"/ "standard",
+* okLabel":
+* cancelLabel": 
+
+in the `apex` level. An example from the code below looks like this:  <br> `"profile": {` 
 * `subprofiles` : A subprofile is a category of possibilities, like for example: _a locality category with a list of locations in it_. A profile category can have its own workflows associated with it. Inside the subprofile category is a workflow category, which is a single workflow which forms the third layer of depth in the hierarchy of profile; subprofile and workflow-category. An example from the code below looks like this:  <br> `"subprofiles": {` <br> <br> subprofiles have 2 objects nested within them. They are: <br> `"available": true` <br> `"categories": [`
 * `categories` : Categories is a JSON array of 4 "_complex objects_", surrounded by `[` `]` square brackets inside of `subprofile`. Those objects are as follows: <br> `"label": {` _A natural language button lable_ <br> `"okLabel": {` _a natural language button instruction_ <br> `"cancelLabel": {` _A natural language button description_ <br> `"subprofileLevel": true,` _Indicates whether this `category` is at the sub profile level or not_ <br> `"profileLevel": true` _Indicates whether this `category` is at the profile level or not_ <br> An example from the code below looks like this: <br>  `"categories": [`
 * `tab` : A `tab` is a JSON array of single JSON objects, each containing the following three JSON objects: <br> `"default"` which can be `true` or `false`<br> `"label`" which has a JSON object called `"i18n"` and language entries for each language of the user community <br> `"id"` which is a unique word in the config file. <br> See example as follows: 
