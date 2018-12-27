@@ -30,11 +30,11 @@ The application config file defines the following parameters for each applicatio
 |9.5| <ul><li> `tab` | A `tab` is a JSON array of single "_complex objects_", each containing the following three objects: <br> `"default"` which can be `true` or `false`<br> `"label`" which has font size and language entries for each language of the user community <br> `"id"` which is a unique word in the config file. <br> . An example from the code below looks like this: `"tab": [` <br>`            { `<br>`                "default": true, `<br>`                "label": { `<br>`                    "i18n": { ` <br> `                        "en": "Roles" ` <br> `                    } `<br>`                }, `<br>`                "id": "details" _note that the id must be unique on the Kwantu platform instance_`<br>`            }, `<br> |
 |10.0| `childApps` | Other apps which will be linked to this one. The parent app links to the child apps via a JSON array of `app id`s, like the one at the top of this list numbered _1.0_, all listed beneath each other and comma separated.|
 |11.0| `taxonomies` | These are the `taxonomies` used in the app, their IDs and UUIDs, linked via a comma separated JSON array. |
-|12.0| `channels` | The revision number, which is used to differentiate this file from any other version of this file.|
-|13.0| `version` | An example from the code below looks like this: `` |
-|14.0| `languages` | An example from the code below looks like this: `` |
-|15.0| `subscription` | An example from the code below looks like this: `` |
-|16.0| `roles` | An example from the code below looks like this: `` |
+|12.0| `channels` | The revision number, which is used to differentiate this file from any other version of this file. An example from the code below looks like this: `    "channels": [` <br> `        "config_a_fa8644f6-0aef-415c-9e84-1cd4902447e3"` <br> `    ],`|
+|13.0| `version` | The version of this app, which increments every time new fuctionality is completed and is ready to be released. An example from the code below looks like this: `"version": "2",` |
+|14.0| `languages` | An example from the code below looks like this: `"languages": [` <br> `    ],` |
+|15.0| `subscription` | An example from the code below looks like this: `"subscription": "community"` |
+|16.0| `roles` | The roles of the "community" that has adopted the app. The roles JSON object is an array of any number of objects, each with 3 simple objects nested inside of it.  An example from the code below looks like this: <br> `        {` <br> `            "name": "Knowledge manager",` <br> `            "type": "adoption",` <br> `            "id": "Projectcreator"` <br> `        },` |
 
 |2| `` | An example from the code below looks like this: `` |
 |2| `` | An example from the code below looks like this: `` |
