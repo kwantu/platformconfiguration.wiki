@@ -1,6 +1,6 @@
 In order to understand how a DO config file relates to it's app, refer to the [Kwantu platform app model](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-app-model) page.
 
-[Data objects](https://github.com/kwantu/platformconfiguration/wiki/Data-Objects) are defined using an XML configuration file.  This defines the following:
+[Data objects](https://github.com/kwantu/platformconfiguration/wiki/Data-Objects) are defined using an XML configuration file.  It defines the following:
 
 |Concept| Comment |
 |------:| :------- |
@@ -10,8 +10,6 @@ In order to understand how a DO config file relates to it's app, refer to the [K
 | How it will appear when displayed | There are attributes which control (what and if) data from the DO will be displayed|
 | Functionality | There are attributes which control (what and if) functionality is available for the DO ... <rob>|
 | How it will behave. | There are attributes which control how the DO will appear to behave in the app.|
-
-The DO configuration file format is defined by a configuration schema using the standard XML schema definition (.xsd). **This document should be read with that schema file only**. See [xsd](https://github.com/kwantu/platformconfiguration/blob/master/kwantuSDOConfig.xsd) and [pdf](https://github.com/kwantu/platformconfiguration/blob/master/SDOConfigSchema.pdf).  In the (execution or run-time) environment, the DO file has a given structure, using an atom type wrapper, and then a content section that manages the configuration data for the specific SDO.
 
 This configuration file follows [atom specifications](https://tools.ietf.org/html/rfc4287) and uses standard XML rules and notation. For example, text can be commented by placing textual commetry inside of angled bracket `<!-- -->` tags, which will cause it to be treated as comments and ignored from a data processing perspective. In the example below, the second tag will be ignored.
 
@@ -27,6 +25,8 @@ This configuration file follows [atom specifications](https://tools.ietf.org/htm
 The XML DO (Data Object) configuration file has an **`XSD`** schema file that validates the configuration called [**`kwantuSDOConfig.xsd`**](https://github.com/kwantu/platformconfiguration/blob/master/kwantuSDOConfig.xsd). 
 
 _(**Note:** the Kwantu legacy code and documentation interchangeably refer to an **SDO** and an **DO**, which are the same thing!)_
+
+The DO configuration file format is defined by a configuration schema file, using the standard XML schema definition (.xsd). **This document should be read with that schema file only**. See [xsd](https://github.com/kwantu/platformconfiguration/blob/master/kwantuSDOConfig.xsd) and [pdf](https://github.com/kwantu/platformconfiguration/blob/master/SDOConfigSchema.pdf).  In the (execution or run-time) environment, the DO file has a given structure, using an atom type wrapper, and then a content section that manages the configuration data for the specific SDO.
 
 # Structure of the configuration file
 
