@@ -24,22 +24,22 @@ The `component` XML element contains two(2) other XML elements as follows:
 * `configuration`
     * **Contains:** ![Screenshot document object configuration element](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20configuration%20element.PNG)                
     * `indicator`
-    * `id` - - - - - - - Which is a variable identifying the DO. The example code indicates a value of: **LevelofInfluence** 
-    * `set` - - - - - -- Which is an XML element for the **set id** of the DO. The example code indicates: null 
-    * `id` - - - - - - - Which is a variable identifying the DO. The example code indicates a value of: **LevelofInfluence**
+    * `id` - Which is a variable identifying the DO. The example code indicates a value of: **LevelofInfluence** 
+    * `set` - Which is an XML element for the **set id** of the DO. The example code indicates: null 
+    * `id` - Which is a variable identifying the DO. The example code indicates a value of: **LevelofInfluence**
     * `currentVersion` - Which is a variable. The example code indicates a value of: **1.5.0**
-    * `devVersion` - - - Which is a variable. The example code indicates a value of: **1.5.0**
-    * `version` - - - -- Which is an XML element for the version of the DO. The example code indicates:
-    * `version` - - - -- Which is an XML attribute for the version of the DO. The example code indicates:
-    * `versionInfo` - -- Which is an XML element for the version information of the DO. The example code indicates two attributes: `publish` and 'upgradeInformation'
-    * `publish` - - - -- Which is ... <rob>. The example code indicates: null
+    * `devVersion` - Which is a variable. The example code indicates a value of: **1.5.0**
+    * `version` - Which is an XML element for the version of the DO. The example code indicates:
+    * `version` - Which is an XML attribute for the version of the DO. The example code indicates:
+    * `versionInfo` - Which is an XML element for the version information of the DO. The example code indicates two attributes: `publish` and 'upgradeInformation'
+    * `publish` - Which is ... <rob>. The example code indicates: null
     * `upgradeInformation` - Which is . The example code indicates:
     * `documentation` - Which is a natural language narrative which the developer wishes to record. The example code indicates: **null** and is in the `<i18n>` xml element tab, which is the Kwantu platform standard for natural language text. The `xml:lang="en"` variable is set to **en** which is for English.
-    * `` - Which is . The example code indicates:
-    * `` - Which is . The example code indicates:
-    * `` - Which is . The example code indicates:
-    * `` - Which is . The example code indicates:
-    * `` - Which is . The example code indicates:
+    * `settings` - Which is an XML element containing the settings of the DO. The example code indicates a value of **null**
+    * `heading` - - Which is a natural language heading for the DO. The example code indicates: **null** and is in the `<i18n>` xml element tab, which is the Kwantu platform standard for natural language text. The `xml:lang="en"` variable is set to **en** which is for English.
+    * `searchable` - Which is an XML element indicating if the DO is searchable and can be true or false. The example code indicates a value of **true**
+    * `dataStore` - Which is an XML element indicating if the DO is a profile stored in the database. **That is the only possible value** because all data stored in the Kwantu platform is stored in profiles, which are instances of the DO. The example code indicates a value of **profile**
+    * `privacy` - Which is an XML element of action verbs: (`add`, `create`, `read`, `update`, `delete`) within which a list of roles that may perform the actions is specified for instances of the DO. The example code indicates one XML element for each action. Each action in turn has a `roles` element and with in that, any number of `role` elements. In the example code the read action may be performed by five(5) roles, one of which is a `role` with an `id` variable `= sysAdmin` while the role contents is "System Administrator".
     * `` - Which is . The example code indicates:
     * `` - Which is . The example code indicates:
     * `` - Which is . The example code indicates:
