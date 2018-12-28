@@ -8,7 +8,7 @@ This page describes **DO configuration in XML** using the data object configurat
 
 ![Screenshot of SDO configuration path](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20of%20SDO%20configuration%20path.PNG)
 
-This wiki page takes the file `config_1_LevelofInfluence` as an example to refer to. The following XML elements follow the "PATH" down to the `kwantu:data` element and descriptions are done from there on downwards: 
+This wiki page takes the file `config_1_LevelofInfluence` as an example to refer to. Follow the "PATH" down to the `kwantu:data` element. `PATH=/content/kwantu:sequence/kwantu:data/` Descriptions are done from there on downwards as follows: 
 
 * id
 * title
