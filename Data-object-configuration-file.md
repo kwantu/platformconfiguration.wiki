@@ -1,8 +1,8 @@
 In order to understand how a DO config file relates to it's app, refer to the [Kwantu platform app model](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-app-model) page.
 
-[Data objects](https://github.com/kwantu/platformconfiguration/wiki/Data-Objects) are defined using an XML configuration file.  It defines the following:
+[Data objects](https://github.com/kwantu/platformconfiguration/wiki/Data-Objects) have a [schema referenced below](https://github.com/kwantu/platformconfiguration/wiki/Data-object-configuration-file#schema) and are defined using an XML configuration file, which defines the following:
 
-|Concept| Comment |
+|Concept| Comment  |
 |------:| :------- |
 | The data model |This is the closest metaphor for the DO, but its a radical departure from the traditional RDBMS data model, because its paradigm is based on "uniquely referenced hierarchical documents", not "related tables".|
 | How data is stored | The DO meta data gives rise to "profiles", which are the only way data can be stored on the Kwantu platform|
