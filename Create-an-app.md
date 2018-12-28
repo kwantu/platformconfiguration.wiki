@@ -1,4 +1,4 @@
-This page describes the files of the environment of an app as a prerequisite to understanding the app config file ([Application configuration file](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file)) as a component-page of the [Kwantu platform application development process User Guide](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-application-development-process-User-Guide). This page provides some context for creating the app config file.
+This page describes the files of the environment of an app as a prerequisite to understanding the app config file ([Application configuration file](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file)) as a component-page of the [Kwantu platform application development process User Guide](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-application-development-process-User-Guide). This page provides some context for creating the app config file. Lecture from Willem December 2018.
 
 ***
 
