@@ -97,7 +97,7 @@ Code example 2:
 
 Permissions for the app consist of one or more `modules`.  Inside of the `modules` JSON object, all the required "User Interface widgets" needed in the app are linked with permissions that determine which role can perform specific functionality. The following collapsed code reveals the structure:
 
-**Code structure example A:**
+**Code structure illustration A:**
 ```javascript
 "permissions": {
     "module": "moduledescription",
@@ -142,28 +142,28 @@ Each `module` is nested inside of the `permissions` JSON object and is paired wi
 * `"module": "Subprofile",` <br> **Note** that the list above is the complete list of possible modules. <rob> ?
 
 **elements** <br> 
-The `elements` JSON array object occurs once inside each `module` JSON object. The `elements` JSON array object is an array  between square brackets `[{...},{...},...]`.  Nested inside of the `elements` JSON array object are user interface **widget**s. Widget array entries appear inside of curly braces like `{...},` and consist of pairs of JSON objects: 
-1. A simple JSON object like for example: `"list": "Instances"` identifying the user interface **Widget** to instantiate; and 
+A list of **user interface widgets** . The `elements` JSON array object occurs once inside each `module` JSON object. The `elements` JSON array object is an array  between square brackets `[{...},{...},...]`.  Nested inside of the `elements` JSON array object are the list of **user interface widget**s. Widget array entries appear inside of curly braces like `{...},` and consist of pairs of JSON objects, as follows: 
+1. A simple JSON object, for example: `"list": "Instances"` identifying the **user interface Widget** to be instantiated; and 
 1. Another JSON object called `"actions": {...}`, defining what the Widget can do, as can be seen in Code example 4 below.  
 Notice that this pair of JSON objects is not in any specific order, nor do they need to be, though sticking to a convention makes it easier to read, understand, debug and maintain.
 
-The UI **Widget** JSON object has an appropriate user defined  `"description"` in quotes and it may only be one of the following list of widgets:
-* page
-* process
-* box
-* indicator
-* menu
-* list
-* <rob>
+The **UI Widget** JSON object has an appropriate user defined  `"description"` in quotes and it may only be one of the following list of possible widgets:
+* **page**           is a ... <rob> ... and does ...
+* **process**        is a ... <rob> ... and does ...
+* **box**            is a ... <rob> ... and does ...
+* **indicator**      is a ... <rob> ... and does ...
+* **menu**           is a ... <rob> ... and does ...
+* **list**           is a ... <rob> ... and does ...
+* **...**            is a ... <rob> ... and does ...
 
-The  `"actions": {...}` JSON object, is mandatory for each pair forming the array element. The name of the module determines what must be inside the `"actions": {...}` JSON object. For this reason the convention is to precede the `"actions": {` with the widget entry, which for example looks like this `"list": "Instances"`.
+The  `"actions": {...}` JSON object is mandatory for each pair forming the array element. The name of the module determines what must be inside the `"actions": {...}` JSON object. For this reason the convention is to precede the `"actions": {` with the widget entry, which for example looks like this `"list": "Instances"`.
 
 Users are assigned roles that govern what permissions are granted in the actions JSON object.  The purpose of this section is to specify which of the following list of possible `"actions"` will be included for each widget.  The absence of any implies that, the missing "verbs" are not available in the widget:
 * `"add": [...]`
 * `"view": [...]`
 * `"delete": [...]`
 * `"modify": [...]` <rob> ?
-Notice that in the example at the bottom of this page, each of the `"actions"` is followed immediately by a JSON array of **user roles**, which indicates which roles may perform the action.  A user who does not have the role may not perform the action and therefore will not even see the widget on the screen. See code example 3:
+Notice that each of the `"actions"` is followed immediately by a JSON array of **user roles**, which indicates which roles may perform the action.  A user who does not have the role may not perform the action and therefore will not even see the widget on the screen. See code example 3 and Code example 4 as follows:
 
 **Code example 3:**
 ```javascript
@@ -452,9 +452,14 @@ Notice that in the example at the bottom of this page, each of the `"actions"` i
 |--:| --------- | -------------------------------- |
 |10.0| `profileSettings` | see below as follows |
 
-Profile Settings is a JSON object which contains four attributes to manage the application navigation as in the example below.
+**_Key Concept for apps_** There are three(3) "_levels_" at which "profiles" can exist, which are listed in descending order of superiority from top to bottom as follows:
+1. community level;
+2. individual level; and
+3. sub-profile level.
 
-**Code structure example B:**
+Profile Settings is a JSON object which contains 5 JSON objects to manage the application navigation as in the example below.
+
+**Code structure illustration B:**
 ```javascript
 "profileSettings": {
     "apex": {...},
@@ -465,14 +470,14 @@ Profile Settings is a JSON object which contains four attributes to manage the a
 }
 ```
 **Apex**<br>
-When a community adopts an application, the system creates an adoption profile which is at the level of the community, and higher than the level of individual profiles in the app. An example would be a workflow to manage a global list of items that application as a whole. The 'apex' therefore refers to the 'top level' of the application within a community. If any apex level work flows or 'apex level sub-profile categories' are required, they are specified in the apex tag. (Note, if apex level sub-profile categories are defined, then you cannot define apex level workflows directly)
+When a community adopts an existing app, the system (automatically and by default) creates a "community level" **adoption profile**, which is the "root level" and at a higher level than the level of **individual profiles** in the app. An example would be a workflow to manage a "global list of items" that apply to the application as a whole. The 'apex' therefore refers to the 'top level' of the application within a community. If any 'apex level work flows' or 'apex level sub-profile categories' are required, they are specified in the apex tag. (**Note**, if `apex level sub-profile categories` are defined, then `apex level workflows` cannot be defined directly.)
  
 The apex setting has two possible tags:
-* available: true or false. If true, then the apex level in app is exposed to the user
+* available: true or false. If true, then the apex level in app is exposed to the user; and
 * subprofiles: true or false. If true, then the apex level in app is exposed through sub-profile categories, else via work flows
 
 **Profile**<br>
-Profiles are the basic containers for work flow and data object instances in an app. They are created by users in the prosess of using an app, according to the specifications given in the `profile` tag. The profile JSON object has a number of attributes that manage the profile creation interface. 
+Profiles are the basic containers for work flow and data object instances in an app. They are created by users in the process of using an app, according to the specifications given in the `profile` tag. The profile JSON object has a number of attributes that manage the profile creation interface. 
 * profileCreationLabel :  This JSON object ... <rob>
 * createProfile: true, or false,
 * defaultTitle: false, or true
@@ -480,9 +485,9 @@ Profiles are the basic containers for work flow and data object instances in an 
 * okLabel: `{ "en": "OK" }`, This is natural language to be displayed asking the user if they are happy to proceed with their input. It consists of a two character language identifier and the text to be displayed and there can be an entry for every language between the brackets separated by commas.
 * cancelLabel: `{ "en": "Cancel" }`,  This is natural language to be displayed asking the user if they are happy to proceed with their input. It consists of a two character language identifier and the text to be displayed and there can be an entry for every language between the brackets separated by commas.
 
-in the `apex` level. An example from the code below looks like this:  <br> `"profile": {` 
+Adoption profiles exist in the `apex` level. An example from the code below looks like this:  <br> `"profile": {` 
 * `subprofiles` : A subprofile is a category of possibilities, like for example: _a locality category with a list of locations in it_. A profile category can have its own workflows associated with it. Inside the subprofile category is a workflow category, which is a single workflow which forms the third layer of depth in the hierarchy of profile; subprofile and workflow-category. An example from the code below looks like this:  <br> `"subprofiles": {` <br> <br> subprofiles have 2 objects nested within them. They are: <br> `"available": true` <br> `"categories": [`
-* `categories` : Categories is a JSON array of 4 JSON objects, surrounded by `[` `]` square brackets inside of the `subprofile` JSON object. Those objects are as follows: <br> `"label": {...}` _A natural language button lable_ <br> `"okLabel": {` _a natural language button instruction_ <br> `"cancelLabel": {...}` _A natural language button description_ <br> `"subprofileLevel": true,` _Indicates whether this `category` is at the sub profile level or not_ <br> `"profileLevel": true` _Indicates whether this `category` is at the profile level or not_ <br> An example from the code below looks like this: <br>  `"categories": [...]`
+* `categories` : Categories is a JSON array of five(5) JSON objects, surrounded by `[` `]` square brackets inside of the `subprofile` JSON object. Those objects are as follows: <br> `"label": {...}` _A natural language button lable_ <br> `"okLabel": {` _a natural language button instruction_ <br> `"cancelLabel": {...}` _A natural language button description_ <br> `"subprofileLevel": true,` _Indicates whether this `category` is at the sub profile level or not_ <br> `"profileLevel": true` _Indicates whether this `category` is at the profile level or not_ <br> An example from the code below looks like this: <br>  `"categories": [...]`
 * `tab` : A `tab` is a JSON array of single JSON objects, each containing the following three JSON objects: <br> `"default"` which can be `true` or `false`<br> `"label`" which has a JSON object called `"i18n"` and language entries for each language of the user community <br> `"id"` which is a unique word in the config file. <br> See example as follows: 
 
 **Code example 5:**
