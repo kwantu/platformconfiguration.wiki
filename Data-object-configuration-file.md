@@ -3,19 +3,30 @@ In order to understand how a DO config file relates to it's app, refer to the [K
 _(**Note:** the Kwantu legacy code and documentation interchangeably refer to an **SDO** and an **DO**, which are the same thing!)_
 
 ***
+# Introduction to configuring a data object
+This page describes **DO configuration in XML** using the data object configuration file and its [schema](https://github.com/kwantu/platformconfiguration/wiki/Data-object-configuration-file#schema). The DO config file defines attributes for each DO. There are 00 XML objects in the root of the configuration file. The following picture is a screen shot of the file opened down to `kwantu:data` and below with xmlNotepad. From this we can clearly see the hierarchy in the file.
 
-[Data objects](https://github.com/kwantu/platformconfiguration/wiki/Data-Objects) have a schema, [referenced below](https://github.com/kwantu/platformconfiguration/wiki/Data-object-configuration-file#schema) and are defined using an `XML` configuration file, which details the following app concepts:
+![Screenshot of SDO configuration path](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20of%20SDO%20configuration%20path.PNG)
 
-|Concept| Comment  |
-|------:| :------- |
-| The data model |This is the closest metaphor for the DO, but its a radical departure from the traditional RDBMS data model, because its paradigm is based on "uniquely referenced hierarchical documents", not "related tables".|
-| How data is stored | The DO meta data gives rise to "profiles", which are the only way data can be stored on the Kwantu platform|
-| The user interface  | There are attributes which control (what and if) user interface widgets will appear when data from the DO is presented in the app. ... <rob>|
-| How it will appear when displayed | There are attributes which control (what and if) data from the DO will be displayed|
-| Functionality | There are attributes which control (what and if) functionality is available for the DO ... <rob>|
-| How it will behave. | There are attributes which control how the DO will appear to behave in the app.|
+This wiki page takes the file `config_1_LevelofInfluence` as an example to refer to. The following XML elements follow the "PATH" down to the `kwantu:data` element and descriptions are done from there on downwards: 
 
-This configuration file follows [atom specifications](https://tools.ietf.org/html/rfc4287) and uses standard XML rules and notation. For example: text can be commented by placing textual commentary inside of angled bracket `<!-- -->` tags, which will cause the commentary to be excluded as input data when processed. In the example below, the second tag will be ignored.
+* id
+* title
+* summary
+* published
+* updated
+* author
+* contributor
+* icon
+* link
+* category
+* kwantu:control
+* content
+* kwantu:map
+* kwantu:calendar
+* kwantu:tags
+* kwantu:likes
+
 
 ```XML
 <test>
@@ -28,7 +39,7 @@ This configuration file follows [atom specifications](https://tools.ietf.org/htm
 
 The XML DO (Data Object) configuration file has an **`XSD`** schema file that validates the configuration called [**`kwantuSDOConfig.xsd`**](https://github.com/kwantu/platformconfiguration/blob/master/kwantuSDOConfig.xsd). 
 
-The DO configuration file format is defined by a configuration schema file, using the standard XML schema definition (.xsd). **This document should be read with that schema file only**. See [xsd](https://github.com/kwantu/platformconfiguration/blob/master/kwantuSDOConfig.xsd) and [pdf](https://github.com/kwantu/platformconfiguration/blob/master/SDOConfigSchema.pdf).  In the (execution or run-time) environment, the DO file has a given structure, using an atom type wrapper, and then a content section that manages the configuration data for the specific SDO.
+The DO configuration file format is defined by a configuration schema file, using the standard XML schema definition (.xsd). **This document should be read in the context of that schema file only**. See [xsd](https://github.com/kwantu/platformconfiguration/blob/master/kwantuSDOConfig.xsd) and [pdf](https://github.com/kwantu/platformconfiguration/blob/master/SDOConfigSchema.pdf).  In the (execution or run-time) environment, the DO file has a given structure, using an atom type wrapper, and then a content section that manages the configuration data for the specific SDO.
 
 # Structure of the configuration file
 
