@@ -1,10 +1,19 @@
 In order to understand how a DO config file relates to it's app, refer to the [Kwantu platform app model](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-app-model) page.
 
-Data objects are defined using an XML configuration file.  This defines the data model, how data is stored, the user interface that how it will be displayed and functionality that how it will behave. 
+[Data objects](https://github.com/kwantu/platformconfiguration/wiki/Data-Objects) are defined using an XML configuration file.  This defines the following:
 
-The DO configuration file format is defined by a configuration schema using the standard XML schema definition (.xsd). This document should be read with that schema file only.  The DO file has a given structure, using an atom type wrapper, and then a content section that manages the configuration data for the specific SDO.
+|Concept| Comment |
+|------:| :------- |
+| The data model |This is the closest metaphor for the DO, but its a radical departure from the traditional RDBMS data model, because its paradigm is based on "uniquely referenced hierarchical documents", not "related tables".|
+| How data is stored | The DO meta data gives rise to "profiles", which are the only way data can be stored on the Kwantu platform|
+| The user interface  | There are attributes which control (what and if) user interface widgets will appear when data from the DO is presented in the app. ... <rob>|
+| How it will appear when displayed | There are attributes which control (what and if) data from the DO will be displayed|
+| Functionality | There are attributes which control (what and if) functionality is available for the DO ... <rob>|
+| How it will behave. | There are attributes which control how the DO will appear to behave in the app.|
 
-This configuration file follows [atom specifications](https://tools.ietf.org/html/rfc4287) and uses standard XML rules and notation. For example, text can be commented by placing it inside Content inside <!-- --> tags, after which it will be treated as comments and ignored from a processing perspective. In the example below, the second tag will be ignored.
+The DO configuration file format is defined by a configuration schema using the standard XML schema definition (.xsd). **This document should be read with that schema file only**. See [xsd](https://github.com/kwantu/platformconfiguration/blob/master/kwantuSDOConfig.xsd) and [pdf](https://github.com/kwantu/platformconfiguration/blob/master/SDOConfigSchema.pdf).  In the (execution or run-time) environment, the DO file has a given structure, using an atom type wrapper, and then a content section that manages the configuration data for the specific SDO.
+
+This configuration file follows [atom specifications](https://tools.ietf.org/html/rfc4287) and uses standard XML rules and notation. For example, text can be commented by placing textual commetry inside of angled bracket `<!-- -->` tags, which will cause it to be treated as comments and ignored from a data processing perspective. In the example below, the second tag will be ignored.
 
 ```XML
 <test>
@@ -328,15 +337,15 @@ Following is an example of this file.    -->   _If you use Windows, you can cut 
 
 Data objects may include the following widgets:
 
-| Widget        | Explanation           |
-| ------------- |:-------------|
-| `elSelect` | Displays a drop down menu.  May be connected to a taxonomy or search to select from a list of terms |
-| `text` | A text field |
-| `radio` | Radio buttons |
-| `checkbox` | A check box |
-| `datepicker` | A date chooser |
-| `memo` | A text field allowing for a sentence or more |
-| `fileupload` | A file upload or photo |
+| # | Widget        | Explanation           |
+|-: | :-------------: |:-------------|
+|1| `elSelect` | Displays a drop down menu.  May be connected to a taxonomy or search to select from a list of terms |
+|3| `text` | A text field |
+|4| `radio` | Radio buttons |
+|5| `checkbox` | A check box |
+|6| `datepicker` | A date chooser |
+|7| `memo` | A text field allowing for a sentence or more |
+|8| `fileupload` | A file upload or photo |
 
 
 
