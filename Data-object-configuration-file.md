@@ -10,22 +10,18 @@ This page describes **DO configuration in XML** using the data object configurat
 
 This wiki page takes the file `config_1_LevelofInfluence` as an example to refer to. Follow the "PATH" down to the `kwantu:data` element. `PATH=/content/kwantu:sequence/kwantu:data/` Descriptions are done from there on downwards as follows: 
 
-* id
-* title
-* summary
-* published
-* updated
-* author
-* contributor
-* icon
-* link
-* category
-* kwantu:control
-* content
-* kwantu:map
-* kwantu:calendar
-* kwantu:tags
-* kwantu:likes
+* component
+* identification
+* configuration
+    * indicator
+    * id
+    * set
+    * version
+    * versionInfo
+    * settings
+    * uiLayouts
+    * rules
+    * elements
 
 
 ```XML
