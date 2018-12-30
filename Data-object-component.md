@@ -167,11 +167,15 @@ You also define any unique key constraints in the data where a data field has to
 ```
 
 ### 4. Rules section
-    * `kwantu:data.component.configuration.indicator.set.version.rules` - Which is . The example code indicates:
-    * `` - Which is . The example code indicates:
-    * `` - Which is . The example code indicates:
-    * `` - Which is . The example code indicates:
-    * `` - Which is . The example code indicates:
+The absolute PATH to the `rules` section in the DO config file is as follows: <br> `entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.rules`. <br>
+Rules contains a list of rules, each with an `id`, `event`, and `action`.
+    * `.configuration.indicator.set.version.rules.rule.id` - Which is the set of rules for this DO. The example code indicates: "updateTitle"rule
+    * `.configuration.indicator.set.version.rules.rule.event` - Which is an event that will be triggered from the UI at runtime. The example code indicates: "onSave"
+    * `.configuration.indicator.set.version.rules.rule.action` - Which is a linked to an action that will be performed by the system in this event. Possible values are: ... <rob> . The example code indicates: "updateTitle"
+    * `.configuration.indicator.set.version.rules.rule.updates` - Which is . The example code indicates: "onSave"
+    * `.configuration.indicator.set.version.rules.rule.updates.update` - Which is a repeating tag containing `source` and `target`. The example code indicates:
+    * `.configuration.indicator.set.version.rules.rule.updates.update.source` - Which is . The example code indicates: "/hasInfluencedSolutions"
+    * `.configuration.indicator.set.version.rules.rule.updates.update.target` - Which is . The example code indicates: "atom:title"
 
 
 **Example code 4:**
