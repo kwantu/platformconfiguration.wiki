@@ -169,16 +169,17 @@ You also define any unique key constraints in the data where a data field has to
 ### 4. Rules section
 The absolute PATH to the `rules` section in the DO config file is as follows: <br> `entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.rules`. <br>
 Rules contains a list of rules, each with an `id`, `event`, and `action`.
-    * `.configuration.indicator.set.version.rules.rule.id` - Which is the set of rules for this DO. The example code indicates: "updateTitle"rule
-    * `.configuration.indicator.set.version.rules.rule.event` - Which is an event that will be triggered from the UI at runtime. The example code indicates: "onSave"
-    * `.configuration.indicator.set.version.rules.rule.action` - Which is a linked to an action that will be performed by the system in this event. Possible values are: ... <rob> . The example code indicates: "updateTitle"
-    * `.configuration.indicator.set.version.rules.rule.updates` - Which is . The example code indicates: "onSave"
-    * `.configuration.indicator.set.version.rules.rule.updates.update` - Which is a repeating tag containing `source` and `target`. The example code indicates:
-    * `.configuration.indicator.set.version.rules.rule.updates.update.source` - Which is . The example code indicates: "/hasInfluencedSolutions"
-    * `.configuration.indicator.set.version.rules.rule.updates.update.target` - Which is . The example code indicates: "atom:title"
+    * `.rules.rule.id` - Which is the set of rules for this DO. The example code indicates: "updateTitle"rule
+    * `.rules.rule.event` - Which is an event that will be triggered from the UI at runtime. The example code indicates: "onSave"
+    * `.rules.rule.action` - Which is a linked to an action that will be performed by the system in this event. Possible values are: ... <rob> . The example code indicates: "updateTitle"
+    * `.rules.rule.updates` - Which is . The example code indicates: "onSave"
+    * `.rules.rule.updates.update` - Which is a repeating tag containing `source` and `target`. The example code indicates:
+    * `.rules.rule.updates.update.source` - Which is . The example code indicates: "/hasInfluencedSolutions"
+    * `.rules.rule.updates.update.target` - Which is . The example code indicates: "atom:title"
 
 
 **Example code 4:**
+
 ```XML
 <rules>
 	<rule id="saveModel" event="onClick">
@@ -197,12 +198,23 @@ Rules contains a list of rules, each with an `id`, `event`, and `action`.
 ```
 
 ### 5. Elements section
-    * `` - Which is . The example code indicates:
-    * `` - Which is . The example code indicates:
-    * `` - Which is . The example code indicates:
-    * `` - Which is . The example code indicates:
-    * `` - Which is . The example code indicates:
-    * `` - Which is . The example code indicates:
+The absolute PATH to the `elements` section in the DO config file is as follows: <br> `entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.elements`. <br>
+Elements contain user interface widgets identified by the following list of XML element tags: (`elField`, `elSelect`, `elUpload`, `elRepeat`, ``)
+    * `.elements.elSelect.id` - Which is . The example code value is: `uploadDocs`.
+    * `.elements.elSelect.displays` - Which is . The example code value is: ``.
+    * `.elements.elSelect.displays.display.show` - Which is . The example code value is: ``.
+    * `.elements.elSelect.displays.display.mode` - Which is . The example code value is: ``.
+    * `.elements.elSelect.displays.display.widget` - Which is . The example code value is: ``.
+    * `.elements.elSelect.displays.display.label.show` - Which is . The example code value is: `true`.
+    * `.elements.elSelect.displays.display.label.i18n.xml:lang` - Which is . The example code value is: `en`.
+    * `.elements.elSelect.displays.display.label.i18n.xml:lang.Xtext` - Which is . The example code value is: `To what extent do you feel you have  influence over solutions to issues identified in your community?`.
+    * `.elements.elSelect.displays.display` - Which is . The example code value is: `uploadDocs`.
+    * `.elSelect.displays.display` - Which is . The example code value is: `uploadDocs`.
+    * `.elements.elSelect.id` - Which is . The example code value is: `uploadDocs`.
+    * `.elements.elSelect.id` - Which is . The example code value is: `uploadDocs`.
+    * `.elements.elSelect.id` - Which is . The example code value is: `uploadDocs`.
+    * `.elements.elSelect.id` - Which is . The example code value is: `uploadDocs`.
+    * `.elements.elSelect.id` - Which is . The example code value is: `uploadDocs`.
     * `` - Which is . The example code indicates:
 
 **Example code 5:**
