@@ -101,7 +101,6 @@ You also define any unique key constraints in the data where a data field has to
 
 ### 3. uiLayouts section
 * This section is related to the previous `uiTemplates` section through the value of **`uiLayouts`.`uiLayout`.`Id`** and the value of **`uiTemplates`.`uiTemplate`.`id`**. Refer to the code sample above and below for an example.
-    * **`uiLayouts` Structure:** ![Screenshot document object uiLayouts element](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20uiLayouts%20element.PNG)
     * `uiLayouts.uiLayout.id` - Which is . The example code indicates:
     * `uiLayouts.uiLayout.panelSet.id` - Which is . The example code indicates:
     * `uiLayouts.uiLayout.panelSet.panelType.accordion.requireOpenedPane` - Which is . The example code indicates:
@@ -168,12 +167,30 @@ You also define any unique key constraints in the data where a data field has to
 ```
 
 ### 4. Rules section
-    * `` - Which is . The example code indicates:
+    * `kwantu:data.component.configuration.indicator.set.version.rules` - Which is . The example code indicates:
     * `` - Which is . The example code indicates:
     * `` - Which is . The example code indicates:
     * `` - Which is . The example code indicates:
     * `` - Which is . The example code indicates:
 
+
+**Example code 4:**
+```javascript
+<rules>
+	<rule id="saveModel" event="onClick">
+		<action>saveModel</action>
+	</rule>
+	<rule id="closeForm" event="onClick">
+		<action>closeForm</action>
+	</rule>
+	<rule id="updateTitle" event="onSave">
+		<action>updateTitle</action>
+		<updates>
+			<update source="/hasInfluencedSolutions" target="atom:title"/>
+		</updates>
+	</rule>
+</rules>
+```
 
 ### 5. Elements section
     * `` - Which is . The example code indicates:
@@ -183,4 +200,64 @@ You also define any unique key constraints in the data where a data field has to
     * `` - Which is . The example code indicates:
     * `` - Which is . The example code indicates:
     * `` - Which is . The example code indicates:
-Example code 2:
+
+**Example code 5:**
+```javascript
+<elements>
+	 <elSelect id="'Level of influence details'">
+		<displays>
+			<display show="true" mode="edit" widget="combobox">
+				<label show="true">
+					<i18n xml:lang="en">To what extent do you feel you have  influence over solutions to issues identified in your community?</i18n>
+				</label>
+				<style width="60%"/>
+			</display>
+			<display show="true" mode="readonly" widget="label">
+				<label show="true">
+					<i18n xml:lang="en">To what extent do you feel you have  influence over solutions to issues identified in your community?</i18n>
+				</label>
+				<style width="60%"/>
+			</display>
+		</displays>
+		<data>
+			<taxonomy id="ExtentOfInfluence" ref="ExtentOfInfluence" name="ExtentOfInfluence" baseExpr="TaxonomyItems/Item" sortExpr="Name/Int[@xml:lang = 'en']">
+				<codePath name="code">@Code</codePath>
+				<labelPath name="label">Name/Int[@xml:lang = 'en']</labelPath>
+			</taxonomy>
+			<subElements>
+				<assignSubElement id="code" dataType="string" sourcePath="code"/>
+				<assignSubElement id="label" dataType="string" sourcePath="label"/>
+			</subElements>
+		</data>
+		<fieldData dataType="string"/>
+		<validations>
+			<validation seq="1">
+				<simple type="required" dataType="boolean" value="true"/>
+				<errorMessage>
+					<i18n xml:lang="en">This field is required</i18n>
+				</errorMessage>
+			</validation>
+		</validations>
+		 <help show="true">
+			 <i18n xml:lang="en">Please select an option</i18n>
+		 </help>
+	</elSelect> 
+   <elUpload id="uploadDocs">
+		<displays>
+			<display show="true" mode="edit" widget="camera">
+				<label show="false">
+					<i18n xml:lang="en">Capture photo</i18n>
+				</label>
+				<style width="90%"/>
+			</display>
+			<display show="true" mode="readonly" widget="preview">
+				<label show="false">
+					<i18n xml:lang="en">Preview photo</i18n>
+				</label>
+				<style width="90%"/>
+			</display>
+		</displays>
+		<fieldData/>
+	</elUpload>
+</elements>
+```
