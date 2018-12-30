@@ -6,11 +6,11 @@ The second provides the details and business rules for the identified data objec
 
 ## Define the data data object
 The identification id is specified in three places
-* `identification`.`id`="NTIPTheoryClassCourseIntakeAssessment" 
-* `configuration`.`indicator`.`id`="NTIPTheoryClassCourseIntakeAssessment"
-* `configuration`.`indicator`.`set`.`id`="NTIPTheoryClassCourseIntakeAssessment"
+* `identification`.`id`="LevelofInfluence" 
+* `configuration`.`indicator`.`id`="LevelofInfluence"
+* `configuration`.`indicator`.`set`.`id`="LevelofInfluence"
 The natural language name for the data object is defined in 
-*  `identification`.`name`.`i18n`="Kwantu Default Content"
+*  `identification`.`name`.`i18n`="Level of Influence"
 The rest of the attrbitutes will be deprecated. These include `applicationId`,`baseComponentType`, `documentation`
 
 **Example code 1:**
@@ -23,28 +23,22 @@ The rest of the attrbitutes will be deprecated. These include `applicationId`,`b
                             <i18n xml:lang="">Kwantu Default Content Indicator</i18n>
                         </documentation>
                     </identification>
---> extend this to include the set.id
-
----> willem: add code up to the version tag.
----> highlight the identification.id= indicator.id= set.id= that all must be the same as the indicator id. 
----> Specify the descriptive name identification.name.i18n
-rest are all defaults to use as in the example
+                    <configuration>
+                        <indicator id="LevelofInfluence">
+                            <set id="LevelofInfluence" currentVersion="1.5.0" devVersion="1.5.0">
 ```
 
 * `configuration`
-    * **Contains:**                
-    * `indicator` - Which is ... <rob>.  It must contain a value identical to the `indicator` tag `id` attribute value **and** the `identification` tag `id` attribute.
-    * `id` - Which is a variable identifying the DO. The example code indicates a value of: **LevelofInfluence**.  It must contain a value identical to the `indicator` tag `id` attribute value **and** the `identification` tag `id` attribute.
-    * `set` - Which is an XML element for the **set id** of the DO. 
-    * `id` - Which is a variable identifying the DO. The example code indicates a value of: **LevelofInfluence**. It must contain a value identical to the `indicator` tag `id` attribute value **and** the `identification` tag `id` attribute.
-    * `currentVersion` - Which is a variable. The example code indicates a value of: **1.5.0**
-    * `devVersion` - Which is a variable. The example code indicates a value of: **1.5.0**
-    * `version` - Which is an XML element for the version of the DO. The example code indicates:
-    * `version` - Which is an XML attribute for the version of the DO. The example code indicates:
 
 ## Data object detail
+The specification of the data object details take place in 5 sections
+* Version information
+* Settings
+* uiLayouts
+* Rules
+* Elements
 
-### versionInfo section
+### Version information section
 This section will be deprecated. Use current example default values only for the following tags: `versionInfo`,`publish`,`upgradeInformation`,`documentation`
 
 
