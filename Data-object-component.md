@@ -56,7 +56,7 @@ This section defines the following three aspects of a data object:
 
 These are shown in the example code below:
 
-```
+```XML
 <settings>
     <heading>
         <i18n xml:lang="en">Business unit category</i18n>
@@ -123,7 +123,7 @@ You also define any unique key constraints in the data where a data field has to
 
 
 **Example code 3:**
-```javascript
+```XML
 <uiLayouts>
 	<uiLayout id="edit">
 		<panelSet id="accCepFifteen">
@@ -179,7 +179,7 @@ Rules contains a list of rules, each with an `id`, `event`, and `action`.
 
 
 **Example code 4:**
-```javascript
+```XML
 <rules>
 	<rule id="saveModel" event="onClick">
 		<action>saveModel</action>
@@ -206,7 +206,7 @@ Rules contains a list of rules, each with an `id`, `event`, and `action`.
     * `` - Which is . The example code indicates:
 
 **Example code 5:**
-```javascript
+```XML
 <elements>
 	 <elSelect id="'Level of influence details'">
 		<displays>
