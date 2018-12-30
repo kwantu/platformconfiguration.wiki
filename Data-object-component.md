@@ -18,7 +18,10 @@ The `component` XML element contains two(2) other XML elements as follows:
                             <i18n xml:lang="">Kwantu Default Content Indicator</i18n>
                         </documentation>
                     </identification>
-
+---> willem: add code up to the version tag.
+---> highlight the identification.id= indicator.id= set.id= that all must be the same as the indicator id. 
+---> Specify the descriptive name identification.name.i18n
+rest are all defaults to use as in the example
 ```
 
 * `configuration`
