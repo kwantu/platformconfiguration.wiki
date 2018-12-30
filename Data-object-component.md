@@ -48,7 +48,7 @@ This section will be deprecated. Use current example default values only for the
     * `searchable` - Which is an XML element tag indicating if the DO is searchable and can be true or false. The example code indicates a value of **true**
     * `dataStore` - Which is an XML element tag indicating if the DO is a profile stored in the database. **That is the only possible value** because all data stored in the Kwantu platform is stored in profiles, which are instances of the DO. The example code indicates a value of **profile**
     * `privacy` - Which is an XML element tag of action verbs: (`add`, `create`, `read`, `update`, `delete`) within which a list of roles that may perform the actions is specified for instances of the DO. The example code indicates one XML element tag for each action. Each action in turn has a `roles` element tag and with in that, any number of `role` element tags. In the example code the read action may be performed by five(5) roles, one of which is a `role` with an `id` attribute `= sysAdmin` while the role contents is "System Administrator".
-    * **`uiTemplates` structure:** <br> _________________________![Screenshot document object uiTemplates element](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20uiTemplates%20element.PNG)
+    * **`uiTemplates` structure:** <br> _________________________![Screenshot document object uiTemplates element](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20uiTemplates%20element.PNG) <br> It is important to note that the `uiTemplates` and the `uiLayouts`are linked together by way of the value of `uiLayouts`.`uiLayout`.`Id` and the value of `uiTemplates`.`uiTemplate`.`id` being identical for the related XML element tag attributes.
     * `uiTemplates` - Which is an XML element tag containing any number of "user interface templates". The example code contains two(2) "user interface template" XML element tags.
     * `uiTemplate` - Which is an XML element tag containing four(4) attributes (id, name, mode, uiLayoutId) and 'uiDevice' XML element tags. The example code indicates has `id` attributes 
     * `id` - Which is an attribute with possible values: ("document_edit", "document_read", "document_delete"). if there is no `uiTemplate` with one of these values then it will not be a possibility in an app that uses the DO.
@@ -57,7 +57,23 @@ This section will be deprecated. Use current example default values only for the
     * `uiLayoutId` - Which is an attribute with possible values: ("edit", "read", "update", "delete")
     * `uiDevice` - Which is an XML element tag containing the `deviceType` attribute which has the possible values of "Web" or "Android". The example code indicates two(2) `uiDevice` XML element tag entries, one for each possibility ("Web" and "Android").
 
+**Example code 2:**
+```javascript
+
+                                        <uiTemplates>
+                                            <uiTemplate id="document_edit" name="Create/Edit View" mode="edit" uiLayoutId="edit">
+                                                <uiDevice deviceType="Web"/>
+                                                <uiDevice deviceType="Android"/>
+                                            </uiTemplate>
+                                            <uiTemplate id="document_read" name="View" mode="readonly" uiLayoutId="read">
+                                                <uiDevice deviceType="Web"/>
+                                                <uiDevice deviceType="Android"/>
+                                            </uiTemplate>
+                                        </uiTemplates>
+```
+
 ### 3. uiLayouts section
+* This section is related to the previous `uiTemplates` section through the value of **`uiLayouts`.`uiLayout`.`Id`** and the value of **`uiTemplates`.`uiTemplate`.`id`**. Refer to the code sample above and below for an example.
     * **`uiLayouts` Structure:** ![Screenshot document object uiLayouts element](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20uiLayouts%20element.PNG)
     * `uiLayouts` - Which is . The example code indicates:
     * `uiLayout` - Which is . The example code indicates:
@@ -86,6 +102,51 @@ This section will be deprecated. Use current example default values only for the
     * `assignName` - Which is . The example code indicates:
     * `style` - Which is . The example code indicates:
     * `label` - Which is . The example code indicates:
+
+**Example code 3:**
+```javascript
+
+                                    <uiLayouts>
+                                        <uiLayout id="edit">
+                                            <panelSet id="accCepFifteen">
+                                                <panelType>
+                                                    <accordion>
+                                                        <requireOpenedPane>false</requireOpenedPane>
+                                                        <selectedIndex>0</selectedIndex>
+                                                    </accordion>
+                                                </panelType>
+                                                <panel id="panel1">
+                                                    <display show="true">
+                                                        <label>
+                                                            <i18n xml:lang="en">Level of influence details</i18n>
+                                                        </label>
+                                                    </display>
+                                                    <layout id="vbPanel2" orientation="vertical">
+                                                        <element ref="hasInfluencedSolutions"/>
+                                                        <element ref="uploadDocs"/>
+                                                    </layout>
+                                                </panel>
+                                               
+                                            </panelSet>
+                                            <layout id="buttonBar" orientation="horizontal" align="left">
+                                                <button id="saveButton" type="app.save" assignName="$root" style="prominent">
+                                                    <label>
+                                                        <i18n xml:lang="en">Save and close</i18n>
+                                                    </label>
+                                                </button>
+                                                <button id="validateButton" type="app.validateForm" assignName="$root" style="normal">
+                                                    <label>
+                                                        <i18n xml:lang="en">✓ Check form validations</i18n>
+                                                    </label>
+                                                </button>
+                                                <button id="saveAsDraft" type="app.saveAsDraft" assignName="$root" style="normal">
+                                                    <label>
+                                                        <i18n xml:lang="en">Save as draft</i18n>
+                                                    </label>
+                                                </button>
+                                            </layout>
+                                        </uiLayout>
+```
 
 ### 4. Rules section
     * `` - Which is . The example code indicates:
