@@ -132,47 +132,46 @@ You also define any unique key constraints in the data where a data field has to
 
 **Example code 3:**
 ```javascript
-
-                                    <uiLayouts>
-                                        <uiLayout id="edit">
-                                            <panelSet id="accCepFifteen">
-                                                <panelType>
-                                                    <accordion>
-                                                        <requireOpenedPane>false</requireOpenedPane>
-                                                        <selectedIndex>0</selectedIndex>
-                                                    </accordion>
-                                                </panelType>
-                                                <panel id="panel1">
-                                                    <display show="true">
-                                                        <label>
-                                                            <i18n xml:lang="en">Level of influence details</i18n>
-                                                        </label>
-                                                    </display>
-                                                    <layout id="vbPanel2" orientation="vertical">
-                                                        <element ref="hasInfluencedSolutions"/>
-                                                        <element ref="uploadDocs"/>
-                                                    </layout>
-                                                </panel>
-                                               
-                                            </panelSet>
-                                            <layout id="buttonBar" orientation="horizontal" align="left">
-                                                <button id="saveButton" type="app.save" assignName="$root" style="prominent">
-                                                    <label>
-                                                        <i18n xml:lang="en">Save and close</i18n>
-                                                    </label>
-                                                </button>
-                                                <button id="validateButton" type="app.validateForm" assignName="$root" style="normal">
-                                                    <label>
-                                                        <i18n xml:lang="en">✓ Check form validations</i18n>
-                                                    </label>
-                                                </button>
-                                                <button id="saveAsDraft" type="app.saveAsDraft" assignName="$root" style="normal">
-                                                    <label>
-                                                        <i18n xml:lang="en">Save as draft</i18n>
-                                                    </label>
-                                                </button>
-                                            </layout>
-                                        </uiLayout>
+<uiLayouts>
+	<uiLayout id="edit">
+		<panelSet id="accCepFifteen">
+			<panelType>
+				<accordion>
+					<requireOpenedPane>false</requireOpenedPane>
+					<selectedIndex>0</selectedIndex>
+				</accordion>
+			</panelType>
+			<panel id="panel1">
+				<display show="true">
+					<label>
+						<i18n xml:lang="en">Level of influence details</i18n>
+					</label>
+				</display>
+				<layout id="vbPanel2" orientation="vertical">
+					<element ref="hasInfluencedSolutions"/>
+					<element ref="uploadDocs"/>
+				</layout>
+			</panel>
+		   
+		</panelSet>
+		<layout id="buttonBar" orientation="horizontal" align="left">
+			<button id="saveButton" type="app.save" assignName="$root" style="prominent">
+				<label>
+					<i18n xml:lang="en">Save and close</i18n>
+				</label>
+			</button>
+			<button id="validateButton" type="app.validateForm" assignName="$root" style="normal">
+				<label>
+					<i18n xml:lang="en">✓ Check form validations</i18n>
+				</label>
+			</button>
+			<button id="saveAsDraft" type="app.saveAsDraft" assignName="$root" style="normal">
+				<label>
+					<i18n xml:lang="en">Save as draft</i18n>
+				</label>
+			</button>
+		</layout>
+	</uiLayout>
 ```
 
 ### 4. Rules section
