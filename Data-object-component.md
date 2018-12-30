@@ -1,8 +1,8 @@
-The `component` XML element contains the core definition of the data object. it consists of two major sections. 
-The first defines the data object identifier. This should be unique accross all data objects used in all applications
+The `component` XML element tag contains the core definition of the data object. it consists of two major sections. 
+The first defines the data object identifier. This should be unique across all data objects used in all applications
 The second provides the details and business rules for the identified data objects. The image below shows the outline of the configuration section:
 
-![Screenshot document object configuration element](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20configuration%20element.PNG) 
+![Screenshot document object configuration tag](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20configuration%20element.PNG) 
 
 ## Define the data data object
 The identification id is specified in three places
@@ -31,30 +31,30 @@ The rest of the attrbitutes will be deprecated. These include `applicationId`,`b
 * `configuration`
 
 ## Data object detail
-The specification of the data object details take place in 5 sections
-* Version information
-* Settings
-* uiLayouts
-* Rules
-* Elements
+The specification of the data object details take place in the following 5 sections:
+1. Version information
+1. Settings
+1. uiLayouts
+1. Rules
+1. Elements
 
 ### Version information section
 This section will be deprecated. Use current example default values only for the following tags: `versionInfo`,`publish`,`upgradeInformation`,`documentation`
 
 
-    * `settings` - Which is an XML element containing the settings of the DO. The example code indicates a value of **null**
-    * `heading` - - Which is a natural language heading for the DO. The example code indicates: **null** and is in the `<i18n>` xml element tab, which is the Kwantu platform standard for natural language text. The `xml:lang="en"` variable is set to **en** which is for English.
-    * `searchable` - Which is an XML element indicating if the DO is searchable and can be true or false. The example code indicates a value of **true**
-    * `dataStore` - Which is an XML element indicating if the DO is a profile stored in the database. **That is the only possible value** because all data stored in the Kwantu platform is stored in profiles, which are instances of the DO. The example code indicates a value of **profile**
-    * `privacy` - Which is an XML element of action verbs: (`add`, `create`, `read`, `update`, `delete`) within which a list of roles that may perform the actions is specified for instances of the DO. The example code indicates one XML element for each action. Each action in turn has a `roles` element and with in that, any number of `role` elements. In the example code the read action may be performed by five(5) roles, one of which is a `role` with an `id` variable `= sysAdmin` while the role contents is "System Administrator".
+    * `settings` - Which is an XML tag containing the settings of the DO. 
+    * `heading` - - Which is a natural language heading for the DO. The example code is in the `<i18n>` xml element tag, which is the Kwantu platform standard for natural language text. The `xml:lang="en"` variable is set to **en** which is for English.
+    * `searchable` - Which is an XML element tag indicating if the DO is searchable and can be true or false. The example code indicates a value of **true**
+    * `dataStore` - Which is an XML element tag indicating if the DO is a profile stored in the database. **That is the only possible value** because all data stored in the Kwantu platform is stored in profiles, which are instances of the DO. The example code indicates a value of **profile**
+    * `privacy` - Which is an XML element tag of action verbs: (`add`, `create`, `read`, `update`, `delete`) within which a list of roles that may perform the actions is specified for instances of the DO. The example code indicates one XML element tag for each action. Each action in turn has a `roles` element tag and with in that, any number of `role` element tags. In the example code the read action may be performed by five(5) roles, one of which is a `role` with an `id` variable `= sysAdmin` while the role contents is "System Administrator".
     * **uiTemplese** structure ![Screenshot document object uiTemplates element](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20uiTemplates%20element.PNG)
-    * `uiTemplates` - Which is an XML element containing any number of "user interface templates". The example code contains two(2) "user interface template" elements.
-    * `uiTemplate` - Which is an XML element containing four(4) variables (id, name, mode, uiLayoutId) and 'uiDevice' elements. The example code indicates has `id` variables
+    * `uiTemplates` - Which is an XML element tag containing any number of "user interface templates". The example code contains two(2) "user interface template" XML element tags.
+    * `uiTemplate` - Which is an XML element tag containing four(4) variables (id, name, mode, uiLayoutId) and 'uiDevice' XML element tags. The example code indicates has `id` variables
     * `id` - Which is a variable with possible values: ("document_edit", "document_read", "document_delete"). if there is no `uiTemplate` with one of these values then it will not be a possibility in an app that uses the DO.
     * `name` - Which is a variable with possible values: ("Create/Edit View", "View", "Update", "Delete")
     * `mode` - Which is a variable with possible values: ("edit", "readonly", "update", "delete")
     * `uiLayoutId` - Which is a variable with possible values: ("edit", "read", "update", "delete")
-    * `uiDevice` - Which is an XML element containing the `deviceType` variable which has the possible values of "Web" or "Android". The example code indicates two(2) `uiDevice` element entries, one for each possibility ("Web" and "Android").
+    * `uiDevice` - Which is an XML element tag containing the `deviceType` variable which has the possible values of "Web" or "Android". The example code indicates two(2) `uiDevice` XML element tag entries, one for each possibility ("Web" and "Android").
     * **`uiLayouts` Structure:** ![Screenshot document object uiLayouts element](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20uiLayouts%20element.PNG)
     * `uiLayouts` - Which is . The example code indicates:
     * `uiLayout` - Which is . The example code indicates:
