@@ -2,7 +2,7 @@ The `component` XML element contains two(2) other XML elements as follows:
 
 * `identification`
     * **Contains:** ![Screenshot document object identification element](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20identification%20element.PNG):
-    * `id` - Which is a natural language description
+    * `id` - Which is a natural language description. 
     * `applicationId` - Which is an unique numeric identifier. The example code indicates: **10002**
     * `baseComponentType` - Which is ... <rob> and can have the following values: ... <rob> . The example code indicates: **indicator**
     * `name`  - Which is a natural language name. The example code indicates: **Kwantu Default Content** and is in the `<i18n>` xml element tab, which is the Kwantu platform standard for natural language text.
@@ -23,10 +23,10 @@ The `component` XML element contains two(2) other XML elements as follows:
 
 * `configuration`
     * **Contains:** ![Screenshot document object configuration element](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20configuration%20element.PNG)                
-    * `indicator`
-    * `id` - Which is a variable identifying the DO. The example code indicates a value of: **LevelofInfluence** 
-    * `set` - Which is an XML element for the **set id** of the DO. The example code indicates: null 
-    * `id` - Which is a variable identifying the DO. The example code indicates a value of: **LevelofInfluence**
+    * `indicator` - Which is ... <rob>.  It must contain a value identical to the `indicator` tag `id` attribute value **and** the `identification` tag `id` attribute.
+    * `id` - Which is a variable identifying the DO. The example code indicates a value of: **LevelofInfluence**.  It must contain a value identical to the `indicator` tag `id` attribute value **and** the `identification` tag `id` attribute.
+    * `set` - Which is an XML element for the **set id** of the DO. 
+    * `id` - Which is a variable identifying the DO. The example code indicates a value of: **LevelofInfluence**. It must contain a value identical to the `indicator` tag `id` attribute value **and** the `identification` tag `id` attribute.
     * `currentVersion` - Which is a variable. The example code indicates a value of: **1.5.0**
     * `devVersion` - Which is a variable. The example code indicates a value of: **1.5.0**
     * `version` - Which is an XML element for the version of the DO. The example code indicates:
