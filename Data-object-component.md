@@ -18,17 +18,20 @@ The rest of the attrbitutes will be deprecated. These include `applicationId`,`b
 
 **Example code 1:**
 ``` XML
-                    <identification id="LevelofInfluence" applicationId="10002" baseComponentType="indicator">
-                        <name>
-                            <i18n xml:lang="">Kwantu Default Content</i18n>
-                        </name>
-                        <documentation>
-                            <i18n xml:lang="">Kwantu Default Content Indicator</i18n>
-                        </documentation>
-                    </identification>
-                    <configuration>
-                        <indicator id="LevelofInfluence">
-                            <set id="LevelofInfluence" currentVersion="1.5.0" devVersion="1.5.0">
+<identification id="LevelofInfluence" applicationId="10002" baseComponentType="indicator">
+    <name>
+         <i18n xml:lang="">Kwantu Default Content</i18n>
+    </name>
+    <documentation>
+        <i18n xml:lang="">Kwantu Default Content Indicator</i18n>
+    </documentation>
+</identification>
+<configuration>
+    <indicator id="LevelofInfluence">
+          <set id="LevelofInfluence" currentVersion="1.5.0" devVersion="1.5.0">
+      ...
+    </indicator>
+</configuration>
 ```
 
 ## Data object detail
@@ -49,6 +52,31 @@ This section relates to all the tags under the `component.configuration.indicato
 The important function of this section is to define the user interface templates that are relevant for this data object. A user interface template becomes a view on the data object that can be called from the workflow. Multiple views can be defined, and a view can be differentiated between types of environment in which they will be rendered, such as between a web page and a mobile device. <br>
 
 You also define any unique key constraints in the data where a data field has to comply with a unique constraint across all data instances of the data object in the community.
+
+```
+<settings>
+    <heading>
+        <i18n xml:lang="en">Business unit category</i18n>
+    </heading>
+    <privacy>...</privacy>
+    <uiTemplates>
+        <uiTemplate id="document_edit" name="Create/Edit View" mode="edit" uiLayoutId="edit">
+            <uiDevice deviceType="Web"/>
+            <uiDevice deviceType="Android"/>
+        </uiTemplate>
+        <uiTemplate id="document_read" name="View" mode="readonly" uiLayoutId="read">
+            <uiDevice deviceType="Web"/>
+            <uiDevice deviceType="Android"/>
+        </uiTemplate>
+    </uiTemplates>
+    <constraints> <!--duplicate check codes -->
+        <unique>
+            <element id="practicalDefCode"/>
+            <scope>community</scope>
+        </unique>
+    </constraints>
+</settings>
+```
 
     * **`uiTemplates` structure:** <br><br>
 ![Screenshot document object uiTemplates element](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20uiTemplates%20element.PNG) <br> It is important to note that the `uiTemplates` and the `uiLayouts`are linked together by way of the value of `uiLayouts`.`uiLayout`.`Id` and the value of `uiTemplates`.`uiTemplate`.`id` being identical for the related XML element tag attributes.
