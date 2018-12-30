@@ -1,5 +1,7 @@
 This page relates to the detailed description of the data object configuration file. **Note:** In this page, "XML element **tags**" and "XML element tag **attributes**" may be preceded with their (absolute or relative) PATH in order to provide orientation within the file structure. **For example: `configuration`.`indicator`.`set`.`id`**
+
 ***
+
 # Component
 The `component` XML element tag contains the core definition of the data object. It consists of the following two major sections which are elaborated on further below: <br>  
 [**The first**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#define-the-data-data-object-uniquely) defines the data object identifier. This should be unique across all data objects used in all applications. <br>
@@ -196,13 +198,24 @@ Rules contains a list of rules, each with an `id`, `event`, and `action`.
 ```
 
 ### 5. Elements section
-The Elements section contains any number of user interface widgets identified from the following list of XML element tags: (`elField`,`elSelect`, `elUpload`, `elRepeat`, `hierarchy`, `elGroup`, ... <rob> ). The absolute PATH to the `elements` section in the DO config file is as follows: <br> `entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.elements`. <br>
-Elements contain user interface widgets identified by the following list of XML element tags: (`elField`, `elSelect`, elUpload`, `elRepeat`, `hierarchy`, `elGroup`, ... <rob> ) <br>
+The Elements section mirrors the MVC (model view controller) concept of other development platforms. The Elements section contains any number of `element` XML tags, each of which is made up in turn of any number of user interface widgets identified from the following list of XML element tags: 
+1. **`elField`** : Provides control over the basic view of a field which is mapped to the data object.
+1. **`elSelect`** : Provides an extension of the basic field view, providing a link to a list from which the user can pick an entry. 
+1. **`elUpload`** : Provides a variation of the basic field which allows files to be uploaded into the data object.
+1. **`elRepeat`** : Provides a container for a table of rows and columns of cells including (header and footer) rows of cells, plus the possibility to be (horizontally or vertically) orientated, and for each cell to be a field of one of the preceding three types. This is a complicated control and it has its own page [here.](https://github.com/kwantu/platformconfiguration/wiki/elRepeat)
+<
+1. `hierarchy`
+1. `elGroup`
+ ... <rob> ). 
+>
+[More...](https://github.com/kwantu/platformconfiguration/wiki/Data-object-elements) <br>
+The absolute PATH to the `elements` section in the DO config file is as follows: <br> `entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.elements`. <br>
 
-Each user interface widget is made up of the following list of building blocks: (``, ``, ``)
+
+Each of the `elements` is made up of any number the following list of possible building blocks: (``, ``, ``)
 * `.elements.elSelect.id` - Which is . The example code value is: `uploadDocs`.
 * `.elements.elSelect.displays` - Which is . The example code value is: ``.
-* `.elements.elSelect.displays.display.show` - Which is . The example code value is: `true`.
+* `.elements.elSelect.displays.display.show` - Which indicates whether this tag must be displayed or not, indicated by the possible valuues `true` or `false`. The example code value is: `true`.
 * `.elements.elSelect.displays.display.mode` - Which is . The example code value is: `edit`.
 * `.elements.elSelect.displays.display.widget` - Which is . The example code value is: `combobox`.
 * `.elements.elSelect.displays.display.label.show` - Which is . The example code value is: `true`.
