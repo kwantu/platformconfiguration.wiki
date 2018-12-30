@@ -1,12 +1,12 @@
 **Note:** In this page, "XML element **tags**" and "XML element tag **attributes**" may be preceded with their (absolute or relative) PATH in order to provide orientation within the file structure. **For example: `configuration`.`indicator`.`set`.`id`**
 ***
+# Component
 The `component` XML element tag contains the core definition of the data object. it consists of two major sections. 
 The first defines the data object identifier. This should be unique across all data objects used in all applications
 The second provides the details and business rules for the identified data objects. The image below shows the outline of the configuration section:
 
 ![Screenshot document object configuration tag](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20configuration%20element.PNG) 
-
-## Define the data data object
+## Define the data data object uniquely
 The identification id is specified in the following three places:
 1. `identification`.`id`="LevelofInfluence" 
 1. `configuration`.`indicator`.`id`="LevelofInfluence"
@@ -41,8 +41,9 @@ The specification of the data object details take place in the following 5 secti
 ### 1. Version information section
 This section will be deprecated. Use current example default values only for the following tags: `versionInfo`,`publish`,`upgradeInformation`,`documentation`
 
+### 2. Settings section
 * .
-    * `settings` - Which is an XML tag containing the settings of the DO. 
+    * `settings` - Which is an XML element tag containing the settings of the DO. 
     * `heading` - - Which is a natural language heading for the DO. The example code is in the `<i18n>` xml element tag, which is the Kwantu platform standard for natural language text. The `xml:lang="en"` attribute is set to **en** which is for English.
     * `searchable` - Which is an XML element tag indicating if the DO is searchable and can be true or false. The example code indicates a value of **true**
     * `dataStore` - Which is an XML element tag indicating if the DO is a profile stored in the database. **That is the only possible value** because all data stored in the Kwantu platform is stored in profiles, which are instances of the DO. The example code indicates a value of **profile**
@@ -55,6 +56,8 @@ This section will be deprecated. Use current example default values only for the
     * `mode` - Which is an attribute with possible values: ("edit", "readonly", "update", "delete")
     * `uiLayoutId` - Which is an attribute with possible values: ("edit", "read", "update", "delete")
     * `uiDevice` - Which is an XML element tag containing the `deviceType` attribute which has the possible values of "Web" or "Android". The example code indicates two(2) `uiDevice` XML element tag entries, one for each possibility ("Web" and "Android").
+
+### 3. uiLayouts section
     * **`uiLayouts` Structure:** ![Screenshot document object uiLayouts element](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20uiLayouts%20element.PNG)
     * `uiLayouts` - Which is . The example code indicates:
     * `uiLayout` - Which is . The example code indicates:
@@ -83,11 +86,16 @@ This section will be deprecated. Use current example default values only for the
     * `assignName` - Which is . The example code indicates:
     * `style` - Which is . The example code indicates:
     * `label` - Which is . The example code indicates:
+
+### 4. Rules section
     * `` - Which is . The example code indicates:
     * `` - Which is . The example code indicates:
     * `` - Which is . The example code indicates:
     * `` - Which is . The example code indicates:
     * `` - Which is . The example code indicates:
+
+
+### 5. Elements section
     * `` - Which is . The example code indicates:
     * `` - Which is . The example code indicates:
     * `` - Which is . The example code indicates:
