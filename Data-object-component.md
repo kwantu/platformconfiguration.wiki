@@ -1,3 +1,5 @@
+**Note:** In this page, "XML element **tags**" and "XML element tag **attributes**" may be preceded with their (absolute or relative) PATH in order to provide orientation within the file structure. **For example: `configuration`.`indicator`.`set`.`id`**
+***
 The `component` XML element tag contains the core definition of the data object. it consists of two major sections. 
 The first defines the data object identifier. This should be unique across all data objects used in all applications
 The second provides the details and business rules for the identified data objects. The image below shows the outline of the configuration section:
@@ -5,12 +7,12 @@ The second provides the details and business rules for the identified data objec
 ![Screenshot document object configuration tag](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20configuration%20element.PNG) 
 
 ## Define the data data object
-The identification id is specified in three places
-* `identification`.`id`="LevelofInfluence" 
-* `configuration`.`indicator`.`id`="LevelofInfluence"
-* `configuration`.`indicator`.`set`.`id`="LevelofInfluence"
+The identification id is specified in the following three places:
+1. `identification`.`id`="LevelofInfluence" 
+1. `configuration`.`indicator`.`id`="LevelofInfluence"
+1. `configuration`.`indicator`.`set`.`id`="LevelofInfluence" <br>
 The natural language name for the data object is defined in 
-*  `identification`.`name`.`i18n`="Level of Influence"
+*  `identification`.`name`.`i18n`="Level of Influence" <br>
 The rest of the attrbitutes will be deprecated. These include `applicationId`,`baseComponentType`, `documentation`
 
 **Example code 1:**
@@ -39,7 +41,7 @@ The specification of the data object details take place in the following 5 secti
 ### 1. Version information section
 This section will be deprecated. Use current example default values only for the following tags: `versionInfo`,`publish`,`upgradeInformation`,`documentation`
 
-
+* .
     * `settings` - Which is an XML tag containing the settings of the DO. 
     * `heading` - - Which is a natural language heading for the DO. The example code is in the `<i18n>` xml element tag, which is the Kwantu platform standard for natural language text. The `xml:lang="en"` attribute is set to **en** which is for English.
     * `searchable` - Which is an XML element tag indicating if the DO is searchable and can be true or false. The example code indicates a value of **true**
