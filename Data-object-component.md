@@ -196,8 +196,10 @@ Rules contains a list of rules, each with an `id`, `event`, and `action`.
 ```
 
 ### 5. Elements section
-The absolute PATH to the `elements` section in the DO config file is as follows: <br> `entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.elements`. <br>
-Elements contain user interface widgets identified by the following list of XML element tags: (`elField`, `elSelect`, `elUpload`, `elRepeat`, ``)
+The Elements section contains any number of user interface widgets identified from the following list of XML element tags: (`elField`,`elSelect`, `elUpload`, `elRepeat`, `hierarchy`, `elGroup`, ... <rob> ). The absolute PATH to the `elements` section in the DO config file is as follows: <br> `entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.elements`. <br>
+Elements contain user interface widgets identified by the following list of XML element tags: (`elField`, `elSelect`, elUpload`, `elRepeat`, `hierarchy`, `elGroup`, ... <rob> ) <br>
+
+Each user interface widget is made up of the following list of building blocks: (``, ``, ``)
 * `.elements.elSelect.id` - Which is . The example code value is: `uploadDocs`.
 * `.elements.elSelect.displays` - Which is . The example code value is: ``.
 * `.elements.elSelect.displays.display.show` - Which is . The example code value is: `true`.
@@ -207,7 +209,7 @@ Elements contain user interface widgets identified by the following list of XML 
 * `.elements.elSelect.displays.display.label.i18n.xml:lang` - Which is . The example code value is: `en`.
 * `.elements.elSelect.displays.display.label.i18n.xml:lang.Xtext` - Which is . The example code value is: `To what extent do you feel you have  influence over solutions to issues identified in your community?`.
 * `.elements.elSelect.displays.display.style.width` - Which is . The example code value is: `60%`.
-* `.elements.elSelect.data.taxonomy.id` - Which is . The example code value is: `ExtentOfInfluence`.
+* `.elements.elSelect.data.taxonomy.id` - Which points to the id of a taxonomy referenced in the app config file. The example code value is: `ExtentOfInfluence`.
 * `.elements.elSelect.data.taxonomy.ref` - Which is . The example code value is: `ExtentOfInfluence`.
 * `.elements.elSelect.data.taxonomy.name` - Which is . The example code value is: `ExtentOfInfluence`.
 * `.elements.elSelect.data.taxonomy.baseExpr` - Which is . The example code value is: `TaxonomyItems/Item`.
@@ -282,7 +284,7 @@ Elements contain user interface widgets identified by the following list of XML 
 			 <i18n xml:lang="en">Please select an option</i18n>
 		 </help>
 	</elSelect> 
-   <elUpload id="uploadDocs">
+        <elUpload id="uploadDocs">
 		<displays>
 			<display show="true" mode="edit" widget="camera">
 				<label show="false">
