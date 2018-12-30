@@ -103,25 +103,34 @@ You also define any unique key constraints in the data where a data field has to
 * This section is related to the previous `uiTemplates` section through the value of **`uiLayouts`.`uiLayout`.`Id`** and the value of **`uiTemplates`.`uiTemplate`.`id`**. Refer to the code sample above and below for an example.
     * **`uiLayouts` Structure:** ![Screenshot document object uiLayouts element](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20uiLayouts%20element.PNG)
     * `uiLayouts.uiLayout.id` - Which is . The example code indicates:
-    * `uiLayouts.uiLayout.panelType` - Which is . The example code indicates:
-    * `uiLayouts.uiLayout.panelType.accordion` - Which is . The example code indicates:
-    * `uiLayouts.uiLayout.panelType.accordion.requireOpenedPane` - Which is . The example code indicates:
-    * `uiLayouts.uiLayout.panelType.accordion.selectedIndex` - Which is . The example code indicates:
-    * `uiLayouts.uiLayout.panel` - Which is . The example code indicates:
+    * `uiLayouts.uiLayout.panelSet.id` - Which is . The example code indicates:
+    * `uiLayouts.uiLayout.panelSet.panelType.accordion.requireOpenedPane` - Which is . The example code indicates:
+    * `uiLayouts.uiLayout.panelSet.panelType.accordion.selectedIndex` - Which is . The example code indicates:
     * `uiLayouts.uiLayout.panel.id` - Which is . The example code indicates:
-    * `uiLayouts.uiLayout.panel.display` - Which is . The example code indicates:
     * `uiLayouts.uiLayout.panel.display.show` - Which is . The example code indicates:
-    * `uiLayouts.uiLayout.panel.display.label` - Which is . The example code indicates:
     * `uiLayouts.uiLayout.panel.display.label.i18n`:  - Which is . The example code indicates:
     * `uiLayouts.uiLayout.panel.display.label.i18n.xml:lang`: - Which is . The example code indicates:
-    * `uiLayouts.uiLayout.panel.layout` - Which is . The example code indicates:
+    * `uiLayouts.uiLayout.panel.display.label.i18n.#text`: - Which is . The example code indicates:
     * `uiLayouts.uiLayout.panel.layout.id` - Which is . The example code indicates:
     * `uiLayouts.uiLayout.panel.layout.orientation` - Which is . The example code indicates:
-    * `element` - Which is . The example code indicates:
-    * `element` - Which is . The example code indicates:
-    * `layout` - Which is . The example code indicates:
-    * `id` - Which is . The example code indicates:
-    * `orientation` - Which is . The example code indicates:
+    * `uiLayouts.uiLayout.panel.layout.align` - Which is . The example code indicates:
+    * `uiLayouts.uiLayout.panel.layout.button.id` - Which is . The example code indicates:
+    * `uiLayouts.uiLayout.panel.layout.button.type` - Which is . The example code indicates:
+    * `uiLayouts.uiLayout.panel.layout.button.assignName` - Which is . The example code indicates:
+    * `uiLayouts.uiLayout.panel.layout.button.style` - Which is . The example code indicates:
+    * `uiLayouts.uiLayout.panel.layout.button.label.i18n.xml:lang` - Which is . The example code indicates:
+    * `uiLayouts.uiLayout.panel.layout.button.label.i18n.#text` - Which is a natural language label for the button. The example code indicates: "Save and close".
+
+    * `uiLayouts.uiLayout.panel.layout.element.ref` - Which is . The example code indicates:
+    * `uiLayouts.uiLayout.panel.layout.element` - Which is . The example code indicates:
+    * `uiLayouts.uiLayout.panel.layout.element.ref` - Which is . The example code indicates:
+    * `uiLayouts.uiLayout.layout` - Which is . The example code indicates:
+    * `uiLayouts.uiLayout.layout.id` - Which is . The example code indicates:
+    * `uiLayouts.uiLayout.layout.orientation` - Which is . The example code indicates:
+    * `uiLayouts.uiLayout.layout.element` - Which is . The example code indicates:
+    * `uiLayouts.uiLayout.layout.element.ref` - Which is . The example code indicates:
+    * `uiLayouts.uiLayout.layout.element` - Which is . The example code indicates:
+    * `uiLayouts.uiLayout.layout.element.ref` - Which is . The example code indicates:
     * `align` - Which is . The example code indicates:
     * `button` - Which is . The example code indicates:
     * `id` - Which is . The example code indicates:
