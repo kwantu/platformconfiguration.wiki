@@ -1,12 +1,17 @@
-The `component` XML element contains two(2) other XML elements as follows:
+The `component` XML element contains the core definition of the data object. it consists of two major sections. 
+The first defines the data object identifier. This should be unique accross all data objects used in all applications
+The second provides the details and business rules for the identified data objects. The image below shows the outline of the configuration section:
 
-* `identification`
-    * **Contains:** ![Screenshot document object identification element](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20identification%20element.PNG):
-    * `id` - Which is a natural language description. 
-    * `applicationId` - Which is an unique numeric identifier. The example code indicates: **10002**
-    * `baseComponentType` - Which is ... <rob> and can have the following values: ... <rob> . The example code indicates: **indicator**
-    * `name`  - Which is a natural language name. The example code indicates: **Kwantu Default Content** and is in the `<i18n>` xml element tab, which is the Kwantu platform standard for natural language text.
-    * `documentation` - Which is a natural language name. The example code indicates: **Kwantu Default Content Indicator** and is in the `<i18n>` xml element tab, which is the Kwantu platform standard for natural language text.
+![Screenshot document object configuration element](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20configuration%20element.PNG) 
+
+## Define the data data object
+The identification id is specified in three places
+* `identification`.`id`="NTIPTheoryClassCourseIntakeAssessment" 
+* `configuration`.`indicator`.`id`="NTIPTheoryClassCourseIntakeAssessment"
+* `configuration`.`indicator`.`set`.`id`="NTIPTheoryClassCourseIntakeAssessment"
+The natural language name for the data object is defined in 
+*  `identification`.`name`.`i18n`="Kwantu Default Content"
+The rest of the attrbitutes will be deprecated. These include `applicationId`,`baseComponentType`, `documentation`
 
 **Example code 1:**
 ``` XML
@@ -18,6 +23,8 @@ The `component` XML element contains two(2) other XML elements as follows:
                             <i18n xml:lang="">Kwantu Default Content Indicator</i18n>
                         </documentation>
                     </identification>
+--> extend this to include the set.id
+
 ---> willem: add code up to the version tag.
 ---> highlight the identification.id= indicator.id= set.id= that all must be the same as the indicator id. 
 ---> Specify the descriptive name identification.name.i18n
@@ -25,7 +32,7 @@ rest are all defaults to use as in the example
 ```
 
 * `configuration`
-    * **Contains:** ![Screenshot document object configuration element](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20configuration%20element.PNG)                
+    * **Contains:**                
     * `indicator` - Which is ... <rob>.  It must contain a value identical to the `indicator` tag `id` attribute value **and** the `identification` tag `id` attribute.
     * `id` - Which is a variable identifying the DO. The example code indicates a value of: **LevelofInfluence**.  It must contain a value identical to the `indicator` tag `id` attribute value **and** the `identification` tag `id` attribute.
     * `set` - Which is an XML element for the **set id** of the DO. 
@@ -34,10 +41,13 @@ rest are all defaults to use as in the example
     * `devVersion` - Which is a variable. The example code indicates a value of: **1.5.0**
     * `version` - Which is an XML element for the version of the DO. The example code indicates:
     * `version` - Which is an XML attribute for the version of the DO. The example code indicates:
-    * `versionInfo` - Which is an XML element for the version information of the DO. The example code indicates two attributes: `publish` and 'upgradeInformation'
-    * `publish` - Which is ... <rob>. The example code indicates: null
-    * `upgradeInformation` - Which is . The example code indicates:
-    * `documentation` - Which is a natural language narrative which the developer wishes to record. The example code indicates: **null** and is in the `<i18n>` xml element tab, which is the Kwantu platform standard for natural language text. The `xml:lang="en"` variable is set to **en** which is for English.
+
+## Data object detail
+
+### versionInfo section
+This section will be deprecated. Use current example default values only for the following tags: `versionInfo`,`publish`,`upgradeInformation`,`documentation`
+
+
     * `settings` - Which is an XML element containing the settings of the DO. The example code indicates a value of **null**
     * `heading` - - Which is a natural language heading for the DO. The example code indicates: **null** and is in the `<i18n>` xml element tab, which is the Kwantu platform standard for natural language text. The `xml:lang="en"` variable is set to **en** which is for English.
     * `searchable` - Which is an XML element indicating if the DO is searchable and can be true or false. The example code indicates a value of **true**
