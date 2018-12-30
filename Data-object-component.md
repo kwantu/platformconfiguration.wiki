@@ -28,33 +28,31 @@ The rest of the attrbitutes will be deprecated. These include `applicationId`,`b
                             <set id="LevelofInfluence" currentVersion="1.5.0" devVersion="1.5.0">
 ```
 
-* `configuration`
-
 ## Data object detail
 The specification of the data object details take place in the following 5 sections:
-1. Version information
-1. Settings
-1. uiLayouts
-1. Rules
-1. Elements
+1. Version information section
+1. Settings section
+1. uiLayouts section
+1. Rules section
+1. Elements section
 
-### Version information section
+### 1. Version information section
 This section will be deprecated. Use current example default values only for the following tags: `versionInfo`,`publish`,`upgradeInformation`,`documentation`
 
 
     * `settings` - Which is an XML tag containing the settings of the DO. 
-    * `heading` - - Which is a natural language heading for the DO. The example code is in the `<i18n>` xml element tag, which is the Kwantu platform standard for natural language text. The `xml:lang="en"` variable is set to **en** which is for English.
+    * `heading` - - Which is a natural language heading for the DO. The example code is in the `<i18n>` xml element tag, which is the Kwantu platform standard for natural language text. The `xml:lang="en"` attribute is set to **en** which is for English.
     * `searchable` - Which is an XML element tag indicating if the DO is searchable and can be true or false. The example code indicates a value of **true**
     * `dataStore` - Which is an XML element tag indicating if the DO is a profile stored in the database. **That is the only possible value** because all data stored in the Kwantu platform is stored in profiles, which are instances of the DO. The example code indicates a value of **profile**
-    * `privacy` - Which is an XML element tag of action verbs: (`add`, `create`, `read`, `update`, `delete`) within which a list of roles that may perform the actions is specified for instances of the DO. The example code indicates one XML element tag for each action. Each action in turn has a `roles` element tag and with in that, any number of `role` element tags. In the example code the read action may be performed by five(5) roles, one of which is a `role` with an `id` variable `= sysAdmin` while the role contents is "System Administrator".
+    * `privacy` - Which is an XML element tag of action verbs: (`add`, `create`, `read`, `update`, `delete`) within which a list of roles that may perform the actions is specified for instances of the DO. The example code indicates one XML element tag for each action. Each action in turn has a `roles` element tag and with in that, any number of `role` element tags. In the example code the read action may be performed by five(5) roles, one of which is a `role` with an `id` attribute `= sysAdmin` while the role contents is "System Administrator".
     * **uiTemplese** structure ![Screenshot document object uiTemplates element](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20uiTemplates%20element.PNG)
     * `uiTemplates` - Which is an XML element tag containing any number of "user interface templates". The example code contains two(2) "user interface template" XML element tags.
-    * `uiTemplate` - Which is an XML element tag containing four(4) variables (id, name, mode, uiLayoutId) and 'uiDevice' XML element tags. The example code indicates has `id` variables
-    * `id` - Which is a variable with possible values: ("document_edit", "document_read", "document_delete"). if there is no `uiTemplate` with one of these values then it will not be a possibility in an app that uses the DO.
-    * `name` - Which is a variable with possible values: ("Create/Edit View", "View", "Update", "Delete")
-    * `mode` - Which is a variable with possible values: ("edit", "readonly", "update", "delete")
-    * `uiLayoutId` - Which is a variable with possible values: ("edit", "read", "update", "delete")
-    * `uiDevice` - Which is an XML element tag containing the `deviceType` variable which has the possible values of "Web" or "Android". The example code indicates two(2) `uiDevice` XML element tag entries, one for each possibility ("Web" and "Android").
+    * `uiTemplate` - Which is an XML element tag containing four(4) attributes (id, name, mode, uiLayoutId) and 'uiDevice' XML element tags. The example code indicates has `id` attributes 
+    * `id` - Which is an attribute with possible values: ("document_edit", "document_read", "document_delete"). if there is no `uiTemplate` with one of these values then it will not be a possibility in an app that uses the DO.
+    * `name` - Which is an attribute with possible values: ("Create/Edit View", "View", "Update", "Delete")
+    * `mode` - Which is an attribute with possible values: ("edit", "readonly", "update", "delete")
+    * `uiLayoutId` - Which is an attribute with possible values: ("edit", "read", "update", "delete")
+    * `uiDevice` - Which is an XML element tag containing the `deviceType` attribute which has the possible values of "Web" or "Android". The example code indicates two(2) `uiDevice` XML element tag entries, one for each possibility ("Web" and "Android").
     * **`uiLayouts` Structure:** ![Screenshot document object uiLayouts element](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20uiLayouts%20element.PNG)
     * `uiLayouts` - Which is . The example code indicates:
     * `uiLayout` - Which is . The example code indicates:
