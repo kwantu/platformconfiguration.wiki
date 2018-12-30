@@ -48,10 +48,13 @@ This section will be deprecated. Use current example default values only for the
 ### 2. Settings section
 
 This section relates to all the tags under the `component.configuration.indicator.set.version.settings`<br>
+This section defines the following three aspects of a data object:
+* Heading name
+* Privacy settings that is not currently used and is a placeholder for future reference.
+* The user interface templates that are relevant for this data object
+* Unique key constraints.
 
-The important function of this section is to define the user interface templates that are relevant for this data object. A user interface template becomes a view on the data object that can be called from the workflow. Multiple views can be defined, and a view can be differentiated between types of environment in which they will be rendered, such as between a web page and a mobile device. <br>
-
-You also define any unique key constraints in the data where a data field has to comply with a unique constraint across all data instances of the data object in the community.
+These are shown in the example code below:
 
 ```
 <settings>
@@ -77,38 +80,24 @@ You also define any unique key constraints in the data where a data field has to
     </constraints>
 </settings>
 ```
+**Define the heading:**
+`uiTemplate.heading`: This is a natural language heading for the DO. The example code is in the `<i18n>` xml element tag, which is the Kwantu platform standard for natural language text. The `xml:lang="en"` attribute is set to **en** which is for English.<br>
+**Define user interface templates:** <br>
+A user interface template becomes a view on the data object that can be called from the workflow. Multiple views can be defined, and a view can be differentiated between types of environment in which they will be rendered, such as between a web page and a mobile device. <br>
+It is important to note that the uiTemplates defined here are specified in detail in the `uiLayouts` section covered in the next section. They are linked together by way of the value of `uiLayouts.uiLayoutId` key value.<br>
+The `uiTemplates` tag contains one or more `uiTemplate` structures, that each defines a user interface layout, that will become a view when transformed and is rendered.<br>
+Each `uiTemplate` has the following structure containing four(4) attributes (id, name, mode, uiLayoutId) and anynumber of <uiDevice> XML element tags.:
+* `uiTemplate.id`: this is a unique id for this template in the data object, and is used by the transformer.
+* `uiTemplate.name`: this describes the user interface template.
+* `uiTemplate.mode`: this takes one of two values 'edit'/'readonly' and defines if data may be edited in this view.
+* `uiTemplate.uiLayoutId`: this id links to the detailed user interface layout specifiation in the next section.
+The <uiDevice> XML element tags have the following attributes:
+* `uiTemplate.uiDevice.deviceType` which may refer to the following device types supported currently: ['Web','Android']
+<br>
 
-    * **`uiTemplates` structure:** <br><br>
-![Screenshot document object uiTemplates element](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20uiTemplates%20element.PNG) <br> It is important to note that the `uiTemplates` and the `uiLayouts`are linked together by way of the value of `uiLayouts`.`uiLayout`.`Id` and the value of `uiTemplates`.`uiTemplate`.`id` being identical for the related XML element tag attributes.
-    * `uiTemplates` - Which is an XML element tag containing any number of "user interface templates". The example code contains two(2) "user interface template" XML element tags.
-    * `uiTemplate` - Which is an XML element tag containing four(4) attributes (id, name, mode, uiLayoutId) and 'uiDevice' XML element tags. The example code indicates has `id` attributes 
-    * `id` - Which is an attribute with possible values: ("document_edit", "document_read", "document_delete"). if there is no `uiTemplate` with one of these values then it will not be a possibility in an app that uses the DO.
-    * `name` - Which is an attribute with possible values: ("Create/Edit View", "View", "Update", "Delete")
-    * `mode` - Which is an attribute with possible values: ("edit", "readonly", "update", "delete")
-    * `uiLayoutId` - Which is an attribute with possible values: ("edit", "read", "update", "delete")
-    * `uiDevice` - Which is an XML element tag containing the `deviceType` attribute which has the possible values of "Web" or "Android". The example code indicates two(2) `uiDevice` XML element tag entries, one for each possibility ("Web" and "Android").
-
-The following tags are deprecated. Use the defaults in the example template: <br>
-`heading` - - Which is a natural language heading for the DO. The example code is in the `<i18n>` xml element tag, which is the Kwantu platform standard for natural language text. The `xml:lang="en"` attribute is set to **en** which is for English.
-    * `searchable` - Which is an XML element tag indicating if the DO is searchable and can be true or false. The example code indicates a value of **true**
-    * `dataStore` - Which is an XML element tag indicating if the DO is a profile stored in the database. **That is the only possible value** because all data stored in the Kwantu platform is stored in profiles, which are instances of the DO. The example code indicates a value of **profile**
-    * `privacy` - Which is an XML element tag of action verbs: (`add`, `create`, `read`, `update`, `delete`) within which a list of roles that may perform the actions is specified for instances of the DO. The example code indicates one XML element tag for each action. Each action in turn has a `roles` element tag and with in that, any number of `role` element tags. In the example code the read action may be performed by five(5) roles, one of which is a `role` with an `id` attribute `= sysAdmin` while the role contents is "System Administrator".
-
-
-**Example code 2:**
-```javascript
-
-                                        <uiTemplates>
-                                            <uiTemplate id="document_edit" name="Create/Edit View" mode="edit" uiLayoutId="edit">
-                                                <uiDevice deviceType="Web"/>
-                                                <uiDevice deviceType="Android"/>
-                                            </uiTemplate>
-                                            <uiTemplate id="document_read" name="View" mode="readonly" uiLayoutId="read">
-                                                <uiDevice deviceType="Web"/>
-                                                <uiDevice deviceType="Android"/>
-                                            </uiTemplate>
-                                        </uiTemplates>
-```
+You also define any unique key constraints in the data where a data field has to comply with a unique constraint across all data instances of the data object in the community. The unique key constraints are defined as follows:
+* `constraint.unique.element.id` which refers to an element id defined in the elements section
+* `constraint.unique.scope` which currently may only be the value 'community' and defined the scope of the unique key
 
 ### 3. uiLayouts section
 * This section is related to the previous `uiTemplates` section through the value of **`uiLayouts`.`uiLayout`.`Id`** and the value of **`uiTemplates`.`uiTemplate`.`id`**. Refer to the code sample above and below for an example.
