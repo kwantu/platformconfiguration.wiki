@@ -202,20 +202,46 @@ The absolute PATH to the `elements` section in the DO config file is as follows:
 Elements contain user interface widgets identified by the following list of XML element tags: (`elField`, `elSelect`, `elUpload`, `elRepeat`, ``)
     * `.elements.elSelect.id` - Which is . The example code value is: `uploadDocs`.
     * `.elements.elSelect.displays` - Which is . The example code value is: ``.
-    * `.elements.elSelect.displays.display.show` - Which is . The example code value is: ``.
-    * `.elements.elSelect.displays.display.mode` - Which is . The example code value is: ``.
-    * `.elements.elSelect.displays.display.widget` - Which is . The example code value is: ``.
+    * `.elements.elSelect.displays.display.show` - Which is . The example code value is: `true`.
+    * `.elements.elSelect.displays.display.mode` - Which is . The example code value is: `edit`.
+    * `.elements.elSelect.displays.display.widget` - Which is . The example code value is: `combobox`.
     * `.elements.elSelect.displays.display.label.show` - Which is . The example code value is: `true`.
     * `.elements.elSelect.displays.display.label.i18n.xml:lang` - Which is . The example code value is: `en`.
     * `.elements.elSelect.displays.display.label.i18n.xml:lang.Xtext` - Which is . The example code value is: `To what extent do you feel you have  influence over solutions to issues identified in your community?`.
-    * `.elements.elSelect.displays.display` - Which is . The example code value is: `uploadDocs`.
-    * `.elSelect.displays.display` - Which is . The example code value is: `uploadDocs`.
-    * `.elements.elSelect.id` - Which is . The example code value is: `uploadDocs`.
-    * `.elements.elSelect.id` - Which is . The example code value is: `uploadDocs`.
-    * `.elements.elSelect.id` - Which is . The example code value is: `uploadDocs`.
-    * `.elements.elSelect.id` - Which is . The example code value is: `uploadDocs`.
-    * `.elements.elSelect.id` - Which is . The example code value is: `uploadDocs`.
-    * `` - Which is . The example code indicates:
+    * `.elements.elSelect.displays.display.style.width` - Which is . The example code value is: `60%`.
+    * `.elements.elSelect.data.taxonomy.id` - Which is . The example code value is: `ExtentOfInfluence`.
+    * `.elements.elSelect.data.taxonomy.ref` - Which is . The example code value is: `ExtentOfInfluence`.
+    * `.elements.elSelect.data.taxonomy.name` - Which is . The example code value is: `ExtentOfInfluence`.
+    * `.elements.elSelect.data.taxonomy.baseExpr` - Which is . The example code value is: `TaxonomyItems/Item`.
+    * `.elements.elSelect.data.taxonomy.sortExpr` - Which is . The example code value is: Name/Int[@xml:lang = 'en']``.
+    * `.elements.elSelect.data.taxonomy.codePath.name` - Which is . The example code value is: `code`.
+    * `.elements.elSelect.data.taxonomy.codePath.name.#text` - Which is . The example code value is: `@Code`.
+    * `.elements.elSelect.data.taxonomy.labelPath.name` - Which is . The example code value is: `label`.
+    * `.elements.elSelect.data.taxonomy.labelPath.name.#text` - Which is . The example code value is: `Name/Int[@xml:lang 
+    * `.elements.elSelect.data.subElements.id` - Which is . The example code value is: `code`.
+    * `.elements.elSelect.data.subElements.dataType` - Which is . The example code value is: `string`.
+    * `.elements.elSelect.data.subElements.sourcePath` - Which is . The example code value is: `code`.
+    * `.elements.elSelect.data.assignSubElement.id` - Which is . The example code value is: `label`.
+    * `.elements.elSelect.data.assignSubElement.dataType` - Which is . The example code value is: `string`.
+    * `.elements.elSelect.data.assignSubElement.sourcePath` - Which is . The example code value is: `label`.
+    * `.elements.elSelect.fieldData.dataType` - Which is . The example code value is: `string`.
+    * `.elements.elSelect.validations.validation.seq` - Which is . The example code value is: `1`.
+    * `.elements.elSelect.validations.validation.simple.type` - Which is . The example code value is: `required`.
+    * `.elements.elSelect.validations.validation.simple.dataType` - Which is . The example code value is: `boolean`.
+    * `.elements.elSelect.validations.validation.errorMessage.i18n.xml:lang` - Which is . The example code value is: `en`.
+    * `.elements.elSelect.validations.validation.errorMessage.i18n.#text` - Which is . The example code value is: `This field is required`.
+    * `.elements.elSelect.help.show` - Which is . The example code value is: `true`.
+    * `.elements.elSelect.help.i18n.xml:lang` - Which is . The example code value is: `en`.
+    * `.elements.elSelect.help.i18n.xml:lang.#text` - Which is . The example code value is: `Please select an option`.
+    * `.elements.elUpload.id` - Which is . The example code value is: `uploadDocs`.
+    * `.elements.elUpload.id.displays.display.show` - Which is . The example code value is: `true`.
+    * `.elements.elUpload.id.displays.display.mode` - Which is . The example code value is: `true`.
+    * `.elements.elUpload.id.displays.display.widget` - Which is . The example code value is: `true`.
+    * `.elements.elUpload.id.displays.display.label.show` - Which is . The example code value is: `true`.
+    * `.elements.elUpload.id.displays.display.label.i18n.xml:lang` - Which is . The example code value is: `en`.
+    * `.elements.elUpload.id.displays.display.label.i18n.#text` - Which is . The example code value is: `Preview photo`.
+    * `.elements.elUpload.id.displays.display.style.width` - Which is . The example code value is: `90%`.
+    * `.elements.elUpload.id.fieldData` - Which is . The example code value is: ``.
 
 **Example code 5:**
 ```XML
