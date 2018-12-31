@@ -118,11 +118,11 @@ A user interface layout contains two parts: The "panel set"; and the "layout". R
 	</uiLayout>
 </uiLayouts>
 ```
-The panel set consists of the following two XML element tags: 
+The **panel set** consists of the following two XML element tags: 
 * `.panelSet.panelType.panelType` - The possible types are: `accordion`, ``, ... <rob> ``; and 
 * `.panelSet.panelType.panel` The panel has some `.panelSet.panelType.panel.display` controls like: `.panelSet.panelType.panel.display.show` to control visibility and a `.panelSet.panelType.panel.display.label` to identify it for the user from the user interface point of view;  and a `.panelSet.panelType.panel.display.layout` which lists the element `.panelSet.panelType.panel.display.layout.ref` **id** of each `element` that is linked to this panel.
 
-**Example code 3b:**
+**Panel set** - Example code 3b:
 ```XML
 <panelSet id="accCepFifteen">
 	<panelType>
@@ -154,7 +154,7 @@ The `uiLayouts` XML element tags are described as follows:
 
 
 
-**Example code 3c:**
+**Lay out** - Example code 3c:
 ```XML
 <layout id="buttonBar" orientation="horizontal" align="left">
 	<button id="saveButton" type="app.save" assignName="$root" style="prominent">
@@ -174,6 +174,11 @@ The `uiLayouts` XML element tags are described as follows:
 	</button>
 </layout>
 ```
+The second part of the "user interface layout" section is the `layout` XML element tag, which contains widgets like the three `button`s in the example. the possible set of widgets is: (`button`, ``, ``,``, ... , ``) <rob> <br>
+`.uiLayouts.uiLayout.layout.button` has the following attributes:
+* `.layout.button.id` which is a unique  identifier;
+* `.layout.button.type` equals one of the following possibilities: ("app.save", "app.validateForm", "app.saveAsDraft"); and
+* `.layout.button.style`  equals one of the following possibilities: ("prominent", "normal")
 
 ### 4. Rules section
 The absolute PATH to the `rules` section in the DO config file is as follows: <br> `entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.rules`. <br>
