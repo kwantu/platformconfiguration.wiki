@@ -11,13 +11,8 @@ Taxonomies are used to manage lists of data.  Examples include a list of provinc
 
 ## Configuring a data object to reference a taxonomy
 
-Explain which widgets can be used
-Explain that this points to taxonomy ID
-
-## Levels at which taxonomies are referenced
-
-While data objects reference a taxonomy ID, the taxonomy configuration file is stored under it's UUID.  To find the UUID the platform will first check the community configuration file to see if it references the taxonomy.  If not there, it will then check the app adoption configuration file.  If not there it will then check the app configuration file.  This mechanism allows communities to over-ride taxonomies specified in an app with community specific ones.
-
+Explain which widgets can be used <br>
+Explain that this points to taxonomy ID <br>
 In certain instances taxonomies must be referenced and maintained globally in order to ensure consistency of data across a community. However, in other instances this doesn't apply, and provision should be made for taxonomies to be specified on an application level, or even at a community or a community-adopted application level.
 
 To accommodate this, each DO refers to a taxonomy only. This may be inherited from: the "global taxonomy library", or may be specified when configuring the application; Or it may be deferred to a taxonomy specified by the community that adopts the application.
@@ -29,6 +24,12 @@ In order to achieve the above, a fairly fixed structure is defined for taxonomie
 3. The community adopting applications may want to specify their own taxonomy that defines the regions in which they are working, which is specific to that community.
 
 The community includes a "taxonomy mapping file" that maps the taxonomy id in the DO configuration to the actual taxonomy that needs to be used. In that mapping file the scope for change at the application or community level may be specified.
+
+
+
+## Levels at which taxonomies are referenced
+
+While data objects reference a taxonomy ID, the taxonomy configuration file is stored under it's UUID.  To find the UUID the platform will first check the community configuration file to see if it references the taxonomy.  If not there, it will then check the app adoption configuration file.  If not there it will then check the app configuration file.  This mechanism allows communities to over-ride taxonomies specified in an app with community specific ones.
 
 
 | Level        | Explanation           |
