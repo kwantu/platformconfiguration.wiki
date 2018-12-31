@@ -388,3 +388,7 @@ Data objects may include the following widgets:
 
 username: **rob**
 password: **test**
+
+# Taxomies
+[There is a significant explanation of how references to taxonomies are made inside a data object here.](https://github.com/kwantu/platformconfiguration/wiki/Taxonomies#configuring-a-data-object-to-reference-a-taxonomy)
+
