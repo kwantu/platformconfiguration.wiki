@@ -5,6 +5,7 @@ This page relates to the detailed description of the [data object configuration 
 ***
 
 # Component
+## Introduction
 The `component` XML element tag contains the core definition of the data object. It consists of the following two major sections which are elaborated on further below: <br>  
 [**The first**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#define-the-data-data-object-uniquely) defines the data object identifier. This should be unique across all data objects used in all applications. <br>
 [**The second**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#data-object-detail) provides the details and business rules for the identified data objects. The image below shows the outline of the configuration section: <br>
@@ -176,7 +177,7 @@ The `uiLayouts` XML element tags are described as follows:
 	</button>
 </layout>
 ```
-The second part of the "user interface layout" section is the `layout` XML element tag, which contains widgets like the three `button`s in the **example**. The possible set of widgets is: (`button`, ``, ``,``, ... , ``) <rob> <br>
+The second part of the "user interface layout" section is the `layout` XML element tag, which contains widgets like the three `button`s in the **example**. The possible set of widgets is: (`button`, `...`, `...`,`...`, `...` , `...`) <rob> <br>
 `.uiLayouts.uiLayout.layout.button` has the following attributes:
 * `.layout.button.id` which is a unique  identifier;
 * `.layout.button.type` equals one of the following possibilities: ("app.save", "app.validateForm", "app.saveAsDraft"); and
