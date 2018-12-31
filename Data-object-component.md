@@ -102,7 +102,8 @@ Any unique key constraints in the data may be defined when a data field has to c
 * `constraint.unique.scope` which currently may only be the value 'community' and defines the scope of the unique key
 
 ### 3. uiLayouts section
-* This section is related to the previous `uiTemplates` section and linked through the value of **`uiLayouts`.`uiLayout`.`Id`** and the value of **`uiTemplates`.`uiTemplate`.`id`**. Refer to the code sample above and below for an example.
+* **This section relates to the previous `uiTemplates` section and is linked through the value of `uiLayouts`.`uiLayout`.`Id`** and the value of **`uiTemplates`.`uiTemplate`.`id`**. 
+A user interface layout contains two parts: The "panel set"; and the "layout". Refer to the structure in Example code 3a below.
 
 **Example code 3a:**
 ```XML
@@ -118,9 +119,9 @@ Any unique key constraints in the data may be defined when a data field has to c
 </uiLayouts>
 ```
 * `uiLayouts.uiLayout.id` The `id` is a unique identifier of a specific user interface layout.
-* `uiLayouts.uiLayout.panelSet.panelSet.id` The `id` is a unique identifier of a panel set.
-* `uiLayouts.uiLayout.panelSet.panelSet.panelType.accordion.requireOpenedPane` This tab optionally forces the user to open the pane and has possible values of (`true` or `false`).
-* `uiLayouts.uiLayout.panelSet.panelSet.panelType.accordion.selectedIndex` This is the default index number for the panel set. There can be several indexes.
+* `uiLayouts.uiLayout.panelSet.id` The `id` is a unique identifier of a panel set.
+* `uiLayouts.uiLayout.panelSet.panelType.accordion.requireOpenedPane` This tab optionally forces the user to open the pane and has possible values of (`true` or `false`).
+* `uiLayouts.uiLayout.panelSet.panelType.accordion.selectedIndex` This is the default index number for the panel set. There can be several indexes.
 * `uiLayouts.uiLayout.panelSet.panel.id` The `id` is a unique identifier of a specific panel in a user interface layout.
 * `uiLayouts.uiLayout.panelSet.panel.display.show` - Which is . The example code indicates:
 * `uiLayouts.uiLayout.panelSet.panel.display.label.i18n`:  - Which is . The example code indicates:
