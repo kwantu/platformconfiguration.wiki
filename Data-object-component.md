@@ -52,8 +52,8 @@ This section will be deprecated. Use current example default values only for the
 This section relates to all the tags under the `component.configuration.indicator.set.version.settings`<br>
 This section defines the following three aspects of a data object:
 * Heading name
-* Privacy settings that is not currently used and is a placeholder for future reference.
-* The user interface templates that are relevant for this data object
+* The "Privacy settings" tag, which isn't currently used and is a placeholder for future reference.
+* The user interface templates which are relevant for this data object
 * Unique key constraints.
 
 These are shown in the example code below:
@@ -97,17 +97,17 @@ The <uiDevice> XML element tags have the following attributes:
 * `uiTemplate.uiDevice.deviceType` which may refer to the following device types supported currently: ['Web','Android']
 <br>
 
-You also define any unique key constraints in the data where a data field has to comply with a unique constraint across all data instances of the data object in the community. The unique key constraints are defined as follows:
+Any unique key constraints in the data may be defined when a data field has to comply with a unique constraint across all data instances of the data object in the community. The unique key constraints are defined as follows:
 * `constraint.unique.element.id` which refers to an element id defined in the elements section
-* `constraint.unique.scope` which currently may only be the value 'community' and defined the scope of the unique key
+* `constraint.unique.scope` which currently may only be the value 'community' and defines the scope of the unique key
 
 ### 3. uiLayouts section
-* This section is related to the previous `uiTemplates` section through the value of **`uiLayouts`.`uiLayout`.`Id`** and the value of **`uiTemplates`.`uiTemplate`.`id`**. Refer to the code sample above and below for an example.
-* `uiLayouts.uiLayout.id` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panelSet.id` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panelSet.panelType.accordion.requireOpenedPane` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panelSet.panelType.accordion.selectedIndex` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panel.id` - Which is . The example code indicates:
+* This section is related to the previous `uiTemplates` section and linked through the value of **`uiLayouts`.`uiLayout`.`Id`** and the value of **`uiTemplates`.`uiTemplate`.`id`**. Refer to the code sample above and below for an example.
+* `uiLayouts.uiLayout.id` The `id` is a unique identifier of a specific user interface layout.
+* `uiLayouts.uiLayout.panelSet.id` The `id` is a unique identifier of a panel set.
+* `uiLayouts.uiLayout.panelSet.panelType.accordion.requireOpenedPane` This tab optionally forces the user to open the pane and has possible values of (`true` or `false`).
+* `uiLayouts.uiLayout.panelSet.panelType.accordion.selectedIndex` This is the default index number for the panel set. There can be several indexes.
+* `uiLayouts.uiLayout.panel.id` The `id` is a unique identifier of a specific panel in a user interface layout.
 * `uiLayouts.uiLayout.panel.display.show` - Which is . The example code indicates:
 * `uiLayouts.uiLayout.panel.display.label.i18n`:  - Which is . The example code indicates:
 * `uiLayouts.uiLayout.panel.display.label.i18n.xml:lang`: - Which is . The example code indicates:
@@ -242,19 +242,6 @@ The "repeat column" defines each column in the grid individually, ordered by the
 | | One of: (`ElField`,`elSelect`,`elRepeat`) | The elements to show in the data grid cell | |
 | `repeatSummary` | `ElField` | Specify a field to capture  / show data in the summary row | This will usually be calculated data|
 
-# Taxonomies
-
-In certain instances taxonomies must be specified and maintained globally to ensure consistency of data. However, in other instances this makes no sense, and provision should be made for taxonomies to be specified on an application level, or even at a community or a community-adopted application level.
-
-To accommodate this, each DO refers to a taxonomy only. This may be inherited from: the "global taxonomy library", or may be specified when configuring the application; Or it may be deferred to a taxonomy specified by the community that adopts the application.
-
-In order to achieve the above, a fairly fixed structure is defined for taxonomies, and they are stored as data objects in the config bucket referenced by their UUID. There are the following scenarios:
-
-1. The definer configuring a DO may define a taxonomy and define that this taxonomy may only be used for that specific DO. In such a case the taxonomy will be managed as a "global taxonomy" by the [data registry](https://github.com/kwantu/platformconfiguration/wiki/Glossary-of-terms,-dictionary-and-terminology).  An example is "a specific age breakdown" that needs to be used commonly by all users of the DO in order to ensure consistency of that data.
-2. The definer may specify a taxonomy that is required at the "application level". In this case the taxonomy is specified by the application configuration, and not directly in the data registry. All adopters of the application will adopt the taxonomy with the application and use it accordingly. An example of such a taxonomy would be one in which some application specific calculation of a result is dependent on the taxonomy for instance. eg. Rating of satisfaction for a particular activity that might not apply to other applications.
-3. The community adopting applications may want to specify their own taxonomy that defines the regions in which they are working, which is specific to that community.
-
-The community includes a "taxonomy mapping file" that maps the taxonomy id in the DO configuration to the actual taxonomy that needs to be used. In that mapping file the scope for change at the application or community level may be specified.
 
 <
 1. `hierarchy`
@@ -298,6 +285,9 @@ Each of the `elements` is made up of any number the following list of possible b
 * `.elements.elSelect.help.show` - Which is . The example code value is: `true`.
 * `.elements.elSelect.help.i18n.xml:lang` - Which is . The example code value is: `en`.
 * `.elements.elSelect.help.i18n.xml:lang.#text` - Which is . The example code value is: `Please select an option`.
+
+**Element upload**
+
 * `.elements.elUpload.id` - Which is . The example code value is: `uploadDocs`.
 * `.elements.elUpload.id.displays.display.show` - Which is . The example code value is: `true`.
 * `.elements.elUpload.id.displays.display.mode` - Which is . The example code value is: `true`.
