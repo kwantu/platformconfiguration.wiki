@@ -118,26 +118,9 @@ A user interface layout contains two parts: The "panel set"; and the "layout". R
 	</uiLayout>
 </uiLayouts>
 ```
-* `uiLayouts.uiLayout.id` The `id` is a unique identifier of a specific user interface layout.
-* `uiLayouts.uiLayout.panelSet.id` The `id` is a unique identifier of a panel set.
-* `uiLayouts.uiLayout.panelSet.panelType.accordion.requireOpenedPane` This tab optionally forces the user to open the pane and has possible values of (`true` or `false`).
-* `uiLayouts.uiLayout.panelSet.panelType.accordion.selectedIndex` This is the default index number for the panel set. There can be several indexes.
-* `uiLayouts.uiLayout.panelSet.panel.id` The `id` is a unique identifier of a specific panel in a user interface layout.
-* `uiLayouts.uiLayout.panelSet.panel.display.show` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panelSet.panel.display.label.i18n`:  - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panelSet.panel.display.label.i18n.xml:lang`: - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panelSet.panel.display.label.i18n.#text`: - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panelSet.panel.layout.id` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panelSet.panel.layout.orientation` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panelSet.panel.layout.align` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panelSet.panel.layout.button` - Which is a repeating XML element tag which defines any number of buttons. 
-* `uiLayouts.uiLayout.panelSet.panel.layout.button.id` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panelSet.panel.layout.button.type` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panelSet.panel.layout.button.assignName` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panelSet.panel.layout.button.style` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panelSet.panel.layout.button.label.i18n.xml:lang` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panelSet.panel.layout.button.label.i18n.#text` - This is a natural language label for the button. The example: "Save and close".
-
+The panel set consists of the following two XML element tags: 
+* `.panelSet.panelType.panelType` - The possible types are: `accordion`, ``, ... <rob> ``; and 
+* `.panelSet.panelType.panel` The panel has some `.panelSet.panelType.panel.display` controls like: `.panelSet.panelType.panel.display.show` to control visibility and a `.panelSet.panelType.panel.display.label` to identify it for the user from the user interface point of view;  and a `.panelSet.panelType.panel.display.layout` which lists the element `.panelSet.panelType.panel.display.layout.ref` **id** of each `element` that is linked to this panel.
 
 **Example code 3b:**
 ```XML
@@ -161,6 +144,15 @@ A user interface layout contains two parts: The "panel set"; and the "layout". R
 	</panel>
 </panelSet>
 ```
+The `uiLayouts` XML element tags are described as follows:
+* `uiLayouts.uiLayout.id` The `id` is a unique identifier of a specific user interface layout.
+* `uiLayouts.uiLayout.panelSet.id` The `id` is a unique identifier of a panel set.
+* `uiLayouts.uiLayout.panelSet.panelType.accordion.requireOpenedPane` This tab optionally forces the user to open the pane and has possible values of (`true` or `false`).
+* `uiLayouts.uiLayout.panelSet.panelType.accordion.selectedIndex` This is the default index number for the panel set. There can be several indexes on the data object but only one can be associated with this panel.
+* `uiLayouts.uiLayout.panelSet.panel.id` The `id` is a unique identifier of a specific panel in a user interface layout.
+* `uiLayouts.uiLayout.panelSet.panel.layout.button.label.i18n.#text` - This is a natural language label for the button. The example is: "Save and close".
+
+
 
 **Example code 3c:**
 ```XML
