@@ -125,7 +125,7 @@ The **panel set** consists of the following two XML element tags:
 * `.panelSet.panelType.panelType` - The possible types are: `accordion`, ``, ... <rob> ``; and 
 * `.panelSet.panelType.panel` The panel has some `.panelSet.panelType.panel.display` controls like: `.panelSet.panelType.panel.display.show` to control visibility and a `.panelSet.panelType.panel.display.label` to identify it for the user from the user interface point of view;  and a `.panelSet.panelType.panel.display.layout` which lists the element `.panelSet.panelType.panel.display.layout.ref` **id** of each `element` that is linked to this panel.
 
-**Panel set** - **Example** code 3b:
+**Panel set** - **Example code 3b:**
 ```XML
 <panelSet id="accCepFifteen">
 	<panelType>
@@ -157,7 +157,7 @@ The `uiLayouts` XML element tags are described as follows:
 
 
 
-**Lay out** - **Example** code 3c:
+**Lay out** - **Example code 3c:**
 ```XML
 <layout id="buttonBar" orientation="horizontal" align="left">
 	<button id="saveButton" type="app.save" assignName="$root" style="prominent">
@@ -217,23 +217,33 @@ The Elements section mirrors the MVC (model view controller) concept of other de
 1. **`elField`** : Provides control over the basic view of a field which is mapped to the data object.
 1. **`elSelect`** : Provides an extension of the basic field view, providing a link to a list from which the user can pick an entry. 
 1. **`elUpload`** : Provides a variation of the basic field which allows files to be uploaded into the data object.
-1. **`elRepeat`** : Provides a container for a grid of rows and columns of cells including (header and footer) rows of cells, plus the possibility to be (horizontally or vertically) orientated, and for each cell to be a field of one of the preceding three types. This is a complicated control and it has its own [page.](https://github.com/kwantu/platformconfiguration/wiki/elRepeat) <br> 
-The elRepeat is a far more complicated control than the preceding three controls, which manages the definition of a grid of fields (as defined by the previous three controls), with rows, columns, a header and footer row. This element is the "**table control functionality**" of the user interface.
+1. **`elRepeat`** : Provides a container for a grid of rows and columns of cells including (header and footer) rows of cells, plus the possibility to be (horizontally or vertically) orientated, and for each cell to be a field of one of the preceding three types. This is a complicated control and formerly had its own [page](https://github.com/kwantu/platformconfiguration/wiki/elRepeat)  which was merged into this page.  The elRepeat is a far more complicated control than the preceding three controls, which manages the definition of a grid of fields (as defined by the previous three controls), with rows, columns, a header and footer row. This element is the "**table control functionality**" of the user interface.
+1. `hierarchy`
+1. `elGroup`
+1. ... <rob> .
+***
+The rest of this page is dedicated to the `elRepeat` XML element tag.
 
-![](https://github.com/kwantu/platformconfiguration/blob/master/elRepeat.png)
+| **Repeat definition: `elRepeat`** |
+|:--------------------------------- |
+|![](https://github.com/kwantu/platformconfiguration/blob/master/elRepeat.png)
 
-The repeat configuration has two core elements, the definition section `repeatDef` and the details section `repeatColumn`.
+The repeat configuration has two core elements:
+1. the definition section `repeatDef`; and
+1. the details section `repeatColumn`.
 
-**Repeat definition: `repeatDef`**
+Both of these are expanded as follows:
 
-![](https://github.com/kwantu/platformconfiguration/blob/master/repeatDef.png)
+| **Repeat definition: `repeatDef`** |
+|:---------------------------------- |
+|![](https://github.com/kwantu/platformconfiguration/blob/master/repeatDef.png)|
 
 The definition section manages the overall behaviour of the grid, what is allowed etc. the following table shows the list of available XML element tags, their attributes and possible attribute-values and sub-elements, as well as a description of the function that is controlled by it.
 
 | Tag        | Attributes / Sub-elements           | Function  | Notes  |
 | :------------- |:-------------| :-----|:-----|
-| `Addrows` | userAdd | This specifies that there will be a user button, and that the user may add a row to the grid clicking the button |Additional values are the minimum and maximum number of rows, If a row may be deleted, and labels for the buttons |
-|  | autoload      | The rows are added automatically based on the values provided. These are one of the following: | (i) blank lines, (ii) a taxonomy, (iii) periods (such as quarters between a start and end date), (iv) a reference to another SDO, adding the same lines in another repeat or (v) Provision for a search adding a row for each returned value |
+| `Addrows` | `userAdd` | This specifies that there will be a user button, and that the user may add a row to the grid clicking the button |Additional values are the minimum and maximum number of rows, If a row may be deleted, and labels for the buttons |
+|  | `autoload`      | The rows are added automatically based on the values provided. These are one of the following: | (i) blank lines, (ii) a taxonomy, (iii) periods (such as quarters between a start and end date), (iv) a reference to another SDO, adding the same lines in another repeat or (v) Provision for a search adding a row for each returned value |
 | `HeaderRow` |  | A header row is displayed | |
 | `DataRows` |  | Data rows are displayed | |
 | `SummaryRow` |  | A summary row is displayed | |
@@ -241,28 +251,25 @@ The definition section manages the overall behaviour of the grid, what is allowe
 | `Heading` |  | A heading is displayed | |
 | `KeyValue` |  | Pointer to the field in the grid that contains the key values |This is by default a sequence number that is added automatically |
 
-**Repeat details: `repeatColumn`**
+***
 
-![](https://github.com/kwantu/platformconfiguration/blob/master/repeatColumn.png)
+| **Repeat details: `repeatColumn`** |
+|:---------------------------------- |
+|![](https://github.com/kwantu/platformconfiguration/blob/master/repeatColumn.png)
 
 The "repeat column" defines each column in the grid individually, ordered by the sequence attribute. Optionally, the width of the column can be specified as a percentage. Within the "column", there are three basic tags, each of which acts as a container for yet other elements.
 
 | Tag        | Attributes / Sub-elements           | Function  | Notes  |
 | :------------- |:-------------| :-----|:-----|
 | `repeatHeader` | `LabelsFromData` | Yes/No |If Yes, then the header row is populated with the label from the elements in the data row definition. |
-|  | Span      | Default 1 | Ability to group columns together for specific columns |
-| | One of Label | Specify a label for the column directly as a label | |
+|  | `Span`      | Default 1 | Ability to group columns together for specific columns |
+| | `Label` | Specify a single label for the column directly as a label with natural language text | |
 | | `ElField` | Specify a field to capture data in the header row | |
 | `repeatData` | Span | Default 1 | Ability to group columns together for specific columns|
 | | One of: (`ElField`,`elSelect`,`elRepeat`) | The elements to show in the data grid cell | |
 | `repeatSummary` | `ElField` | Specify a field to capture  / show data in the summary row | This will usually be calculated data|
+ 
 
-
-<
-1. `hierarchy`
-1. `elGroup`
- ... <rob> ). 
->
 [More...](https://github.com/kwantu/platformconfiguration/wiki/Data-object-elements) <br>
 The absolute PATH to the `elements` section in the data object config file is as follows: <br> `entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.elements`. <br>
 
@@ -313,63 +320,78 @@ Each of the `elements` is made up of any number the following list of possible b
 * `.elements.elUpload.id.displays.display.style.width` - Which is . The example code value is: `90%`.
 * `.elements.elUpload.id.fieldData` - Which is . The example code value is: ``.
 
-**Elements** - **Example code 5:**
+
+**Elements structure** - **Example code 5a:**
 ```XML
 <elements>
-	 <elSelect id="'Level of influence details'">
-		<displays>
-			<display show="true" mode="edit" widget="combobox">
-				<label show="true">
-					<i18n xml:lang="en">To what extent do you feel you have  influence over solutions to issues identified in your community?</i18n>
-				</label>
-				<style width="60%"/>
-			</display>
-			<display show="true" mode="readonly" widget="label">
-				<label show="true">
-					<i18n xml:lang="en">To what extent do you feel you have  influence over solutions to issues identified in your community?</i18n>
-				</label>
-				<style width="60%"/>
-			</display>
-		</displays>
-		<data>
-			<taxonomy id="ExtentOfInfluence" ref="ExtentOfInfluence" name="ExtentOfInfluence" baseExpr="TaxonomyItems/Item" sortExpr="Name/Int[@xml:lang = 'en']">
-				<codePath name="code">@Code</codePath>
-				<labelPath name="label">Name/Int[@xml:lang = 'en']</labelPath>
-			</taxonomy>
-			<subElements>
-				<assignSubElement id="code" dataType="string" sourcePath="code"/>
-				<assignSubElement id="label" dataType="string" sourcePath="label"/>
-			</subElements>
-		</data>
-		<fieldData dataType="string"/>
-		<validations>
-			<validation seq="1">
-				<simple type="required" dataType="boolean" value="true"/>
-				<errorMessage>
-					<i18n xml:lang="en">This field is required</i18n>
-				</errorMessage>
-			</validation>
-		</validations>
-		 <help show="true">
-			 <i18n xml:lang="en">Please select an option</i18n>
-		 </help>
-	</elSelect> 
+	<elSelect id="'Level of influence details'">
+		...
+	</elSelect>
         <elUpload id="uploadDocs">
-		<displays>
-			<display show="true" mode="edit" widget="camera">
-				<label show="false">
-					<i18n xml:lang="en">Capture photo</i18n>
-				</label>
-				<style width="90%"/>
-			</display>
-			<display show="true" mode="readonly" widget="preview">
-				<label show="false">
-					<i18n xml:lang="en">Preview photo</i18n>
-				</label>
-				<style width="90%"/>
-			</display>
-		</displays>
-		<fieldData/>
+		...
 	</elUpload>
 </elements>
+```
+
+**Elements `elSelect`** - **Example code 5b:**
+```XML
+<elSelect id="'Level of influence details'">
+    <displays>
+        <display show="true" mode="edit" widget="combobox">
+            <label show="true">
+                <i18n xml:lang="en">To what extent do you feel you have  influence over solutions to issues identified in your community?</i18n>
+            </label>
+            <style width="60%"/>
+        </display>
+        <display show="true" mode="readonly" widget="label">
+            <label show="true">
+                <i18n xml:lang="en">To what extent do you feel you have  influence over solutions to issues identified in your community?</i18n>
+            </label>
+            <style width="60%"/>
+        </display>
+    </displays>
+    <data>
+        <taxonomy id="ExtentOfInfluence" ref="ExtentOfInfluence" name="ExtentOfInfluence" baseExpr="TaxonomyItems/Item" sortExpr="Name/Int[@xml:lang = 'en']">
+            <codePath name="code">@Code</codePath>
+            <labelPath name="label">Name/Int[@xml:lang = 'en']</labelPath>
+        </taxonomy>
+        <subElements>
+            <assignSubElement id="code" dataType="string" sourcePath="code"/>
+            <assignSubElement id="label" dataType="string" sourcePath="label"/>
+        </subElements>
+    </data>
+    <fieldData dataType="string"/>
+    <validations>
+        <validation seq="1">
+            <simple type="required" dataType="boolean" value="true"/>
+            <errorMessage>
+                <i18n xml:lang="en">This field is required</i18n>
+            </errorMessage>
+        </validation>
+    </validations>
+        <help show="true">
+            <i18n xml:lang="en">Please select an option</i18n>
+        </help>
+</elSelect>
+```
+
+**Elements `elUpload`** - **Example code 6c:**
+```XML 
+    <elUpload id="uploadDocs">
+    <displays>
+        <display show="true" mode="edit" widget="camera">
+            <label show="false">
+                <i18n xml:lang="en">Capture photo</i18n>
+            </label>
+            <style width="90%"/>
+        </display>
+        <display show="true" mode="readonly" widget="preview">
+            <label show="false">
+                <i18n xml:lang="en">Preview photo</i18n>
+            </label>
+            <style width="90%"/>
+        </display>
+    </displays>
+    <fieldData/>
+</elUpload>
 ```
