@@ -1,4 +1,6 @@
-This page relates to the detailed description of the data object configuration file. **Note:** In this page, "XML element **tags**" and "XML element tag **attributes**" may be preceded with their (absolute or relative) PATH in order to provide orientation within the file structure. **For example: `configuration`.`indicator`.`set`.`id`**
+This page relates to the detailed description of the [data object configuration file](https://github.com/kwantu/platformconfiguration/wiki/Data-object-configuration-file). <br>
+
+ **Note:** In this page, "XML element **tags**" and "XML element tag **attributes**" may be preceded with their (absolute or relative) PATH in order to provide orientation within the file structure. **For example: `.configuration`.`indicator`.`set`.`id`** is relative, becaue it begins with a **`.`** dot.
 
 ***
 
@@ -45,7 +47,7 @@ The specification of the data object details take place in the following 5 secti
 1. [Elements section](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#5-elements-section)
 
 ### 1. Version information section
-This section will be deprecated. Use current example default values only for the following tags: `versionInfo`,`publish`,`upgradeInformation`,`documentation`
+This section will be deprecated. Only use the current example configuration file default values for the following tags: `versionInfo`,`publish`,`upgradeInformation`,`documentation`
 
 ### 2. Settings section
 
@@ -56,7 +58,7 @@ This section defines the following three aspects of a data object:
 * The user interface templates which are relevant for this data object
 * Unique key constraints.
 
-These are shown in the example code below:
+These are shown in the following code **example**:
 
 ```XML
 <settings>
@@ -82,8 +84,8 @@ These are shown in the example code below:
     </constraints>
 </settings>
 ```
-**Define the heading:**
-`uiTemplate.heading`: This is a natural language heading for the DO. The example code is in the `<i18n>` xml element tag, which is the Kwantu platform standard for natural language text. The `xml:lang="en"` attribute is set to **en** which is for English.<br>
+**Define the heading:** <br>
+`uiTemplate.heading`: This is a natural language heading for the data object. The **example** in is from the `<i18n>` xml element tag, which is the Kwantu platform standard for natural language text. The `xml:lang="en"` attribute is set to **en** which is for English. <br>
 **Define user interface templates:** <br>
 A user interface template becomes a view on the data object that can be called from the workflow. Multiple views can be defined, and a view can be differentiated between types of environment in which they will be rendered, such as between a web page and a mobile device. <br>
 It is important to note that the uiTemplates defined here are specified in detail in the `uiLayouts` section covered in the next section. They are linked together by way of the value of `uiLayouts.uiLayoutId` key value.<br>
@@ -103,7 +105,7 @@ Any unique key constraints in the data may be defined when a data field has to c
 
 ### 3. uiLayouts section
 * **This section relates to the previous `uiTemplates` section and is linked through the identical value of `uiLayouts`.`uiLayout`.`Id` and the value of `uiTemplates`.`uiTemplate`.`id`** key value. 
-A user interface layout contains two parts: The "panel set"; and the "layout". Refer to the structure in Example code 3a below.
+A user interface layout contains two parts: The "panel set"; and the "layout". Refer to the structure in **Example** code 3a below.
 
 **Example code 3a:**
 ```XML
@@ -122,7 +124,7 @@ The **panel set** consists of the following two XML element tags:
 * `.panelSet.panelType.panelType` - The possible types are: `accordion`, ``, ... <rob> ``; and 
 * `.panelSet.panelType.panel` The panel has some `.panelSet.panelType.panel.display` controls like: `.panelSet.panelType.panel.display.show` to control visibility and a `.panelSet.panelType.panel.display.label` to identify it for the user from the user interface point of view;  and a `.panelSet.panelType.panel.display.layout` which lists the element `.panelSet.panelType.panel.display.layout.ref` **id** of each `element` that is linked to this panel.
 
-**Panel set** - Example code 3b:
+**Panel set** - **Example** code 3b:
 ```XML
 <panelSet id="accCepFifteen">
 	<panelType>
@@ -154,7 +156,7 @@ The `uiLayouts` XML element tags are described as follows:
 
 
 
-**Lay out** - Example code 3c:
+**Lay out** - **Example** code 3c:
 ```XML
 <layout id="buttonBar" orientation="horizontal" align="left">
 	<button id="saveButton" type="app.save" assignName="$root" style="prominent">
@@ -174,17 +176,17 @@ The `uiLayouts` XML element tags are described as follows:
 	</button>
 </layout>
 ```
-The second part of the "user interface layout" section is the `layout` XML element tag, which contains widgets like the three `button`s in the example. the possible set of widgets is: (`button`, ``, ``,``, ... , ``) <rob> <br>
+The second part of the "user interface layout" section is the `layout` XML element tag, which contains widgets like the three `button`s in the **example**. The possible set of widgets is: (`button`, ``, ``,``, ... , ``) <rob> <br>
 `.uiLayouts.uiLayout.layout.button` has the following attributes:
 * `.layout.button.id` which is a unique  identifier;
 * `.layout.button.type` equals one of the following possibilities: ("app.save", "app.validateForm", "app.saveAsDraft"); and
 * `.layout.button.style`  equals one of the following possibilities: ("prominent", "normal")
 
 ### 4. Rules section
-The absolute PATH to the `rules` section in the DO config file is as follows: <br> `entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.rules`. <br>
+The absolute PATH to the `rules` section in the data object config file is as follows: <br> `entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.rules`. <br>
 Rules contains a list of rules, each with an `id`, `event`, and `action`.
-* `.rules.rule.id` - Which is the set of rules for this DO. The example code indicates: "updateTitle"rule
-* `.rules.rule.event` - Which is an event that will be triggered from the UI at runtime. The example code indicates: "onSave"
+* `.rules.rule.id` - Which is the set of rules for this DO. The **example** code indicates: "updateTitle"rule
+* `.rules.rule.event` - Which is an event that will be triggered from the UI at runtime. The **example** code indicates: "onSave"
 * `.rules.rule.action` - Which is a linked to an action that will be performed by the system in this event. Possible values are: ... <rob> . The example code indicates: "updateTitle"
 * `.rules.rule.updates` - Which is . The example code indicates: "onSave"
 * `.rules.rule.updates.update` - Which is a repeating tag containing `source` and `target`. The example code indicates:
@@ -261,7 +263,7 @@ The "repeat column" defines each column in the grid individually, ordered by the
  ... <rob> ). 
 >
 [More...](https://github.com/kwantu/platformconfiguration/wiki/Data-object-elements) <br>
-The absolute PATH to the `elements` section in the DO config file is as follows: <br> `entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.elements`. <br>
+The absolute PATH to the `elements` section in the data object config file is as follows: <br> `entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.elements`. <br>
 
 Each of the `elements` is made up of any number the following list of possible building blocks: (``, ``, ``)
 * `.elements.elSelect.id` - Which is . The example code value is: `uploadDocs`.
@@ -310,7 +312,7 @@ Each of the `elements` is made up of any number the following list of possible b
 * `.elements.elUpload.id.displays.display.style.width` - Which is . The example code value is: `90%`.
 * `.elements.elUpload.id.fieldData` - Which is . The example code value is: ``.
 
-**Example code 5:**
+**Elements** - **Example code 5:**
 ```XML
 <elements>
 	 <elSelect id="'Level of influence details'">
