@@ -7,12 +7,12 @@ This page relates to the detailed description of the [data object configuration 
 # Component
 ## Introduction
 The `component` XML element tag contains the core definition of the data object. It consists of the following two major sections which are elaborated on further below: <br>  
-[**The first**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#define-the-data-data-object-uniquely) defines the data object identifier. This should be unique across all data objects used in all applications. <br>
-[**The second**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#data-object-detail) provides the details and business rules for the identified data objects. The image below shows the outline of the configuration section: <br>
+[**A. The first**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#define-the-data-data-object-uniquely) defines the data object identifier. This should be unique across all data objects used in all applications. <br>
+[**B. The second**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#data-object-detail) provides the details and business rules for the identified data objects. The image below shows the outline of the configuration section: <br>
 
 
 ![Screenshot document object configuration tag](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20configuration%20element.PNG) 
-## Define the data data object uniquely
+## A. Define the data data object uniquely
 The identification id is specified in the following three places:
 1. `identification`.`id`="LevelofInfluence" 
 1. `configuration`.`indicator`.`id`="LevelofInfluence"
@@ -39,7 +39,7 @@ The rest of the attrbitutes will be deprecated. These include `applicationId`,`b
 </configuration>
 ```
 
-## Data object detail
+## B. Data object detail
 The specification of the data object details take place in the following 5 sections:
 1. [Version information section](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#1-version-information-section)
 1. [Settings section](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#2-settings-section)
@@ -185,14 +185,14 @@ The second part of the "user interface layout" section is the `layout` XML eleme
 
 ### 4. Rules section
 The absolute PATH to the `rules` section in the data object config file is as follows: <br> `entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.rules`. <br>
-Rules contains a list of rules, each with an `id`, `event`, and `action`.
-* `.rules.rule.id` - Which is the set of rules for this DO. The **example** code indicates: "updateTitle"rule
-* `.rules.rule.event` - Which is an event that will be triggered from the UI at runtime. The **example** code indicates: "onSave"
-* `.rules.rule.action` - Which is a linked to an action that will be performed by the system in this event. Possible values are: ... <rob> . The example code indicates: "updateTitle"
-* `.rules.rule.updates` - Which is . The example code indicates: "onSave"
+The Rules section contains a list of actionable user interface events. Each has an `.rules.rule.id`, `.rules.rule.event`, and `.rules.rule.action`, explained as follows:
+* `.rules.rule.id` This is a unique identifier for this specific rule. The **example** code indicates a value of "updateTitle".
+* `.rules.rule.event` This is an event that will be triggered from the UI at run-time. The **example** code indicates: "onSave"
+* `.rules.rule.action` This is a link to a predefined action that will be performed by the system in this event. Possible values are: (`"updateTitle"`, `"..."`, `"..."`,`"..."`, `"..."` , `"..."`) <rob>. The example code indicates: "updateTitle"
+* `.rules.rule.updates` - Which is <rob>. The example code indicates: "onSave"
 * `.rules.rule.updates.update` - Which is a repeating tag containing `source` and `target`. The example code indicates:
-* `.rules.rule.updates.update.source` - Which is . The example code indicates: "/hasInfluencedSolutions"
-* `.rules.rule.updates.update.target` - Which is . The example code indicates: "atom:title"
+* `.rules.rule.updates.update.source` - Which is <rob>. The example code value is: "/hasInfluencedSolutions"
+* `.rules.rule.updates.update.target` - Which is <rob>. The example code value is: "atom:title"
 
 **Example code 4:**
 ```XML
