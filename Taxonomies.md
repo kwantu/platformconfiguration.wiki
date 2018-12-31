@@ -18,6 +18,19 @@ Explain that this points to taxonomy ID
 
 While data objects reference a taxonomy ID, the taxonomy configuration file is stored under it's UUID.  To find the UUID the platform will first check the community configuration file to see if it references the taxonomy.  If not there, it will then check the app adoption configuration file.  If not there it will then check the app configuration file.  This mechanism allows communities to over-ride taxonomies specified in an app with community specific ones.
 
+In certain instances taxonomies must be referenced and maintained globally in order to ensure consistency of data across a community. However, in other instances this doesn't apply, and provision should be made for taxonomies to be specified on an application level, or even at a community or a community-adopted application level.
+
+To accommodate this, each DO refers to a taxonomy only. This may be inherited from: the "global taxonomy library", or may be specified when configuring the application; Or it may be deferred to a taxonomy specified by the community that adopts the application.
+
+In order to achieve the above, a fairly fixed structure is defined for taxonomies, and they are stored as data objects in the config bucket referenced by their UUID. There are the following scenarios:
+
+1. The definer configuring a DO may define a taxonomy and define that this taxonomy may only be used for that specific DO. In such a case the taxonomy will be managed as a "global taxonomy" by the [data registry](https://github.com/kwantu/platformconfiguration/wiki/Glossary-of-terms,-dictionary-and-terminology).  An example is "a specific age breakdown" that needs to be used commonly by all users of the DO in order to ensure consistency of that data.
+2. The definer may specify a taxonomy that is required at the "application level". In this case the taxonomy is specified by the application configuration, and not directly in the data registry. All adopters of the application will adopt the taxonomy with the application and use it accordingly. An example of such a taxonomy would be one in which some application specific calculation of a result is dependent on the taxonomy for instance. eg. Rating of satisfaction for a particular activity that might not apply to other applications.
+3. The community adopting applications may want to specify their own taxonomy that defines the regions in which they are working, which is specific to that community.
+
+The community includes a "taxonomy mapping file" that maps the taxonomy id in the DO configuration to the actual taxonomy that needs to be used. In that mapping file the scope for change at the application or community level may be specified.
+
+
 | Level        | Explanation           |
 | ------------- |:-------------:|
 | App | The taxonomy is referenced at the app level |
