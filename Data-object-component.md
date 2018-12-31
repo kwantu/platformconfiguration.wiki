@@ -273,6 +273,19 @@ The "repeat column" defines each column in the grid individually, ordered by the
 [More...](https://github.com/kwantu/platformconfiguration/wiki/Data-object-elements) <br>
 The absolute PATH to the `elements` section in the data object config file is as follows: <br> `entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.elements`. <br>
 
+
+**Elements structure** - **Example code 5a:**
+```XML
+<elements>
+	<elSelect id="'Level of influence details'">
+		...
+	</elSelect>
+        <elUpload id="uploadDocs">
+		...
+	</elUpload>
+</elements>
+```
+
 Each of the `elements` is made up of any number the following list of possible building blocks: (``, ``, ``)
 * `.elements.elSelect.id` - Which is . The example code value is: `uploadDocs`.
 * `.elements.elSelect.displays` - Which is . The example code value is: ``.
@@ -308,30 +321,6 @@ Each of the `elements` is made up of any number the following list of possible b
 * `.elements.elSelect.help.i18n.xml:lang` - Which is . The example code value is: `en`.
 * `.elements.elSelect.help.i18n.xml:lang.#text` - Which is . The example code value is: `Please select an option`.
 
-**Element upload**
-
-* `.elements.elUpload.id` - Which is . The example code value is: `uploadDocs`.
-* `.elements.elUpload.id.displays.display.show` - Which is . The example code value is: `true`.
-* `.elements.elUpload.id.displays.display.mode` - Which is . The example code value is: `true`.
-* `.elements.elUpload.id.displays.display.widget` - Which is . The example code value is: `true`.
-* `.elements.elUpload.id.displays.display.label.show` - Which is . The example code value is: `true`.
-* `.elements.elUpload.id.displays.display.label.i18n.xml:lang` - Which is . The example code value is: `en`.
-* `.elements.elUpload.id.displays.display.label.i18n.#text` - Which is . The example code value is: `Preview photo`.
-* `.elements.elUpload.id.displays.display.style.width` - Which is . The example code value is: `90%`.
-* `.elements.elUpload.id.fieldData` - Which is . The example code value is: ``.
-
-
-**Elements structure** - **Example code 5a:**
-```XML
-<elements>
-	<elSelect id="'Level of influence details'">
-		...
-	</elSelect>
-        <elUpload id="uploadDocs">
-		...
-	</elUpload>
-</elements>
-```
 
 **Elements `elSelect`** - **Example code 5b:**
 ```XML
@@ -375,7 +364,19 @@ Each of the `elements` is made up of any number the following list of possible b
 </elSelect>
 ```
 
+**Element upload**
+
+* `.elements.elUpload.id` - Which is . The example code value is: `uploadDocs`.
+* `.elements.elUpload.id.displays.display.show` - Which is . The example code value is: `true`.
+* `.elements.elUpload.id.displays.display.mode` - Which is . The example code value is: `true`.
+* `.elements.elUpload.id.displays.display.widget` - Which is . The example code value is: `true`.
+* `.elements.elUpload.id.displays.display.label.show` - Which is . The example code value is: `true`.
+* `.elements.elUpload.id.displays.display.label.i18n.xml:lang` - Which is . The example code value is: `en`.
+* `.elements.elUpload.id.displays.display.label.i18n.#text` - Which is . The example code value is: `Preview photo`.
+* `.elements.elUpload.id.displays.display.style.width` - Which is . The example code value is: `90%`.
+* `.elements.elUpload.id.fieldData` - Which is . The example code value is: ``.
 **Elements `elUpload`** - **Example code 6c:**
+
 ```XML 
     <elUpload id="uploadDocs">
     <displays>
