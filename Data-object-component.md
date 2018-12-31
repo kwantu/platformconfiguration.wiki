@@ -103,69 +103,83 @@ Any unique key constraints in the data may be defined when a data field has to c
 
 ### 3. uiLayouts section
 * This section is related to the previous `uiTemplates` section and linked through the value of **`uiLayouts`.`uiLayout`.`Id`** and the value of **`uiTemplates`.`uiTemplate`.`id`**. Refer to the code sample above and below for an example.
-* `uiLayouts.uiLayout.id` The `id` is a unique identifier of a specific user interface layout.
-* `uiLayouts.uiLayout.panelSet.id` The `id` is a unique identifier of a panel set.
-* `uiLayouts.uiLayout.panelSet.panelType.accordion.requireOpenedPane` This tab optionally forces the user to open the pane and has possible values of (`true` or `false`).
-* `uiLayouts.uiLayout.panelSet.panelType.accordion.selectedIndex` This is the default index number for the panel set. There can be several indexes.
-* `uiLayouts.uiLayout.panel.id` The `id` is a unique identifier of a specific panel in a user interface layout.
-* `uiLayouts.uiLayout.panel.display.show` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panel.display.label.i18n`:  - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panel.display.label.i18n.xml:lang`: - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panel.display.label.i18n.#text`: - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panel.layout.id` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panel.layout.orientation` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panel.layout.align` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panel.layout.button` - Which is a repeating XML element tag which defines any number of buttons. 
-* `uiLayouts.uiLayout.panel.layout.button.id` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panel.layout.button.type` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panel.layout.button.assignName` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panel.layout.button.style` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panel.layout.button.label.i18n.xml:lang` - Which is . The example code indicates:
-* `uiLayouts.uiLayout.panel.layout.button.label.i18n.#text` - This is a natural language label for the button. The example: "Save and close".
 
-
-**Example code 3:**
+**Example code 3a:**
 ```XML
 <uiLayouts>
 	<uiLayout id="edit">
 		<panelSet id="accCepFifteen">
-			<panelType>
-				<accordion>
-					<requireOpenedPane>false</requireOpenedPane>
-					<selectedIndex>0</selectedIndex>
-				</accordion>
-			</panelType>
-			<panel id="panel1">
-				<display show="true">
-					<label>
-						<i18n xml:lang="en">Level of influence details</i18n>
-					</label>
-				</display>
-				<layout id="vbPanel2" orientation="vertical">
-					<element ref="hasInfluencedSolutions"/>
-					<element ref="uploadDocs"/>
-				</layout>
-			</panel>
-		   
+                    ... (Refer to Example code 3b:)
 		</panelSet>
 		<layout id="buttonBar" orientation="horizontal" align="left">
-			<button id="saveButton" type="app.save" assignName="$root" style="prominent">
-				<label>
-					<i18n xml:lang="en">Save and close</i18n>
-				</label>
-			</button>
-			<button id="validateButton" type="app.validateForm" assignName="$root" style="normal">
-				<label>
-					<i18n xml:lang="en">✓ Check form validations</i18n>
-				</label>
-			</button>
-			<button id="saveAsDraft" type="app.saveAsDraft" assignName="$root" style="normal">
-				<label>
-					<i18n xml:lang="en">Save as draft</i18n>
-				</label>
-			</button>
+                    ... (Refer to Example code 3c:)
 		</layout>
 	</uiLayout>
+</uiLayouts>
+```
+* `uiLayouts.uiLayout.id` The `id` is a unique identifier of a specific user interface layout.
+* `uiLayouts.uiLayout.panelSet.panelSet.id` The `id` is a unique identifier of a panel set.
+* `uiLayouts.uiLayout.panelSet.panelSet.panelType.accordion.requireOpenedPane` This tab optionally forces the user to open the pane and has possible values of (`true` or `false`).
+* `uiLayouts.uiLayout.panelSet.panelSet.panelType.accordion.selectedIndex` This is the default index number for the panel set. There can be several indexes.
+* `uiLayouts.uiLayout.panelSet.panel.id` The `id` is a unique identifier of a specific panel in a user interface layout.
+* `uiLayouts.uiLayout.panelSet.panel.display.show` - Which is . The example code indicates:
+* `uiLayouts.uiLayout.panelSet.panel.display.label.i18n`:  - Which is . The example code indicates:
+* `uiLayouts.uiLayout.panelSet.panel.display.label.i18n.xml:lang`: - Which is . The example code indicates:
+* `uiLayouts.uiLayout.panelSet.panel.display.label.i18n.#text`: - Which is . The example code indicates:
+* `uiLayouts.uiLayout.panelSet.panel.layout.id` - Which is . The example code indicates:
+* `uiLayouts.uiLayout.panelSet.panel.layout.orientation` - Which is . The example code indicates:
+* `uiLayouts.uiLayout.panelSet.panel.layout.align` - Which is . The example code indicates:
+* `uiLayouts.uiLayout.panelSet.panel.layout.button` - Which is a repeating XML element tag which defines any number of buttons. 
+* `uiLayouts.uiLayout.panelSet.panel.layout.button.id` - Which is . The example code indicates:
+* `uiLayouts.uiLayout.panelSet.panel.layout.button.type` - Which is . The example code indicates:
+* `uiLayouts.uiLayout.panelSet.panel.layout.button.assignName` - Which is . The example code indicates:
+* `uiLayouts.uiLayout.panelSet.panel.layout.button.style` - Which is . The example code indicates:
+* `uiLayouts.uiLayout.panelSet.panel.layout.button.label.i18n.xml:lang` - Which is . The example code indicates:
+* `uiLayouts.uiLayout.panelSet.panel.layout.button.label.i18n.#text` - This is a natural language label for the button. The example: "Save and close".
+
+
+**Example code 3b:**
+```XML
+<panelSet id="accCepFifteen">
+	<panelType>
+		<accordion>
+			<requireOpenedPane>false</requireOpenedPane>
+			<selectedIndex>0</selectedIndex>
+		</accordion>
+	</panelType>
+	<panel id="panel1">
+		<display show="true">
+			<label>
+				<i18n xml:lang="en">Level of influence details</i18n>
+			</label>
+		</display>
+		<layout id="vbPanel2" orientation="vertical">
+			<element ref="hasInfluencedSolutions"/>
+			<element ref="uploadDocs"/>
+		</layout>
+	</panel>
+</panelSet>
+```
+
+**Example code 3c:**
+```XML
+<layout id="buttonBar" orientation="horizontal" align="left">
+	<button id="saveButton" type="app.save" assignName="$root" style="prominent">
+		<label>
+			<i18n xml:lang="en">Save and close</i18n>
+		</label>
+	</button>
+	<button id="validateButton" type="app.validateForm" assignName="$root" style="normal">
+		<label>
+			<i18n xml:lang="en">✓ Check form validations</i18n>
+		</label>
+	</button>
+	<button id="saveAsDraft" type="app.saveAsDraft" assignName="$root" style="normal">
+		<label>
+			<i18n xml:lang="en">Save as draft</i18n>
+		</label>
+	</button>
+</layout>
 ```
 
 ### 4. Rules section
