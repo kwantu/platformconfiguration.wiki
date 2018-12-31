@@ -220,9 +220,10 @@ The Elements section mirrors the MVC (model view controller) concept of other de
 1. **`elRepeat`** : Provides a container for a grid of rows and columns of cells including (header and footer) rows of cells, plus the possibility to be (horizontally or vertically) orientated, and for each cell to be a field of one of the preceding three types. This is a complicated control and formerly had its own [page](https://github.com/kwantu/platformconfiguration/wiki/elRepeat)  which was merged into this page.  The elRepeat is a far more complicated control than the preceding three controls, which manages the definition of a grid of fields (as defined by the previous three controls), with rows, columns, a header and footer row. This element is the "**table control functionality**" of the user interface.
 1. `hierarchy`
 1. `elGroup`
-1. ... <rob> .
+1. `...` <rob>
+
 ***
-The rest of this page is dedicated to the `elRepeat` XML element tag.
+The remainder of this page is dedicated to the `elRepeat` XML element tag.
 
 | **Repeat definition: `elRepeat`** |
 |:--------------------------------- |
@@ -251,7 +252,7 @@ The definition section manages the overall behaviour of the grid, what is allowe
 | `Heading` |  | A heading is displayed | |
 | `KeyValue` |  | Pointer to the field in the grid that contains the key values |This is by default a sequence number that is added automatically |
 
-***
+<br> The ability to specify a repeating column as part of tabular app user interface functionality is very valuable. This capability is discussed below as follows:<br>
 
 | **Repeat details: `repeatColumn`** |
 |:---------------------------------- |
