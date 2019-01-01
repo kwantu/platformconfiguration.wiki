@@ -8,6 +8,10 @@ Before an app can be developed, business process analysis is required in order t
 
 The app development process has a recommended sequence of steps. Refer to the app [Developer guide here](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-application-development-process-User-Guide) where these steps are summarised and detailed.
 
+## Guide to operations
+
+The operation of the Kwantu platform and its environment has is not much different from the challenges faced by IT operations in most organisations. Whether it's an in-sourcing, outsourcing, cloud or blend, the problems are the same and the solutions need to solve them. This guide talks to the issues of managing (backup & recovery, high availability computing, scale, migrations and integration, [stack, platform & app upgrades]) on the Kwantu platform and the features techniques and tips which will benefit operations staff responsible day-to-day business continuity.
+
 # Reference documentation
 
 ## General architecture and concepts
