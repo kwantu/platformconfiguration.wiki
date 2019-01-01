@@ -267,7 +267,7 @@ The "repeat column" defines each column in the grid individually, ordered by the
 | | `Label` | Specify a single label for the column directly as a label with natural language text | |
 | | `ElField` | Specify a field to capture data in the header row | |
 | `repeatData` | Span | Default 1 | Ability to group columns together for specific columns|
-| | One of: (`ElField`,`elSelect`,`elRepeat`) | The elements to show in the data grid cell | |
+| | One of: (`ElField`,`elSelect`,`elupload`,`elRepeat`) | The elements to show in the data grid cell | |
 | `repeatSummary` | `ElField` | Specify a field to capture  / show data in the summary row | This will usually be calculated data|
  
 
@@ -287,59 +287,18 @@ The absolute PATH to the `elements` section in the data object config file is as
 </elements>
 ```
 
-Each of the `elements` is made up of any number the following list of possible building blocks: (``, ``, ``)
-* `.elements.elSelect.id` - Which is . The example code value is: `uploadDocs`.
-* `.elements.elSelect.displays` - Which is . The example code value is: ``.
-* `.elements.elSelect.displays.display.show` - Which indicates whether this tag must be displayed or not, indicated by the possible valuues `true` or `false`. The example code value is: `true`.
-* `.elements.elSelect.displays.display.mode` - Which is . The example code value is: `edit`.
-* `.elements.elSelect.displays.display.widget` - Which is . The example code value is: `combobox`.
-* `.elements.elSelect.displays.display.label.show` - Which is . The example code value is: `true`.
-* `.elements.elSelect.displays.display.label.i18n.xml:lang` - Which is . The example code value is: `en`.
-* `.elements.elSelect.displays.display.label.i18n.xml:lang.Xtext` - Which is . The example code value is: `To what extent do you feel you have  influence over solutions to issues identified in your community?`.
-* `.elements.elSelect.displays.display.style.width` - Which is . The example code value is: `60%`.
-* `.elements.elSelect.data.taxonomy.id` - Which points to the id of a taxonomy referenced in the app config file. The example code value is: `ExtentOfInfluence`.
-* `.elements.elSelect.data.taxonomy.ref` - Which is . The example code value is: `ExtentOfInfluence`.
-* `.elements.elSelect.data.taxonomy.name` - Which is . The example code value is: `ExtentOfInfluence`.
-* `.elements.elSelect.data.taxonomy.baseExpr` - Which is . The example code value is: `TaxonomyItems/Item`.
-* `.elements.elSelect.data.taxonomy.sortExpr` - Which is . The example code value is: Name/Int[@xml:lang = 'en']``.
-* `.elements.elSelect.data.taxonomy.codePath.name` - Which is . The example code value is: `code`.
-* `.elements.elSelect.data.taxonomy.codePath.name.#text` - Which is . The example code value is: `@Code`.
-* `.elements.elSelect.data.taxonomy.labelPath.name` - Which is . The example code value is: `label`.
-* `.elements.elSelect.data.taxonomy.labelPath.name.#text` - Which is . The example code value is: `Name/Int[@xml:lang 
-* `.elements.elSelect.data.subElements.id` - Which is . The example code value is: `code`.
-* `.elements.elSelect.data.subElements.dataType` - Which is . The example code value is: `string`.
-* `.elements.elSelect.data.subElements.sourcePath` - Which is . The example code value is: `code`.
-* `.elements.elSelect.data.assignSubElement.id` - Which is . The example code value is: `label`.
-* `.elements.elSelect.data.assignSubElement.dataType` - Which is . The example code value is: `string`.
-* `.elements.elSelect.data.assignSubElement.sourcePath` - Which is . The example code value is: `label`.
-* `.elements.elSelect.fieldData.dataType` - Which is . The example code value is: `string`.
-* `.elements.elSelect.validations.validation.seq` - Which is . The example code value is: `1`.
-* `.elements.elSelect.validations.validation.simple.type` - Which is . The example code value is: `required`.
-* `.elements.elSelect.validations.validation.simple.dataType` - Which is . The example code value is: `boolean`.
-* `.elements.elSelect.validations.validation.errorMessage.i18n.xml:lang` - Which is . The example code value is: `en`.
-* `.elements.elSelect.validations.validation.errorMessage.i18n.#text` - Which is . The example code value is: `This field is required`.
-* `.elements.elSelect.help.show` - Which is . The example code value is: `true`.
-* `.elements.elSelect.help.i18n.xml:lang` - Which is . The example code value is: `en`.
-* `.elements.elSelect.help.i18n.xml:lang.#text` - Which is . The example code value is: `Please select an option`.
-
-
-**Elements `elSelect`** - **Example code 5b:**
+Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRepeat`]) is made up of the following list of possible building blocks:
+* `displays` Each Display contains a natural language text `label` and a `style` specifying a % of the screen.
 ```XML
-<elSelect id="'Level of influence details'">
-    <displays>
         <display show="true" mode="edit" widget="combobox">
             <label show="true">
                 <i18n xml:lang="en">To what extent do you feel you have  influence over solutions to issues identified in your community?</i18n>
             </label>
             <style width="60%"/>
         </display>
-        <display show="true" mode="readonly" widget="label">
-            <label show="true">
-                <i18n xml:lang="en">To what extent do you feel you have  influence over solutions to issues identified in your community?</i18n>
-            </label>
-            <style width="60%"/>
-        </display>
-    </displays>
+```
+* `data` Consists of `id` references pointing to (`taxonomy`s and `subElements`). This is the mechanism by which they are defined in one place and reused in multiple other configurations.
+```XML
     <data>
         <taxonomy id="ExtentOfInfluence" ref="ExtentOfInfluence" name="ExtentOfInfluence" baseExpr="TaxonomyItems/Item" sortExpr="Name/Int[@xml:lang = 'en']">
             <codePath name="code">@Code</codePath>
@@ -350,20 +309,56 @@ Each of the `elements` is made up of any number the following list of possible b
             <assignSubElement id="label" dataType="string" sourcePath="label"/>
         </subElements>
     </data>
+```
+* `fieldData` is the mechanism by which the field is typed.
+```XML
     <fieldData dataType="string"/>
-    <validations>
+```
+* `validations` are sequentially ordered constraints imposed on the input data of a field. There can be any number of `validation` tags. They can be `simple` or`complex` <rob>. The `simple` tag has the following three attributes:
+    * `type` has possible values of ("required", "...") <rob>
+    * `dataType` has possible values of ("boolean", "...") <rob>
+    * `dataType` has possible values of ("true", "false","NUMERIC","string","blob" "...") <rob>
+    * <rob>. An example follows:
+```XML
         <validation seq="1">
-            <simple type="required" dataType="boolean" value="true"/>
+            <simple type="required" dataType="boolean" dataType="true"/>
             <errorMessage>
                 <i18n xml:lang="en">This field is required</i18n>
             </errorMessage>
         </validation>
+```
+* `help` has a `show` attribute with possible values of: ("true" or "false") and a natural language text in the Kwantu platform tag `i18n` with a natural language code attribute `xml:lang` which has the possible values of: ("en", "af", "...") <rob> to be displayed to the user in the user interface. An example follows:
+```XML
+    <help show="true">
+         <i18n xml:lang="en">Please select an option</i18n>
+    </help>
+```
+* `...` <rob> 
+
+**Element structure of `elSelect`** - **Example code 5b:**
+```XML
+<elSelect id="'Level of influence details'">
+    <displays>
+        <display show="true" mode="edit" widget="combobox">
+            ...
+        </display>
+        <display show="true" mode="readonly" widget="label">
+            ...
+        </display>
+    </displays>
+    <data>
+        ...
+    </data>
+    <fieldData dataType="string"/>
+    <validations>
+        ...
     </validations>
-        <help show="true">
-            <i18n xml:lang="en">Please select an option</i18n>
-        </help>
+    <help show="true">
+        ...
+    </help>
 </elSelect>
 ```
+
 
 **Element upload**
 
