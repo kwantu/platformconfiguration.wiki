@@ -221,7 +221,7 @@ The Elements section mirrors the MVC (model view controller) concept of other de
 1. `...` <rob>
 
 ***
-The remainder of this page is dedicated to the `elRepeat` XML element tag.
+The remainder of this page is dedicated to 4. **`elRepeat`**, the XML element tag from immediately above.
 
 | **Repeat definition: `elRepeat`** |
 |:--------------------------------- |
@@ -289,35 +289,36 @@ The absolute PATH to the `elements` section in the data object config file is as
 </elements>
 ```
 
-Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRepeat`]) is made up of the following list of possible building blocks: (2.2 `displays`, 2.3 `data`,2.4 `fieldData`, 2.5 `validations`, 2.6 `help`, 2.7 other <rob>)
-2.2) 
+Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRepeat`]) is made up of the following list of possible building blocks: (2.2 `displays`, 2.3 `data`,2.4 `fieldData`, 2.5 `validations`, 2.6 `help`, 2.7 other <rob>) <br>
+
+2.2) User interface displays
 * `displays` Each Display contains a natural language text `label` and a `style` specifying a % of the screen.
 ```XML
-        <display show="true" mode="edit" widget="combobox">
-            <label show="true">
-                <i18n xml:lang="en">To what extent do you feel you have  influence over solutions to issues identified in your community?</i18n>
-            </label>
-            <style width="60%"/>
-        </display>
+<display show="true" mode="edit" widget="combobox">
+    <label show="true">
+        <i18n xml:lang="en">To what extent do you feel you have  influence over solutions to issues identified in your community?</i18n>
+    </label>
+    <style width="60%"/>
+</display>
 ```
 2.3) **Data references**
 * `data` Consists of `id` references pointing to (`taxonomy`s and `subElements`). This is the mechanism by which they are defined in one place and reused in multiple other configurations.
 ```XML
-    <data>
-        <taxonomy id="ExtentOfInfluence" ref="ExtentOfInfluence" name="ExtentOfInfluence" baseExpr="TaxonomyItems/Item" sortExpr="Name/Int[@xml:lang = 'en']">
-            <codePath name="code">@Code</codePath>
-            <labelPath name="label">Name/Int[@xml:lang = 'en']</labelPath>
-        </taxonomy>
-        <subElements>
-            <assignSubElement id="code" dataType="string" sourcePath="code"/>
-            <assignSubElement id="label" dataType="string" sourcePath="label"/>
-        </subElements>
-    </data>
+<data>
+    <taxonomy id="ExtentOfInfluence" ref="ExtentOfInfluence" name="ExtentOfInfluence" baseExpr="TaxonomyItems/Item" sortExpr="Name/Int[@xml:lang = 'en']">
+        <codePath name="code">@Code</codePath>
+        <labelPath name="label">Name/Int[@xml:lang = 'en']</labelPath>
+    </taxonomy>
+    <subElements>
+        <assignSubElement id="code" dataType="string" sourcePath="code"/>
+        <assignSubElement id="label" dataType="string" sourcePath="label"/>
+    </subElements>
+</data>
 ```
 2.4) **Field level meta data** 
 * `fieldData` is the mechanism by which the field is typed.
 ```XML
-    <fieldData dataType="string"/>
+<fieldData dataType="string"/>
 ```
 2.5) **Field level validation**
 * `validations` are sequentially ordered constraints imposed on the input data of a field. There can be any number of `validation` tags. They can be `simple` or`complex` <rob>. The `simple` tag has the following three attributes:
@@ -326,19 +327,19 @@ Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRep
     * `dataType` has possible values of ("true", "false","NUMERIC","string","blob" "...") <rob>
     * <rob>. An example follows:
 ```XML
-        <validation seq="1">
-            <simple type="required" dataType="boolean" dataType="true"/>
-            <errorMessage>
-                <i18n xml:lang="en">This field is required</i18n>
-            </errorMessage>
-        </validation>
+<validation seq="1">
+    <simple type="required" dataType="boolean" dataType="true"/>
+    <errorMessage>
+        <i18n xml:lang="en">This field is required</i18n>
+    </errorMessage>
+</validation>
 ```
 2.6) **Field level help**
 * `help` has a `show` attribute with possible values of: ("true" or "false") and a natural language text in the Kwantu platform tag `i18n` with a natural language code attribute `xml:lang` which has the possible values of: ("en", "af", "...") <rob> to be displayed to the user in the user interface. An example follows:
 ```XML
-    <help show="true">
-         <i18n xml:lang="en">Please select an option</i18n>
-    </help>
+<help show="true">
+        <i18n xml:lang="en">Please select an option</i18n>
+</help>
 ```
 2.7) **Other**
 * `...` <rob> 
@@ -375,7 +376,7 @@ The relative PATH in the XML to the element for **uploading files** in the Kwant
 
 **Elements `elUpload`** - **Example code 6c:**
 ```XML 
-    <elUpload id="uploadDocs">
+<elUpload id="uploadDocs">
     <displays>
         <display show="true" mode="edit" widget="camera">
             <label show="false">
