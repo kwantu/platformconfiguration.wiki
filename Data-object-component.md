@@ -230,8 +230,8 @@ The remainder of this page is dedicated to the `elRepeat` XML element tag.
 |![](https://github.com/kwantu/platformconfiguration/blob/master/elRepeat.png)
 
 The repeat configuration has two core elements:
-1. the definition section `repeatDef`; and
-1. the details section `repeatColumn`.
+1. the repeat definition section called `repeatDef`; and
+1. the details section called `repeatColumn`.
 
 Both of these are expanded as follows:
 
@@ -239,7 +239,7 @@ Both of these are expanded as follows:
 |:---------------------------------- |
 |![](https://github.com/kwantu/platformconfiguration/blob/master/repeatDef.png)|
 
-The definition section manages the overall behaviour of the grid, what is allowed etc. the following table shows the list of available XML element tags, their attributes and possible attribute-values and sub-elements, as well as a description of the function that is controlled by it.
+1.) **The repeat definition section** manages the overall behaviour of the grid, what is allowed etc. the following table shows the list of available XML element tags, their attributes and possible attribute-values and sub-elements, as well as a description of the function that is controlled by it.
 
 | Tag        | Attributes / Sub-elements           | Function  | Notes  |
 | :------------- |:-------------| :-----|:-----|
@@ -252,13 +252,14 @@ The definition section manages the overall behaviour of the grid, what is allowe
 | `Heading` |  | A heading is displayed | |
 | `KeyValue` |  | Pointer to the field in the grid that contains the key values |This is by default a sequence number that is added automatically |
 
-<br> The ability to specify a repeating column as part of tabular app user interface functionality is very valuable. This capability is discussed below as follows:<br>
+<br> 
+The ability to specify a repeating column as part of tabular app user interface functionality is very valuable. This capability is discussed below as follows:<br>
 
 | **Repeat details: `repeatColumn`** |
 |:---------------------------------- |
 |![](https://github.com/kwantu/platformconfiguration/blob/master/repeatColumn.png)
 
-The "repeat column" defines each column in the grid individually, ordered by the sequence attribute. Optionally, the width of the column can be specified as a percentage. Within the "column", there are three basic tags, each of which acts as a container for yet other elements.
+2.) "The repeat column section" defines each column in the grid individually, ordered by the sequence attribute. Optionally, the width of the column can be specified as a percentage. Within the "column", there are three basic tags, each of which acts as a container for yet other elements.
 
 | Tag        | Attributes / Sub-elements           | Function  | Notes  |
 | :------------- |:-------------| :-----|:-----|
@@ -272,8 +273,11 @@ The "repeat column" defines each column in the grid individually, ordered by the
  
 
 [More...](https://github.com/kwantu/platformconfiguration/wiki/Data-object-elements) <br>
-The absolute PATH to the `elements` section in the data object config file is as follows: <br> `entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.elements`. <br>
 
+2.1) **User interface elements**
+The absolute PATH to the `elements` section in the data object config file is as follows: <br> 
+
+`entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.elements`. <br>
 
 **Elements structure** - **Example code 5a:**
 ```XML
@@ -287,7 +291,8 @@ The absolute PATH to the `elements` section in the data object config file is as
 </elements>
 ```
 
-Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRepeat`]) is made up of the following list of possible building blocks:
+Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRepeat`]) is made up of the following list of possible building blocks: (2.2 `displays`, 2.3 `data`,2.4 `fieldData`, 2.5 `validations`, 2.6 `help`, 2.7 other <rob>)
+2.2) 
 * `displays` Each Display contains a natural language text `label` and a `style` specifying a % of the screen.
 ```XML
         <display show="true" mode="edit" widget="combobox">
@@ -297,6 +302,7 @@ Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRep
             <style width="60%"/>
         </display>
 ```
+2.3) **Data references**
 * `data` Consists of `id` references pointing to (`taxonomy`s and `subElements`). This is the mechanism by which they are defined in one place and reused in multiple other configurations.
 ```XML
     <data>
@@ -310,10 +316,12 @@ Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRep
         </subElements>
     </data>
 ```
+2.4) **Field level meta data** 
 * `fieldData` is the mechanism by which the field is typed.
 ```XML
     <fieldData dataType="string"/>
 ```
+2.5) **Field level validation**
 * `validations` are sequentially ordered constraints imposed on the input data of a field. There can be any number of `validation` tags. They can be `simple` or`complex` <rob>. The `simple` tag has the following three attributes:
     * `type` has possible values of ("required", "...") <rob>
     * `dataType` has possible values of ("boolean", "...") <rob>
@@ -327,15 +335,17 @@ Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRep
             </errorMessage>
         </validation>
 ```
+2.6) **Field level help**
 * `help` has a `show` attribute with possible values of: ("true" or "false") and a natural language text in the Kwantu platform tag `i18n` with a natural language code attribute `xml:lang` which has the possible values of: ("en", "af", "...") <rob> to be displayed to the user in the user interface. An example follows:
 ```XML
     <help show="true">
          <i18n xml:lang="en">Please select an option</i18n>
     </help>
 ```
+2.7) **Other**
 * `...` <rob> 
 
-**Element structure of `elSelect`** - **Example code 5b:**
+2.8) **The XML tag structure of the element `elSelect`** - **Example code 5b:**
 ```XML
 <elSelect id="'Level of influence details'">
     <displays>
@@ -360,19 +370,12 @@ Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRep
 ```
 
 
-**Element upload**
+3.) **Element upload**
+The relative PATH in the XML to the element for **uploading files** in the Kwantu platform data object configuration file is:  `.elements.elUpload`. This element consists of the XML tags which are referenced above:
+* `displays` refer to 2.2) above; and
+* `fieldData` refer to 2.4) above.
 
-* `.elements.elUpload.id` - Which is . The example code value is: `uploadDocs`.
-* `.elements.elUpload.id.displays.display.show` - Which is . The example code value is: `true`.
-* `.elements.elUpload.id.displays.display.mode` - Which is . The example code value is: `true`.
-* `.elements.elUpload.id.displays.display.widget` - Which is . The example code value is: `true`.
-* `.elements.elUpload.id.displays.display.label.show` - Which is . The example code value is: `true`.
-* `.elements.elUpload.id.displays.display.label.i18n.xml:lang` - Which is . The example code value is: `en`.
-* `.elements.elUpload.id.displays.display.label.i18n.#text` - Which is . The example code value is: `Preview photo`.
-* `.elements.elUpload.id.displays.display.style.width` - Which is . The example code value is: `90%`.
-* `.elements.elUpload.id.fieldData` - Which is . The example code value is: ``.
 **Elements `elUpload`** - **Example code 6c:**
-
 ```XML 
     <elUpload id="uploadDocs">
     <displays>
