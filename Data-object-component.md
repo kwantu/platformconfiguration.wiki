@@ -105,8 +105,11 @@ Any unique key constraints in the data may be defined when a data field has to c
 * `constraint.unique.scope` which currently may only be the value 'community' and defines the scope of the unique key
 
 ### 3. uiLayouts section
-* **This section relates to the previous `uiTemplates` section and is linked through the identical value of `uiLayouts`.`uiLayout`.`Id` and the value of `uiTemplates`.`uiTemplate`.`id`** key value. 
-A user interface layout contains two parts: The "panel set"; and the "layout". Refer to the structure in **Example** code 3a below.
+* This section relates to the previous **`uiTemplates` section**. It is linked through the key value of `.uiLayouts.uiLayout.Id` and of `.uiTemplates.uiTemplate.id` being identical. 
+A user interface layout contains two parts: 
+    * The "panel set"; and 
+    * The "layout". <br>
+Refer to the structure in **Example** code 3a below.
 
 **Example code 3a:**
 ```XML
