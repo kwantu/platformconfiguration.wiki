@@ -230,8 +230,8 @@ The remainder of this page is dedicated to the `elRepeat` XML element tag.
 |![](https://github.com/kwantu/platformconfiguration/blob/master/elRepeat.png)
 
 The repeat configuration has two core elements:
-1. the repeat definition section called `repeatDef`; and
-1. the details section called `repeatColumn`.
+1. **The repeat definition section** referenced below called `repeatDef`; and
+1. **The repeat column section** referenced below called `repeatColumn`.
 
 Both of these are expanded as follows:
 
@@ -259,7 +259,7 @@ The ability to specify a repeating column as part of tabular app user interface 
 |:---------------------------------- |
 |![](https://github.com/kwantu/platformconfiguration/blob/master/repeatColumn.png)
 
-2.) "The repeat column section" defines each column in the grid individually, ordered by the sequence attribute. Optionally, the width of the column can be specified as a percentage. Within the "column", there are three basic tags, each of which acts as a container for yet other elements.
+2.) **The repeat column section** defines each column in the grid individually, ordered by the sequence attribute. Optionally, the width of the column can be specified as a percentage. Within the "column", there are three basic tags, each of which acts as a container for yet other elements.
 
 | Tag        | Attributes / Sub-elements           | Function  | Notes  |
 | :------------- |:-------------| :-----|:-----|
