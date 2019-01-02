@@ -8,18 +8,18 @@ This page relates to the detailed description of the [data object configuration 
 ## Introduction
 The `component` XML element tag contains the core definition of the data object. It consists of the following two major sections which are elaborated on further below: <br>  
 [**A. The first**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#define-the-data-data-object-uniquely) defines the data object identifier. This should be unique across all data objects used in all applications. <br>
-[**B. The second**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#data-object-detail) provides the details and business rules for the identified data objects. The image below shows the outline of the configuration section: <br>
+[**B. The second**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#data-object-detail) provides the details and business rules for the identified data objects. The image below shows the structure of the configuration section: <br>
 
 
 ![Screenshot document object configuration tag](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20configuration%20element.PNG) 
 ## A. Define the data data object uniquely
-The identification id is specified in the following three places:
-1. `identification`.`id`="LevelofInfluence" 
-1. `configuration`.`indicator`.`id`="LevelofInfluence"
-1. `configuration`.`indicator`.`set`.`id`="LevelofInfluence" <br>
+The identical "identification id" is specified in the following three places:
+1. .`identification`.`id`="LevelofInfluence" 
+1. .`configuration`.`indicator`.`id`="LevelofInfluence"
+1. .`configuration`.`indicator`.`set`.`id`="LevelofInfluence" <br>
 The natural language name for the data object is defined in 
-*  `identification`.`name`.`i18n`="Level of Influence" <br>
-The rest of the attrbitutes will be deprecated. These include `applicationId`,`baseComponentType`, `documentation`
+*  `.identification`.`name`.`i18n`="Level of Influence" <br>
+The rest of the attributes for these XML element tags present in the example data object configuration file will be deprecated. These also include `applicationId`,`baseComponentType`, `documentation`
 
 **Example code 1:**
 ``` XML
