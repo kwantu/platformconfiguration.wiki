@@ -185,14 +185,12 @@ The second part of the "user interface layout" section is the `layout` XML eleme
 
 ### 4. Rules section
 The absolute PATH to the `rules` section in the data object config file is as follows: <br> `entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.rules`. <br>
-The Rules section contains a list of actionable user interface events. Each has an `.rules.rule.id`, `.rules.rule.event`, and `.rules.rule.action`, explained as follows:
-* `.rules.rule.id` This is a unique identifier for this specific rule. The **example** code indicates a value of "updateTitle".
-* `.rules.rule.event` This is an event that will be triggered from the UI at run-time. The **example** code indicates: "onSave"
-* `.rules.rule.action` This is a link to a predefined action that will be performed by the system in this event. Possible values are: (`"updateTitle"`, `"..."`, `"..."`,`"..."`, `"..."` , `"..."`) <rob>. The example code indicates: "updateTitle"
-* `.rules.rule.updates` - Which is <rob>. The example code indicates: "onSave"
-* `.rules.rule.updates.update` - Which is a repeating tag containing `source` and `target`. The example code indicates:
-* `.rules.rule.updates.update.source` - Which is <rob>. The example code value is: "/hasInfluencedSolutions"
-* `.rules.rule.updates.update.target` - Which is <rob>. The example code value is: "atom:title"
+The Rules section contains a list of actionable user interface events. Each rule has the following attributes and sub-tags: 
+* `.rules.rule.id` is an attribute of this tag which must contain a unique identifier within the DO configuration file for this rule and may have the following possible example values: ( `saveModel`, `closeForm`, `updateTitle`).  
+
+* There is a second an attribute of this tag .rules.rule.event, which may have the possible example values of ( `onClick` and `onSave`); and 
+* Also a nested sub-tab called `.rules.rule.action` which may have the values of: (`saveModel`, `closeForm`, `updateTitle` ).
+
 
 **Example code 4:**
 ```XML
