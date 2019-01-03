@@ -1,6 +1,7 @@
-Elements are the building blocks of the DO data model. They hold the information regarding the type of data storage field that is created in the data model, its data type, its size, its user interface type, validations, any help associated, constraints etc.
+Elements are the building blocks of the DO data model. They hold the information regarding the type of data storage field that is created in the data model, its data type, its size, its user interface type, validations, any help associated, constraints etc. <br>
+
 | **Data object elements** |
-| -------------------- |
+| :-------------------- |
 | ![](https://github.com/kwantu/platformconfiguration/blob/master/dataobjectElements.png)|
 
 Each element has an id, which is used to refer to the element in the layout section. Different elements are defined within the <elements> section, in any order, but the order in which they are placed in the layout under Step 8, will be displayed here in the interface. However, in the **XML data model**, the order in which the elements are specified determines the order in the model. Typically, the id of the element is used to become the `<elements>` tag in the data model.
@@ -51,32 +52,7 @@ The following data formats are used.  This determine how to interpret the data c
 
 # Widgets
 
-The element types above may be used to render many user interface element displays. The table below shows the user interface widgets and their required data object element types.
-
-| #  | Type         | Widget  | Notes  |
-| -: |:-------------| :-----|:-----|
-|  1 | `elField`  | `link` |Displays a hyperlink |
-|  2 | `elField`  | `textbox` |Normal text box |
-|  3 | `elField`  | `textarea` |Memo area |
-|  4 | `elField`  | `richbox` |Rich text area | <rob>
-|  5 | `elUpload`  | `fileUpload` |Displays a file upload link or photo button |
-|  6 | `elField`  | `checkbox` |Checkbox |
-|  7 | `elField`  | `datePicker` |Date chooser |
-|  8 | `elField`, `elUpload`, `elSelect`  | `label` |Label |
-|  9 | `elField`  | `richlabel` |Rich text label | <rob>
-| 10 | `elSelect` | `combobox` |Drop down combobox |
-| 11 | `elField`  | `image` |Image |
-| 12 | `elField`  | `video_edit` |Video object | <rob>
-| 13 | `elField`  | `video_object` |Video object | <rob>
-| 14 | `elField`  | `preview` |Document preview |
-| 15 | `elField`  | `iframe` |iframe | <rob>
-| 16 | `elField`  | `radio` |Radio button |
-| 17 | `elUpload` | `image` |Upload an image file |
-| 18 | `elUpload` | `download` |Download a previously uploaded image or file |
-| 19 | `elUpload` | `upload` |Upload a file |
-| 20 | `elUpload` | `preview` |Preview a previously uploaded image or file |
-| 21 | `elUpload` | `camera` |Upload an image file directly from the camera |
-
+This table of [widgets](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#widgets) was moved to the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) page on 2018-01-03 as recommended by Willem.
 
 # Validations
 
