@@ -258,7 +258,7 @@ Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRep
 </display>
 ```
 6.3) **Data references**
-* `data` Consists of `id` references pointing to (`taxonomy`s and `subElements`). This is the mechanism by which they are defined in one place and reused in multiple other configurations.
+* `data` Consists of `id` references pointing to (`taxonomy`s and `subElements`). This is the mechanism by which they are defined in one place and reused in multiple other configurations. The  `elField` element is the only element that contains "**Data references**" and this paragraph `elField`. No other element has a `data` references "element block". Data references are indirect pointer-links to data in stored in the database.
 ```XML
 <data>
     <taxonomy id="ExtentOfInfluence" ref="ExtentOfInfluence" name="ExtentOfInfluence" baseExpr="TaxonomyItems/Item" sortExpr="Name/Int[@xml:lang = 'en']">
