@@ -51,10 +51,10 @@ The following data formats are used.  This determine how to interpret the data c
 
 # Widgets
 
-The element types above may be used to render many user interface elements. The table below shows the user interface widgets and their required data model element types.
+The element types above may be used to render many user interface elements. The table below shows the user interface widgets and their required data object element types.
 
-| Number         | Type         | Widget  | Notes  |
-| :------------- |:-------------| :-----|:-----|
+| #  | Type         | Widget  | Notes  |
+| -: |:-------------| :-----|:-----|
 |  1 | `elField`  | `link` |Displays a hyperlink |
 |  2 | `elField`  | `textbox` |Normal text box |
 |  3 | `elField`  | `textarea` |Memo area |
@@ -77,8 +77,8 @@ The element types above may be used to render many user interface elements. The 
 
 Possible cases for type attribute in the validation tag are below. Each case has different datatype requirement.
 
-| Number        | Type           | Data type  | Value  |
-| :------------- |:-------------| :-----|:-----|
+| #  | Type           | Data type  | Value  |
+| -: |:-------------| :-----|:-----|
 | 1 | required | boolean |BOOLEAN |
 | 2 | eq  | string |ANY STRING |
 | 3 | ge | number |ANY NUMBER |
