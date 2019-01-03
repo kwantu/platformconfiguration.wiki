@@ -237,6 +237,9 @@ The absolute PATH to the `elements` section in the data object config file is as
 **Elements structure** - **Example code 5a:**
 ```XML
 <elements>
+	<elField id="nameOfInfluence">
+		...
+	</elField>
 	<elSelect id="levelOfInfluenceDetails">
 		...
 	</elSelect>
@@ -246,10 +249,10 @@ The absolute PATH to the `elements` section in the data object config file is as
 </elements>
 ```
 
-Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRepeat`]) is made up of the following list of possible building blocks: (6.2 `displays`, 6.3 `data`, 6.4 `fieldData`, 6.5 `validations`, 6.6 `help` ) and these are described in the paragraphs below.<br>
-
+Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRepeat`]) is made up of the following list of possible building blocks: (6.2 `displays`, 6.3 `data`, 6.4 `fieldData`, 6.5 `validations`, 6.6 `help` ) and these are described in the paragraphs below.<br> 
+Refer to the table of all the possible widgets defined in the [**Data object elements widgets**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-elements#widgets) page. <br>
 6.2) User interface displays
-* **`displays`** - Each `display` contains a natural language text `label` and a `style` specifying a % of the panel that it may occupy and optionally any number of `showIf`s. (note: The `mode` attribute is poorly named. It should actually be called `uiLayoutId`, because that is what its value refers to.) Though there can be many, the following code example illustrates a single `display` tag nested inside a `displays` tag. Inside of the `display` tag are widgets like `label` which we will examine in detail in the following sub-bullet-points. Refer to the table of all the possible widgets defined in the [Data object elements widgets](https://github.com/kwantu/platformconfiguration/wiki/Data-object-elements#widgets) page.
+* **`displays`** - Each `display` contains a [**widget**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-elements#widgets) like a natural language text `label` and a `style` specifying a % of the panel that it may occupy and optionally any number of `showIf`s. (note: The `mode` attribute is poorly named. It should actually be called `uiLayoutId`, because that is what its value refers to.) Though there can be many, the following code example illustrates a single `display` tag nested inside a `displays` tag. Inside of the `display` tag are widgets like `label` which we will examine in detail in the following sub-bullet-points. 
     * The **`label`** tag attribute `show` exists to turn off the display in a repeating cell of an `elRepeat` table element, in which case its value must be one of (`"true"` or `"false"` or `"condition"`).  By default it must be `"true"` for every other type of element where if it were `"false"` it would obscure the field's purpose and cripple the usability of the user interface if it didn't display. 
     * **`showIf`** - The `Show` attribute of the `label` extends into the `showIf` tab to cater for a logical condition based on the value of another field by accepting the value `"condition"`, as mentioned above. When the `show="condition"` is used, then the platform logic looks to the `showIf` conditional XML tab node set, which evaluates to true or false. If the condition evaluates to true, then the field displays in the user interface, otherwise it does not. The `showIf` tab has an `operator` attribute with possible values of: (`"Equal"`, `"Less"`, `"Greater"`, `"LessEqual"`, `"GreaterEqual"` <Rob> ).  The `value` attribute contains the value to which the contents of the other field must be compared.  Nested inside of the `showIf` tag, the `Element` tag specifies which the other field is, by its `id`, which is the value of the `.Element.ElementID` attribute. In the example code the id of the other field is `"idOfTheOtherField"`.
     * **or** - Complex logic is implied and can be implemented by including repeating `showIf` conditional XML tab node sets beneath each other. In this case, each `showIf` tab is evaluated in turn and the true/false result of each, is linked together with a logical "or". This produces something like: `showIf` or `showIf` or `showIf` ... , meaning that if any one of the `showIf`s is true, the evaluation should stop and the appropriate display action be taken, ie. (show or hide) the display.
