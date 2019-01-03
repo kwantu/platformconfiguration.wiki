@@ -227,7 +227,7 @@ The Elements section mirrors the MVC (model view controller) concept of other de
 ***
 
 ### 6. Element building blocks
-Refer to the Application app screen layout page [Kwantu platform SDO view model](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-SDO-view-model). Each element contains repeatable blocks called "element blocks" to coin a phrase.  These blocks are described in the following paragraphs from 6.1 to 6.7. The  `elField` element is the only element that contains "6.3 **Data references**" and the paragraph on `data` references only applies to `elField`. No other element has a `data` references "element block".
+Refer to  abstract concept of the "application screen layout" of the [Kwantu platform SDO view model](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-SDO-view-model) page. Each element contains repeatable blocks called "element blocks" to coin a phrase.  These blocks are described in the following paragraphs from 6.1 to 6.7. The  `elField` element is the only element that contains "6.3 **Data references**" and the paragraph on `data` references only applies to `elField`. No other element has a `data` references "element block".
 
 6.1) **User interface elements** <br>
 The absolute PATH to the `elements` section in the data object config file is as follows: <br> 
