@@ -252,7 +252,6 @@ Each [element](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platf
 
 
 Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRepeat`]) is made up of the following list of possible building blocks: (6.2 `displays`, 6.3 `data`, 6.4 `fieldData`, 6.5 `validations`, 6.6 `help` ) and these are described in the paragraphs below.<br> 
-Refer to the table of all the possible widgets defined in the [**Data object elements widgets**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-elements#widgets) page. <br>
 
 6.2) **User interface displays**
 A vital concept to understand is the link between a specific `uiLayout` and a user interface `display`. This link is implemented by making the value of the `.displays.display.mode` attribute identical to the relevant `.uiLayouts.uiLayout.id` to which it links. (note: The `mode` attribute is poorly named. It should actually be called `uiLayoutId`, because that is what its value refers to. [2018-01-03]) 
