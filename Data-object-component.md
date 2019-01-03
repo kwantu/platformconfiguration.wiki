@@ -251,7 +251,7 @@ The Elements section contains any number of `element` XML tags, each of which is
 Each [element](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-SDO-view-model) from the list above, contains (or is made up of) repeatable blocks called "element blocks", to coin a phrase.  These blocks are described in the following paragraphs from 6.1 to 6.7. The  `elField` element is the only element that contains "6.3 **Data references**". The paragraph on `data` references only applies to `elField`. No other element has a `data` references "element block".
 
 
-Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRepeat`]) is made up of the following list of possible building blocks: (6.2 `displays`, 6.3 `data`, 6.4 `fieldData`, 6.5 `validations`, 6.6 `help` ) and these are described in the paragraphs below.<br> 
+Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRepeat`]) is made up of the following list of possible element building blocks: (6.2 `displays`, 6.3 `data`, 6.4 `fieldData`, 6.5 `validations`, 6.6 `help` ) and these are described in the paragraphs below.<br> 
 
 6.2) **User interface displays**
 A vital concept to understand is the link between a specific `uiLayout` and a user interface `display`. This link is implemented by making the value of the `.displays.display.mode` attribute identical to the relevant `.uiLayouts.uiLayout.id` to which it links. (note: The `mode` attribute is poorly named. It should actually be called `uiLayoutId`, because that is what its value refers to. [2018-01-03]) 
