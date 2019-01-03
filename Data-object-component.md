@@ -281,7 +281,7 @@ Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRep
 * `validations` are sequentially ordered constraints imposed on the input data of a field. There can be any number of `validation` tags. They can be `simple` or`complex` <rob>. The `simple` tag has the following three attributes:
     * `type` has possible values of ("required", "...") <rob>
     * `dataType` has possible values of ("boolean", "...") <rob>
-    * `dataType` has possible values of ("true", "false","NUMERIC","string","blob" "...") <rob>
+    * `value` has possible values of ("true", "false","NUMERIC","string","blob" "...") <rob>
     * <rob>. An example follows:
 ```XML
 <validation seq="1">
