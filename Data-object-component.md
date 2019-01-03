@@ -10,8 +10,8 @@ The `component` XML element tag contains the core definition of the data object.
 [**A. The first**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#define-the-data-data-object-uniquely) defines the data object identifier. This should be unique across all data objects used in all applications. <br>
 [**B. The second**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#data-object-detail) provides the details and business rules for the identified data objects. The image below shows the structure of the configuration section: <br>
 
-| **Screenshot of document object configuration tag schema |
-| -------------------------------------------------------- |
+| Fig. 1 Screenshot from xmlNotepad |
+| :----------------------------- |
 |![Screenshot document object configuration tag](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20configuration%20element.PNG)| 
 ## A. Define the data data object uniquely
 The identical "identification id" is specified in the following three places:
