@@ -58,20 +58,25 @@ The element types above may be used to render many user interface element displa
 |  1 | `elField`  | `link` |Displays a hyperlink |
 |  2 | `elField`  | `textbox` |Normal text box |
 |  3 | `elField`  | `textarea` |Memo area |
-|  4 | `elField`  | `richbox` |Rich text area |
-|  5 | `elField`  | `fileUpload` |Displays a file upload link or photo button |
+|  4 | `elField`  | `richbox` |Rich text area | <rob>
+|  5 | `elUpload`  | `fileUpload` |Displays a file upload link or photo button |
 |  6 | `elField`  | `checkbox` |Checkbox |
 |  7 | `elField`  | `datePicker` |Date chooser |
-|  8 | `elField`  | `label` |Label |
-|  9 | `elField`  | `richlabel` |Rich text label |
+|  8 | `elField`, `elUpload`, `elSelect`  | `label` |Label |
+|  9 | `elField`  | `richlabel` |Rich text label | <rob>
 | 10 | `elSelect` | `combobox` |Drop down combobox |
-| 11 | `elRepeat` | `repeat` |Table |
-| 12 | `elField`  | `video_edit` |Video object |
-| 13 | `elField`  | `video_object` |Video object |
+| 11 | `elField`  | `image` |Image |
+| 12 | `elField`  | `video_edit` |Video object | <rob>
+| 13 | `elField`  | `video_object` |Video object | <rob>
 | 14 | `elField`  | `preview` |Document preview |
-| 15 | `elField`  | `ifram`e |iframe |
+| 15 | `elField`  | `iframe` |iframe | <rob>
 | 16 | `elField`  | `radio` |Radio button |
-| 17 | `elField`  | `image` |Image |
+| 17 | `elUpload` | `image` |Upload an image file |
+| 18 | `elUpload` | `download` |Download a previously uploaded image or file |
+| 19 | `elUpload` | `upload` |Upload a file |
+| 20 | `elUpload` | `preview` |Preview a previously uploaded image or file |
+| 21 | `elUpload` | `camera` |Upload an image file directly from the camera |
+
 
 # Validations
 
