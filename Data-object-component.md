@@ -226,9 +226,9 @@ The Elements section mirrors the MVC (model view controller) concept of other de
 ***
 
 ### 6. Repeatable element building blocks
-Each element contains repeatable blocks called "element blocks" to coin a phrase.  These blocks are described in the following paragraphs from 6.1 to 6.8. The  `elField` element is the only element that contains "6.3 **Data references**" and the paragraph on `data` references only applies to `elField`. No other element has a `data` references "element block".
+Each element contains repeatable blocks called "element blocks" to coin a phrase.  These blocks are described in the following paragraphs from 6.1 to 6.7. The  `elField` element is the only element that contains "6.3 **Data references**" and the paragraph on `data` references only applies to `elField`. No other element has a `data` references "element block".
 
-6.1) **User interface elements**
+6.1) **User interface elements** <br>
 The absolute PATH to the `elements` section in the data object config file is as follows: <br> 
 
 `entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.elements`. <br>
