@@ -249,7 +249,10 @@ The absolute PATH to the `elements` section in the data object config file is as
 Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRepeat`]) is made up of the following list of possible building blocks: (6.2 `displays`, 6.3 `data`, 6.4 `fieldData`, 6.5 `validations`, 6.6 `help` ) and these are described in the paragraphs below.<br>
 
 6.2) User interface displays
-* `displays` Each Display contains a natural language text `label` and a `style` specifying a % of the panel that it may occupy. (note: The `mode` attribute is poorly named, it should actually be called `uiLayoutId` because that is what its value refers to.) Though there can be many, the following code example illustrates a single `display` tag nested inside a `displays` tag. The `label` attribute `show` applies to a cell in an `elRepeat` element table and is `true` by default for every other type of element.
+* `displays` Each Display contains a natural language text `label` and a `style` specifying a % of the panel that it may occupy. (note: The `mode` attribute is poorly named, it should actually be called `uiLayoutId` because that is what its value refers to.) Though there can be many, the following code example illustrates a single `display` tag nested inside a `displays` tag. 
+The `label` tag attribute: `show` exists to turn off the display in a repeating cell of an `elRepeat` table element, in which case its value must be `"false"`; and `"true"` by default for every other type of element where it would obscure the field's purpose and cripple the usability of the user interface if it didn't display. The `Show` attribute has been extended to cater for a condition based on the value of another field by accepting the value `"condition"`. When `show="condition" then the platform logic looks to the `showIf` conditional XML tab node set, which evaluates to: (true or false). If the condition evaluates to true, then the field displays in the user interface, otherwise it does not. The possible `operator` values are: (`"Equal"`, `"Less"`, `"Greater"`, `"LessEqual"`, `"GreaterEqual"` <Rob> ).  The field that must be compared in the condition evaluation is specified in the nested `Element` tag where the value of the `ElementID` attribute is the id of the other field `"idOfTheOtherField"`.
+
+**For example:** to specify that the field must only display if the value of another field is: **`"Other"`**, then the following `showIf` tag in the example below would cater for the requirement:
 ```XML
 <displays>
     <display show="true" mode="edit" widget="combobox">
@@ -257,10 +260,13 @@ Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRep
             <i18n xml:lang="en">To what extent do you feel you have  influence over solutions to issues identified in your community?</i18n>
         </label>
         <showIf operator="Equal" value="Other" datatype="string">
+            <Element ElementID="idOfTheOtherField"/>
+        </showIf>
         <style width="60%"/>
     </display>
 </displays>
 ```
+
 6.3) **Data references**
 * `data` Consists of `id` references pointing to (`taxonomy`s and `subElements`). This is the mechanism by which they are defined in one place and reused in multiple other configurations. The  `elField` element is the only element that contains "**Data references**" and this paragraph `elField`. No other element has a `data` references "element block". Data references are indirect pointer-links to data in stored in the database.
 ```XML
@@ -275,11 +281,13 @@ Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRep
     </subElements>
 </data>
 ```
+
 6.4) **Field level meta data** 
 * `fieldData` is the mechanism by which the field is typed.
 ```XML
 <fieldData dataType="string"/>
 ```
+
 6.5) **Field level validation**
 * `validations` are sequentially ordered constraints imposed on the input data of a field. There can be any number of `validation` tags. They can be `simple` or`complex` <rob>. The `simple` tag has the following three attributes:
     * `type` has possible values of ("required", "...") <rob>
@@ -294,14 +302,14 @@ Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRep
     </errorMessage>
 </validation>
 ```
+
 6.6) **Field level help**
 * `help` has a `show` attribute with possible values of: ("true" or "false") and a natural language text in the Kwantu platform tag `i18n` with a natural language code attribute `xml:lang` which has the possible values of: ("en", "af", "...") <rob> to be displayed to the user in the user interface. An example follows:
 ```XML
 <help show="true">
         <i18n xml:lang="en">Please select an option</i18n>
 </help>
-``` 
-
+```
 
 
 ***
