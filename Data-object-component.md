@@ -299,7 +299,19 @@ Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRep
 </help>
 ``` 
 
-6.7) **The XML tag structure of the element `elSelect`** - **Example code 5b:**
+
+
+***
+
+### 7. Element field
+
+***
+ 
+### 8. Element select
+
+The select element is a field into which a user can capture data from the screen, and is linked to pick-list which can get data from either of: (a "**taxonomy**"; or a "**search**" of a data object as defined in configuration file). The structure of this element is demonstrated in the following example:
+
+**The XML tag structure of the element `elSelect`** - **Example code 5b:**
 ```XML
 <elSelect id="levelOfInfluenceDetails">
     <displays>
@@ -322,14 +334,6 @@ Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRep
     </help>
 </elSelect>
 ```
-
-***
-
-### 7. Element field
-
-***
-
-### 8. Element select
 
 ***
 
