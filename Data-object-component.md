@@ -224,6 +224,141 @@ The Elements section mirrors the MVC (model view controller) concept of other de
 1. `...` <rob>
 
 ***
+
+### 6. Repeatable element building blocks
+Each element contains repeatable blocks called "element blocks" to coin a phrase.  These blocks are described in the following paragraphs from 6.1 to 6.8. The  `elField` element is the only element that contains "6.3 **Data references**" and the paragraph on `data` references only applies to `elField`. No other element has a `data` references "element block".
+
+6.1) **User interface elements**
+The absolute PATH to the `elements` section in the data object config file is as follows: <br> 
+
+`entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.elements`. <br>
+
+**Elements structure** - **Example code 5a:**
+```XML
+<elements>
+	<elSelect id="levelOfInfluenceDetails">
+		...
+	</elSelect>
+        <elUpload id="uploadDocs">
+		...
+	</elUpload>
+</elements>
+```
+
+Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRepeat`]) is made up of the following list of possible building blocks: (2.2 `displays`, 2.3 `data`,2.4 `fieldData`, 2.5 `validations`, 2.6 `help`, 2.7 other <rob>) <br>
+
+6.2) User interface displays
+* `displays` Each Display contains a natural language text `label` and a `style` specifying a % of the screen.
+```XML
+<display show="true" mode="edit" widget="combobox">
+    <label show="true">
+        <i18n xml:lang="en">To what extent do you feel you have  influence over solutions to issues identified in your community?</i18n>
+    </label>
+    <style width="60%"/>
+</display>
+```
+6.3) **Data references**
+* `data` Consists of `id` references pointing to (`taxonomy`s and `subElements`). This is the mechanism by which they are defined in one place and reused in multiple other configurations.
+```XML
+<data>
+    <taxonomy id="ExtentOfInfluence" ref="ExtentOfInfluence" name="ExtentOfInfluence" baseExpr="TaxonomyItems/Item" sortExpr="Name/Int[@xml:lang = 'en']">
+        <codePath name="code">@Code</codePath>
+        <labelPath name="label">Name/Int[@xml:lang = 'en']</labelPath>
+    </taxonomy>
+    <subElements>
+        <assignSubElement id="code" dataType="string" sourcePath="code"/>
+        <assignSubElement id="label" dataType="string" sourcePath="label"/>
+    </subElements>
+</data>
+```
+6.4) **Field level meta data** 
+* `fieldData` is the mechanism by which the field is typed.
+```XML
+<fieldData dataType="string"/>
+```
+6.5) **Field level validation**
+* `validations` are sequentially ordered constraints imposed on the input data of a field. There can be any number of `validation` tags. They can be `simple` or`complex` <rob>. The `simple` tag has the following three attributes:
+    * `type` has possible values of ("required", "...") <rob>
+    * `dataType` has possible values of ("boolean", "...") <rob>
+    * `dataType` has possible values of ("true", "false","NUMERIC","string","blob" "...") <rob>
+    * <rob>. An example follows:
+```XML
+<validation seq="1">
+    <simple type="required" dataType="boolean" dataType="true"/>
+    <errorMessage>
+        <i18n xml:lang="en">This field is required</i18n>
+    </errorMessage>
+</validation>
+```
+6.6) **Field level help**
+* `help` has a `show` attribute with possible values of: ("true" or "false") and a natural language text in the Kwantu platform tag `i18n` with a natural language code attribute `xml:lang` which has the possible values of: ("en", "af", "...") <rob> to be displayed to the user in the user interface. An example follows:
+```XML
+<help show="true">
+        <i18n xml:lang="en">Please select an option</i18n>
+</help>
+``` 
+
+6.7) **The XML tag structure of the element `elSelect`** - **Example code 5b:**
+```XML
+<elSelect id="levelOfInfluenceDetails">
+    <displays>
+        <display show="true" mode="edit" widget="combobox">
+            ...
+        </display>
+        <display show="true" mode="readonly" widget="label">
+            ...
+        </display>
+    </displays>
+    <data>
+        ...
+    </data>
+    <fieldData dataType="string"/>
+    <validations>
+        ...
+    </validations>
+    <help show="true">
+        ...
+    </help>
+</elSelect>
+```
+
+***
+
+### 7. Element field
+
+***
+
+### 8. Element select
+
+***
+
+### 9. Element upload
+The relative PATH in the XML to the element for **uploading files** in the Kwantu platform data object configuration file is:  `.elements.elUpload`. This element consists of the XML tags which are referenced above:
+* `displays` refer to 2.2) above; and
+* `fieldData` refer to 2.4) above.
+
+**Elements `elUpload`** - **Example code 6c:**
+```XML 
+<elUpload id="uploadDocs">
+    <displays>
+        <display show="true" mode="edit" widget="camera">
+            <label show="false">
+                <i18n xml:lang="en">Capture photo</i18n>
+            </label>
+            <style width="90%"/>
+        </display>
+        <display show="true" mode="readonly" widget="preview">
+            <label show="false">
+                <i18n xml:lang="en">Preview photo</i18n>
+            </label>
+            <style width="90%"/>
+        </display>
+    </displays>
+    <fieldData/>
+</elUpload>
+```
+***
+### 8. Element repeat
 The remainder of this page is dedicated to 4. **`elRepeat`**, the XML element tag from immediately above.
 
 | **Repeat definition: `elRepeat`** |
@@ -273,127 +408,4 @@ The ability to specify a repeating column as part of tabular app user interface 
 | `repeatSummary` | `ElField` | Specify a field to capture  / show data in the summary row | This will usually be calculated data|
  
 
-[More...](https://github.com/kwantu/platformconfiguration/wiki/Data-object-elements) <br>
-
-2.1) **User interface elements**
-The absolute PATH to the `elements` section in the data object config file is as follows: <br> 
-
-`entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.elements`. <br>
-
-**Elements structure** - **Example code 5a:**
-```XML
-<elements>
-	<elSelect id="'Level of influence details'">
-		...
-	</elSelect>
-        <elUpload id="uploadDocs">
-		...
-	</elUpload>
-</elements>
-```
-
-Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRepeat`]) is made up of the following list of possible building blocks: (2.2 `displays`, 2.3 `data`,2.4 `fieldData`, 2.5 `validations`, 2.6 `help`, 2.7 other <rob>) <br>
-
-2.2) User interface displays
-* `displays` Each Display contains a natural language text `label` and a `style` specifying a % of the screen.
-```XML
-<display show="true" mode="edit" widget="combobox">
-    <label show="true">
-        <i18n xml:lang="en">To what extent do you feel you have  influence over solutions to issues identified in your community?</i18n>
-    </label>
-    <style width="60%"/>
-</display>
-```
-2.3) **Data references**
-* `data` Consists of `id` references pointing to (`taxonomy`s and `subElements`). This is the mechanism by which they are defined in one place and reused in multiple other configurations.
-```XML
-<data>
-    <taxonomy id="ExtentOfInfluence" ref="ExtentOfInfluence" name="ExtentOfInfluence" baseExpr="TaxonomyItems/Item" sortExpr="Name/Int[@xml:lang = 'en']">
-        <codePath name="code">@Code</codePath>
-        <labelPath name="label">Name/Int[@xml:lang = 'en']</labelPath>
-    </taxonomy>
-    <subElements>
-        <assignSubElement id="code" dataType="string" sourcePath="code"/>
-        <assignSubElement id="label" dataType="string" sourcePath="label"/>
-    </subElements>
-</data>
-```
-2.4) **Field level meta data** 
-* `fieldData` is the mechanism by which the field is typed.
-```XML
-<fieldData dataType="string"/>
-```
-2.5) **Field level validation**
-* `validations` are sequentially ordered constraints imposed on the input data of a field. There can be any number of `validation` tags. They can be `simple` or`complex` <rob>. The `simple` tag has the following three attributes:
-    * `type` has possible values of ("required", "...") <rob>
-    * `dataType` has possible values of ("boolean", "...") <rob>
-    * `dataType` has possible values of ("true", "false","NUMERIC","string","blob" "...") <rob>
-    * <rob>. An example follows:
-```XML
-<validation seq="1">
-    <simple type="required" dataType="boolean" dataType="true"/>
-    <errorMessage>
-        <i18n xml:lang="en">This field is required</i18n>
-    </errorMessage>
-</validation>
-```
-2.6) **Field level help**
-* `help` has a `show` attribute with possible values of: ("true" or "false") and a natural language text in the Kwantu platform tag `i18n` with a natural language code attribute `xml:lang` which has the possible values of: ("en", "af", "...") <rob> to be displayed to the user in the user interface. An example follows:
-```XML
-<help show="true">
-        <i18n xml:lang="en">Please select an option</i18n>
-</help>
-```
-2.7) **Other**
-* `...` <rob> 
-
-2.8) **The XML tag structure of the element `elSelect`** - **Example code 5b:**
-```XML
-<elSelect id="'Level of influence details'">
-    <displays>
-        <display show="true" mode="edit" widget="combobox">
-            ...
-        </display>
-        <display show="true" mode="readonly" widget="label">
-            ...
-        </display>
-    </displays>
-    <data>
-        ...
-    </data>
-    <fieldData dataType="string"/>
-    <validations>
-        ...
-    </validations>
-    <help show="true">
-        ...
-    </help>
-</elSelect>
-```
-
-
-3.) **Element upload**
-The relative PATH in the XML to the element for **uploading files** in the Kwantu platform data object configuration file is:  `.elements.elUpload`. This element consists of the XML tags which are referenced above:
-* `displays` refer to 2.2) above; and
-* `fieldData` refer to 2.4) above.
-
-**Elements `elUpload`** - **Example code 6c:**
-```XML 
-<elUpload id="uploadDocs">
-    <displays>
-        <display show="true" mode="edit" widget="camera">
-            <label show="false">
-                <i18n xml:lang="en">Capture photo</i18n>
-            </label>
-            <style width="90%"/>
-        </display>
-        <display show="true" mode="readonly" widget="preview">
-            <label show="false">
-                <i18n xml:lang="en">Preview photo</i18n>
-            </label>
-            <style width="90%"/>
-        </display>
-    </displays>
-    <fieldData/>
-</elUpload>
-```
+[More on Data object elements...](https://github.com/kwantu/platformconfiguration/wiki/Data-object-elements) <br>
