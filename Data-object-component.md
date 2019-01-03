@@ -246,7 +246,7 @@ The absolute PATH to the `elements` section in the data object config file is as
 </elements>
 ```
 
-Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRepeat`]) is made up of the following list of possible building blocks: (2.2 `displays`, 2.3 `data`,2.4 `fieldData`, 2.5 `validations`, 2.6 `help`, 2.7 other <rob>) <br>
+Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRepeat`]) is made up of the following list of possible building blocks: (6.2 `displays`, 6.3 `data`,b6.4 `fieldData`, 6.5 `validations`, 6.6 `help` ) <br>
 
 6.2) User interface displays
 * `displays` Each Display contains a natural language text `label` and a `style` specifying a % of the screen.
