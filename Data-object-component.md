@@ -249,7 +249,7 @@ The absolute PATH to the `elements` section in the data object config file is as
 Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRepeat`]) is made up of the following list of possible building blocks: (6.2 `displays`, 6.3 `data`, 6.4 `fieldData`, 6.5 `validations`, 6.6 `help` ) and these are described in the paragraphs below.<br>
 
 6.2) User interface displays
-* `displays` Each Display contains a natural language text `label` and a `style` specifying a % of the panel that it may occupy. (note: The `mode` attribute is poorly named, it should actually be called `uiLayoutId` because that is what its value refers to.) Though there can be many, the following code example illustrates a single `display` tag nested inside a `displays` tag. 
+* **`displays`** Each Display contains a natural language text `label` and a `style` specifying a % of the panel that it may occupy. (note: The `mode` attribute is poorly named, it should actually be called `uiLayoutId` because that is what its value refers to.) Though there can be many, the following code example illustrates a single `display` tag nested inside a `displays` tag. 
 <br>
 The `label` tag attribute: `show` exists to turn off the display in a repeating cell of an `elRepeat` table element, in which case its value must be one of (`"true"` or `"false"` or `"condition"`).  By default it must be `"true"` for every other type of element where if it were `"false"` it would obscure the field's purpose and cripple the usability of the user interface if it didn't display. The `Show` extends to cater for a condition based on the value of another field by accepting the value `"condition"`. When `show="condition"` then the platform logic looks to the `showIf` conditional XML tab node set, which evaluates to true or false. If the condition evaluates to true, then the field displays in the user interface, otherwise it does not. In the shoeIf tab, the possible `operator` attribute values are: (`"Equal"`, `"Less"`, `"Greater"`, `"LessEqual"`, `"GreaterEqual"` <Rob> ).  The `value` attribute contains the value to which the contents of the other field must be compared.  Nested inside the `showIf` tag, the `Element` tag specifies which the other field is by its `id` which is the value of the `.Element.ElementID` attribute. In the example code the id of the other field is `"idOfTheOtherField"`.
 
@@ -269,7 +269,7 @@ The `label` tag attribute: `show` exists to turn off the display in a repeating 
 ```
 
 6.3) **Data references**
-* `data` Consists of `id` references pointing to (`taxonomy`s and `subElements`). This is the mechanism by which they are defined in one place and reused in multiple other configurations. The  `elField` element is the only element that contains "**Data references**" and this paragraph `elField`. No other element has a `data` references "element block". Data references are indirect pointer-links to data in stored in the database.
+* **`data`** Consists of `id` references pointing to (`taxonomy`s and `subElements`). This is the mechanism by which they are defined in one place and reused in multiple other configurations. The  `elField` element is the only element that contains "**Data references**" and this paragraph `elField`. No other element has a `data` references "element block". Data references are indirect pointer-links to data in stored in the database.
 ```XML
 <data>
     <taxonomy id="ExtentOfInfluence" ref="ExtentOfInfluence" name="ExtentOfInfluence" baseExpr="TaxonomyItems/Item" sortExpr="Name/Int[@xml:lang = 'en']">
@@ -284,13 +284,13 @@ The `label` tag attribute: `show` exists to turn off the display in a repeating 
 ```
 
 6.4) **Field level meta data** 
-* `fieldData` is the mechanism by which the field is typed.
+* **`fieldData`** is the mechanism by which the field is typed.
 ```XML
 <fieldData dataType="string"/>
 ```
 
 6.5) **Field level validation**
-* `validations` are sequentially ordered constraints imposed on the input data of a field. There can be any number of `validation` tags. They can be `simple` or`complex` <rob>. The `simple` tag has the following three attributes:
+* **`validations`** are sequentially ordered constraints imposed on the input data of a field. There can be any number of `validation` tags. They can be `simple` or`complex` <rob>. The `simple` tag has the following three attributes:
     * `type` has possible values of ("required", "...") <rob>
     * `dataType` has possible values of ("boolean", "...") <rob>
     * `value` has possible values of ("true", "false","NUMERIC","string","blob" "...") <rob>
@@ -305,7 +305,7 @@ The `label` tag attribute: `show` exists to turn off the display in a repeating 
 ```
 
 6.6) **Field level help**
-* `help` has a `show` attribute with possible values of: ("true" or "false") and a natural language text in the Kwantu platform tag `i18n` with a natural language code attribute `xml:lang` which has the possible values of: ("en", "af", "...") <rob> to be displayed to the user in the user interface. An example follows:
+* **`help`** has a `show` attribute with possible values of: ("true" or "false") and a natural language text in the Kwantu platform tag `i18n` with a natural language code attribute `xml:lang` which has the possible values of: ("en", "af", "...") <rob> to be displayed to the user in the user interface. An example follows:
 ```XML
 <help show="true">
         <i18n xml:lang="en">Please select an option</i18n>
@@ -321,7 +321,7 @@ The `label` tag attribute: `show` exists to turn off the display in a repeating 
  
 ### 8. Element select
 
-The select element is a field into which a user can capture data from the screen, and is linked to pick-list which can get data from either of: (a "**taxonomy**"; or a "**search**" of a data object as defined in configuration file). The structure of this element is demonstrated in the following example:
+The select element is a field into which a user can capture data from the screen, and is linked to a pick-list which can get data from either one of: (a "**taxonomy**"; or a "**search**" of a data object as defined in a search configuration file). The structure of this element is demonstrated in the following example:
 
 **The XML tag structure of the element `elSelect`** - **Example code 5b:**
 ```XML
