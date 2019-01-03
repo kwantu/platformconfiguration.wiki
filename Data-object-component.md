@@ -215,7 +215,7 @@ The Rules section contains a list of actionable user interface events. Each rule
 ```
 
 ### 5. Elements section
-The Elements section mirrors the MVC (model view controller) concept of other development platforms. The Elements section contains any number of `element` XML tags, each of which is made up in turn of any number of user interface widgets identified from the following list of XML element tags: 
+The Elements section mirrors the MVC (model view controller) concept of other development platforms. Refer to the abstract concept of `elements` in the "application screen layout" of the [Kwantu platform SDO view model](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-SDO-view-model) page. The Elements section contains any number of `element` XML tags, each of which is made up in turn of any number of user interface widgets identified from the following list of XML element tags: 
 1. **`elField`** : Provides control over the basic view of a field which is mapped to the data object.
 1. **`elSelect`** : Provides an extension of the basic field view, providing a link to a list from which the user can pick an entry. 
 1. **`elUpload`** : Provides a variation of the basic field which allows files to be uploaded into the data object.
@@ -227,7 +227,7 @@ The Elements section mirrors the MVC (model view controller) concept of other de
 ***
 
 ### 6. Element building blocks
-Refer to  abstract concept of the "application screen layout" of the [Kwantu platform SDO view model](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-SDO-view-model) page. Each element contains repeatable blocks called "element blocks" to coin a phrase.  These blocks are described in the following paragraphs from 6.1 to 6.7. The  `elField` element is the only element that contains "6.3 **Data references**" and the paragraph on `data` references only applies to `elField`. No other element has a `data` references "element block".
+Each [element](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-SDO-view-model) from the list above, contains (or is made up of) repeatable blocks called "element blocks", to coin a phrase.  These blocks are described in the following paragraphs from 6.1 to 6.7. The  `elField` element is the only element that contains "6.3 **Data references**". The paragraph on `data` references only applies to `elField`. No other element has a `data` references "element block".
 
 6.1) **User interface elements** <br>
 The absolute PATH to the `elements` section in the data object config file is as follows: <br> 
@@ -246,17 +246,20 @@ The absolute PATH to the `elements` section in the data object config file is as
 </elements>
 ```
 
-Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRepeat`]) is made up of the following list of possible building blocks: (6.2 `displays`, 6.3 `data`,b6.4 `fieldData`, 6.5 `validations`, 6.6 `help` ) <br>
+Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRepeat`]) is made up of the following list of possible building blocks: (6.2 `displays`, 6.3 `data`, 6.4 `fieldData`, 6.5 `validations`, 6.6 `help` ) and these are described in the paragraphs below.<br>
 
 6.2) User interface displays
-* `displays` Each Display contains a natural language text `label` and a `style` specifying a % of the screen.
+* `displays` Each Display contains a natural language text `label` and a `style` specifying a % of the panel that it may occupy. (note: The `mode` attribute is poorly named, it should actually be called `uiLayoutId` because that is what its value refers to.) Though there can be many, the following code example illustrates a single `display` tag nested inside a `displays` tag. The `label` attribute `show` applies to a cell in an `elRepeat` element table and is `true` by default for every other type of element.
 ```XML
-<display show="true" mode="edit" widget="combobox">
-    <label show="true">
-        <i18n xml:lang="en">To what extent do you feel you have  influence over solutions to issues identified in your community?</i18n>
-    </label>
-    <style width="60%"/>
-</display>
+<displays>
+    <display show="true" mode="edit" widget="combobox">
+        <label show="true">
+            <i18n xml:lang="en">To what extent do you feel you have  influence over solutions to issues identified in your community?</i18n>
+        </label>
+        <showIf operator="Equal" value="Other" datatype="string">
+        <style width="60%"/>
+    </display>
+</displays>
 ```
 6.3) **Data references**
 * `data` Consists of `id` references pointing to (`taxonomy`s and `subElements`). This is the mechanism by which they are defined in one place and reused in multiple other configurations. The  `elField` element is the only element that contains "**Data references**" and this paragraph `elField`. No other element has a `data` references "element block". Data references are indirect pointer-links to data in stored in the database.
