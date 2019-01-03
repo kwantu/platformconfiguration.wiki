@@ -51,7 +51,7 @@ The following data formats are used.  This determine how to interpret the data c
 
 # Widgets
 
-The element types above may be used to render many user interface elements. The table below shows the user interface widgets and their required data object element types.
+The element types above may be used to render many user interface element displays. The table below shows the user interface widgets and their required data object element types.
 
 | #  | Type         | Widget  | Notes  |
 | -: |:-------------| :-----|:-----|
