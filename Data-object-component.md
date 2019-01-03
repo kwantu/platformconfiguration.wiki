@@ -215,21 +215,8 @@ The Rules section contains a list of actionable user interface events. Each rule
 ```
 
 ### 5. Elements section
-The Elements section mirrors the MVC (model view controller) concept of other development platforms. Refer to the abstract concept of `elements` in the "application screen layout" of the [Kwantu platform SDO view model](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-SDO-view-model) page. The Elements section contains any number of `element` XML tags, each of which is made up in turn of any number of user interface widgets identified from the following list of XML element tags: 
-1. **`elField`** : Provides control over the basic view of a field which is mapped to the data object.
-1. **`elSelect`** : Provides an extension of the basic field view, providing a link to a list from which the user can pick an entry. 
-1. **`elUpload`** : Provides a variation of the basic field which allows files to be uploaded into the data object.
-1. **`elRepeat`** : Provides a container for a grid of rows and columns of cells including (header and footer) rows of cells, plus the possibility to be (horizontally or vertically) orientated, and for each cell to be a field of one of the preceding three types. This is a complicated control and formerly had its own [page](https://github.com/kwantu/platformconfiguration/wiki/elRepeat)  which was merged into this page.  The elRepeat is a far more complicated control than the preceding three controls, which manages the definition of a grid of fields (as defined by the previous three controls), with rows, columns, a header and footer row. This element is the "**table control functionality**" of the user interface.
-1. `hierarchy`
-1. `elGroup`
-1. `...` <rob>
+The **User interface elements** section mirrors the MVC (model view controller) concept of other development platforms. Refer to the abstract concept of `elements` in the "application screen layout" of the [Kwantu platform SDO view model](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-SDO-view-model) page.
 
-***
-
-### 6. Element building blocks
-Each [element](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-SDO-view-model) from the list above, contains (or is made up of) repeatable blocks called "element blocks", to coin a phrase.  These blocks are described in the following paragraphs from 6.1 to 6.7. The  `elField` element is the only element that contains "6.3 **Data references**". The paragraph on `data` references only applies to `elField`. No other element has a `data` references "element block".
-
-6.1) **User interface elements** <br>
 The absolute PATH to the `elements` section in the data object config file is as follows: <br> 
 
 `entry.content.kwantu:sequence.kwantu:data.component.configuration.indicator.set.version.elements`. <br>
@@ -249,11 +236,27 @@ The absolute PATH to the `elements` section in the data object config file is as
 </elements>
 ```
 
+The Elements section contains any number of `element` XML tags, each of which is made up in turn of any number of user interface widgets identified from the following list of XML element tags: 
+1. **`elField`** : Provides control over the basic view of a field which is mapped to the data object.
+1. **`elSelect`** : Provides an extension of the basic field view, providing a link to a list from which the user can pick an entry. 
+1. **`elUpload`** : Provides a variation of the basic field which allows files to be uploaded into the data object.
+1. **`elRepeat`** : Provides a container for a grid of rows and columns of cells including (header and footer) rows of cells, plus the possibility to be (horizontally or vertically) orientated, and for each cell to be a field of one of the preceding three types. This is a complicated control and formerly had its own [page](https://github.com/kwantu/platformconfiguration/wiki/elRepeat)  which was merged into this page.  The elRepeat is a far more complicated control than the preceding three controls, which manages the definition of a grid of fields (as defined by the previous three controls), with rows, columns, a header and footer row. This element is the "**table control functionality**" of the user interface.
+1. `hierarchy`
+1. `elGroup`
+1. `...` <rob>
+
+***
+
+### 6. Element building blocks
+Each [element](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-SDO-view-model) from the list above, contains (or is made up of) repeatable blocks called "element blocks", to coin a phrase.  These blocks are described in the following paragraphs from 6.1 to 6.7. The  `elField` element is the only element that contains "6.3 **Data references**". The paragraph on `data` references only applies to `elField`. No other element has a `data` references "element block".
+
+
 Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRepeat`]) is made up of the following list of possible building blocks: (6.2 `displays`, 6.3 `data`, 6.4 `fieldData`, 6.5 `validations`, 6.6 `help` ) and these are described in the paragraphs below.<br> 
 Refer to the table of all the possible widgets defined in the [**Data object elements widgets**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-elements#widgets) page. <br>
 
 6.2) **User interface displays**
-* **`displays`** - Each `display` contains a [**widget**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-elements#widgets) like a natural language text `label` and a `style` specifying a % of the panel that it may occupy and optionally any number of `showIf`s. (note: The `mode` attribute is poorly named. It should actually be called `uiLayoutId`, because that is what its value refers to.) Though there can be many, the following code example illustrates a single `display` tag nested inside a `displays` tag. Inside of the `display` tag are widgets like `label` which we will examine in detail in the following sub-bullet-points. 
+An important concept to understand is the link between a specific `uiLayout` and a user interface `display`. This link is implemented by making the value of the `.displays.display.mode` attribute identical to the relevant `.uiLayouts.uiLayout.id` to which it links. (note: The `mode` attribute is poorly named. It should actually be called `uiLayoutId`, because that is what its value refers to. [2018-01-03]) 
+* **`displays`** - Each `display` contains a [**widget**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-elements#widgets) like a natural language text `label` and a `style` specifying a % of the panel that it may occupy and optionally any number of `showIf`s. Though there can be many, the following code example illustrates a single `display` tag nested inside a `displays` tag. Inside of the `display` tag are widgets like `label` which we will examine in detail in the following sub-bullet-points. 
     * The **`label`** tag attribute `show` exists to turn off the display in a repeating cell of an `elRepeat` table element, in which case its value must be one of (`"true"` or `"false"` or `"condition"`).  By default it must be `"true"` for every other type of element where if it were `"false"` it would obscure the field's purpose and cripple the usability of the user interface if it didn't display. 
     * **`showIf`** - The `Show` attribute of the `label` extends into the `showIf` tab to cater for a logical condition based on the value of another field by accepting the value `"condition"`, as mentioned above. When the `show="condition"` is used, then the platform logic looks to the `showIf` conditional XML tab node set, which evaluates to true or false. If the condition evaluates to true, then the field displays in the user interface, otherwise it does not. The `showIf` tab has an `operator` attribute with possible values of: (`"Equal"`, `"Less"`, `"Greater"`, `"LessEqual"`, `"GreaterEqual"` <Rob> ).  The `value` attribute contains the value to which the contents of the other field must be compared.  Nested inside of the `showIf` tag, the `Element` tag specifies which the other field is, by its `id`, which is the value of the `.Element.ElementID` attribute. In the example code the id of the other field is `"idOfTheOtherField"`.
     * **or** - Complex logic is implied and can be implemented by including repeating `showIf` conditional XML tab node sets beneath each other. In this case, each `showIf` tab is evaluated in turn and the true/false result of each, is linked together with a logical "or". This produces something like: `showIf` or `showIf` or `showIf` ... , meaning that if any one of the `showIf`s is true, the evaluation should stop and the appropriate display action be taken, ie. (show or hide) the display.
@@ -277,7 +280,7 @@ Refer also to the [abstract user interface layout model](https://github.com/kwan
 
 ### Widgets
 
-The element types above may be used to render many user interface element displays. The table below shows the user interface widgets and their required data object element types.
+The element types above may be used to render many user interface element displays. The table below shows the user interface widgets and which data object element types may contain them.
 
 | #  | Type         | Widget  | Notes  |
 | -: |:-------------| :-----|:-----|
