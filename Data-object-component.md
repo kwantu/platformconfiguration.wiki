@@ -285,7 +285,7 @@ Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRep
     * <rob>. An example follows:
 ```XML
 <validation seq="1">
-    <simple type="required" dataType="boolean" dataType="true"/>
+    <simple type="required" dataType="boolean" value="true"/>
     <errorMessage>
         <i18n xml:lang="en">This field is required</i18n>
     </errorMessage>
