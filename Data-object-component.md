@@ -278,9 +278,9 @@ The following code snippet shows the structure of the display element block:
     * **`i18n`** is the tag for the label in a specific language. and data part and the label renders in the selected language. Multiple language labels may be defined.
     * **xml:lang="en"** this attribute specifies the language. The value `"en"` is the ISO 639-1 code for English.     
 * **`showIf`** - The `showIf` tag allows for a conditional rendering of the element as a whole determined by a logical condition based on the value of another field. If the `showIf` tag is present, the user interface logic looks to the `showIf` conditional XML tag node set, which evaluates to true or false. If the condition evaluates to true, then the field displays in the user interface, otherwise it does not. The conditionality is defined by the folliwing attributes and tags:
-    * **`operator`** is an attribute with possible values of: (`"Equal"`, `"LessThan"`, `"GreaterThan"`, `"LessThanOrEqual"`, `"GreaterThanOrEqual"` <Rob> ).  
+    * **`operator`** is an attribute with possible values of: ("Equal", "GreaterThan", "GreaterThanOrEqual", "LessThan", "LessThanOrEqual", "MaxLength", "NotEqual", "NotNull", "Required", "UniqueInColumn", "UniqueInDomain").  
     * The **`value`** attribute contains the value to which the contents of the other field must be compared.
-    * The **`Element`** tag contains the identity of the other field in the component to be compared, by specifying the value of that field's identity in the **`ElementID``** attribute. In the example code the id of the other field is `"idOfTheOtherField"`.
+    * The **`Element`** tag contains the identity of the other field in the component to be compared, by specifying the value of that field's identity in the **`ElementID``** attribute value. In the example code the id of the other field is `"idOfTheOtherField"`.
     * The **`join`** attribute can have values of **`"or"`** / **`"and"`** and can be used in subsequent repeating `showIf` tags beneath each other. In this case, each `showIf` tag is evaluated in turn and the true/false result of each, is linked together with a logical of the `join` value. This produces something like: `showIf` or `showIf` or `showIf` ... , meaning that if any one of the `showIf`s is true, the evaluation stops and the display remains on.
 * **`style`** is a tag with the `width` attribute
     * **`width`** attribute specifying a value as a "00%" of the panel that the display element may occupy. 
@@ -317,6 +317,11 @@ The element types above may be used to render many user interface element displa
 
 
 **6.2) Data references**
+* The **`data`** tab only appears in the following two element type XML tab node sets and the structure in each is different from the other: 
+    * `ElField` Refer to the element type [`ElField`]()
+    * `elSelect` Refer to the element type [`elSelect`]()
+
+Move this section into the element type description.
 * **`data`** Consists of `id` references pointing to (`taxonomy`s and `subElements`). This is the mechanism by which they are defined in one place and reused in multiple other configurations. The  `elField` element is the only element that contains "**Data references**" and this paragraph `elField`. No other element has a `data` references "element block". Data references are indirect pointer-links to data in stored in the database.
 ```XML
 <data>
@@ -342,15 +347,43 @@ The element types above may be used to render many user interface element displa
 ```
 Table of data type attribute values:
 
-| Type | 
-| -----|
-| string |
+| Type     | 
+| ---------|
+| string   |
+| integer  |
+| float    |
+| decimal  |
+| memo     |
+| date     |
+| dateTime |
+| boolean  |
+| number   |
+| element  |
+| currency |
 
 Table of data format attribute values:
 
-| Type | 
-| -----|
-| string |
+| Format         | 
+| -------------: |
+|"string"        |
+|"integer"       |
+|"float"         |
+|"email"         |
+|"URI"           |
+|"date"          |
+|"coordinateDMS" |
+|"geoPoint"      |
+|"yesNo"         |
+|"boolean"       |
+|"text"          |
+|"html"          |
+|"richText"      |
+|"currency"      |
+|"#,##0"         |
+|"memo"          |
+|"Rmil #,##0.0"  |
+|"#,##0.00"      |
+|"R #,##0.00"    |
 
 
 **6.4) Field level validation**
