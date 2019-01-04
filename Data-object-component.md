@@ -336,6 +336,16 @@ The element types above may be used to render many user interface element displa
 ```XML
 <fieldData dataType="string"/>
 ```
+Table of data type attribute values:
+| Type | 
+| -----|
+| string |
+
+Table of data format attribute values:
+| Type | 
+| -----|
+| string |
+
 
 **6.4) Field level validation**
 * **`validations`** are sequentially ordered constraints imposed on the input data of a field. There can be any number of `validation` tags. They can be `simple` or`complex` <rob>. The `simple` tag has the following three attributes:
