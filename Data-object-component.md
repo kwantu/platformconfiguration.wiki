@@ -263,7 +263,7 @@ The following code snippet shows the structure of the display element block:
         <showIf operator="Equal" value="Other" datatype="string">
             <Element ElementID="idOfTheOtherField"/>
         </showIf>
-        <showIf operator="Equal" value="Other" datatype="string" join="or">
+        <showIf operator="Equal" value="yetOther" datatype="string" join="or">
             <Element ElementID="idOfTheOtherField"/>
         </showIf>
         <style width="60%"/>
@@ -280,14 +280,12 @@ The following code snippet shows the structure of the display element block:
     * **`i18n`** is the tag for the label in a specific language. and data part and the label renders in the selected language. Multiple language labels may be defined.
     * **xml:lang="en"** this attribute specifies the language.     
 * **`showIf`** - The `showIf` tag allows for a conditional rendering of the element as a whole determined by a logical condition based on the value of another field. If the `showIf` tag is present, the user interface logic looks to the `showIf` conditional XML tag node set, which evaluates to true or false. If the condition evaluates to true, then the field displays in the user interface, otherwise it does not. The conditionality is defined by the folliwing attributes and tags:
-    * **`operator`** is attribute with possible values of: (`"Equal"`, `"LessThan"`, `"GreaterThan"`, `"LessThanOrEqual"`, `"GreaterThanOrEqual"` <Rob> ).  
+    * **`operator`** is an attribute with possible values of: (`"Equal"`, `"LessThan"`, `"GreaterThan"`, `"LessThanOrEqual"`, `"GreaterThanOrEqual"` <Rob> ).  
     * The **`value`** attribute contains the value to which the contents of the other field must be compared.
     * The `Element` tag contains the identity of the other field in the component to be compared, by specifying the value of that field's identity in the **`.display.showIf.Element.ElementID``** attribute. In the example code the id of the other field is `"idOfTheOtherField"`.
-    * **or** - Complex logic is implied and can be implemented by including repeating `showIf` conditional XML tag node sets beneath each other. In this case, each `showIf` tag is evaluated in turn and the true/false result of each, is linked together with a logical "or". This produces something like: `showIf` or `showIf` or `showIf` ... , meaning that if any one of the `showIf`s is true, the evaluation should stop and the appropriate display action be taken, ie. (show or hide) the display.  <br> - **and** - The "and" has not yet (2019-01-03) been implemented in the `showIf` complex logic. <rob>
-* **`style`** is a tab specifying a % of the panel that the display element may occupy. 
+    * The **`join`** attribute with a value of **`"or"`** can be used in subsequent repeating `showIf` tags beneath each other. In this case, each `showIf` tag is evaluated in turn and the true/false result of each, is linked together with a logical "or". This produces something like: `showIf` or `showIf` or `showIf` ... , meaning that if any one of the `showIf`s is false, the evaluation stops and the display is turned off.  <br> - **and** - The "and" has not yet (2019-01-03) been implemented in the `showIf` complex logic. <rob>
+* **`style`** is a tag with the `width` attribute specifying a % of the panel that the display element may occupy. 
     * The **`label`** tag attribute `show` exists to turn off the display in a repeating cell of an `elRepeat` table element, in which case its value must be one of (`"true"` or `"false"` or `"condition"`).  By default it must be `"true"` for every other type of element where if it were `"false"` it would obscure the field's purpose and cripple the usability of the user interface if it didn't display. 
-
-**For example:** to specify that the field may only display if the value of another field is: **`"Other"`**, then the `showIf` tag in the following example code would cater for the requirement:
 
 Refer also to the [abstract user interface layout model](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-SDO-view-model) page.
 
