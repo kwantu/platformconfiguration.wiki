@@ -345,6 +345,9 @@ Move this section into the element type description.
     </default>
 </fieldData>
 ```
+Discuss:
+* Default value
+* Index
 
 | Table of data type attribute values: | | Table of data format attribute values: |
 | :----------------------------------: |-| -------------------------------------: |
