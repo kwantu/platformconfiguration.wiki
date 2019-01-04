@@ -345,46 +345,29 @@ Move this section into the element type description.
     </default>
 </fieldData>
 ```
-Table of data type attribute values:
 
-| Type     | 
-| ---------|
-| string   |
-| integer  |
-| float    |
-| decimal  |
-| memo     |
-| date     |
-| dateTime |
-| boolean  |
-| number   |
-| element  |
-| currency |
-
-Table of data format attribute values:
-
-| Format         | 
-| -------------: |
-|"string"        |
-|"integer"       |
-|"float"         |
-|"email"         |
-|"URI"           |
-|"date"          |
-|"coordinateDMS" |
-|"geoPoint"      |
-|"yesNo"         |
-|"boolean"       |
-|"text"          |
-|"html"          |
-|"richText"      |
-|"currency"      |
-|"#,##0"         |
-|"memo"          |
-|"Rmil #,##0.0"  |
-|"#,##0.00"      |
-|"R #,##0.00"    |
-
+| Table of data type attribute values: | | Table of data format attribute values: |
+| ------------------------------------ |-| -------------------------------------: |
+| **`dataType`**                       | | **`dataFormat`**                       |
+| "string"                             | |"string"                                |
+| "integer"                            | |"integer"                               |
+| "float"                              | |"float"                                 |
+| "decimal"                            | |"email"                                 |
+| "memo"                               | |"URI"                                   |
+| "date"                               | |"date"                                  |
+| "dateTime"                           | |"coordinateDMS"                         |
+| "boolean"                            | |"geoPoint"                              |
+| "number"                             | |"yesNo"                                 |
+| "element"                            | |"boolean"                               |
+| "currency"                           | |"text"                                  |
+|                                      | |"html"                                  |
+|                                      | |"richText"                              |
+|                                      | |"currency"                              |
+|                                      | |"#,##0"                                 |
+|                                      | |"memo"                                  |
+|                                      | |"Rmil #,##0.0"                          |
+|                                      | |"#,##0.00"                              |
+|                                      | |"R #,##0.00"                            |
 
 **6.4) Field level validation**
 * **`validations`** are sequentially ordered constraints imposed on the input data of a field. There can be any number of `validation` tags. They can be `simple` or`complex` <rob>. The `simple` tag has the following three attributes:
