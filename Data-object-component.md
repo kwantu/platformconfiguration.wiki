@@ -11,7 +11,7 @@ The `component` XML element tag contains the core definition of the data object.
 [**B. The second**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#data-object-detail) provides the details and business rules for the identified data objects. The image below shows the structure of the configuration section: <br>
 
 | Fig. 1 Screenshot from xmlNotepad |
-| :----------------------------- |
+| :-------------------------------- |
 |![Screenshot document object configuration tag](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20configuration%20element.PNG)| 
 ## A. Define the data data object uniquely
 The identical "identification id" is specified in the following three places:
@@ -337,7 +337,7 @@ Move this section into the element type description.
 ```
 
 **6.3) Field level meta data** 
-* **`fieldData`** is the mechanism by which the field is typed.
+* **`fieldData`** is the container that controls four aspects of data in a field, which are: The type; the format; whether it's indexed or not; and its default value. 
 ```XML
 <fieldData dataType="string" dataFormat="text" index="true">
     <default>
@@ -345,32 +345,51 @@ Move this section into the element type description.
     </default>
 </fieldData>
 ```
-Discuss:
-* Default value
-* Index
+    * The **`dataType`** attribute ensures that only that data type can be captured.
+**Table of data type attribute values: **
 
-| Table of data type attribute values: | | Table of data format attribute values: |
-| :----------------------------------: |-| -------------------------------------: |
-| **`dataType`**                       | | **`dataFormat`**                       |
-| "string"                             | |"string"                                |
-| "integer"                            | |"integer"                               |
-| "float"                              | |"float"                                 |
-| "decimal"                            | |"email"                                 |
-| "memo"                               | |"URI"                                   |
-| "date"                               | |"date"                                  |
-| "dateTime"                           | |"coordinateDMS"                         |
-| "boolean"                            | |"geoPoint"                              |
-| "number"                             | |"yesNo"                                 |
-| "element"                            | |"boolean"                               |
-| "currency"                           | |"text"                                  |
-|                                      | |"html"                                  |
-|                                      | |"richText"                              |
-|                                      | |"currency"                              |
-|                                      | |"#,##0"                                 |
-|                                      | |"memo"                                  |
-|                                      | |"Rmil #,##0.0"                          |
-|                                      | |"#,##0.00"                              |
-|                                      | |"R #,##0.00"                            |
+| **`dataType`**  |
+| :-------------: |
+| string          |
+| integer         |
+| float           |
+| decimal         |
+| memo            |
+| date            |
+| dateTime        |
+| boolean         |
+| number          |
+| element         |
+| currency        |
+
+    * The **`dataFormat`** attribute controls the display format according to the value of the attribute.
+**Table of data format attribute values:**
+
+| **`dataFormat`** |
+| ---------------: |
+|string            |
+|integer           |
+|float             |
+|email             |
+|URI               |
+|date              |
+|coordinateDMS     |
+|geoPoint          |
+|yesNo             |
+|boolean           |
+|text              |
+|html              |
+|richText          |
+|currency          |
+|#,##0             |
+|memo              |
+|Rmil #,##0.0      |
+|#,##0.00          |
+|R #,##0.00        |
+
+    * The **`default`** tag contained in the `fieldData` tag provides a `value` tag which contains the default value of the field. Though tags are generally used when multiple occurrences are possible, it only makes sense to have a single `default` tag in the `fieldData` tag.
+    * The `index` attribute is used to indicate 
+
 
 **6.4) Field level validation**
 * **`validations`** are sequentially ordered constraints imposed on the input data of a field. There can be any number of `validation` tags. They can be `simple` or`complex` <rob>. The `simple` tag has the following three attributes:
