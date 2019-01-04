@@ -252,7 +252,8 @@ Each [element](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platf
 
 **6.1) User interface displays**<br>
 A vital concept to understand is the link between a specific `uiLayout` and a user interface `display`. This link is implemented by making the value of the `.displays.display.mode` attribute identical to the relevant `.uiLayouts.uiLayout.id` to which it links. (note: The `mode` attribute is poorly named. It should actually be called `uiLayoutId`, because that is what its value refers to. [2018-01-03]) <br>
-The following code snippet shows the structure of the display element block
+The following code snippet shows the structure of the display element block:
+**Example code 6**
 ```XML
 <displays>
     <display show="true" mode="edit" widget="combobox">
@@ -271,22 +272,19 @@ The following code snippet shows the structure of the display element block
 ```
 **displays** is the container containing as many display element blocks as there are uiLayout templates defined.<br> 
 **display** is the set of attributes and tags that manages the way the element is displayed or rendered in the specific view. The display tag contains the following attributes:
-* **show** can take a value of true/false and determines if the element should display at all in the uiLayout.
-* **mode** contains the reference to the uiLayout in which it will render. (see above ....)
-* **widget** defines the display widget that will be used in the uiLayout to render the element. A comprehensive list of widgets available for different elements are presented below. [**widget**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#widgets)
-* **label** is the block that contains the natural language text of the label of the element. 
+* **`show`** can take a value of true/false and determines if the element should display at all in the uiLayout.
+* **`mode`** contains the reference to the uiLayout in which it will render. (see above ....)
+* **`widget`** defines the display widget that will be used in the uiLayout to render the element. A comprehensive list of widgets available for different elements are presented below. [**widget**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#widgets)
+* **`label`** is the block that contains the natural language text of the label of the element. 
     * **`show`** is the attribute to control whether the label should render, or only the data element. If the show is set to false, the label will not render.
     * **`i18n`** is the tag for the label in a specific language. and data part and the label renders in the selected language. Multiple language labels may be defined.
     * **xml:lang="en"** this attribute specifies the language.     
 * **`showIf`** - The `showIf` tag allows for a conditional rendering of the element as a whole determined by a logical condition based on the value of another field. If the `showIf` tag is present, the user interface logic looks to the `showIf` conditional XML tag node set, which evaluates to true or false. If the condition evaluates to true, then the field displays in the user interface, otherwise it does not. The conditionality is defined by the folliwing attributes and tags:
-    * **`operator`** attribute with possible values of: (`"Equal"`, `"Less"`, `"Greater"`, `"LessEqual"`, `"GreaterEqual"` <Rob> ).  
+    * **`operator`** is attribute with possible values of: (`"Equal"`, `"LessThan"`, `"GreaterThan"`, `"LessThanOrEqual"`, `"GreaterThanOrEqual"` <Rob> ).  
     * The **`value`** attribute contains the value to which the contents of the other field must be compared.
-    * The `Element` tag contains an specifies which the other field is, by its **`ElementID`** which refers to the id of another element in the component.
-`, which is the value of the `.Element.ElementID` attribute. In the example code the id of the other field is `"idOfTheOtherField"`. <br> - **or** - Complex logic is implied and can be implemented by including repeating `showIf` conditional XML tag node sets beneath each other. In this case, each `showIf` tag is evaluated in turn and the true/false result of each, is linked together with a logical "or". This produces something like: `showIf` or `showIf` or `showIf` ... , meaning that if any one of the `showIf`s is true, the evaluation should stop and the appropriate display action be taken, ie. (show or hide) the display.  <br> - **and** - The "and" has not yet (2019-01-03) been implemented in the `showIf` complex logic. <rob>
-
-
-
-, a `style` specifying a % of the panel that it may occupy and optionally any number of `showIf`s. Though there can be many, the following code example illustrates a single `display` tag nested inside a `displays` tag. Inside of the `display` tag are widgets like `label` which we will examine in detail in the following sub-bullet-points. 
+    * The `Element` tag contains the identity of the other field in the component to be compared, by specifying the value of that field's identity in the **`.display.showIf.Element.ElementID``** attribute. In the example code the id of the other field is `"idOfTheOtherField"`.
+    * **or** - Complex logic is implied and can be implemented by including repeating `showIf` conditional XML tag node sets beneath each other. In this case, each `showIf` tag is evaluated in turn and the true/false result of each, is linked together with a logical "or". This produces something like: `showIf` or `showIf` or `showIf` ... , meaning that if any one of the `showIf`s is true, the evaluation should stop and the appropriate display action be taken, ie. (show or hide) the display.  <br> - **and** - The "and" has not yet (2019-01-03) been implemented in the `showIf` complex logic. <rob>
+* **`style`** is a tab specifying a % of the panel that the display element may occupy. 
     * The **`label`** tag attribute `show` exists to turn off the display in a repeating cell of an `elRepeat` table element, in which case its value must be one of (`"true"` or `"false"` or `"condition"`).  By default it must be `"true"` for every other type of element where if it were `"false"` it would obscure the field's purpose and cripple the usability of the user interface if it didn't display. 
 
 **For example:** to specify that the field may only display if the value of another field is: **`"Other"`**, then the `showIf` tag in the following example code would cater for the requirement:
