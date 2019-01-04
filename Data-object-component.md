@@ -388,7 +388,12 @@ Discuss:
 ```
 
 6.5) **Field level help**
-* **`help`** has a `show` attribute with possible values of: ("true" or "false") and a natural language text in the Kwantu platform tag `i18n` with a natural language code attribute `xml:lang` which has the possible values of: ("en", "af", "...") <rob> to be displayed to the user in the user interface. An example follows:
+**`help`** presents on the user interface as a link to a help text specific to the element. It is multi language enabled, and the browser will select the correct language if available.
+
+* The **`show`** attribute have possible values of: ("true" or "false"). If it is false the help link does not appear.
+* **`i18n`** is the natural language help text.
+    * **`xml:lang`** is natural language code attribute following the i18n standard which is selected by the browser as appropriate depending on the browser language settings.
+
 ```XML
 <help show="true">
         <i18n xml:lang="en">Please select an option</i18n>
