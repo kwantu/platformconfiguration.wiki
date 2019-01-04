@@ -315,26 +315,11 @@ The element types above may be used to render many user interface element displa
 | 21 | `elUpload` | `camera` |Upload an image file directly from the camera. Pared with `preview` |
 
 
-
 **6.2) Data references**
 * The **`data`** tab only appears in the following two element type XML tab node sets and the structure in each is different from the other: 
-    * `ElField` Refer to the element type [`ElField`]()
-    * `elSelect` Refer to the element type [`elSelect`]()
+    * **`ElField`** Refer to the element type [`ElField`]()
+    * **`elSelect`** Refer to the element type [`elSelect`](https://github.com/kwantu/platformconfiguration/wiki/elSelect)
 
-Move this section into the element type description.
-* **`data`** Consists of `id` references pointing to (`taxonomy`s and `subElements`). This is the mechanism by which they are defined in one place and reused in multiple other configurations. The  `elField` element is the only element that contains "**Data references**" and this paragraph `elField`. No other element has a `data` references "element block". Data references are indirect pointer-links to data in stored in the database.
-```XML
-<data>
-    <taxonomy id="ExtentOfInfluence" ref="ExtentOfInfluence" name="ExtentOfInfluence" baseExpr="TaxonomyItems/Item" sortExpr="Name/Int[@xml:lang = 'en']">
-        <codePath name="code">@Code</codePath>
-        <labelPath name="label">Name/Int[@xml:lang = 'en']</labelPath>
-    </taxonomy>
-    <subElements>
-        <assignSubElement id="code" dataType="string" sourcePath="code"/>
-        <assignSubElement id="label" dataType="string" sourcePath="label"/>
-    </subElements>
-</data>
-```
 
 **6.3) Field level meta data** <br> 
 **`fieldData`** is the container that controls four aspects of data in a field, which are: The type; the format; whether it's indexed or not; and its default value. 
