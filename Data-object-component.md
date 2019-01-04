@@ -246,7 +246,7 @@ The Elements section contains any number of `element` XML tags, each of which is
 ***
 
 ### 6. Element building blocks
-Each [element](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-SDO-view-model) from the list above, contains (or is made up of) reusable blocks called "element blocks", to coin a phrase.  These blocks are described in the following paragraphs: (6.1 `displays`, 6.2 `data`, 6.3 `fieldData`, 6.4 `validations`, 6.5 `help` )<br> 
+Each element from the list above, contains (or is made up of) reusable blocks called "element blocks", to coin a phrase.  These blocks are described in the following paragraphs: (6.1 `displays`, 6.2 `data`, 6.3 `fieldData`, 6.4 `validations`, 6.5 `help` )<br> 
 
 **6.1) User interface displays**<br>
 A vital concept to understand is the link between a specific `uiLayout` and a user interface `display`. This link is implemented by making the value of the `.displays.display.mode` attribute identical to the relevant `.uiLayouts.uiLayout.id` to which it links. (note: The `mode` attribute is poorly named. It should actually be called `uiLayoutId`, because that is what its value refers to. [2018-01-03]) <br>
@@ -281,12 +281,10 @@ The following code snippet shows the structure of the display element block:
     * **`operator`** is an attribute with possible values of: (`"Equal"`, `"LessThan"`, `"GreaterThan"`, `"LessThanOrEqual"`, `"GreaterThanOrEqual"` <Rob> ).  
     * The **`value`** attribute contains the value to which the contents of the other field must be compared.
     * The **`Element`** tag contains the identity of the other field in the component to be compared, by specifying the value of that field's identity in the **`ElementID``** attribute. In the example code the id of the other field is `"idOfTheOtherField"`.
-    * The **`join`** attribute with a value of **`"or"`** can be used in subsequent repeating `showIf` tags beneath each other. In this case, each `showIf` tag is evaluated in turn and the true/false result of each, is linked together with a logical "or". This produces something like: `showIf` or `showIf` or `showIf` ... , meaning that if any one of the `showIf`s is true, the evaluation stops and the display remains on.  <br> - **and** - The "and" has not yet (2019-01-03) been implemented in the `showIf` complex logic. <rob>
+    * The **`join`** attribute can have values of **`"or"`** / **`"and"`** and can be used in subsequent repeating `showIf` tags beneath each other. In this case, each `showIf` tag is evaluated in turn and the true/false result of each, is linked together with a logical of the `join` value. This produces something like: `showIf` or `showIf` or `showIf` ... , meaning that if any one of the `showIf`s is true, the evaluation stops and the display remains on.
 * **`style`** is a tag with the `width` attribute
     * **`width`** attribute specifying a value as a "00%" of the panel that the display element may occupy. 
 
-
-Refer also to the [abstract user interface layout model](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-SDO-view-model) page.
 
 ### Widgets
 
