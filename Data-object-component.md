@@ -317,7 +317,7 @@ The element types above may be used to render many user interface element displa
 
 **6.2) Data references**
 * The **`data`** tab only appears in the following two element type XML tab node sets and the structure in each is different from the other: 
-    * **`ElField`** Refer to the element type [`ElField`]()
+    * **`elField`**  Refer to the element type [`elField`]()
     * **`elSelect`** Refer to the element type [`elSelect`](https://github.com/kwantu/platformconfiguration/wiki/elSelect)
 
 
@@ -516,10 +516,10 @@ The ability to specify a repeating column as part of tabular app user interface 
 | `repeatHeader` | `LabelsFromData` | Yes/No |If Yes, then the header row is populated with the label from the elements in the data row definition. |
 |  | `Span`      | Default 1 | Ability to group columns together for specific columns |
 | | `Label` | Specify a single label for the column directly as a label with natural language text | |
-| | `ElField` | Specify a field to capture data in the header row | |
+| | `elField` | Specify a field to capture data in the header row | |
 | `repeatData` | Span | Default 1 | Ability to group columns together for specific columns|
-| | One of: (`ElField`,`elSelect`,`elupload`,`elRepeat`) | The elements to show in the data grid cell | |
-| `repeatSummary` | `ElField` | Specify a field to capture  / show data in the summary row | This will usually be calculated data|
+| | One of: (`elField`,`elSelect`,`elupload`,`elRepeat`) | The elements to show in the data grid cell | |
+| `repeatSummary` | `elField` | Specify a field to capture  / show data in the summary row | This will usually be calculated data|
  
 
 [More on Data object elements...](https://github.com/kwantu/platformconfiguration/wiki/Data-object-elements) <br>
