@@ -1,5 +1,7 @@
 **This page describes how to maintain the Kwantu platform github markdown wiki.**
 
+Refer to the github wiki cheat sheet [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
+
 # Notational conventions
 
 Notational conventions are important to agree upon among the authors and maintainers of wiki pages, because users of the pages become accustomed to style and they infer meaning from it. However to have conflicting notational conventions from various authors or to have a single author randomly employ text styling can be confusing to the reader and reduce the efficacy of the wiki, thus being counter to its purpose. 
