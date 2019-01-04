@@ -282,8 +282,9 @@ The following code snippet shows the structure of the display element block:
     * The **`value`** attribute contains the value to which the contents of the other field must be compared.
     * The **`Element`** tag contains the identity of the other field in the component to be compared, by specifying the value of that field's identity in the **`.display.showIf.Element.ElementID``** attribute. In the example code the id of the other field is `"idOfTheOtherField"`.
     * The **`join`** attribute with a value of **`"or"`** can be used in subsequent repeating `showIf` tags beneath each other. In this case, each `showIf` tag is evaluated in turn and the true/false result of each, is linked together with a logical "or". This produces something like: `showIf` or `showIf` or `showIf` ... , meaning that if any one of the `showIf`s is false, the evaluation stops and the display is turned off.  <br> - **and** - The "and" has not yet (2019-01-03) been implemented in the `showIf` complex logic. <rob>
-* **`style`** is a tag with the `width` attribute specifying a % of the panel that the display element may occupy. 
-    * The **`label`** tag attribute `show` exists to turn off the display in a repeating cell of an `elRepeat` table element, in which case its value must be (`"true"` or `"false"`).  By default it must be `"true"` for any type of element where, if it were `"false",` it would obscure the field's purpose and cripple the usability of the user interface, because the users would not be shown any text describing the field being captured. 
+* **`style`** is a tag with the `width` attribute
+    * **`width`** attribute specifying a value as a "00%" of the panel that the display element may occupy. 
+
 
 Refer also to the [abstract user interface layout model](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-SDO-view-model) page.
 
