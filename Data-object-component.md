@@ -334,7 +334,11 @@ The element types above may be used to render many user interface element displa
 **6.3) Field level meta data** 
 * **`fieldData`** is the mechanism by which the field is typed.
 ```XML
-<fieldData dataType="string"/>
+<fieldData dataType="string" dataFormat="text" index="true">
+    <default>
+        <value>Active</value>
+    </default>
+</fieldData>
 ```
 Table of data type attribute values:
 
