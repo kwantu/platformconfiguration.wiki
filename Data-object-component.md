@@ -347,7 +347,7 @@ Move this section into the element type description.
 ```
 
 | Table of data type attribute values: | | Table of data format attribute values: |
-| ------------------------------------ |-| -------------------------------------: |
+| :----------------------------------: |-| -------------------------------------: |
 | **`dataType`**                       | | **`dataFormat`**                       |
 | "string"                             | |"string"                                |
 | "integer"                            | |"integer"                               |
