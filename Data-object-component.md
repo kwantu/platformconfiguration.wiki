@@ -248,7 +248,7 @@ The Elements section contains any number of `element` XML tags, each of which is
 ***
 
 ### 6. Element building blocks
-Each [element](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-SDO-view-model) from the list above, contains (or is made up of) reusable blocks called "element blocks", to coin a phrase.  These blocks are described in the following paragraphs: (6.1 `displays`, 6.2 `data`, 6.3 `fieldData`, 6.4 `validations`, 6.5 `help` ) and these are described in the paragraphs below.<br> 
+Each [element](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-SDO-view-model) from the list above, contains (or is made up of) reusable blocks called "element blocks", to coin a phrase.  These blocks are described in the following paragraphs: (6.1 `displays`, 6.2 `data`, 6.3 `fieldData`, 6.4 `validations`, 6.5 `help` )<br> 
 
 **6.1) User interface displays**
 A vital concept to understand is the link between a specific `uiLayout` and a user interface `display`. This link is implemented by making the value of the `.displays.display.mode` attribute identical to the relevant `.uiLayouts.uiLayout.id` to which it links. (note: The `mode` attribute is poorly named. It should actually be called `uiLayoutId`, because that is what its value refers to. [2018-01-03]) 
