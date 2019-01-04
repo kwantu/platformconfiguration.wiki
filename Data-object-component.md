@@ -337,11 +337,13 @@ The element types above may be used to render many user interface element displa
 <fieldData dataType="string"/>
 ```
 Table of data type attribute values:
+
 | Type | 
 | -----|
 | string |
 
 Table of data format attribute values:
+
 | Type | 
 | -----|
 | string |
