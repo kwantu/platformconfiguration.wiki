@@ -309,10 +309,10 @@ The element types above may be used to render many user interface element displa
 | 15 | `elField`  | `iframe` |iframe | <rob>
 | 16 | `elField`  | `radio` |Radio button |
 | 17 | `elUpload` | `image` |Upload an image file |
-| 18 | `elUpload` | `download` |Download a previously uploaded image or file |
+| 18 | `elUpload` | `download` |Download a previously uploaded image or file. Deprecated?| <rob>
 | 19 | `elUpload` | `upload` |Upload a file |
-| 20 | `elUpload` | `preview` |Preview a previously uploaded image or file |
-| 21 | `elUpload` | `camera` |Upload an image file directly from the camera |
+| 20 | `elUpload` | `preview` |Preview a previously uploaded image or file. Pared with `camera` |
+| 21 | `elUpload` | `camera` |Upload an image file directly from the camera. Pared with `preview` |
 
 
 
@@ -336,8 +336,8 @@ Move this section into the element type description.
 </data>
 ```
 
-**6.3) Field level meta data** 
-* **`fieldData`** is the container that controls four aspects of data in a field, which are: The type; the format; whether it's indexed or not; and its default value. 
+**6.3) Field level meta data** <br> 
+**`fieldData`** is the container that controls four aspects of data in a field, which are: The type; the format; whether it's indexed or not; and its default value. 
 ```XML
 <fieldData dataType="string" dataFormat="text" index="true">
     <default>
@@ -345,8 +345,10 @@ Move this section into the element type description.
     </default>
 </fieldData>
 ```
-    * The **`dataType`** attribute ensures that only that data type can be captured.
-**Table of data type attribute values: **
+
+* The **`dataType`** attribute ensures that only that data type can be captured. 
+
+**Table of data type attribute values:**
 
 | **`dataType`**  |
 | :-------------: |
@@ -362,7 +364,8 @@ Move this section into the element type description.
 | element         |
 | currency        |
 
-    * The **`dataFormat`** attribute controls the display format according to the value of the attribute.
+* The **`dataFormat`** attribute controls the display format according to the value of the attribute.
+
 **Table of data format attribute values:**
 
 | **`dataFormat`** |
@@ -387,8 +390,8 @@ Move this section into the element type description.
 |#,##0.00          |
 |R #,##0.00        |
 
-    * The **`default`** tag contained in the `fieldData` tag provides a `value` tag which contains the default value of the field. Though tags are generally used when multiple occurrences are possible, it only makes sense to have a single `default` tag in the `fieldData` tag.
-    * The `index` attribute is used to indicate 
+* The **`default`** tag contained in the `fieldData` tag provides a `value` tag which contains the default value of the field. Though tags are generally used when multiple occurrences are possible, it only makes sense to have a single `default` tag in the `fieldData` tag.
+* The `index` attribute is used to indicate 
 
 
 **6.4) Field level validation**
