@@ -248,12 +248,9 @@ The Elements section contains any number of `element` XML tags, each of which is
 ***
 
 ### 6. Element building blocks
-Each [element](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-SDO-view-model) from the list above, contains (or is made up of) repeatable blocks called "element blocks", to coin a phrase.  These blocks are described in the following paragraphs from 6.1 to 6.7. The  `elField` element is the only element that contains "6.3 **Data references**". The paragraph on `data` references only applies to `elField`. No other element has a `data` references "element block".
+Each [element](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-platform-SDO-view-model) from the list above, contains (or is made up of) reusable blocks called "element blocks", to coin a phrase.  These blocks are described in the following paragraphs: (6.1 `displays`, 6.2 `data`, 6.3 `fieldData`, 6.4 `validations`, 6.5 `help` ) and these are described in the paragraphs below.<br> 
 
-
-Within `elements`, each element (One of: [`ElField`,`elSelect`,`elupload`,`elRepeat`]) is made up of the following list of possible element building blocks: (6.2 `displays`, 6.3 `data`, 6.4 `fieldData`, 6.5 `validations`, 6.6 `help` ) and these are described in the paragraphs below.<br> 
-
-6.2) **User interface displays**
+**6.1) User interface displays**
 A vital concept to understand is the link between a specific `uiLayout` and a user interface `display`. This link is implemented by making the value of the `.displays.display.mode` attribute identical to the relevant `.uiLayouts.uiLayout.id` to which it links. (note: The `mode` attribute is poorly named. It should actually be called `uiLayoutId`, because that is what its value refers to. [2018-01-03]) 
 * **`displays`** is container. Each `display` is in a `displays` container and in turn contains a [**widget**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#widgets) like a `label` of natural language text, a `style` specifying a % of the panel that it may occupy and optionally any number of `showIf`s. Though there can be many, the following code example illustrates a single `display` tag nested inside a `displays` tag. Inside of the `display` tag are widgets like `label` which we will examine in detail in the following sub-bullet-points. 
     * The **`label`** tag attribute `show` exists to turn off the display in a repeating cell of an `elRepeat` table element, in which case its value must be one of (`"true"` or `"false"` or `"condition"`).  By default it must be `"true"` for every other type of element where if it were `"false"` it would obscure the field's purpose and cripple the usability of the user interface if it didn't display. 
@@ -305,7 +302,7 @@ The element types above may be used to render many user interface element displa
 
 
 
-6.3) **Data references**
+**6.2) Data references**
 * **`data`** Consists of `id` references pointing to (`taxonomy`s and `subElements`). This is the mechanism by which they are defined in one place and reused in multiple other configurations. The  `elField` element is the only element that contains "**Data references**" and this paragraph `elField`. No other element has a `data` references "element block". Data references are indirect pointer-links to data in stored in the database.
 ```XML
 <data>
@@ -320,13 +317,13 @@ The element types above may be used to render many user interface element displa
 </data>
 ```
 
-6.4) **Field level meta data** 
+**6.3) Field level meta data** 
 * **`fieldData`** is the mechanism by which the field is typed.
 ```XML
 <fieldData dataType="string"/>
 ```
 
-6.5) **Field level validation**
+**6.4) Field level validation**
 * **`validations`** are sequentially ordered constraints imposed on the input data of a field. There can be any number of `validation` tags. They can be `simple` or`complex` <rob>. The `simple` tag has the following three attributes:
     * `type` has possible values of ("required", "...") <rob>
     * `dataType` has possible values of ("boolean", "...") <rob>
@@ -341,7 +338,7 @@ The element types above may be used to render many user interface element displa
 </validation>
 ```
 
-6.6) **Field level help**
+6.5) **Field level help**
 * **`help`** has a `show` attribute with possible values of: ("true" or "false") and a natural language text in the Kwantu platform tag `i18n` with a natural language code attribute `xml:lang` which has the possible values of: ("en", "af", "...") <rob> to be displayed to the user in the user interface. An example follows:
 ```XML
 <help show="true">
