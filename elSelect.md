@@ -1,13 +1,13 @@
 # A. Introduction
 
-The concept of a pick-list in the user interface is manifested through the elSelect element type. This page describes the `elSelect` (element type and how it works) in detail. The `elSelect` tab is only one of the 4 possible `elements` in the `elements` XML tab container. The **6.2) Data references** section of the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) wiki page redirects to the [The data tag]() sub-heading below.
+The concept of a pick-list in the user interface is manifested through the elSelect element type. This page describes the `elSelect` (element type and how it works) in detail. The `elSelect` tab is only one of the 4 possible `elements` in the `elements` XML tab container. The **6.2) Data references** section of the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) wiki page redirects to the [The data tag]() sub-heading below.  The `elSelect` is an element block type within the `elements` user interface tab. There are only 4 element block types, ie: (`elfield`, `elSelect`, `elUpload` and `elRepeat`) and there is a page dedicated to each.
 
 *** 
 # B. Context of the schema
 The following is a screenshot of the `elSelect` XML schema definition as viewed from the Oxygen XML editor.
 
 | The elSelect tag: |
-| :--------------- |
+| :---------------- |
 |![](https://github.com/kwantu/platformconfiguration/blob/master/elSelecttag.png)|
 
 The `elSelect` provides for a component that selects a code and a label (as well as other elements) from a taxonomy. The data model created is a multi-valued property. In the `elSelect` example below, the data model which is created is:
