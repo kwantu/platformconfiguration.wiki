@@ -25,8 +25,8 @@ The `displays` and `validations` tags are the same as discussed in `elField` abo
 ***
 ## The data tag
 The most important thing inside the `elSelect` tag is the `data` tab, which contains the following two tabs: <br>
-1. Taxonomy
-2. subElements
+1. `taxonomy`
+2. `subElements`
 
 ```XML
 <data>
@@ -61,22 +61,32 @@ The **`data`** tag consists of the following tags:
 
 the `data` tab is important because it directs the user interface where to find whatever data it needs. 
 
-**Two vital things need to be understood about the `data` tag:**
+**The following two vital things need to be understood about the `data` tag:**
 1. The `.elSelect.data.taxonomy.id' attribute value must be exactly same value as that of the `taxonomies.global.id` attribute, which in this example is `"ExtentOfInfluence"`. What the platform does at run-time is to look-up the matching array element `id` and retrieve the `"uuid": ` value. It is the `uuid` value that points to the required taxonomy in the taxonomies database. Refer to [Create an app](https://github.com/kwantu/platformconfiguration/wiki/Create-an-app). Don't be fooled by the fact that the `id` and the `uuid` are the same value in the example, because they may be different in other instances, when a lower level taxonomy overrides the generic top level taxonomy. They are the simply the same here for convenience sake.
-2. At run-time when the taxonomy is retrieved and presented to the user in the user interface as a pick list, two values will be returned from the pick-list by the act of selecting an item from within the pick-list and that is where the `subElements` tag comes into play, providing a mapping return mechanism for the data from the pick list to the data object.
+2. At run-time when the taxonomy is retrieved and presented to the user in the user interface as a pick list, two values will be returned from the pick-list by the act of selecting an item from within the pick-list and that is where the **`subElements`** tag comes into play, providing a mapping return mechanism for the data from the pick list to the data object.
 
-###The taxonomy tag
+###The `taxonomy` tag
+The `taxonomy` tag contains the following attributes of which only the `id` is not deprecated.
+* The **`id`** attribute identifies which taxonomy entry in the app config file identifies the `uuid` of the  required taxonomy.
+* The **'ref'**      deprecated attribute
+* The **'name'**     deprecated attribute
+* The **'baseExpr'** deprecated attribute
 
-The taxonomy tag contains the following tabs and attributes of which only the `id` is not deprecated.
-    * The **`id`** attribute identifies which taxonomy entry in the app config file identifies the `uuid` of the  required taxonomy.
-    * The **`codePath`** tab specifies the code that will receive the picked code that will be returned from the UI pick-list
-    * The **`labelPath`** tab  (more...)
-    * The **'ref'** deprecated attribute  (more...)
-    * The **'name'** deprecated attribute  (more...)
-    * The **'baseExpr'** deprecated attribute  (more...)
+The following tabs are contained in the `taxonomy` tab:
+* The **`codePath`** tab specifies the xQuery codePath that will retrieve the picked item code that will be returned from the UI pick-list.
+* The **`labelPath`** tab  The label path is a natural language receptacle for the natural language label that the pick-list returns when the user selects an item from it.
 
-* **`subElements`**
- This is the mechanism by which they are defined in one place and reused in multiple other configurations. The  `elField` element is the only element that contains "**Data references**" and this paragraph `elField`. No other element has a `data` references "element block". Data references are indirect pointer-links to data in stored in the database.
+### The `subElements` tab
+The tab contains the following pair of `assignSubElement` tabs, each of them with an `id`, a `dataType` and `sourcePath` attribute: 
+1. **`assignSubElement`**    
+    * `id="code"`
+    * `dataType="string"
+    * sourcePath="code"
+2. **`assignSubElement.id`**   
+    * `id="label"` 
+    * `dataType="string"`
+    * `sourcePath="code"`
+This is the mechanism by which they are defined in one place and reused in multiple other configurations. The  `elField` element is the only element that contains "**Data references**" and this paragraph `elField`. No other element has a `data` references "element block". Data references are indirect pointer-links to data in stored in the database.
 
 
 ***
