@@ -123,7 +123,7 @@ So, an array of all the items are created, and displayed in the selectable list 
 
 ### B3.2 The `subElements` tag
 
-The `subElements` tag refers to additional data fields in the taxonomy that might be needed and stored on the data model, (other than only the code and the label(. The assignSubElement.id will be added to the data model, and populated with data from the sourcePath – xPath statement to read a value from the taxonomy.
+The `subElements` tag refers to additional data fields in the taxonomy that might be needed and stored on the data model, (other than only the code and the label). The assignSubElement.id will be added to the data model, and populated with data from the sourcePath – xPath statement to read a value from the taxonomy.
 
 ```XML
   <subElements>
