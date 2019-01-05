@@ -1,9 +1,10 @@
 # A. Introduction
 
-The concept of a pick-list in the user interface is manifested through the elSelect element type. This page describes the `elSelect` (element type and how it works) in detail. The `elSelect` tab is only one of the 4 possible `elements` in the `elements` XML tab container. The **6.2) Data references** section of the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) wiki page redirects to the [The data tag]() sub-heading below.  The `elSelect` is an element block type within the `elements` user interface tab. There are only 4 element block types, ie: (`elfield`, `elSelect`, `elUpload` and `elRepeat`) and there is a page dedicated to each.
+The concept of a pick-list in the user interface is manifested through the `elSelect` element block type. This page describes the `elSelect` (element type and how it works) in detail. The `elSelect` tab is only one of the 4 possible `elements` in the `elements` XML tab container. The **6.2) Data references** section of the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) wiki page redirects to the [The data tag]() sub-heading below.  The **`elSelect`** is an element block type within the `elements` user interface tab. There are only 4 possible element block types in total, ie: ( [`elfield`](https://github.com/kwantu/platformconfiguration/wiki/elField)
+* [`elSelect`](), [`elUpload`](https://github.com/kwantu/platformconfiguration/wiki/elUpload), [`elRepeat`](https://github.com/kwantu/platformconfiguration/wiki/elRepeat) ).  There is a page dedicated to each.
 
 *** 
-# B. Context of the schema
+# B. The schema Context
 The following is a screenshot of the `elSelect` XML schema definition as viewed from the Oxygen XML editor.
 
 | The elSelect tag: |
@@ -80,13 +81,13 @@ The following tabs are contained in the `taxonomy` tab:
 ### The `subElements` tab
 The tab contains the following pair of `assignSubElement` tabs, each of them with an `id`, a `dataType` and `sourcePath` attribute: 
 1. **`assignSubElement`**    
-    * `id="code"`
-    * `dataType="string"
-    * sourcePath="code"
+    * When **`id="code"`**, then the `assignSubElement` refers to the code of the item selected in the pick-list.
+    * When **`dataType="string"`** then the data type of the code is a string of characters. See **Table of data type attribute values:** on the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) page.
+    * When **`sourcePath="code"`** Then... <rob> Other possible values for `sourcePath` are: ("", "", ... "") <rob>
 2. **`assignSubElement.id`**   
-    * `id="label"` 
-    * `dataType="string"`
-    * `sourcePath="code"`
+    * When `id="label"` , then the `assignSubElement` refers to the natural language text of the item selected in the pick-list.
+    * When `dataType="string"` same as above.
+    * When `sourcePath="label"`  Then... <rob> Other possible values for `sourcePath` are: ("", "", ... "") <rob>
 This is the mechanism by which they are defined in one place and reused in multiple other configurations. The  `elField` element is the only element that contains "**Data references**" and this paragraph `elField`. No other element has a `data` references "element block". Data references are indirect pointer-links to data in stored in the database.
 
 
