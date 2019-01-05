@@ -25,7 +25,10 @@ The `displays` and `validations` tags are the same as discussed in `elField` abo
 
 ***
 
-## B1. The data tag
+## B1. The `displays` tag
+
+## B2. The `data` tag
+
 The most important thing inside the `elSelect` tag is the `data` tab, which contains the following two tabs: <br>
 1. `taxonomy`
 2. `subElements`
@@ -67,7 +70,8 @@ the `data` tab is important because it directs the user interface where to find 
 1. The `.elSelect.data.taxonomy.id' attribute value must be exactly same value as that of the `taxonomies.global.id` attribute, which in this example is `"ExtentOfInfluence"`. What the platform does at run-time is to look-up the matching array element `id` and retrieve the `"uuid": ` value. It is the `uuid` value that points to the required taxonomy in the taxonomies database. Refer to [Create an app](https://github.com/kwantu/platformconfiguration/wiki/Create-an-app). Don't be fooled by the fact that the `id` and the `uuid` are the same value in the example, because they may be different in other instances, when a lower level taxonomy overrides the generic top level taxonomy. They are the simply the same here for convenience sake.
 2. At run-time when the taxonomy is retrieved and presented to the user in the user interface as a pick list, two values will be returned from the pick-list by the act of selecting an item from within the pick-list and that is where the **`subElements`** tag comes into play, providing a mapping return mechanism for the data from the pick list to the data object.
 
-### The `taxonomy` tag
+### B2.1 The `taxonomy` tag
+
 The `taxonomy` tag contains the following attributes of which only the `id` is not deprecated.
 * The **`id`** attribute identifies which taxonomy entry in the app config file identifies the `uuid` of the  required taxonomy.
 * The **'ref'**      deprecated attribute
@@ -93,10 +97,7 @@ This is the mechanism by which they are defined in one place and reused in multi
 
 ***
 
-
-### B1.2 the `taxonomy` tag
-
-The taxonomy is referred to in the following format.
+The taxonomy is referred to in the following XML format.
 
 ```XML
 <taxonomy id="UserLookupTaxonomy" ref="UserLookupTaxonomy" name="UserLookupTaxonomy" baseExpr="TaxonomyItems/Item" sortExpr="Name/Int[@xml:lang = 'en']">
@@ -116,7 +117,7 @@ The taxonomy is referred to in the following format.
 
 So, an array of all the items are created, and displayed in the selectable list view in combobox. On selection the code and label portions will be assigned to the data model code and label property.
 
-### B1.3 The `subElements` tag
+### B2.2 The `subElements` tag
 
 The `subElements` tag refers to additional data fields in the taxonomy that might need to be retrieved an stored on the data model, other than only the code and the label. The assignSubElement.id will be added to the data model, and populated with data from the sourcePath – xPath statement to read a value from the taxonomy.
 
