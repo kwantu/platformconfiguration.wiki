@@ -1,9 +1,9 @@
-# Introduction
+# A. Introduction
 
 The concept of a pick-list in the user interface is manifested through the elSelect element type. This page describes the `elSelect` (element type and how it works) in detail. The `elSelect` tab is only one of the 4 possible `elements` in the `elements` XML tab container. The **6.2) Data references** section of the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) wiki page redirects to the [The data tag]() sub-heading below.
 
 *** 
-# Context of the schema
+# B. Context of the schema
 The following is a screenshot of the `elSelect` XML schema definition as viewed from the Oxygen XML editor.
 
 | The elSelect tag: |
@@ -23,7 +23,8 @@ The 'testCombo' tag is extracted from the `id` of the `elSelect`, whilst the sub
 The `displays` and `validations` tags are the same as discussed in `elField` above. However, in the `elSelect`, the data tag manages the access to the taxonomies. The widget in `elSelect` is `combobox`, which is a user interface and can bind with this multi-valued data model.
 
 ***
-## The data tag
+
+## B1. The data tag
 The most important thing inside the `elSelect` tag is the `data` tab, which contains the following two tabs: <br>
 1. `taxonomy`
 2. `subElements`
@@ -65,7 +66,7 @@ the `data` tab is important because it directs the user interface where to find 
 1. The `.elSelect.data.taxonomy.id' attribute value must be exactly same value as that of the `taxonomies.global.id` attribute, which in this example is `"ExtentOfInfluence"`. What the platform does at run-time is to look-up the matching array element `id` and retrieve the `"uuid": ` value. It is the `uuid` value that points to the required taxonomy in the taxonomies database. Refer to [Create an app](https://github.com/kwantu/platformconfiguration/wiki/Create-an-app). Don't be fooled by the fact that the `id` and the `uuid` are the same value in the example, because they may be different in other instances, when a lower level taxonomy overrides the generic top level taxonomy. They are the simply the same here for convenience sake.
 2. At run-time when the taxonomy is retrieved and presented to the user in the user interface as a pick list, two values will be returned from the pick-list by the act of selecting an item from within the pick-list and that is where the **`subElements`** tag comes into play, providing a mapping return mechanism for the data from the pick list to the data object.
 
-###The `taxonomy` tag
+### The `taxonomy` tag
 The `taxonomy` tag contains the following attributes of which only the `id` is not deprecated.
 * The **`id`** attribute identifies which taxonomy entry in the app config file identifies the `uuid` of the  required taxonomy.
 * The **'ref'**      deprecated attribute
@@ -92,7 +93,7 @@ This is the mechanism by which they are defined in one place and reused in multi
 ***
 
 
-## Taxonomy
+### B1.2 the `taxonomy` tag
 
 The taxonomy is referred to in the following format.
 
@@ -114,9 +115,9 @@ The taxonomy is referred to in the following format.
 
 So, an array of all the items are created, and displayed in the selectable list view in combobox. On selection the code and label portions will be assigned to the data model code and label property.
 
-## subElements
+### B1.3 The `subElements` tag
 
-The subElements refer to additional data elements on the taxonomy that might need to be stored to the data model, other than only the code and the label. The assignSubElement.id will be added to the data model, and populated with data from the sourcePath – xPath statement to read a value from the taxonomy.
+The `subElements` tag refers to additional data fields in the taxonomy that might need to be retrieved an stored on the data model, other than only the code and the label. The assignSubElement.id will be added to the data model, and populated with data from the sourcePath – xPath statement to read a value from the taxonomy.
 
 ```XML
   <subElements>
