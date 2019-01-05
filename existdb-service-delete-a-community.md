@@ -16,4 +16,6 @@ https://<hostname>/exist/rest/db/kwantu-resource/rest-services/removeCommunityFr
 where:
 <hostname> is the server that existdb is running on for the particular installation: eg. kwantu.support
 <communityId> is the uuid of the community to be deleted.
+for example:
+https://kwantu.support/exist/rest/db/kwantu-resource/rest-services/removeCommunityFromV18.xql?communityId=51000
 ```
