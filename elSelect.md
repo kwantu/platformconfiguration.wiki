@@ -1,7 +1,6 @@
 # A. Introduction
 
-The concept of a pick-list in the user interface is manifested through the `elSelect` element block type. This page describes the `elSelect` (element type and how it works) in detail. The `elSelect` tab is only one of the 4 possible `elements` in the `elements` XML tab container. The **6.2) Data references** section of the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) wiki page redirects to the [The data tag]() sub-heading below.  The **`elSelect`** is an element block type within the `elements` user interface tab. There are only 4 possible element block types in total, ie: ( [`elfield`](https://github.com/kwantu/platformconfiguration/wiki/elField)
-* [`elSelect`](), [`elUpload`](https://github.com/kwantu/platformconfiguration/wiki/elUpload), [`elRepeat`](https://github.com/kwantu/platformconfiguration/wiki/elRepeat) ).  There is a page dedicated to each.
+The concept of a pick-list in the user interface is manifested through the `elSelect` element block type. This page describes the `elSelect` (element type and how it works) in detail. The `elSelect` tab is only one of the 4 possible `elements` in the `elements` XML tab container. The **6.2) Data references** section of the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) wiki page redirects to the [The data tag]() sub-heading below.  The **`elSelect`** is an element block type within the `elements` user interface tab. There are only 4 possible element block types in total, ie: ( [`elfield`](https://github.com/kwantu/platformconfiguration/wiki/elField), [`elSelect`](), [`elUpload`](https://github.com/kwantu/platformconfiguration/wiki/elUpload), [`elRepeat`](https://github.com/kwantu/platformconfiguration/wiki/elRepeat) ).  There is a page dedicated to each.
 
 *** 
 # B. The schema Context
@@ -11,6 +10,9 @@ The following is a screenshot of the `elSelect` XML schema definition as viewed 
 | :---------------- |
 |![](https://github.com/kwantu/platformconfiguration/blob/master/elSelecttag.png)|
 
+## B1 attributes of `elSelect`
+The `elSelect` tab only has a single attribute: `id` which identifies it uniquely in the data object configuration file.
+
 The `elSelect` provides for a component that selects a code and a label (as well as other elements) from a taxonomy. The data model created is a multi-valued property. In the `elSelect` example below, the data model which is created is:
 
 ```XML
@@ -19,13 +21,16 @@ The `elSelect` provides for a component that selects a code and a label (as well
   <label></label>
 </testCombo>
 ```
+
 The 'testCombo' tag is extracted from the `id` of the `elSelect`, whilst the sub-tag `code` is from the first `assignSubElement` `id`, and the `label` is from the second `assignSubElement` `id`. The values populated may be selected from a list displayed in a `dropdown`. This list is populated from a `taxonomy`.
 
-The `displays` and `validations` tags are the same as discussed in `elField` above. However, in the `elSelect`, the data tag manages the access to the taxonomies. The widget in `elSelect` is `combobox`, which is a user interface and can bind with this multi-valued data model.
+The `displays` and `validations` tags are the same as discussed in `elField` above. However, in the `elSelect`, the `data` tag manages the access to the taxonomies. The `widget` in `elSelect` is `combobox`, which is a user interface feature and can bind with this multi-valued data model.
 
 ***
 
 ## B1. The `displays` tag
+
+The `displays` tag is described in the *6.1) User interface displays** section under the **6. Element building blocks** heading of the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) page.
 
 ## B2. The `data` tag
 
