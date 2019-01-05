@@ -6,7 +6,7 @@ _**This service allows the central system administrator to delete one or more co
 **Step 1.** Flag the community as deletable.<br>
 The first step is to set the community as deletable in the mySQL **`mobile1_8.community`** table. Do this with the following query to prepare the community with id '51000' for deletion. If this has not been set, then the service will not delete the community.
 ```sql
-UPDATE community SET accesstype = 'delete' WHERE communityId = '51000';
+UPDATE mobile1_8.community SET accesstype = 'delete' WHERE communityId = '51000';
 ```
 
 **Step 2.** Run te service as a rest service.<br>
