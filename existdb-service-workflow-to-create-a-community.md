@@ -81,7 +81,9 @@ https://kwantu.support/exist/rest/db/kwantu-resource/importAPICollection/import.
 ```
 
 The following parameters are important:<br>
-In the **<authentication>** tag:<br>
+### In the <authentication> tag
+In this tag the authentication and core process related parameters are specified. The workflow process values should be used as is. The following parameters need to be provided:<br>
+
 **username**="xxxxxx" : System administrator user name that has permissions to create a community <br>
 **password**="*******" : Password for the user name.<br>
 **dateTime**="2018-03-20T19:41:33.435+02:00" : The date and time that the process was executed <br>
@@ -93,4 +95,7 @@ The SDO tag containts the content of the data object that will be used in the wo
 
 **appProfile data object** <br>
 
-**title**="xxxxxxx" : Name of the community.
+**sdo.title**="xxxxxxx" : Name of the community.
+**sdo.appProfile.Name** : Name of the community.
+**sdo.appProfile.refNo  **: Reference number for the community.
+**sdo.appProfile.description  **: Description for the community.
