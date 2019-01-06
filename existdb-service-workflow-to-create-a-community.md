@@ -98,5 +98,5 @@ The SDO tag containts the content of the data object that will be used in the wo
 
 **sdo.title** : Name of the community. <br>
 **sdo.appProfile.Name** : Name of the community. <br>
-**sdo.appProfile.refNo  ** : Reference number for the community. <br>
-**sdo.appProfile.description  ** : Description for the community. <br>
+**sdo.appProfile.refNo** : Reference number for the community. <br>
+**sdo.appProfile.description** : Description for the community. <br>
