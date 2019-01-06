@@ -449,8 +449,8 @@ The [`elSelect`](https://github.com/kwantu/platformconfiguration/wiki/elSelect) 
 
 ### 9. Element upload
 The relative PATH in the XML to the element for **uploading files** in the Kwantu platform data object configuration file is:  `.elements.elUpload`. This element consists of the XML tags which are referenced above:
-* `displays` refer to 2.2) above; and
-* `fieldData` refer to 2.4) above.
+* `displays` refer to **6.1) User interface displays** above; and
+* `fieldData` refer to **6.3) Field level meta data** above.
 
 **Elements `elUpload`** - **Example code 6c:**
 ```XML 
