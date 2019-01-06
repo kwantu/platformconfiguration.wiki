@@ -30,7 +30,7 @@ The `displays` and `validations` tags are the same as discussed in `elField` abo
 
 ## B2. The `displays` tag
 
-Because the `displays` tag is common to all the element block types, the `displays` tag is described in the **6.1) User interface displays** section under the **6. Element building blocks** heading of the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) page.
+Because the `displays` tag is common to all four of the possible element block types, the `displays` tag is described in the **6.1) User interface displays** section under the **6. Element building blocks** heading of the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) page.
 
 ## B3. The `data` tag
 
