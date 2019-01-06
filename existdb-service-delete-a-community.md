@@ -19,3 +19,10 @@ where:
 for example:
 https://kwantu.support/exist/rest/db/kwantu-resource/rest-services/removeCommunityFromV18.xql?communityId=51000
 ```
+The results of the service that ran correctly are as follows:
+```xml
+<result community="10000"><mySQL><table name="user_roles_map"><data isError="false" errorCode="200" errorMessage="OK" count="0"/></table><table name="uniqueindicatorapproved"><data isError="false" errorCode="200" errorMessage="OK" count="0"/></table><table name="uniqueindicator"><data isError="false" errorCode="200" errorMessage="OK" count="0"/></table><table name="notification"><data isError="false" errorCode="200" errorMessage="OK" count="0"/></table><table name="follow"><data isError="false" errorCode="200" errorMessage="OK" count="0"/></table><table name="feedprocessor"><data isError="false" errorCode="200" errorMessage="OK" count="0"/></table><table name="community"><data isError="false" errorCode="200" errorMessage="OK" count="1"/></table></mySQL><couchDB><database name="kwantu_apps__10000"><status isError="false" errorCode="OK" message="Rest service called successfully">{"ok":true}
+</status></database><database name="kwantu_notifications__10000"><status isError="false" errorCode="OK" message="Rest service called successfully">{"ok":true}
+</status></database><database name="kwantu_attachments__10000"><status isError="false" errorCode="OK" message="Rest service called successfully">{"ok":true}
+</status></database></couchDB></result>
+```
