@@ -394,7 +394,7 @@ The element types above may be used to render many user interface element displa
 </validation>
 ```
 
-6.5) **Field level help**
+**6.5) Field level help**
 **`help`** presents on the user interface as a link to a help text specific to the element. It is multi language enabled, and the browser will select the correct language if available.
 
 * The **`show`** attribute have possible values of: ("true" or "false"). If it is false the help link does not appear.
