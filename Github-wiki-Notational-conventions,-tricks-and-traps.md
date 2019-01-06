@@ -1,10 +1,12 @@
-**This page describes how to maintain the Kwantu platform github markdown wiki.**
+# Introduction
+
+**This page describes how to maintain the Kwantu platform github markdown wiki.** It is important to maintain consistency in the documentation of a system to avoid confusion. This page exists as a reference to style and practice in pursuit of consistency of presentation. As the documentation develops and skill levels improve, this page should be kept up-to-date. In terms of consistency of semantics and syntax, there is a [Glossary of terms, dictionary and terminology](https://github.com/kwantu/platformconfiguration/wiki/Glossary-of-terms,-dictionary-and-terminology) page for reference.
 
 Refer to the github wiki cheat sheet [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
 # Notational conventions
 
-Notational conventions are important to agree upon among the authors and maintainers of wiki pages, because users of the pages become accustomed to style and they infer meaning from it. However to have conflicting notational conventions from various authors or to have a single author randomly employ text styling can be confusing to the reader and reduce the efficacy of the wiki, thus being counter to its purpose. 
+Notational conventions are important to agree upon among the authors and maintainers of wiki pages, because users of the pages become accustomed to style and they infer meaning from it. However, to have conflicting notational conventions from various authors, or to have a single author randomly employ text styling, can be confusing to the reader and reduce the efficacy of the wiki, thus being counter to its purpose. 
 
 **Notational conventions employed in the wiki are as follows:**
 
@@ -34,3 +36,23 @@ The Kwantu app is configured with XML and JSON configuration files.  The wiki is
 Precede a code block on a new line with three back-ticks: ```.
 
 Immediately follow the three back-ticks by **XML** or **javaScript** as appropriate for each type of code block and then complete the code block with three more back-ticks on a new line: ```.
+
+# Inserting pictures
+The wiki provides a picture button for inserting pictures into the text of a page. It has been noted that this often reduces the understandability of the context of the text because the picture is not "anchored" to the text. To overcome this subtlety, we put the picture into a table with a single column and a single row, with the heading left justified, as in the following example:
+
+| The elSelect tag: |
+| :---------------- |
+|![](https://github.com/kwantu/platformconfiguration/blob/master/elSelecttag.png)|
+
+**This is the same example without being in a table:**
+![](https://github.com/kwantu/platformconfiguration/blob/master/elSelecttag.png)
+
+This becomes particularly pertinent when there are multiple screenshots close together on the same page. In the following example two screenshots have been placed side by side in a table of two columns and one row.
+
+| The elSelect tag: | The elSelect tag: |
+| :---------------- | :---------------- |
+|![](https://github.com/kwantu/platformconfiguration/blob/master/elSelecttag.png)| ![](https://github.com/kwantu/platformconfiguration/blob/master/elSelecttag.png)|
+
+Differences between the two pictures become easy to discuss in reference to left and right hand sides.
+
+***
