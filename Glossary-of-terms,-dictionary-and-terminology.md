@@ -1,4 +1,13 @@
 Created by Rob Worthington on Nov 12, 2016. Copied from the Kwantu [wiki](http://w.kwantu.net/display/CON/Terminonology) to Github 2018-12-10
+***
+# Introduction
+This page exists for similar reasons to the [Github wiki Notational conventions, tricks and traps]() page. In terms of consistency of semantics and syntax, new technologies inevitably involve the invention of new concepts and ideas for which there is no existing naming convention. This process is natural and continually evolving, as communication on projects is a vital ingredient for success. However, it is often iterative as the same subject is discussed between different team members and without recognition of the fact that a new term or phrase has just been coined, that term can be misunderstood or even misleading if not given adequate consideration at its inception.  
+
+It is important to have terms that mean what they are. Terms usually begin with a natural language metaphoric description for the concept or idea that is being referred to and then mutate into a shortened and more convenient form, eventually becoming part of the nomenclature of the project environment. During this process, there are often ideas and concepts that are similar, but differ in some fundamental way.  For example a class and instance of a class in a taxonomical hierarchy where: a "vacuum cleaner" can become incorrectly known as a "hoover". For that reason, this page exists to help both the project team and wiki maintainers to attain clarity in their written and spoken communication. Some terms may at first seem innocuous and obvious in what they mean to the project team members, but may have other meanings and connotations to new team members and users of the product, who need certainty, clarification and disambiguation to build their own mental models.
+
+***
+# Table of terms and explanations
+The table includes links to references to pages where they were initially encountered or used.
 
 | Term              | Explanation |Page|
 |-------------------|-------------|----|
