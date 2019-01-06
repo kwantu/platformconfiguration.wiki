@@ -16,8 +16,8 @@ The `id` attribute identifies it uniquely in the data object configuration file.
 
 Furthermore, the id attribute defines the field name with the same name in the data model. Therefore make sure that the id attribute value have no characters that are not allowed in a json tag.<br>
 Ine the case of the elSelect the field in the data model for the elSelect element also has two child elements:
-1. **code ** which holds the code from the lookup taxonomy or search
-2. **label ** which holds the user visible label from the taxonomy or search. 
+1. **code** which holds the code from the lookup taxonomy or search
+2. **label** which holds the user visible label from the taxonomy or search. 
 
 In the `elSelect` example below, the id value was "testCombo" data model which is created automatically is:
 
