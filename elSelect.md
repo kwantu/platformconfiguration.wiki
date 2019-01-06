@@ -30,21 +30,16 @@ In the `elSelect` example below, the id value was "testCombo" data model which i
 }
 ```
 
-The `testCombo` tag is extracted from the `id` of the `elSelect`, whilst the `code` sub-tag comes from the first `assignSubElement` `id`; and the `label` comes from the second `assignSubElement` `id`. The values populated may be selected from a list displayed in a `dropdown`. This list is populated from a `taxonomy`.
-
-The `displays` and `validations` tags are the same as discussed in `elField` above. However, in the `elSelect`, the `data` tag manages the access to the taxonomies. The `widget` in `elSelect` is `combobox`, which is a user interface feature and can bind with this multi-valued data model.
-
-***
-
 ## B2. The `displays` tag
 
-Because the `displays` tag is common to all four of the possible element block types, the `displays` tag is described in the **6.1) User interface displays** section under the **6. Element building blocks** heading of the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) page.
+The elSelect uses the common `displays` tag shared with other element types. The `displays` tag is described in the <link to the shared page here> [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) page.
 
 ## B3. The `data` tag
 
-The most important thing inside the `elSelect` tag is the `data` tab, which contains the following two tabs: <br>
-1. `taxonomy`
-2. `subElements`
+The `data` tag contains the links to the lookup taxonomy or search that will be used to populate the element. 
+
+
+It contains the following two tabs outlined in the example below: <br>
 
 ```XML
 <data>
@@ -59,6 +54,10 @@ The most important thing inside the `elSelect` tag is the `data` tab, which cont
 </data>
 ```
 The **`data`** tag consists of the following tags:
+1. **taxonomy** which specifies where the data if taken from. It contains a reference to the taxonomyId in the application configuration file.
+
+
+
 * (**Note:** The **`taxonomy`** tag is not the definition of a taxonomy, but rather an indirect link to a taxonomy in the taxonomy database. It is an indirect pointer to the taxonomy. It is indirect because it goes:
    * **first** via the **__app config file's `"taxonomies" [...]` array__**, which looks like the following code snippet from the [Application configuration file](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file) and
    * **second**, it uses the `uuid` found there as the key to retrieve the the actual taxonomy from the taxonomy database:
@@ -77,6 +76,11 @@ The **`data`** tag consists of the following tags:
 ```
 
 The `data` tab is important because it directs the user interface where to find the data it needs. 
+
+
+
+2. **subElements** which contains the mappings to to which the selected items' data is saved in the data model.
+
 
 **The following two vital things need to be understood about the `data` tag:**
 1. The `.elSelect.data.taxonomy.id` attribute value must be exactly same value as that of the `taxonomies.global.id` attribute, which in this example is `"ExtentOfInfluence"`. What the platform does at run-time is to look-up the matching array element `id` and retrieve the `"uuid": ` value. It is the `uuid` value that points to the required taxonomy in the taxonomies database. Refer to [Create an app](https://github.com/kwantu/platformconfiguration/wiki/Create-an-app). Don't be fooled by the fact that the `id` and the `uuid` are the same value in the example, because they may be different in other instances, when a lower level taxonomy overrides the generic top level taxonomy. They are the simply the same here for convenience sake.
