@@ -84,18 +84,19 @@ The following parameters are important:<br>
 ### In the <authentication> tag
 In this tag the authentication and core process related parameters are specified. The workflow process values should be used as is. The following parameters need to be provided:<br>
 
-**username**="xxxxxx" : System administrator user name that has permissions to create a community. <br>
-**password**="*******" : Password for the user name. <br>
-**dateTime**="2018-03-20T19:41:33.435+02:00" : The date and time that the process was executed. <br>
-**validDate**="2018-03-20+02:00" : The valid date for the process. <br>
+**username**="xxxxxx". System administrator user name that has permissions to create a community. <br>
+**password**="*******". Password for the user name. <br>
+**dateTime**="2018-03-20T19:41:33.435+02:00". The date and time that the process was executed. <br>
+**validDate**="2018-03-20+02:00". The valid date for the process. <br>
 <br>
 
 ### SDO tag
+
 The SDO tag containts the content of the data object that will be used in the workflow. In this case, provide the relevant data for the data objects: <br>
 
 **appProfile data object** <br>
 
-**sdo.title**="xxxxxxx" : Name of the community.
-**sdo.appProfile.Name** : Name of the community.
-**sdo.appProfile.refNo  **: Reference number for the community.
-**sdo.appProfile.description  **: Description for the community.
+**sdo.title**="xxxxxxx" : Name of the community. <br>
+**sdo.appProfile.Name** : Name of the community. <br>
+**sdo.appProfile.refNo  **: Reference number for the community. <br>
+**sdo.appProfile.description  **: Description for the community. <br>
