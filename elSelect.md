@@ -36,10 +36,7 @@ The elSelect uses the common `displays` tag shared with other element types. The
 
 ## B3. The `data` tag
 
-The `data` tag contains the links to the lookup taxonomy or search that will be used to populate the element. 
-
-
-It contains the following two tabs outlined in the example below: <br>
+The `data` tag contains the links to the lookup taxonomy or search that will be used to populate the element. It contains the following two tabs outlined in the example below: <br>
 
 ```XML
 <data>
@@ -54,14 +51,12 @@ It contains the following two tabs outlined in the example below: <br>
 </data>
 ```
 The **`data`** tag consists of the following tags:
-1. **taxonomy** which specifies where the data if taken from. It contains a reference to the taxonomyId in the application configuration file.
+**1. taxonomy** which specifies where the data if taken from. It contains a reference to the taxonomyId in the application configuration file.
+(**Note:** The **`taxonomy`** tag is an indirect link to a taxonomy in the taxonomy database or a search from the local database. It finds the taxonomy file in the following way: 
+   1. **first** find the entry for the taxonomy or search in the the **__app config file's `"taxonomies" [...]` array__**, which looks like the following code snippet from the [Application configuration file](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file) and
+   2. **second** it uses the `uuid` found there as the key to retrieve the the actual taxonomy from the taxonomy database:
 
-
-
-* (**Note:** The **`taxonomy`** tag is not the definition of a taxonomy, but rather an indirect link to a taxonomy in the taxonomy database. It is an indirect pointer to the taxonomy. It is indirect because it goes:
-   * **first** via the **__app config file's `"taxonomies" [...]` array__**, which looks like the following code snippet from the [Application configuration file](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file) and
-   * **second**, it uses the `uuid` found there as the key to retrieve the the actual taxonomy from the taxonomy database:
-```XML
+```javascript
 "taxonomies": [
 	{
 		"global": {
@@ -70,16 +65,9 @@ The **`data`** tag consists of the following tags:
 			"uuid": "ExtentOfInfluence"
 		}
 	},
-        {...},
         ...
-        {...}
 ```
-
-The `data` tab is important because it directs the user interface where to find the data it needs. 
-
-
-
-2. **subElements** which contains the mappings to to which the selected items' data is saved in the data model.
+**2. subElements** tag which contains the mapping instructions to which selected items' data are saved in the data model in the code and label tags.
 
 
 **The following two vital things need to be understood about the `data` tag:**
