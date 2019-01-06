@@ -98,9 +98,6 @@ The tab contains the following pair of `assignSubElement` tabs, each of them wit
     * When `sourcePath="label"`  Then... <rob> Other possible values for `sourcePath` are: ("", "", ... "") <rob>
 This is the mechanism by which they are defined in one place and reused in multiple other configurations. The  `elField` element is the only element that contains "**Data references**" and this paragraph `elField`. No other element has a `data` references "element block". Data references are indirect pointer-links to data in stored in the database.
 
-
-***
-
 The taxonomy is referred to in the following XML format.
 
 ```XML
@@ -110,16 +107,16 @@ The taxonomy is referred to in the following XML format.
 </taxonomy>
 ```
 
-| Term        | Description           |
+| Term          | Description  |
 | ------------- |:-------------|
-| taxonomy id      | Has to be unique across the SDO |
+| taxonomy id   | Has to be unique across the SDO |
 | ref | Is the reference of the taxonomy file. This is the taxonomy file that points to the application and community profile lists of taxonomies  |
 | baseExpr | is standard and is the filter on the taxonomy file |
 | sortExpr | is standard |
 | codePath | Xpath used to extract the code element from the taxonomy. Note that the value will be stored in the SDO data model with the tag name in the 'name' attribute. 'code' in this case. |
 | labelPath | Xpath used to extract the label element from the taxonomy. Note that the value will be stored in the SDO datamodel with the tag name in the 'name' attribute. 'label' in this case. |
 
-So, an array of all the items are created, and displayed in the selectable list view in combobox. On selection the code and label portions will be assigned to the data model code and label property.
+So, an array of all the items is created, and displayed in the selectable list view in the combobox. On selection, the code and label portions will be assigned to the data model (code and label) property.
 
 ### B3.2 The `subElements` tag
 
