@@ -443,6 +443,7 @@ The select element is a field into which a user can capture data from the screen
     </help>
 </elSelect>
 ```
+The [`elSelect`](https://github.com/kwantu/platformconfiguration/wiki/elSelect) tab has an entire page of its own dedicated to the description of its intricacies [here](https://github.com/kwantu/platformconfiguration/wiki/elSelect).
 
 ***
 
@@ -472,7 +473,7 @@ The relative PATH in the XML to the element for **uploading files** in the Kwant
 </elUpload>
 ```
 ***
-### 8. Element repeat
+### 10. Element repeat
 The remainder of this page is dedicated to 4. **`elRepeat`**, the XML element tag from immediately above.
 
 | **Repeat definition: `elRepeat`** |
