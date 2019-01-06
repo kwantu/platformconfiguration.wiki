@@ -3,23 +3,29 @@
 The concept of a pick-list in the user interface is configured through the `elSelect` element block type. This page describes the `elSelect` (element type and how it works) in detail. The `elSelect` tab is only one of the 4 possible elements in the `elements` XML tab container. The **6.2) Data references** section of the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) wiki page redirects to the [The data tag](https://github.com/kwantu/platformconfiguration/wiki/elSelect#b3-the-data-tag) sub-heading below.  The **`elSelect`** is an element block type within the `elements` user interface tab. There are only 4 possible element block types in total, ie: ( [`elfield`](https://github.com/kwantu/platformconfiguration/wiki/elField), [`elSelect`](), [`elUpload`](https://github.com/kwantu/platformconfiguration/wiki/elUpload), [`elRepeat`](https://github.com/kwantu/platformconfiguration/wiki/elRepeat) ).  There is a page dedicated to each.
 
 *** 
-# B. The schema Context
-The following is a screenshot of the `elSelect` XML schema definition as viewed from the Oxygen XML editor.
+# B. The structure of the elSelect element
+<br>
+The following is a screenshot of the `elSelect` XML schema definition as viewed from the Oxygen XML editor provides an overview of the elSelect element that is defined by and elSelect tag and the element blocks.
 
 | The elSelect tag: |
 | :---------------- |
 |![](https://github.com/kwantu/platformconfiguration/blob/master/elSelecttag.png)|
 
-## B1. Attributes of `elSelect`
-The `elSelect` tab only has the single attribute of: `id`, which identifies it uniquely in the data object configuration file.
+## B1. id Attribute
+The `id` attribute identifies it uniquely in the data object configuration file.<br>
 
-The `elSelect` accommodates a component that selects a `code` and a `label` (as well as other tags) from a taxonomy. The data model created is a multi-valued property. In the `elSelect` example below, the data model which is created is:
+Furthermore, the id attribute defines the field name with the same name in the data model. Therefore make sure that the id attribute value have no characters that are not allowed in a json tag.<br>
+Ine the case of the elSelect the field in the data model for the elSelect element also has two child elements:
+1. **code ** which holds the code from the lookup taxonomy or search
+2. **label ** which holds the user visible label from the taxonomy or search. 
 
-```XML
-<testCombo>
-  <code></code>
-  <label></label>
-</testCombo>
+In the `elSelect` example below, the id value was "testCombo" data model which is created automatically is:
+
+```javascript
+{ "testCombo":
+  "code": ""
+  "label": ""
+}
 ```
 
 The `testCombo` tag is extracted from the `id` of the `elSelect`, whilst the `code` sub-tag comes from the first `assignSubElement` `id`; and the `label` comes from the second `assignSubElement` `id`. The values populated may be selected from a list displayed in a `dropdown`. This list is populated from a `taxonomy`.
