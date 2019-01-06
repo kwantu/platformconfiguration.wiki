@@ -10,7 +10,7 @@ The following is a screenshot of the `elSelect` XML schema definition as viewed 
 | :---------------- |
 |![](https://github.com/kwantu/platformconfiguration/blob/master/elSelecttag.png)|
 
-## B1. attributes of `elSelect`
+## B1. Attributes of `elSelect`
 The `elSelect` tab only has the single attribute of: `id`, which identifies it uniquely in the data object configuration file.
 
 The `elSelect` provides for a component that selects a code and a label (as well as other elements) from a taxonomy. The data model created is a multi-valued property. In the `elSelect` example below, the data model which is created is:
