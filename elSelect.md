@@ -50,7 +50,7 @@ The `data` tag contains the links to the lookup taxonomy or search that will be 
     </subElements>
 </data>
 ```
-The **`data`** tag consists of the following tags:
+The **`data`** tag consists of the following tags:<br>
 **1. taxonomy** which specifies where the data if taken from. It contains a reference to the taxonomyId in the application configuration file.
 (**Note:** The **`taxonomy`** tag is an indirect link to a taxonomy in the taxonomy database or a search from the local database. It finds the taxonomy file in the following way: 
    1. **first** find the entry for the taxonomy or search in the the **__app config file's `"taxonomies" [...]` array__**, which looks like the following code snippet from the [Application configuration file](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file) and
