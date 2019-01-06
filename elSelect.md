@@ -23,8 +23,10 @@ In the `elSelect` example below, the id value was "testCombo" data model which i
 
 ```javascript
 { "testCombo":
+  {
   "code": ""
   "label": ""
+   }
 }
 ```
 
