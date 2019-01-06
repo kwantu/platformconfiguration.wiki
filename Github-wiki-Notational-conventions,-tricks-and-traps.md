@@ -12,7 +12,7 @@ Notational conventions are important to agree upon among the authors and maintai
 
 | Kind of text | Format | Description of reason |
 |-------------:|:------:|:----------------------|
-| camelCase | `camelCase` | This is the way text that can be found in a configuration file must appear. That includes  when it appears inside the cell of a table or a regular paragraph. This highlights the fact that it is a piece of code and not a natural language word that has been misspelled or incorrectly quoted or explained. |
+| camelCase | `camelCase` | This is the way "reserved words" that can be found in a configuration file must appear. That includes when it appears inside the cell of a table or a regular paragraph. This highlights the fact that it refers to a piece of code and not a natural language word that has been misspelled or incorrectly quoted or explained. |
 | Concept | "_A conceptual thing_" | This allows the reader to easily distinguish a concept made up of several words as a single idea.|
 | Bold | **Something important** | The bolding of certain important text helps to orientate a user in a sea of text by anchoring their focus on the central most important word or phrase and allows them to locate that bit of text easily when they re-read it, perhaps after returning from a hyperlink.|
 
