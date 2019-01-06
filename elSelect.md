@@ -53,7 +53,7 @@ The most important thing inside the `elSelect` tag is the `data` tab, which cont
 The **`data`** tag consists of the following tags:
 * (**Note:** The **`taxonomy`** tag is not the definition of a taxonomy, but rather an indirect link to a taxonomy in the taxonomy database. It is an indirect pointer to the taxonomy. It is indirect because it goes:
    * **first** via the **__app config file's `"taxonomies" [...]` array__**, which looks like the following code snippet from the [Application configuration file](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file) and
-   * **second**, it uses the UUID found there as the key to retrieve the the actual taxonomy from the taxonomy database:
+   * **second**, it uses the `uuid` found there as the key to retrieve the the actual taxonomy from the taxonomy database:
 ```XML
 "taxonomies": [
 	{
