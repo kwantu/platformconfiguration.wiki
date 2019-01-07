@@ -24,7 +24,7 @@ In the `elSelect` example below, the id value was "provinceOnly" data model whic
 ```javascript
 { "provinceOnly":
   {
-  "code": "EC"
+  "code": "ec"
   "label": "Eastern Cape"
    }
 }
@@ -67,68 +67,27 @@ The **`data`** tag consists of the following tags:<br>
 	},
         ...
 ```
-**2. subElements** tag which contains the mapping instructions to which selected items' data are saved in the data model in the code and label tags.
-
-
-**The following two vital things need to be understood about the `data` tag:**
-1. The `.elSelect.data.taxonomy.id` attribute value must be exactly same value as that of the `taxonomies.global.id` attribute value, which in this example is `"provinceOnly"`. What the platform does at run-time is to look-up the matching array element `id` and retrieve the `"uuid": ` value. It is the `uuid` value that points to the required taxonomy in the taxonomies database. Refer to [Create an app](https://github.com/kwantu/platformconfiguration/wiki/Create-an-app). Don't be fooled by the fact that the `id` and the `uuid` are the same value in the example, because they may be different in other instances, when a lower level taxonomy overrides the generic top level taxonomy. They are simply the same here for convenience sake.
-2. At run-time, when the taxonomy is retrieved and presented to the user in the user interface as a pick list, two values will be returned from the pick-list by the act of selecting an item from within the pick-list and that is where the **`subElements`** tag comes into play, providing a mapping return mechanism for the data from the pick list to the data object.
-
-### B3.1 The `taxonomy` tag
-
-The `taxonomy` tag contains the following attributes of which only the `id` is not deprecated.
-* The **`id`** attribute identifies which taxonomy entry in the app config file identifies the `uuid` of the  required taxonomy.
-* The **'ref'**      deprecated attribute
-* The **'name'**     deprecated attribute
-* The **'baseExpr'** deprecated attribute
 
 The following tabs are contained in the `taxonomy` tab:
 * The **`codePath`** tab specifies the xQuery codePath that will retrieve the picked item code that will be returned from the UI pick-list.
 * The **`labelPath`** tab  The label path is a natural language receptacle for the natural language label that the pick-list returns when the user selects an item from it.
 
+**2. subElements** tag which contains the mapping instructions to which selected items' data are saved in the data model in the code and label tags. These are contained in the following pair of `assignSubElement` tags, each of them with an `id`, a `dataType` and `sourcePath` attribute. Note that the `assignSubElement` tag is responsible for creating the child fields in the elSelect element. By convention there are two child fields that are created: A `code` and a `label` field.<br>
 
-### B3.2 The `subElements` tag
+Each `assignSubElement` has three attributes that manages the process:
+1. **`id`** tag behaves in the same manner as the element id attribute, and defines the field name. By convention the platform currently support two sub-fields, one for the code and one for the label.
+2. **`dataType`** which is the data type of the sub-field that is created. See **Table of data type attribute values:** on the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) page.
+3. **`sourcePath`** points to the `codePath` or `labelPath` child tags in the `taxonomy` tag described above. Therefore the values may only be valid given the `name` attribute defined there. <br>
+Note that this structure will be generalised in future to give full control over the creation of child elements and making taxonomies more generic.
 
-The tab contains the following pair of `assignSubElement` tabs, each of them with an `id`, a `dataType` and `sourcePath` attribute: 
-1. **`assignSubElement`**    
-    * When **`id="code"`**, then the `assignSubElement` refers to the code of the item selected in the pick-list.
-    * When **`dataType="string"`** then the data type of the code is a string of characters. See **Table of data type attribute values:** on the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) page.
-    * When **`sourcePath="code"`** Then... <rob> Other possible values for `sourcePath` are: ("", "", ... "") <rob>
-2. **`assignSubElement.id`**   
-    * When `id="label"` , then the `assignSubElement` refers to the natural language text of the item selected in the pick-list.
-    * When `dataType="string"` same as above.
-    * When `sourcePath="label"`  Then... <rob> Other possible values for `sourcePath` are: ("", "", ... "") <rob>
+**3. filters** which is an optional tag used only in dependent taxonomies. A dependent taxonomy is one where the value of the elSelect that may be selected is filtered based on another value provided in either an elSelect element, or a elField element in the same data object. Note that these two cases are dealt with slightly differently.
+
+
+**NOTE: The following two vital things need to be understood about the `data` tag:**
+1. The `.elSelect.data.taxonomy.id` attribute value must be exactly same value as that of the `taxonomies.global.id` attribute value, which in this example is `"provinceOnly"`. What the platform does at run-time is to look-up the matching array element `id` and retrieve the `"uuid": ` value. It is the `uuid` value that points to the required taxonomy in the taxonomies database. Refer to [Create an app](https://github.com/kwantu/platformconfiguration/wiki/Create-an-app). Don't be fooled by the fact that the `id` and the `uuid` are the same value in the example, because they may be different in other instances, when a lower level taxonomy overrides the generic top level taxonomy. They are simply the same here for convenience sake.
+2. At run-time, when the taxonomy is retrieved and presented to the user in the user interface as a pick list, two values will be returned from the pick-list by the act of selecting an item from within the pick-list and that is where the **`subElements`** tag comes into play, providing a mapping return mechanism for the data from the pick list to the data object.
 
 This is the mechanism by which taxonomies are defined in the taxonomy database and referenced in multiple other configuration files. The  `elSelect` element is the only element that contains `data` references. No other element has a `data` XML tag. Data references are indirect pointer-links to data files stored in the taxonomy database.
-
-The taxonomy is referred to in the following XML code.
-
-```XML
-<taxonomy id="UserLookupTaxonomy" ref="UserLookupTaxonomy" name="UserLookupTaxonomy" baseExpr="TaxonomyItems/Item" sortExpr="Name/Int[@xml:lang = 'en']">
-    <codePath name="code">@Code</codePath>
-    <labelPath name="label">Name/Int[@xml:lang = 'en']</labelPath>
-</taxonomy>
-```
-
-| Term          | Description  |
-| ------------- |:-------------|
-| taxonomy id   | Has to be unique across the SDO |
-| ref | Is the reference of the taxonomy file. This is the taxonomy file that points to the application and community profile lists of taxonomies  |
-| baseExpr | is standard and is the filter on the taxonomy file |
-| sortExpr | is standard |
-| codePath | Xpath used to extract the code element from the taxonomy. Note that the value will be stored in the SDO data model with the tag name in the 'name' attribute. 'code' in this case. |
-| labelPath | Xpath used to extract the label element from the taxonomy. Note that the value will be stored in the SDO datamodel with the tag name in the 'name' attribute. 'label' in this case. |
-
-So, an array of all the items is created, and displayed in the selectable list view in the combobox. On selection, the code and label portions will be assigned to the data model (code and label) property.
-
-The `subElements` tag refers to additional data fields in the taxonomy that might be necessary to store in the data model, (other than only the code and the label). The `assignSubElement.id` will be added to the data model, and populated with data from the sourcePath – xPath statement to read a value from the taxonomy. <rob> [Provide reference to context...] 
-
-```XML
-  <subElements>
-    <assignSubElement id="code" dataType="" sourcePath="code"/>
-    <assignSubElement id="label" dataType="" sourcePath="label"/>
-  </subElements>
-```
 
 
 ### B3.3 The `filters` tag
