@@ -1,6 +1,6 @@
 Copied from Kwantu [Google docs](https://docs.google.com/document/d/1_-czXKjBnixFUOksBhn2w7uUXE1D1BERZMMdGQo8OGI/edit?ts=5c19d836#) on 2018-12-19.
 
-Refer to aa google docs spreadsheet of examples [here](https://docs.google.com/spreadsheets/d/1g0r5Di_dJYaf6Jw6UrdJm8aNlQdzMi7oVq7iQCr7XD4/edit?ts=5c331977#gid=0).
+Refer to a google docs spreadsheet of examples [here](https://docs.google.com/spreadsheets/d/1g0r5Di_dJYaf6Jw6UrdJm8aNlQdzMi7oVq7iQCr7XD4/edit?ts=5c331977#gid=0).
 
 
 # Calculations
