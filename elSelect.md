@@ -133,42 +133,32 @@ The user selected item 1 for the Eastern cape in the elSelect element with the i
 
 |#| Taxonomy id | Taxonomy version | Taxonomy UUID | Taxonomy file name in the database |
 |-| ----------- | ---------------- |-------------- |----------------------------------- |
-|1| provinceOnly| 1 |provinceOnly | provinceOnly_1 |
-|2a| districtOnly| 1 | districtOnly | districtOnly_1_provinceOnly_1_ec |
-|2b| districtOnly| 1 | districtOnly | districtOnly_1_provinceOnly_1_nc |
-|2c| districtOnly| 1 | districtOnly | districtOnly_1_provinceOnly_1_wc |
+|1| provinceOnly| 1 |provinceOnlyFile | `provinceOnlyFile_1` |
+|2a| districtOnly| 1 | districtOnlyFile | `districtOnlyFile_1_provinceOnlyFile_1_ec` |
+|2b| districtOnly| 1 | districtOnlyFile | `districtOnlyFile_1_provinceOnlyFile_1_nc` |
+|2c| districtOnly| 1 | districtOnlyFile | `districtOnlyFile_1_provinceOnlyFile_1_wc` |
+
+To understand the example above, consider that `provinceOnly_1` is the actual top-level taxonomy file in the taxonomies database. This file contains a list of all provinces in a country. The `provinceOnly` level consists only of one single file. <br>
+For the second level (dependent or filtered) taxonomy, the file is broken up into as many files as there are values on which needs to be filtered. In our example our provinceOnly taxonomy had three provinces. Therefore there will be three files for the dependent taxonomy. The dependent taxonomy file name is constructed with the following elements:
+1. `districtOnlyFile` which is the uuid of the of the districtOnly taxonomy in the application config file.
+2. `_1` which is the version of the of the districtOnly taxonomy in the application config file joined with an `_`.
+3. `provinceOnlyFile` which is the uuid of the of the provinceOnly taxonomy in the application config file joined with an `_`.
+4. `_1` which is the version of the of the provinceOnly taxonomy in the application config file joined with an `_`.
+5. `ec` which is the value specified in the `filter` tag of the secondary taxonomy. In our example this is the 'province.code' field value.
+Consequently, the platform will render the list of items in the `districtOnlyFile_1_provinceOnlyFile_1_ec` taxonomy file, when the user has selected the value of Eastern Cape in the province element. If the user selected Northern Cape then the platform will render the list of items from a different taxonomy file, i.e. `districtOnlyFile_1_provinceOnlyFile_1_nc`
 
 
+**NOTE: The following two vital things need to be understood about the `data` tag:**
+1. The `.elSelect.data.taxonomy.id` attribute value must be exactly same value as that of the `taxonomies.global.id` attribute value, which in this example is `"provinceOnly"`. What the platform does at run-time is to look-up the matching array element `id` and retrieve the `"uuid": ` value. It is the `uuid` value that points to the required taxonomy in the taxonomies database. Refer to [Create an app](https://github.com/kwantu/platformconfiguration/wiki/Create-an-app). Don't be fooled by the fact that the `id` and the `uuid` are the same value in the example, because they may be different in other instances, when a lower level taxonomy overrides the generic top level taxonomy. They are simply the same here for convenience sake.
+2. At run-time, when the taxonomy is retrieved and presented to the user in the user interface as a pick list, two values will be returned from the pick-list by the act of selecting an item from within the pick-list and that is where the **`subElements`** tag comes into play, providing a mapping return mechanism for the data from the pick list to the data object.
+
+This is the mechanism by which taxonomies are defined in the taxonomy database and referenced in multiple other configuration files. The  `elSelect` element is the only element that contains `data` references. No other element has a `data` XML tag. Data references are indirect pointer-links to data files stored in the taxonomy database.
 
 
-
-A simple example of how this mechanism works related to location is as follows:
-Imagine a file called `districtOnly`. `TA` is a top-level taxonomy file. This file contains a list of all provinces in a country. The format of the file is like the following table:
+## B4. The `validations` tag
 
 
-
-
-The `TA` level consists only of one single file. The file is named `TA_1`. The `TA` is it` name and the `1` is its version number.  The `TA`` level has a subordinate-level called `TB`. The data of level `TB` is however partitioned into multiple files: (one file per data entry in the `TA` level file). The first taxonomy in the `data` section tab points to the `TA` level file. The user interface pick-list is filled with the data from the file `TA_1` from the taxonomy database and presented to the user to make a choice. When the user selects an item, let's say: [line 1, 'ec', `Eastern Cape`], then the `code` and the `label` are returned to the platform UI and it proceeds to the related taxonomy identified in the `filter` tab of the related taxonomy reference of the current data object configuration file. (There is one taxonomy entry per data section in the configuration file.) 
-
-The file name in the next level down in the hierarchy contains:
-* the (level name and version number) separated by `_` of the next level down in the hierarchy followed by`_`; and
-* the (level name and version number and code) separated by `_` of the preceding level in the hierarchy;
-
-resulting in a file name looking something like this: **`TB_1_TA_1_ec`** containing all the locations within the `ec`, effectively **filtering out** all possibilities other than the children of the `ec` item, proceeding only with the `ec` child items.  This linking from (parent level to child level) can theoretically continue an infinite number of levels downwards, but practically, the average human attention is limited to about (7 +- 1) levels. Thus we can understand the required arrangement of the data.
-
-
-This section discusses the `filter` tab and how a taxonomy in a subordinate level is linked to its parent for navigation purposes in the data object configuration file. The tabs and attributes in the `filter` tab are as follows:
-* **`filterElement`**
-* **`filterValue.operator`**
-* **`element.dataType`** The dataType can be any one of the [platform data types](). <rob>
-* **`element.id`**
-* **`indicatorSet.indicatorId`**
-* **`indicatorSet.setId`**
-* **`indicatorSet.Scope`**
-* **`indicatorSet.dataType`** The dataType can be any one of the [platform data types](). <rob>
-* **`indicatorSet.subElement.elementId`**
-* **`indicatorSet.subElement.subElementId`**
-
+## B5. The `help` tag
 
 ***
 
@@ -214,8 +204,3 @@ This section discusses the `filter` tab and how a taxonomy in a subordinate leve
 
 
 
-**NOTE: The following two vital things need to be understood about the `data` tag:**
-1. The `.elSelect.data.taxonomy.id` attribute value must be exactly same value as that of the `taxonomies.global.id` attribute value, which in this example is `"provinceOnly"`. What the platform does at run-time is to look-up the matching array element `id` and retrieve the `"uuid": ` value. It is the `uuid` value that points to the required taxonomy in the taxonomies database. Refer to [Create an app](https://github.com/kwantu/platformconfiguration/wiki/Create-an-app). Don't be fooled by the fact that the `id` and the `uuid` are the same value in the example, because they may be different in other instances, when a lower level taxonomy overrides the generic top level taxonomy. They are simply the same here for convenience sake.
-2. At run-time, when the taxonomy is retrieved and presented to the user in the user interface as a pick list, two values will be returned from the pick-list by the act of selecting an item from within the pick-list and that is where the **`subElements`** tag comes into play, providing a mapping return mechanism for the data from the pick list to the data object.
-
-This is the mechanism by which taxonomies are defined in the taxonomy database and referenced in multiple other configuration files. The  `elSelect` element is the only element that contains `data` references. No other element has a `data` XML tag. Data references are indirect pointer-links to data files stored in the taxonomy database.
