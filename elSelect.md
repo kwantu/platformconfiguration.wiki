@@ -1,3 +1,7 @@
+This page was originally the [**8. Element select**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#8-element-select) part of the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) page and was moved here on 2018-01-07 because that page had become too unwieldy.
+
+***
+
 # A. Introduction
 
 The concept of a pick-list in the user interface is configured through the `elSelect` element type. This page describes the `elSelect` (element type and how it works) in detail. The `elSelect` tab is one of the 4 possible element types in the `elements` XML tab container.   The **`elSelect`** is an element type within the `elements` user interface tab. The possible element types are: ( [`elfield`](https://github.com/kwantu/platformconfiguration/wiki/elField), [`elSelect`](), [`elUpload`](https://github.com/kwantu/platformconfiguration/wiki/elUpload), [`elRepeat`](https://github.com/kwantu/platformconfiguration/wiki/elRepeat) ).  There is a page dedicated to each.
@@ -10,6 +14,32 @@ The following is a screenshot of the `elSelect` XML schema definition as viewed 
 | The elSelect tag: |
 | :---------------- |
 |![](https://github.com/kwantu/platformconfiguration/blob/master/elSelecttag.png)|
+
+The structure of this element is demonstrated in the following example:
+
+**The XML tag structure of the element `elSelect`** - **Example code**
+```XML
+<elSelect id="levelOfInfluenceDetails">
+    <displays>
+        <display show="true" mode="edit" widget="combobox">
+            ...
+        </display>
+        <display show="true" mode="readonly" widget="label">
+            ...
+        </display>
+    </displays>
+    <data>
+        ...
+    </data>
+    <fieldData dataType="string"/>
+    <validations>
+        ...
+    </validations>
+    <help show="true">
+        ...
+    </help>
+</elSelect>
+```
 
 ## B1. id Attribute
 The `id` attribute identifies it uniquely in the data object configuration file.<br>
