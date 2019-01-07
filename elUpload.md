@@ -2,7 +2,7 @@ This page is referenced from  the [**9. Element upload**](https://github.com/kwa
 
 ***
 
-### 9. Element upload
+# Element upload
 The relative PATH in the XML to the element for **uploading files** in the Kwantu platform data object configuration file is:  `.elements.elUpload`. This element consists of the XML tags which are referenced above:
 * `displays` refer to **6.1) User interface displays** above; and
 * `fieldData` refer to **6.3) Field level meta data** above.
