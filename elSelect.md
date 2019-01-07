@@ -132,11 +132,12 @@ The `subElements` tag refers to additional data fields in the taxonomy that migh
 
 
 ### B3.3 The `filters` tag
-The `filters` tag is the configuration mechanism for defining a hierarchy of pickable items which the user drills into every time an item is selected from a pick-list.  The hierarchy is implemented as a cascade of related data files.  The data files are related to each other by way of PATH like structure in their file names. This works similar to the path in a file system, but in stead of a slash separating (directory or folder) names, there are underscores instead and the PATH is always absolute in the filename.  
+The `filters` tag is the 'taxonomy linking mechanism' for defining a hierarchy of pickable items which the user drills into every time an item is selected from a pick-list from a level or sub level in that hierarchy.  The hierarchy is implemented as a cascade of related data files.  The data files are related to each other by way of PATH like structure in their file names. This works similar to the path in a file system, but in stead of a slash separating (directory or folder) names, there are underscores instead and the PATH is always absolute in the filename.  
 
-**Example hierarchy taxonomy**
+**Example hierarchy taxonomy:** <br>
 A simple example of how this mechanism works related to location is as follows:
 Imagine a file called `TA`. `TA` is a top-level taxonomy file. This file contains a list of all provinces in a country. The format of the file is like the following table:
+
 |#| code | label                |
 |-| ---- | -------------------- |
 |1| ec   | Eastern Cape         |
