@@ -1,6 +1,6 @@
 # A. Introduction
 
-The concept of a pick-list in the user interface is configured through the `elSelect` element type. This page describes the `elSelect` (element type and how it works) in detail. The `elSelect` tab is one of the 4 possible element types in the `elements` XML tab container.   The **`elSelect`** is an element block type within the `elements` user interface tab. There are only 4 possible element block types in total, ie: ( [`elfield`](https://github.com/kwantu/platformconfiguration/wiki/elField), [`elSelect`](), [`elUpload`](https://github.com/kwantu/platformconfiguration/wiki/elUpload), [`elRepeat`](https://github.com/kwantu/platformconfiguration/wiki/elRepeat) ).  There is a page dedicated to each.
+The concept of a pick-list in the user interface is configured through the `elSelect` element type. This page describes the `elSelect` (element type and how it works) in detail. The `elSelect` tab is one of the 4 possible element types in the `elements` XML tab container.   The **`elSelect`** is an element type within the `elements` user interface tab. The possible element types are: ( [`elfield`](https://github.com/kwantu/platformconfiguration/wiki/elField), [`elSelect`](), [`elUpload`](https://github.com/kwantu/platformconfiguration/wiki/elUpload), [`elRepeat`](https://github.com/kwantu/platformconfiguration/wiki/elRepeat) ).  There is a page dedicated to each.
 
 *** 
 # B. The structure of the elSelect element
@@ -99,7 +99,7 @@ The tab contains the following pair of `assignSubElement` tabs, each of them wit
     * When `dataType="string"` same as above.
     * When `sourcePath="label"`  Then... <rob> Other possible values for `sourcePath` are: ("", "", ... "") <rob>
 
-This is the mechanism by which they are defined in one place and reused in multiple other configurations. The  `elSelect` element is the only element that contains `data` references. No other element has a `data` XML tag. Data references are indirect pointer-links to data files stored in the taxonomy database.
+This is the mechanism by which taxonomies are defined in the taxonomy database and referenced in multiple other configuration files. The  `elSelect` element is the only element that contains `data` references. No other element has a `data` XML tag. Data references are indirect pointer-links to data files stored in the taxonomy database.
 
 The taxonomy is referred to in the following XML code.
 
@@ -130,6 +130,51 @@ The `subElements` tag refers to additional data fields in the taxonomy that migh
   </subElements>
 ```
 
+
+### B3.3 The `filters` tag
+The `filters` tag is the configuration mechanism for defining a hierarchy of pickable items which the user drills into every time an item is selected from a pick-list.  The hierarchy is implemented as a cascade of related data files.  The data files are related to each other by way of PATH like structure in their file names. This works similar to the path in a file system, but in stead of a slash separating (directory or folder) names, there are underscores instead and the PATH is always absolute in the filename.  
+
+**Example hierarchy taxonomy**
+A simple example of how this mechanism works related to location is as follows:
+Imagine a file called `TA`. `TA` is a top-level taxonomy file. This file contains a list of all provinces in a country. The format of the file is like the following table:
+|#| code | label                |
+|-| ---- | -------------------- |
+|1| ec   | Eastern Cape         |
+|2| nc   | Northern Cape        |
+|3| wc   | Western Cape         |
+
+
+The `TA` level consists only of one single file. The file is named `TA_1`. The `TA` is it` name and the `1` is its version number.  The `TA`` level has a subordinate-level called `TB`. The data of level  `TB` is however partitioned into multiple files: (one file per data entry in the `TA` level file). The first taxonomy in the `data` section tab points to the `TA` level file. The user interface pick-list is filled with the data from the file `TA_1` from the taxonomy database and presented to the user to make a choice. When the user selects an item, let's say: [line 1, 'ec', `Eastern Cape`], then the `code` and the `label` are returned to the platform UI and it proceeds to the related taxonomy identified in the `filter` tab of the related taxonomy reference of the current data object configuration file. (There is one taxonomy entry per data section in the configuration file.) This
+
+
+An actual example of the `data` section with a `filter` tab in it.
+```XML
+<data>
+    <taxonomy id="CAREUnitTypes" ref="CAREUnitTypes" name="CAREUnitTypes" baseExpr="TaxonomyItems/Item" sortExpr="Name/Int[@xml:lang = 'en']">
+        <codePath name="code">@Code</codePath>
+        <labelPath name="label">Name/Int[@xml:lang = 'en']</labelPath>
+            <filter>
+                <filterElement>sector</filterElement>
+                <filterValue operator="equal">
+                <!--<value></value>-->
+                    <element dataType="string" id="">
+                        <indicatorSet indicatorId="" setId="" Scope="currentUUID" dataType="string">
+                            <subElement elementId="sector" subElementId="code"/>
+                        </indicatorSet>
+                    </element>
+                </filterValue>
+            </filter>
+    </taxonomy>
+<subElements>
+    <assignSubElement id="code" dataType="string" sourcePath="code"/>
+    <assignSubElement id="label" dataType="string" sourcePath="label"/>
+</subElements>
+</data>
+```
+
+***
+
+**Example elSelect XML code snippet:**
 ```XML
 <elSelect id="testCombo">
   <displays>
