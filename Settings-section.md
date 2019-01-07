@@ -1,4 +1,4 @@
-This page was originally part of the [Data object component]() page and was moved here on 2018-01-07 because that page had become too unwieldy.
+This page was originally the **2. Settings section** part of the [Data object component]() page and was moved here on 2018-01-07 because that page had become too unwieldy.
 
 
 ***
