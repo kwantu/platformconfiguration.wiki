@@ -98,9 +98,10 @@ The tab contains the following pair of `assignSubElement` tabs, each of them wit
     * When `id="label"` , then the `assignSubElement` refers to the natural language text of the item selected in the pick-list.
     * When `dataType="string"` same as above.
     * When `sourcePath="label"`  Then... <rob> Other possible values for `sourcePath` are: ("", "", ... "") <rob>
-This is the mechanism by which they are defined in one place and reused in multiple other configurations. The  `elField` element is the only element that contains "**Data references**" and this paragraph `elField`. No other element has a `data` references "element block". Data references are indirect pointer-links to data in stored in the database.
 
-The taxonomy is referred to in the following XML format.
+This is the mechanism by which they are defined in one place and reused in multiple other configurations. The  `elSelect` element is the only element that contains `data` references. No other element has a `data` XML tag. Data references are indirect pointer-links to data files stored in the taxonomy database.
+
+The taxonomy is referred to in the following XML code.
 
 ```XML
 <taxonomy id="UserLookupTaxonomy" ref="UserLookupTaxonomy" name="UserLookupTaxonomy" baseExpr="TaxonomyItems/Item" sortExpr="Name/Int[@xml:lang = 'en']">
