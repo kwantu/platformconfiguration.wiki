@@ -40,7 +40,8 @@ The ability to specify a repeating column as part of tabular app user interface 
 |:---------------------------------- |
 |![](https://github.com/kwantu/platformconfiguration/blob/master/repeatColumn.png)
 
-## 10.2) **The repeat column section** defines each column in the grid individually, ordered by the sequence attribute. Optionally, the width of the column can be specified as a percentage. Within the "column", there are three basic tags, each of which acts as a container for yet other elements.
+## 10.2) The repeat column section
+The repeat column section defines each column in the grid individually, ordered by the sequence attribute. Optionally, the width of the column can be specified as a percentage. Within the "column", there are three basic tags, each of which acts as a container for yet other elements.
 
 | Tag        | Attributes / Sub-elements           | Function  | Notes  |
 | :------------- |:-------------| :-----|:-----|
