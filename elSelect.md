@@ -1,6 +1,6 @@
 # A. Introduction
 
-The concept of a pick-list in the user interface is configured through the `elSelect` element type. This page describes the `elSelect` (element type and how it works) in detail. The `elSelect` tab is only one of the 4 possible elements in the `elements` XML tab container.   The **`elSelect`** is an element block type within the `elements` user interface tab. There are only 4 possible element block types in total, ie: ( [`elfield`](https://github.com/kwantu/platformconfiguration/wiki/elField), [`elSelect`](), [`elUpload`](https://github.com/kwantu/platformconfiguration/wiki/elUpload), [`elRepeat`](https://github.com/kwantu/platformconfiguration/wiki/elRepeat) ).  There is a page dedicated to each.
+The concept of a pick-list in the user interface is configured through the `elSelect` element type. This page describes the `elSelect` (element type and how it works) in detail. The `elSelect` tab is one of the 4 possible elements in the `elements` XML tab container.   The **`elSelect`** is an element block type within the `elements` user interface tab. There are only 4 possible element block types in total, ie: ( [`elfield`](https://github.com/kwantu/platformconfiguration/wiki/elField), [`elSelect`](), [`elUpload`](https://github.com/kwantu/platformconfiguration/wiki/elUpload), [`elRepeat`](https://github.com/kwantu/platformconfiguration/wiki/elRepeat) ).  There is a page dedicated to each.
 
 *** 
 # B. The structure of the elSelect element
