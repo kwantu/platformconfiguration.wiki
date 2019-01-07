@@ -1,4 +1,4 @@
-This page is referenced from  the [**7. Element field6. Element building blocks**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#7-element-field) part of the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) page and was cross referenced here on 2018-01-07 with other sub pages that have been created because that page had become too unwieldy.
+This page is referenced from  the [**7. Element field**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#7-element-field) part of the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) page and was cross referenced here on 2018-01-07 with other sub pages that have been created because that page had become too unwieldy.
 
 
 ***
