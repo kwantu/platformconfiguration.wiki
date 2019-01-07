@@ -90,34 +90,9 @@ Refer to the [**`elField`**](https://github.com/kwantu/platformconfiguration/wik
  
 ### 8. Element select
 
-The select element is a field into which a user can capture data from the screen, and is linked to a pick-list which can get data from either one of: (a "**taxonomy**"; or a "**search**" of a data object as defined in a search configuration file). The structure of this element is demonstrated in the following example:
-
-**The XML tag structure of the element `elSelect`** - **Example code 5b:**
-```XML
-<elSelect id="levelOfInfluenceDetails">
-    <displays>
-        <display show="true" mode="edit" widget="combobox">
-            ...
-        </display>
-        <display show="true" mode="readonly" widget="label">
-            ...
-        </display>
-    </displays>
-    <data>
-        ...
-    </data>
-    <fieldData dataType="string"/>
-    <validations>
-        ...
-    </validations>
-    <help show="true">
-        ...
-    </help>
-</elSelect>
-```
-The [`elSelect`](https://github.com/kwantu/platformconfiguration/wiki/elSelect) tab has an entire page of its own dedicated to the description of its intricacies [here](https://github.com/kwantu/platformconfiguration/wiki/elSelect).
+The select element type is a field into which a user can capture data from the screen, and is linked to a pick-list which can get data from either one of: (a "**taxonomy**"; or a "**search**" of a data object as defined in a search configuration file).  This element type is named `elSelect`. <br>
+[This section has its own page here](https://github.com/kwantu/platformconfiguration/wiki/elSelect).
 <Be mindful of broken links if these headings are changed.>
-
 ***
 
 ### 9. Element upload
