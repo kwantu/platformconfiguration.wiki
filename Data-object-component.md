@@ -1,6 +1,6 @@
 This page relates to the detailed description of the [data object configuration file](https://github.com/kwantu/platformconfiguration/wiki/Data-object-configuration-file). <br>
 
- **Note:** In this page, "XML element **tags**" and "XML element tag **attributes**" may be preceded with their (absolute or relative) PATH in order to provide orientation within the file structure. **For example: `.configuration`.`indicator`.`set`.`id`** is relative, becaue it begins with a **`.`** dot.
+ **Note:** In this page, "XML element **tags**" and "XML element tag **attributes**" may be preceded with their (absolute or relative) PATH in order to provide orientation within the file structure. **For example: `.configuration`.`indicator`.`set`.`id`** is relative, because it begins with a **`.`** dot.
 
 ***
 
