@@ -151,8 +151,7 @@ The file name in the next level down in the hierarchy contains:
 * the (level name and version number) separated by `_` of the previous level hierarchy followed by`_`; and
 * the (level name and version number and code) separated by `_` of the next level hierarchy;
 
-resulting in a file name looking something like this: `TA_1_TB_1_ec` containing all the locations within the `ec`.
-This linking from (parent level to child level) can theoretically continue an infinite number of levels downwards, but practically, the average human attention is limited to (7 +- 1) levels.
+resulting in a file name looking something like this: `TA_1_TB_1_ec` containing all the locations within the `ec`, effectively **filtering out** all possibilities other than the children of the `ec` item, proceeding only with the `ec` child items.  This linking from (parent level to child level) can theoretically continue an infinite number of levels downwards, but practically, the average human attention is limited to about (7 +- 1) levels. Thus we can understand the required arrangement of the data.
 
 
 **The following is an actual example of the `data` section with a `filter` tab in it:**
@@ -165,11 +164,11 @@ This linking from (parent level to child level) can theoretically continue an in
                 <filterElement>sector</filterElement>
                 <filterValue operator="equal">
                 <!--<value></value>-->
-                    <element dataType="string" id="">
-                        <indicatorSet indicatorId="" setId="" Scope="currentUUID" dataType="string">
-                            <subElement elementId="sector" subElementId="code"/>
-                        </indicatorSet>
-                    </element>
+                <element dataType="string" id="">
+                    <indicatorSet indicatorId="" setId="" Scope="currentUUID" dataType="string">
+                        <subElement elementId="sector" subElementId="code"/>
+                    </indicatorSet>
+                </element>
                 </filterValue>
             </filter>
     </taxonomy>
@@ -179,7 +178,7 @@ This linking from (parent level to child level) can theoretically continue an in
 </subElements>
 </data>
 ```
-The following section discusses the `filter` tab and how a taxonomy in a subordinate level is linked to its parent.
+This section discusses the `filter` tab and how a taxonomy in a subordinate level is linked to its parent for navigation purposes in the data object configuration file.
 
 ***
 
