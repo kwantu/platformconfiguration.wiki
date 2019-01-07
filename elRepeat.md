@@ -3,6 +3,7 @@ It was moved back here from the [**10. Element repeat**](https://github.com/kwan
 ***
 
 # 10. Element repeat
+The **`elRepeat`** is the way the platform implements a user interface grid.
 The XML element tag is illustrated in the following screenshot.
 
 | **Repeat definition: `elRepeat`**                                             |
