@@ -148,10 +148,10 @@ Imagine a file called `TA`. `TA` is a top-level taxonomy file. This file contain
 The `TA` level consists only of one single file. The file is named `TA_1`. The `TA` is it` name and the `1` is its version number.  The `TA`` level has a subordinate-level called `TB`. The data of level `TB` is however partitioned into multiple files: (one file per data entry in the `TA` level file). The first taxonomy in the `data` section tab points to the `TA` level file. The user interface pick-list is filled with the data from the file `TA_1` from the taxonomy database and presented to the user to make a choice. When the user selects an item, let's say: [line 1, 'ec', `Eastern Cape`], then the `code` and the `label` are returned to the platform UI and it proceeds to the related taxonomy identified in the `filter` tab of the related taxonomy reference of the current data object configuration file. (There is one taxonomy entry per data section in the configuration file.) 
 
 The file name in the next level down in the hierarchy contains:
-* the (level name and version number) separated by `_` of the previous level hierarchy followed by`_`; and
-* the (level name and version number and code) separated by `_` of the next level hierarchy;
+* the (level name and version number) separated by `_` of the next level down in the hierarchy followed by`_`; and
+* the (level name and version number and code) separated by `_` of the preceding level in the hierarchy;
 
-resulting in a file name looking something like this: `TA_1_TB_1_ec` containing all the locations within the `ec`, effectively **filtering out** all possibilities other than the children of the `ec` item, proceeding only with the `ec` child items.  This linking from (parent level to child level) can theoretically continue an infinite number of levels downwards, but practically, the average human attention is limited to about (7 +- 1) levels. Thus we can understand the required arrangement of the data.
+resulting in a file name looking something like this: **`TB_1_TA_1_ec`** containing all the locations within the `ec`, effectively **filtering out** all possibilities other than the children of the `ec` item, proceeding only with the `ec` child items.  This linking from (parent level to child level) can theoretically continue an infinite number of levels downwards, but practically, the average human attention is limited to about (7 +- 1) levels. Thus we can understand the required arrangement of the data.
 
 
 **The following is an actual example of the `data` section with a `filter` tab in it:**
@@ -178,7 +178,18 @@ resulting in a file name looking something like this: `TA_1_TB_1_ec` containing 
 </subElements>
 </data>
 ```
-This section discusses the `filter` tab and how a taxonomy in a subordinate level is linked to its parent for navigation purposes in the data object configuration file.
+This section discusses the `filter` tab and how a taxonomy in a subordinate level is linked to its parent for navigation purposes in the data object configuration file. The tabs and attributes in the `filter` tab are as follows:
+* **`filterElement`**
+* **`filterValue.operator`**
+* **`element.dataType`** The dataType can be any one of the [platform data types](). <rob>
+* **`element.id`**
+* **`indicatorSet.indicatorId`**
+* **`indicatorSet.setId`**
+* **`indicatorSet.Scope`**
+* **`indicatorSet.dataType`** The dataType can be any one of the [platform data types](). <rob>
+* **`indicatorSet.subElement.elementId`**
+* **`indicatorSet.subElement.subElementId`**
+
 
 ***
 
