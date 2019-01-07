@@ -58,31 +58,31 @@ This section relates to all the tags under the `component.configuration.indicato
 <Be mindful of broken links if these headings are changed.>
 
 ### 3. uiLayouts section
-* This section relates to the previous **`uiTemplates` section**. 
+This section relates to the previous **`uiTemplates` section**. <br>
 [This section has its own page here](https://github.com/kwantu/platformconfiguration/wiki/uiLayouts-section).
 <Be mindful of broken links if these headings are changed.>
 
 ### 4. Rules section
-The Rules section contains a list of actionable user interface events.
+The Rules section contains a list of actionable user interface events. <br>
 [This section has its own page here](https://github.com/kwantu/platformconfiguration/wiki/Rules-section).
 <Be mindful of broken links if these headings are changed.> 
 
 ### 5. Elements section
-The **User interface elements** section mirrors the MVC (model view controller) concept of other development platforms. 
+The **User interface elements** section mirrors the MVC (model view controller) concept of other development platforms. <br>
 [This section has its own page here](https://github.com/kwantu/platformconfiguration/wiki/Elements-section).
 <Be mindful of broken links if these headings are changed.> 
 
 ***
 
 ### 6. Element building blocks
-Each element from the following list, (`elfield`, `elSelect`, `elUpload` and `elRepeat`), contains (or is made up of) reusable blocks called "element blocks", to coin a phrase.  
+Each element from the following list, (`elfield`, `elSelect`, `elUpload` and `elRepeat`), contains (or is made up of) reusable blocks called "element blocks", to coin a phrase.   <br>
 [This section has its own page here](https://github.com/kwantu/platformconfiguration/wiki/Element-building-blocks).
 <Be mindful of broken links if these headings are changed.>
 
 ***
 
 ### 7. Element field
-The elField is the core element type, where we are dealing with a single value to be stored.
+The elField is the core element type, where we are dealing with a single value to be stored.  <br>
 Refer to the [**`elField`**](https://github.com/kwantu/platformconfiguration/wiki/elField) page.
 <Be mindful of broken links if these headings are changed.>
 
