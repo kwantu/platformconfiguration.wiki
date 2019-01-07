@@ -132,7 +132,7 @@ The `subElements` tag refers to additional data fields in the taxonomy that migh
 
 
 ### B3.3 The `filters` tag
-The `filters` tag is the 'taxonomy linking mechanism' for defining a hierarchy of pickable items which the user drills into every time an item is selected from a pick-list from a level or sub level in that hierarchy.  The hierarchy is implemented as a cascade of related data files.  The data files are related to each other by way of PATH like structure in their file names. This works similar to the path in a file system, but in stead of a slash separating (directory or folder) names, there are underscores instead and the PATH is always absolute in the filename.  
+The `filters` tag is the 'taxonomy linking mechanism' for defining a hierarchy of pickable items which the user drills into. The following is a logical description of its organisation and how it works. Every time an item is selected from a pick-list from a level or sub level in that hierarchy, the user is presented with a pick-list only containing data related to the previously selected item from the previous presentation of the pick-list.  The hierarchy is implemented as a cascade of related data files stored in the taxonomies database.  The data files are related to each other by way of the PATH like structure in their file names. This is similar to the PATH in a file system, but in stead of a slashes separating (directory or folder) names, there are underscores instead; and the PATH is always absolute in the filename. 
 
 **Example hierarchy taxonomy:** <br>
 A simple example of how this mechanism works related to location is as follows:
@@ -145,10 +145,17 @@ Imagine a file called `TA`. `TA` is a top-level taxonomy file. This file contain
 |3| wc   | Western Cape         |
 
 
-The `TA` level consists only of one single file. The file is named `TA_1`. The `TA` is it` name and the `1` is its version number.  The `TA`` level has a subordinate-level called `TB`. The data of level  `TB` is however partitioned into multiple files: (one file per data entry in the `TA` level file). The first taxonomy in the `data` section tab points to the `TA` level file. The user interface pick-list is filled with the data from the file `TA_1` from the taxonomy database and presented to the user to make a choice. When the user selects an item, let's say: [line 1, 'ec', `Eastern Cape`], then the `code` and the `label` are returned to the platform UI and it proceeds to the related taxonomy identified in the `filter` tab of the related taxonomy reference of the current data object configuration file. (There is one taxonomy entry per data section in the configuration file.) This
+The `TA` level consists only of one single file. The file is named `TA_1`. The `TA` is it` name and the `1` is its version number.  The `TA`` level has a subordinate-level called `TB`. The data of level `TB` is however partitioned into multiple files: (one file per data entry in the `TA` level file). The first taxonomy in the `data` section tab points to the `TA` level file. The user interface pick-list is filled with the data from the file `TA_1` from the taxonomy database and presented to the user to make a choice. When the user selects an item, let's say: [line 1, 'ec', `Eastern Cape`], then the `code` and the `label` are returned to the platform UI and it proceeds to the related taxonomy identified in the `filter` tab of the related taxonomy reference of the current data object configuration file. (There is one taxonomy entry per data section in the configuration file.) 
+
+The file name in the next level down in the hierarchy contains:
+* the (level name and version number) separated by `_` of the previous level hierarchy followed by`_`; and
+* the (level name and version number and code) separated by `_` of the next level hierarchy;
+
+resulting in a file name looking something like this: `TA_1_TB_1_ec` containing all the locations within the `ec`.
+This linking from (parent level to child level) can theoretically continue an infinite number of levels downwards, but practically, the average human attention is limited to (7 +- 1) levels.
 
 
-An actual example of the `data` section with a `filter` tab in it.
+**The following is an actual example of the `data` section with a `filter` tab in it:**
 ```XML
 <data>
     <taxonomy id="CAREUnitTypes" ref="CAREUnitTypes" name="CAREUnitTypes" baseExpr="TaxonomyItems/Item" sortExpr="Name/Int[@xml:lang = 'en']">
@@ -172,6 +179,7 @@ An actual example of the `data` section with a `filter` tab in it.
 </subElements>
 </data>
 ```
+The following section discusses the `filter` tab and how a taxonomy in a subordinate level is linked to its parent.
 
 ***
 
