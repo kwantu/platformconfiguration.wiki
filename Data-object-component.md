@@ -155,7 +155,8 @@ Refer to the [**`elRepeat`**](https://github.com/kwantu/platformconfiguration/wi
 
 ***
 
-The following is a  complete example of a data object file:
+### 11. Example data object file
+The following is a complete example of a data object file:
 ```XML
 <entry xmlns="http://www.w3.org/2005/Atom" xmlns:kwantu="http://www.kwantumedia.com/2012/AtomExtension" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2005/Atom http://kwantu9data.kwantu.net:8080/exist/rest/db/kwantu-resource/schemas/indicatorConfigSchema/xml/kwantuSDOConfig.xsd">
     <id>urn:uuid:config_1_LevelofInfluence</id>
