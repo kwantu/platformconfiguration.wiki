@@ -76,14 +76,15 @@ The **User interface elements** section mirrors the MVC (model view controller) 
 
 ### 6. Element building blocks
 Each element from the following list, (`elfield`, `elSelect`, `elUpload` and `elRepeat`), contains (or is made up of) reusable blocks called "element blocks", to coin a phrase.  
-[This section has its own page here](https://github.com/kwantu/platformconfiguration/wiki/Elements-section).
-<Be mindful of broken links if these headings are changed.
+[This section has its own page here](https://github.com/kwantu/platformconfiguration/wiki/Element-building-blocks).
+<Be mindful of broken links if these headings are changed.>
 
 ***
 
 ### 7. Element field
-
+The elField is the core element type, where we are dealing with a single value to be stored.
 Refer to the [**`elField`**](https://github.com/kwantu/platformconfiguration/wiki/elField) page.
+<Be mindful of broken links if these headings are changed.>
 
 ***
  
@@ -115,6 +116,7 @@ The select element is a field into which a user can capture data from the screen
 </elSelect>
 ```
 The [`elSelect`](https://github.com/kwantu/platformconfiguration/wiki/elSelect) tab has an entire page of its own dedicated to the description of its intricacies [here](https://github.com/kwantu/platformconfiguration/wiki/elSelect).
+<Be mindful of broken links if these headings are changed.>
 
 ***
 
@@ -143,60 +145,16 @@ The relative PATH in the XML to the element for **uploading files** in the Kwant
     <fieldData/>
 </elUpload>
 ```
+
 ***
+
 ### 10. Element repeat
-The remainder of this page is dedicated to 4. **`elRepeat`**, the XML element tag from immediately above.
-
-| **Repeat definition: `elRepeat`** |
-|:--------------------------------- |
-|![](https://github.com/kwantu/platformconfiguration/blob/master/elRepeat.png)
-
-The repeat configuration has two core elements:
-1. **The repeat definition section** referenced below called `repeatDef`; and
-1. **The repeat column section** referenced below called `repeatColumn`.
-
-Both of these are expanded as follows:
-
-| **Repeat definition: `repeatDef`** |
-|:---------------------------------- |
-|![](https://github.com/kwantu/platformconfiguration/blob/master/repeatDef.png)|
-
-1.) **The repeat definition section** manages the overall behaviour of the grid, what is allowed etc. the following table shows the list of available XML element tags, their attributes and possible attribute-values and sub-elements, as well as a description of the function that is controlled by it.
-
-| Tag        | Attributes / Sub-elements           | Function  | Notes  |
-| :------------- |:-------------| :-----|:-----|
-| `Addrows` | `userAdd` | This specifies that there will be a user button, and that the user may add a row to the grid clicking the button |Additional values are the minimum and maximum number of rows, If a row may be deleted, and labels for the buttons |
-|  | `autoload`      | The rows are added automatically based on the values provided. These are one of the following: | (i) blank lines, (ii) a taxonomy, (iii) periods (such as quarters between a start and end date), (iv) a reference to another SDO, adding the same lines in another repeat or (v) Provision for a search adding a row for each returned value |
-| `HeaderRow` |  | A header row is displayed | |
-| `DataRows` |  | Data rows are displayed | |
-| `SummaryRow` |  | A summary row is displayed | |
-| `Columns` |  | Columns are displayed | |
-| `Heading` |  | A heading is displayed | |
-| `KeyValue` |  | Pointer to the field in the grid that contains the key values |This is by default a sequence number that is added automatically |
-
-<br> 
-The ability to specify a repeating column as part of tabular app user interface functionality is very valuable. This capability is discussed below as follows:<br>
-
-| **Repeat details: `repeatColumn`** |
-|:---------------------------------- |
-|![](https://github.com/kwantu/platformconfiguration/blob/master/repeatColumn.png)
-
-2.) **The repeat column section** defines each column in the grid individually, ordered by the sequence attribute. Optionally, the width of the column can be specified as a percentage. Within the "column", there are three basic tags, each of which acts as a container for yet other elements.
-
-| Tag        | Attributes / Sub-elements           | Function  | Notes  |
-| :------------- |:-------------| :-----|:-----|
-| `repeatHeader` | `LabelsFromData` | Yes/No |If Yes, then the header row is populated with the label from the elements in the data row definition. |
-|  | `Span`      | Default 1 | Ability to group columns together for specific columns |
-| | `Label` | Specify a single label for the column directly as a label with natural language text | |
-| | `elField` | Specify a field to capture data in the header row | |
-| `repeatData` | Span | Default 1 | Ability to group columns together for specific columns|
-| | One of: (`elField`,`elSelect`,`elupload`,`elRepeat`) | The elements to show in the data grid cell | |
-| `repeatSummary` | `elField` | Specify a field to capture  / show data in the summary row | This will usually be calculated data|
- 
-
-[More on Data object elements...](https://github.com/kwantu/platformconfiguration/wiki/Data-object-elements) <br>
+The `elRepeat` is the way the platform implements a user interface grid.
+Refer to the [**`elRepeat`**](https://github.com/kwantu/platformconfiguration/wiki/elRepeat) page.
+<Be mindful of broken links if these headings are changed.>
 
 ***
+
 The following is a  complete example of a data object file:
 ```XML
 <entry xmlns="http://www.w3.org/2005/Atom" xmlns:kwantu="http://www.kwantumedia.com/2012/AtomExtension" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2005/Atom http://kwantu9data.kwantu.net:8080/exist/rest/db/kwantu-resource/schemas/indicatorConfigSchema/xml/kwantuSDOConfig.xsd">
