@@ -121,35 +121,14 @@ The [`elSelect`](https://github.com/kwantu/platformconfiguration/wiki/elSelect) 
 ***
 
 ### 9. Element upload
-The relative PATH in the XML to the element for **uploading files** in the Kwantu platform data object configuration file is:  `.elements.elUpload`. This element consists of the XML tags which are referenced above:
-* `displays` refer to **6.1) User interface displays** above; and
-* `fieldData` refer to **6.3) Field level meta data** above.
-
-**Elements `elUpload`** - **Example code 6c:**
-```XML 
-<elUpload id="uploadDocs">
-    <displays>
-        <display show="true" mode="edit" widget="camera">
-            <label show="false">
-                <i18n xml:lang="en">Capture photo</i18n>
-            </label>
-            <style width="90%"/>
-        </display>
-        <display show="true" mode="readonly" widget="preview">
-            <label show="false">
-                <i18n xml:lang="en">Preview photo</i18n>
-            </label>
-            <style width="90%"/>
-        </display>
-    </displays>
-    <fieldData/>
-</elUpload>
-```
+In order to upload data from the user interface and store it, an element type dedicated to the idea exists and has the XML tag name of `elUpload`. <br>
+Refer to the [**`elUpload`**](https://github.com/kwantu/platformconfiguration/wiki/elUpload) page.
+<Be mindful of broken links if these headings are changed.>
 
 ***
 
 ### 10. Element repeat
-The `elRepeat` is the way the platform implements a user interface grid.
+The `elRepeat` is the way the platform implements a user interface grid. <br>
 Refer to the [**`elRepeat`**](https://github.com/kwantu/platformconfiguration/wiki/elRepeat) page.
 <Be mindful of broken links if these headings are changed.>
 
