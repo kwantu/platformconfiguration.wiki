@@ -161,8 +161,7 @@ This is the mechanism by which taxonomies are defined in the taxonomy database a
 ## B5. The `help` tag
 
 ***
-
-**Example elSelect XML code snippet:**
+# C. Example elSelect XML code snippet
 ```XML
 <elSelect id="testCombo">
   <displays>
