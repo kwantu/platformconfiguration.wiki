@@ -1,4 +1,8 @@
-The elField is the core element type, where we are dealing with a single value to be stored.
+This page is referenced from  the [**7. Element field6. Element building blocks**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#7-element-field) part of the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) page and was cross referenced here on 2018-01-07 with other sub pages that have been created because that page had become too unwieldy.
+
+
+***
+This page describes the implementation of the fundamental concept of a user interface field. The elField is the core element type, where we are dealing with a single value to be stored.
 
 ![](https://github.com/kwantu/platformconfiguration/blob/master/elField%20tag.png)
 
