@@ -1,4 +1,4 @@
-This page was originally the **3. uiLayouts section** part of the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) page and was moved here on 2018-01-07 because that page had become too unwieldy. 
+This page was originally the [**3. uiLayouts section**](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component#3-uilayouts-section) part of the [Data object component](https://github.com/kwantu/platformconfiguration/wiki/Data-object-component) page and was moved here on 2018-01-07 because that page had become too unwieldy. 
 
 
 ***
