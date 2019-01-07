@@ -13,7 +13,7 @@ The `component` XML element tag contains the core definition of the data object.
 | Fig. 1 Screenshot from xmlNotepad |
 | :-------------------------------- |
 |![Screenshot document object configuration tag](https://github.com/kwantu/platformconfiguration/blob/master/Screenshot%20document%20object%20configuration%20element.PNG)| 
-## A. Define the data data object uniquely
+## A. Define the data object uniquely
 The identical "identification id" is specified in the following three places:
 1. .`identification`.`id`="LevelofInfluence" 
 1. .`configuration`.`indicator`.`id`="LevelofInfluence"
