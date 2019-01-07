@@ -81,28 +81,28 @@ In this fieldData tag we can define one or more field level validations to emplo
 ```XML
 <elField id="testBox">
   <displays>
-  <display show="true" mode="edit" widget="textbox">
-    <label show="true">
-    <i18n xml:lang="en">This is Textbox</i18n>
-    <i18n xml:lang="pt">This is Textbox</i18n>
-    </label>
-  </display>
-  <display show="true" mode="readonly" widget="label">
-    <label show="true">
-    <i18n xml:lang="en">This is Textbox</i18n>
-    <i18n xml:lang="pt">This is Textbox</i18n>
-    </label>
-  </display>
+    <display show="true" mode="edit" widget="textbox">
+        <label show="true">
+        <i18n xml:lang="en">This is Textbox</i18n>
+        <i18n xml:lang="pt">This is Textbox</i18n>
+        </label>
+    </display>
+    <display show="true" mode="readonly" widget="label">
+        <label show="true">
+        <i18n xml:lang="en">This is Textbox</i18n>
+        <i18n xml:lang="pt">This is Textbox</i18n>
+        </label>
+    </display>
   </displays>
   <fieldData dataType="string"/>
   <validations>
-  <validation seq="1">
-    <simple type="required" dataType="boolean" value="true"/>
-    <errorMessage>
-    <i18n xml:lang="en">Please select an option</i18n>
-    <i18n xml:lang="pt">Please select an option</i18n>
-    </errorMessage>
-  </validation>
+    <validation seq="1">
+        <simple type="required" dataType="boolean" value="true"/>
+        <errorMessage>
+        <i18n xml:lang="en">Please select an option</i18n>
+        <i18n xml:lang="pt">Please select an option</i18n>
+        </errorMessage>
+    </validation>
   </validations>
 </elField>
 ```
