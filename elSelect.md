@@ -132,7 +132,7 @@ The first level taxonomy for provinces has already been shown in the code above.
 The user selected item 1 for the Eastern cape in the elSelect element with the id 'province'. The table below represents the way in which the two taxonomies are defined in the application config file. Note that the dependent taxonomy is saved in multiple files for the second taxonomy, each representing a filtered list based on a selection from the fist taxonomy.
 
 |#| Taxonomy id | Taxonomy version | Taxonomy UUID | Taxonomy file name in the database |
-|-| ----------- | ---------------- |-------------------- |-------------------- |-------------------- |
+|-| ----------- | ---------------- |-------------- |----------------------------------- |
 |1| provinceOnly| 1 |provinceOnly | provinceOnly_1 |
 |2a| districtOnly| 1 | districtOnly | districtOnly_1_provinceOnly_1_ec |
 |2b| districtOnly| 1 | districtOnly | districtOnly_1_provinceOnly_1_nc |
