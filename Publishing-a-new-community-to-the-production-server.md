@@ -1,0 +1,7 @@
+We recommend that you always create new communities on your staging server.  This enables you to complete adoption of apps and other set up tasks without affecting your users.  Once you are ready to publish your community to your production server, follow these steps:
+
+1. Create mysql entry in "communities" table.
+2. Create entry in "user_roles_map" table for the new community to give access to Kwantu Administrator (user id 38)
+3. Update user_table for user 38 and set buildAccess = 0 (This helps to give correct permissions on the database when user logins first time)
+4. Run /db/kwantu-resource/api/rest/createIndex service by passing parameter    communityId=<NEW_COM_ID>
+5. Run publishCommunity to push configuration to production server.
