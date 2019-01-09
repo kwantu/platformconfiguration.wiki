@@ -14,13 +14,3 @@ for example:
 https://kwantu.me/exist/rest/db/kwantu-resource/api/rest/createIndex?communityId=10000
 ```
 5. Run publishCommunity to push configuration to production server from the staging server containing the initial configuration. [See here for technical details](https://github.com/kwantu/platformconfiguration/wiki/Service-to-publish-configuration-for-a-community-to-the-production-server)
-
-```http
-https://<hostname>/exist/rest/db/kwantu-resource/api/rest/createIndex?communityId=<communityId>
-where:
-<hostname> is the server that existdb is running on for the particular installation: eg. kwantu.me for production
-<communityId> is the uuid of the community to be migrated.
-for example:
-https://kwantu.me/exist/rest/db/kwantu-resource/api/rest/createIndex?communityId=10000
-```
-https://kwantu.support/exist/rest/db/kwantu-resource/api/rest/publishCommunityConfiguration.xq?communityId=051a4973-d2fa-475d-ef66-e80b27c576f0&env=couchp01
