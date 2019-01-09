@@ -13,7 +13,7 @@ where:
 for example:
 https://kwantu.me/exist/rest/db/kwantu-resource/api/rest/createIndex?communityId=10000
 ```
-5. Run publishCommunity to push configuration to production server from the staging server containing the initial configuration.<br>
+5. Run publishCommunity to push configuration to production server from the staging server containing the initial configuration. [See here for technical details](https://github.com/kwantu/platformconfiguration/wiki/Service-to-publish-configuration-for-a-community-to-the-production-server)
 
 ```http
 https://<hostname>/exist/rest/db/kwantu-resource/api/rest/createIndex?communityId=<communityId>
