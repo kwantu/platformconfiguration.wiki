@@ -1,9 +1,10 @@
-## General services to do maintenance tasks
+## Setting up, removing and managing communities
 
 
 | Number | Service | Description |
 |------- |----------------------|--------------------------------------|
 | 1 | [Delete a community](https://github.com/kwantu/platformconfiguration/wiki/existdb-service-delete-a-community) | This service allows the system administrator to specify communities to be deleted, and then deletes all the MySQL records and Couchdb databases related to that community.|
+| 2 | [Migrate a new community to production](https://github.com/kwantu/platformconfiguration/wiki/Publishing-a-new-community-to-the-production-server) | This page specifies the steps needed to migrate a new community to the production server|
 
 ## Workflow API Services to run work flows and manage data registry
 
