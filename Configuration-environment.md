@@ -19,3 +19,5 @@ For Google Chrome we recommend using Restlet and for Firefox Rester.
 # Staging and Production servers
 
 We recommend that you operate separate servers for staging and production environments.  In all cases configuration changes should be made to and tested on the staging environment.  API calls are used to push all or some of a configuration to the production server as part of a configuration release.
+
+[This article](https://github.com/kwantu/platformconfiguration/wiki/Publishing-a-new-community-to-the-production-server) explains how to publish a new community to your production environment.  [This article] explains how to publish configuration changes.
