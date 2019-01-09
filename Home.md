@@ -40,7 +40,7 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 * Shared data
 
 ## Support and maintenance services written in xquery/existdb<br>
-This section deals with all those [xquery/existdb based support and maintenance services](https://github.com/kwantu/platformconfiguration/wiki/xquery-existdb-based-support-and-maintenance-services) used to perform updates on the databases and data. 
+This section deals with all those [xquery/existdb based support and maintenance services](https://github.com/kwantu/platformconfiguration/wiki/Support-and-Maintenance-Services-and-Procedures) used to perform updates on the databases and data. 
 
 
 ## Installation and upgrade
