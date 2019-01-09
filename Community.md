@@ -38,7 +38,7 @@ Each community may include a logo.  This is displayed in the top right corner.  
 ```
 /exist/rest/db/test/uploadImage.html
 ```
-This will prompt you with a page in which you must enter the UIID of your community and attach the file for your logo.  Currently on PNG files are supported.
+This will prompt you with a page in which you must enter the UIID of your community and attach the file for your logo.  Currently only PNG files are supported.
 
 # Adopting Apps
 
