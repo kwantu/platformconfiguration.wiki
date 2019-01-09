@@ -11,7 +11,7 @@ where:
 for example:
 https://kwantu.support/exist/rest/db/kwantu-resource/api/rest/publishCommunityConfiguration.xq?communityId=051a4973-d2fa-475d-ef66-e80b27c576f0&env=couchp01
 ```
-###The following is a list of server codes to be used.
+### The following is a list of server codes to be used.
 
 |Code|Server environment|
 |----|-------|
