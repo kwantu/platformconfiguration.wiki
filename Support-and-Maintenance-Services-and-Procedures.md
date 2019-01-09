@@ -5,6 +5,8 @@
 |------- |----------------------|--------------------------------------|
 | 1 | [Delete a community](https://github.com/kwantu/platformconfiguration/wiki/existdb-service-delete-a-community) | This service allows the system administrator to specify communities to be deleted, and then deletes all the MySQL records and Couchdb databases related to that community.|
 | 2 | [Migrate a new community to production](https://github.com/kwantu/platformconfiguration/wiki/Publishing-a-new-community-to-the-production-server) | This page specifies the steps needed to migrate a new community to the production server|
+| 3 | [Create the indexes for the community on the couchdb server](https://github.com/kwantu/platformconfiguration/wiki/Service-to-create-indexes-for-a-community-in-couchdb)|Creates or deletes indexes for a community or all communities on a server|
+| 4 | [Publish the configuration for a community to a production server from the staging server](https://github.com/kwantu/platformconfiguration/wiki/Service-to-publish-configuration-for-a-community-to-the-production-server)|This is the build process to publish the full configuration for all applications from the staging server to a production server|
 
 ## Workflow API Services to run work flows and manage data registry
 
