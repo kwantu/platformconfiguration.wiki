@@ -18,9 +18,13 @@ https://kwantu.support/exist/rest/db/kwantu-resource/importAPICollection/import.
 ```xml
 <apiImport>
     <authentication username="xxxxxx" password="*******">
-        <apiRequest applicationId="1023" communityId="29000" 
-            dateTime="2018-03-20T19:41:33.435+02:00" validDate="2018-03-20+02:00"
-            processConfigId="profileRegistration" subProcessConfigId="spProfileRegistration">
+        <apiRequest communityId="29000" 
+                    applicationId="1023" 
+                    idUUID="<provide a uuid here for the community if you have one else leave empty>"
+                    dateTime="2018-03-20T19:41:33.435+02:00" 
+                    validDate="2018-03-20+02:00"
+                    processConfigId="profileRegistration" 
+                    subProcessConfigId="spProfileRegistration">
             <sdos>
                 <sdo seq="1" setId="appProfile" title="yyyyy">
                     <appProfile>
