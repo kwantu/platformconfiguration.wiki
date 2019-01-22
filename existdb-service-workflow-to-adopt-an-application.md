@@ -28,15 +28,15 @@ https://kwantu.support/exist/rest/db/kwantu-resource/importAPICollection/import.
             <sdos>
                 <sdo seq="1" setId="Adoption" title="abc aaa">
                     <Adoption>
-                        <applicationID><<uuid of the application profile>></applicationID>
-                        <applicationName><<Name of the application>></applicationName>
+                        <applicationID>{uuid of the application profile}</applicationID>
+                        <applicationName>{Name of the application}</applicationName>
                         <community>
-                            <code><<uuid of the Community>></code>
-                            <label><<name of the community>></label>
+                            <code>{uuid of the Community}</code>
+                            <label>{name of the community}</label>
                         </community>
                         <version>
-                            <code>1</code>
-                            <label>1</label>
+                            <code>{version of the app being adopted}</code>
+                            <label>{version of the app being adopted}</label>
                         </version>
                     </Adoption>
                 </sdo>
@@ -68,3 +68,5 @@ The SDO tag containts the content of the data object that will be used in the wo
 **sdo.Adoption.applicationName** : Name of the application. <br>
 **sdo.Adoption.community.code** : uuid for the community that is adopting. <br>
 **sdo.Adoption.community.label** : namefor the community that is adopting. <br>
+**sdo.Adoption.version.code** : number for the version of the app that is being adopted. <br>
+**sdo.Adoption.version.label** : number for the version of the app that is being adopted. <br>
