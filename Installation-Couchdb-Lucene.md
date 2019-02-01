@@ -16,12 +16,13 @@ There are some guidelines [here](https://smartregister.atlassian.net/wiki/spaces
 2. The folder is /opt/_installation/couchdb-lucene
 3. Copy the file `couchdb-lucene.tar.gz` to the database server where couchdb is running
 4. Extract the contents of `couchdb-lucene.tar.gz` to the /opt/couchdb-lucene
-5. Copy the startup script `start-couchdb-lucene.sh` to /opt
-6. Create the data directory where the index data will be stored: `/usr/local/data/couchdb-lucene`
-7. Update the configuration file in `/opt/couchdb-lucene/conf/couchdb-lucene.ini`
-8. Create an administrator user in couchdb using the rest or fauxton interfaces
 
 ### Specify the configuration details
+1. Copy the startup script `start-couchdb-lucene.sh` to /opt
+2. Create the data directory where the index data will be stored: `/usr/local/data/couchdb-lucene`
+3. Update the configuration file in `/opt/couchdb-lucene/conf/couchdb-lucene.ini`
+4. Create an administrator user in couchdb using the rest or fauxton interfaces
+5. Update the nginx settings so that /local/ redirects requests to the port specified on the database server.
 
 ```ini
 [lucene]
@@ -48,7 +49,6 @@ limit=50
 allowLeadingWildcard=true
 
 # couchdb server mappings
-
 [local]
 url = http://{luceneUser}:{luceneUserPasswd}@197.242.156.57:8003/
 ```
