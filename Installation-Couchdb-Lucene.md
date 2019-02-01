@@ -26,6 +26,8 @@ There are some guidelines [here](https://smartregister.atlassian.net/wiki/spaces
 4. Create an administrator user in couchdb using the rest or fauxton interfaces
 5. Update the nginx settings so that /local/ redirects requests to the port specified on the database server.
 
+`nnn.nnn.nnn.nnn` is the server Ip address that lucene binds to.<br>
+
 ```ini
 [lucene]
 # The output directory for Lucene indexes.
@@ -33,7 +35,7 @@ There are some guidelines [here](https://smartregister.atlassian.net/wiki/spaces
 dir=/usr/local/data/couchdb-lucene/indexes
 
 # The local host name that couchdb-lucene binds to
-host=197.242.156.57
+host=nnn.nnn.nnn.nnn
 
 # The port that couchdb-lucene binds to.
 port=5985
@@ -52,7 +54,7 @@ allowLeadingWildcard=true
 
 # couchdb server mappings
 [local]
-url = http://{luceneUser}:{luceneUserPasswd}@197.242.156.57:8003/
+url = http://{luceneUser}:{luceneUserPasswd}@nnn.nnn.nnn.nnn:8003/
 ```
 
 ### Update the nginx so that it points to the couchdb-lucene instance and port. 
