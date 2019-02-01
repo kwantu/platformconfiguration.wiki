@@ -1,4 +1,11 @@
 
+
+## Couchdb Lucene (Rnewson)
+
+This manages the indexes for the profiles and sub-profiles searches. The installation instructions can be found [here]
+
+
+
 Needs review and updating - https://drive.google.com/drive/search?q=Kwantu%201.8%20Application%20installation%20and%20settings
 
 https://docs.google.com/document/d/1adzuH8hU06hsC86hC8X7nQFOI6kWc2Rk8rWwX-W2AeA/edit#heading=h.hnmmaalmltfi
