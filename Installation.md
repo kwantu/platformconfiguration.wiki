@@ -2,8 +2,8 @@
 
 ## Couchdb installation and configuration
 This manages the installation and configuration of the couchdb database server.<br>
-[The installation instructions can be found here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Couchdb).<br>
-[The configuration instructions can be found here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Couchdb-Configuration).
+* [The installation instructions can be found here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Couchdb).<br>
+* [The configuration instructions can be found here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Couchdb-Configuration).<br>
 ## Couchdb Lucene (Rnewson)
 
 This manages the indexes for the profiles and sub-profiles searches. [The installation instructions can be found here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Couchdb-Lucene).
