@@ -10,6 +10,8 @@ There are some guidelines [here](https://smartregister.atlassian.net/wiki/spaces
 1. Run the command:  mvn install
 1. Run the command: mvn
 1. Enter into the target folder you will find a tar and a zip folder.
+1. Unzip or Untar the folder and put it in `/opt`
+1. Rename the folder couchdb-lucene-<version>-dist.* to couchdb-lucene
 
 ### Install from the kwantu installation environment.
 1. The kwantu environment is on our server kwantu10.kwantu.net.
