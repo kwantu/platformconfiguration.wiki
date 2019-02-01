@@ -2,7 +2,7 @@
 
 ## Couchdb Lucene (Rnewson)
 
-This manages the indexes for the profiles and sub-profiles searches. The installation instructions can be found [here]
+This manages the indexes for the profiles and sub-profiles searches. [The installation instructions can be found here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Couchdb-Lucene).
 
 
 
