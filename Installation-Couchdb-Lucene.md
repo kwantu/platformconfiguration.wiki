@@ -19,5 +19,36 @@ There are some guidelines [here](https://smartregister.atlassian.net/wiki/spaces
 5. Copy the startup script `start-couchdb-lucene.sh` to /opt
 6. Create the data directory where the index data will be stored: `/usr/local/data/couchdb-lucene`
 7. Update the configuration file in `/opt/couchdb-lucene/conf/couchdb-lucene.ini`
+8. Create an administrator user in couchdb using the rest or fauxton interfaces
 
+### Specify the configuration details
 
+```ini
+[lucene]
+# The output directory for Lucene indexes.
+#dir=indexes
+dir=/usr/local/data/couchdb-lucene/indexes
+
+# The local host name that couchdb-lucene binds to
+host=197.242.156.57
+
+# The port that couchdb-lucene binds to.
+port=5985
+
+# Timeout for requests in milliseconds.
+timeout=1200000
+
+# Timeout for changes requests.
+changes_timeout=600000
+
+# Default limit for search results
+limit=50
+
+# Allow leading wildcard?
+allowLeadingWildcard=true
+
+# couchdb server mappings
+
+[local]
+url = http://{luceneUser}:{luceneUserPasswd}@197.242.156.57:8003/
+```
