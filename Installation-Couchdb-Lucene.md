@@ -1,3 +1,5 @@
+[back to installation...](https://github.com/kwantu/platformconfiguration/wiki/Installation)
+
 ## Couchdb-lucene (rnewson)
 
 This is the installation for the rnewson implementation of lucene for Couchdb.<br>
