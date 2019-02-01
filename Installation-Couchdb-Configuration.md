@@ -35,7 +35,8 @@ echo 30 > /proc/sys/net/ipv4/tcp_fin_timeout
 echo 1 > /proc/sys/net/ipv4/tcp_tw_recycle
 echo 1 > /proc/sys/net/ipv4/tcp_tw_reuse
 ```
-then added below in /etc/sysctl.conf
+
+On different distributions this will be in different places. Centos then added below in /etc/sysctl.conf, but in some redhat distributions create a file in `/usr/lib/sysctl.d` called `kwantu.conf` with the following content:<br>
 
 ```bash
 # Decrease TIME_WAIT seconds
