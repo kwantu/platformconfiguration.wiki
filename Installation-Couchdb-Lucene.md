@@ -54,3 +54,20 @@ allowLeadingWildcard=true
 [local]
 url = http://{luceneUser}:{luceneUserPasswd}@197.242.156.57:8003/
 ```
+
+### Update the nginx so that it points to the couchdb-lucene instance and port. 
+
+
+Remember to set the nginx redirect where `nnn.nnn.nnn.nnn` is the server Ip address that lucene binds to
+```js
+upstream lucene5985 {
+    server nnn.nnn.nnn.nnn:5985;
+}
+...
+        location /local {
+                proxy_set_header        ns_server-ui yes;
+                proxy_pass              http://lucene5985;
+                include /etc/nginx/proxy_default.conf;
+        }
+```
+
