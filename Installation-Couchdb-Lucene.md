@@ -6,6 +6,8 @@ This is the installation for the rnewson implementation of lucene for Couchdb.<b
 
 There are some guidelines [here](https://smartregister.atlassian.net/wiki/spaces/Documentation/pages/33259522/CouchDB-Lucene+installation+guideline+for+Full-Text+search)<br>
 
+Please make sure that java is installed on the server. You can find the instructions [here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Install-Java)<br>
+
 ### Build couchdb-lucene application from sources
 1. Checkout the repository by git clone https://github.com/rnewson/couchdb-lucene.git ( Some breakage likely on master for a while. Use 1.1.0 release (https://github.com/rnewson/couchdb-lucene/releases/tag/v1.1.0) if you want stable.)
 1. Enter into the application root directory by the command : cd couchdb-lucene
