@@ -1,3 +1,21 @@
 
 
 http://docs.couchdb.org/en/latest/install/unix.html#installation-using-the-apache-couchdb-convenience-binary-packages
+
+1.1.1.1. Enabling the Apache CouchDB package repository
+
+CentOS: Place the following text into /etc/yum.repos.d/bintray-apache-couchdb-rpm.repo:
+
+[bintray--apache-couchdb-rpm]
+name=bintray--apache-couchdb-rpm
+baseurl=http://apache.bintray.com/couchdb-rpm/el$releasever/$basearch/
+gpgcheck=0
+repo_gpgcheck=0
+enabled=1
+
+1.1.1.2. Installing the Apache CouchDB packages
+
+RedHat/CentOS: Run the command:
+
+$ sudo yum -y install epel-release && yum install couchdb
+
