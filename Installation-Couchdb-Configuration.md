@@ -1,4 +1,4 @@
-[back to the installation page]
+[back to installations page ...](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 
 ## ​Issue with resources limites on couchdb
 Some assistance can be found in the following pages:
