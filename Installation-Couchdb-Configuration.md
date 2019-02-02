@@ -6,37 +6,24 @@ Some assistance can be found in the following pages:
 * https://stackoverflow.com/questions/39506149/ubuntu-16-04-systemd-redis-issues-with-ulimit/39506150#39506150
 
 
-**1. Increase the ulimits**
-
-
-
-**2. Increase number of Erlang connections allowed**
-
-Even if you’ve increased the maximum connections CouchDB will allow, the Erlang runtime system will not allow more than 1024 connections by default. Adding the following directive to `/opt/couchdb/etc/default/couchdb` (or equivalent) will increase this limit (in this case to 4096):<br>
-```bash
-export ERL_MAX_PORTS=4096
-```
-Set CouchDB logging level to warning via settings panel.
-Max_churn = 200
-Max_jobs = 1000
-
-**​3​ Port and security considerations**
-
-Please note that to secure that site we have currently blocked outside contact to the server on port 5984 via localhost only. We need to review how that will affect the replication to pouchdb  still. Please advise.
-For the moment, please use ssh-tunnel to access that port as localhost. (Essentially similar to the way we have to connect to mySql)
-
-
-**4 Reduce the default TIME_WAIT value**
-
-See a description here http://www.linuxbrigade.com/reduce-time_wait-socket-connections/
+**1. Update the settings in the initiation scripts**
+These changes are in the `/etc/sv/couchdb/run` script
 
 ```bash
+#!/bin/sh
+ulimit -n 10000
+export ERL_MAX_PORTS=10000
 echo 30 > /proc/sys/net/ipv4/tcp_fin_timeout
 echo 1 > /proc/sys/net/ipv4/tcp_tw_recycle
 echo 1 > /proc/sys/net/ipv4/tcp_tw_reuse
+export HOME=/opt/couchdb
+exec 2>&1
+exec chpst -u couchdb ${HOME}/bin/couchdb
 ```
 
-On different distributions this will be in different places. Centos then added below in /etc/sysctl.conf, but in some redhat distributions create a file in `/usr/lib/sysctl.d` called `kwantu.conf` with the following content:<br>
+1. Increase the ulimits
+1. Increase number of Erlang connections allowed. Even if you’ve increased the maximum connections CouchDB will allow, the Erlang runtime system will not allow more than 1024 connections by default. `ERL_MAX_PORTS` directive increases that
+1.  Reduce the default TIME_WAIT value. See a description here http://www.linuxbrigade.com/reduce-time_wait-socket-connections. This is done for the current session in the run script. But can also be set to load for the system wide settings. On different distributions this will be in different places. Centos then added below in /etc/sysctl.conf, but in some redhat distributions create a file in `/usr/lib/sysctl.d` called `kwantu.conf` with the following content:<br>
 
 ```bash
 # Decrease TIME_WAIT seconds
@@ -45,4 +32,96 @@ net.ipv4.tcp_fin_timeout = 30
 # Recycle and Reuse TIME_WAIT sockets faster
 net.ipv4.tcp_tw_recycle = 1
 net.ipv4.tcp_tw_reuse = 1
+```
+
+## ​3​ Port and security considerations**
+
+Please note that to secure that site we have currently blocked outside contact to the server on port 5984 via localhost only. We need to review how that will affect the replication to pouchdb  still. Please advise.
+For the moment, please use ssh-tunnel to access that port as localhost. (Essentially similar to the way we have to connect to mySql)
+
+
+
+
+
+## Update the settings in the couchdb configuration file
+The couchdb configuration files are held in the {COUCHDB_HOME}\etc\defaults\local.ini. See the example configuration file below. <br>. The `local.ini` contains server specific settings that can be overwritten.
+
+The following changes have been affected:
+**1. **
+
+Set CouchDB logging level to warning via settings panel.
+Max_churn = 200
+Max_jobs = 1000
+
+```ini
+; CouchDB Configuration Settings
+
+; Custom settings should be made in this file. They will override settings
+; in default.ini, but unlike changes made to default.ini, this file won't be
+; overwritten on server upgrade.
+
+[couchdb]
+os_process_timeout = 1200000
+uuid = 9ef95bc799d2fb2784193426fa25fd7b
+database_dir = /usr/local/data/couchdb/data
+view_index_dir = /usr/local/data/couchdb/index
+max_dbs_open = 5000
+file_compression = snappy
+
+[couch_peruser]
+enable = false
+
+[chttpd]
+bind_address = 197.242.156.57
+port = 8003
+
+[httpd]
+enable_cors = true
+
+[query_servers]
+
+
+[httpd_global_handlers]
+_fti = {couch_httpd_proxy, handle_proxy_req, <<"http://127.0.0.1:5985">>}
+
+[couch_httpd_auth]
+secret = 4170c494262910a5a4b1af7b07dc1771
+timeout = 30000
+
+[os_daemons]
+
+[daemons]
+httpsd = {chttpd, start_link, [https]}
+
+[ssl]
+cert_file = /etc/nginx/ssl/kwantu.support.crt
+key_file = /etc/nginx/ssl/kwantu.support.key
+cacert_file = /etc/nginx/ssl/lets-encrypt-x3-cross-signed.pem
+tls_versions = ['tlsv1.2']
+
+[vhosts]
+
+[update_notification]
+
+
+[admins]
+Administrator = {set correct admins password hash here}
+lucene = -pbkdf2-30b3df1f1974daf0ae559e8a70d56df7054c302c,2c5878bba5d7924ac7efbe365da4f601,10
+
+[cluster]
+n = 1
+
+[cors]
+origins = *
+methods = GET, PUT, POST, HEAD, DELETE
+headers = accept, authorization, content-type, origin, referer, x-csrf-token
+credentials = true
+
+[replicator]
+connection_timeout = 60000
+max_jobs = 1000
+max_churn = 200
+
+[log]
+level = debug
 ```
