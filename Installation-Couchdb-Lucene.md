@@ -61,6 +61,20 @@ allowLeadingWildcard=true
 url = http://{luceneUser}:{luceneUserPasswd}@nnn.nnn.nnn.nnn:8003/
 ```
 
+### Create the startup script
+The following startup script can be created to start the lucene indexing service.
+`/opt/start-couchdb-lucene.sh`
+
+```bash
+cd /opt/couchdb-lucene
+/opt/couchdb-lucene/bin/run &
+```
+When started up successfully it will show the following in the console:
+```log
+[root@localhost opt]# 2019-02-02 14:43:42,696 INFO [Config] Index output goes to: /usr/local/data/couchdb-lucene/indexes
+2019-02-02 14:43:42,776 INFO [Main] Accepting connections with ServerConnector@20398b7c{HTTP/1.1,[http/1.1]}{10.131.229.208:5985}
+```
+
 ### Update the nginx so that it points to the couchdb-lucene instance and port. 
 
 
