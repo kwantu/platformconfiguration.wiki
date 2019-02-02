@@ -39,6 +39,12 @@ net.ipv4.tcp_tw_reuse = 1
 Please note that to secure that site we have currently blocked outside contact to the server on port 5984 via localhost only. We need to review how that will affect the replication to pouchdb  still. Please advise.
 For the moment, please use ssh-tunnel to access that port as localhost. (Essentially similar to the way we have to connect to mySql)
 
+```bash
+# allow drdlr_prod_app_hosts to couchdb
+-A INPUT -p tcp -s 10.131.229.189 -m tcp --dport 8003 -m state --state NEW -j ACCEPT -m comment --comment "drdlr1"
+# allow drdlr_prod_app_hosts to couchdb-lucene
+-A INPUT -p tcp -s 10.131.229.189 -m tcp --dport 5985 -m state --state NEW -j ACCEPT -m comment --comment "drdlr1"
+```
 
 
 
