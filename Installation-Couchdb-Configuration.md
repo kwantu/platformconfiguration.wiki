@@ -125,6 +125,47 @@ max_churn = 200
 [log]
 level = debug
 ```
+### Update the nginx so that it points to the couchdb-lucene instance and port. 
+
+
+Remember to set the nginx redirect where `nnn.nnn.nnn.nnn` is the server Ip address that couchdb runs on and binds to
+```js
+upstream couchdb {
+    server nnn.nnn.nnn.nnn:5985;
+}
+...
+        location /kwantu_ {
+                proxy_set_header        ns_server-ui yes;
+                proxy_pass        http://couchdb8003;
+                include /etc/nginx/proxy_default.conf;
+        }
+
+        location /_utils {
+                proxy_set_header        ns_server-ui yes;
+                proxy_pass        http://couchdb8003;
+                include /etc/nginx/proxy_default.conf;
+        }
+
+        location /_session{
+                proxy_set_header        ns_server-ui yes;
+                proxy_pass        http://couchdb8003;
+                include /etc/nginx/proxy_default.conf;
+        }
+
+        location /_all_dbs{
+                proxy_set_header        ns_server-ui yes;
+                proxy_pass        http://couchdb8003;
+                include /etc/nginx/proxy_default.conf;
+        }
+
+        location /_find{
+                proxy_set_header        ns_server-ui yes;
+                proxy_pass        http://couchdb8003;
+                include /etc/nginx/proxy_default.conf;
+        }
+
+```
+
 
 ## Set up the configuration details through the fauxton interface.
 1. Log in to the fauxton interface with {serverURL}:8003/_utils
