@@ -8,7 +8,8 @@ This manages the installation and configuration of the couchdb database server.<
 
 This manages the indexes for the profiles and sub-profiles searches. [The installation instructions can be found here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Couchdb-Lucene).
 
-
+# Build and update processes
+[Checklist for updating a server](https://github.com/kwantu/platformconfiguration/wiki/Installation-Server-upgrade-checklist).<br>
 
 Needs review and updating - https://drive.google.com/drive/search?q=Kwantu%201.8%20Application%20installation%20and%20settings
 
