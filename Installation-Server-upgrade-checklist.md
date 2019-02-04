@@ -1,3 +1,5 @@
+[back to installation ...](https://github.com/kwantu/platformconfiguration/wiki/Installation)<br>
+
 # Items to consider
 
 ### eXist build.
