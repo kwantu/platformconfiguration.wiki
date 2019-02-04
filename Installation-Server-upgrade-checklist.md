@@ -1,9 +1,9 @@
 # Items to consider
 
-## eXist build.
-## mod-server.xqm merge.
-## Running "createIndex.xq" service for any additional indexes added so far.
-## Running build script to push latest node.js code.
+### eXist build.
+### mod-server.xqm merge.
+### Running "createIndex.xq" service for any additional indexes added so far.
+### Running build script to push latest node.js code.
 
 In point 4, please monitor "pm2 logs" for server startup.... as moving with different things some of the new node packages were added... so on starting it might complaint for "missing package"... if so the do following..
 
