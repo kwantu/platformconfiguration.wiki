@@ -36,7 +36,7 @@ The following table lists the available elements.
 System|Menu|Settings|Determines which role may see the settings page to view the language switcher||View|
 |System|Menu|CommunityRoles|Determines which role may see the community roles page||View|
 |Workflow|Page|WorkflowDetails|The process page|Visit profile and then move on the Process tab(next to the profile tab).|View|
-|Workflow|Process|(Specify process name)|Process tab provide and overview of the workflow process.|Visit profile and then move on the Process tab(next to the profile tab).|View; Add; Delete; Edit|
+|Workflow|Process|(Specify process name)|Process tab provide and overview of the workflow process.|Visit profile and then move on the Process tab(next to the profile tab).|View; Add; Delete; Edit, Fix|
 |Workflow|box|reassign|Determines which role may view the re-assign widget||View
 |Indicator|Page|Registry|The data page|Visit profile and then move on the Data tab(next tab to the the workflow tab)|View
 |Indicator|Indicator|(Specify process name)|Limit ability to view, add or edit for a specific data object|Visit profile and then move on the Data tab(next tab to the the workflow tab)|View
