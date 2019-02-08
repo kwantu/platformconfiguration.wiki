@@ -1,3 +1,4 @@
+[back](https://github.com/kwantu/platformconfiguration/wiki/Support-and-Maintenance-Services-and-Procedures)
 ## Rest service to publish a configuration for a community to the production server
 
 ```http
