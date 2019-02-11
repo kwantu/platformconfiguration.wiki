@@ -23,7 +23,7 @@ In this section we specify parameters used by the linking service.  These are:
 
 |Parameter|Explanation|Example|
 |----|--------|-------|
-|"masterfileCommunityId":	|UUID of the community in which you are working	 |"962dd628-36b5-4a41-b959-a6e8827b6a7e"|
+|**DEPRECATED**: "masterfileCommunityId":	|**DEPRECATED**: UUID of the community in which you are working	 |"962dd628-36b5-4a41-b959-a6e8827b6a7e"|
 |"masterfileRegistryAppId":	|UUID of the app that holds the data object that you are linking too	|"7c2772b3-838e-45c5-a5c2-ee9495239585"|
 |"sdoSetId": 	|The link source set ID	|"drParticipant"|
 |"sdoSearchPath": 	|The path for the link source in which the unique identifier is found	|"model.pending.data.drParticipant.IDnumber"|
@@ -158,5 +158,4 @@ Code example
                                         }
                                     ],
 ```
-
 
