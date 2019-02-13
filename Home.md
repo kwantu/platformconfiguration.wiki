@@ -50,3 +50,7 @@ This section deals with all those [support and maintenance services and procedur
 * Upgrade and maintenance
 * Developer environment
 * [Configuration environment](https://github.com/kwantu/platformconfiguration/wiki/Configuration-environment)
+
+## GIS and OpenMapTiles data
+
+* [Build a map vector tiles with open street map](https://github.com/kwantu/platformconfiguration/wiki/GIS-OpenStreetMap)
