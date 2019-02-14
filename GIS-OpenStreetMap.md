@@ -1,16 +1,73 @@
 [back}
 
-## Docker configuration
+## Docker configuration on Couchp02
+
+In the `/opt/openmaptiles` folder, the installation for the open map tiles builder has been installed. It requires a docker installation to run.
+
+1. First make sure that there is no docker instances running:
 
 ```bash
-  835  cd /opt
-  836  ll
-  837  cd openmaptiles/
-  838  ll
-  839  cd data
-  840  ll
-  841  cd ..
-  842  history
+ps -ef | grep docker
+docker container stop 24b5c9f32a8c11809c1d9736f2ea6c93a2b2b2ec7f186d5877004ebfb877c132
+where 24b5c9f32a8c11809c1d9736f2ea6c93a2b2b2ec7f186d5877004ebfb877c132 is the docker instance
+```
+2. Then go to the openmaptiles installation to configure the map that you want to prepare. To do this clone the OpenMapTiles repo. See the QUICKSTART.md file for detailed instructions
+
+
+```bash
+git clone https://github.com/openmaptiles/openmaptiles.git
+cd ./openmaptiles
+
+cat QUICKSTART.md
+
+## make sure that the docker service is running
+service docker start
+```
+3. Update the defaults: update the bounding box area and centrepoint as well as the zoom levels in 
+
+```bash
+vim openmaptiles.yaml
+
+...
+  center: [ 13.37119,52.50915, 4]
+  bounds: [13.32407,52.47961,13.41882,52.54072]
+  maxzoom: 19
+  minzoom: 0
+...
+
+```
+
+4. Set the environment values as well in .env
+
+```bash
+vim .env
+
+...
+POSTGRES_DB=openmaptiles
+POSTGRES_USER=openmaptiles
+POSTGRES_PASSWORD=openmaptiles
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+QUICKSTART_MIN_ZOOM=0
+QUICKSTART_MAX_ZOOM=14
+DIFF_MODE=false
+
+BBOX=13.32407,52.47961,13.41882,52.54072
+MIN_ZOOM=0
+MAX_ZOOM=14
+```
+5. Download the source osm.pbf files from the geofrabric site. Note that the areas are defined in the 
+
+https://golb.hplar.ch/2018/07/self-hosted-tile-server.html is a link with some notes how to go
+https://openmaptiles.com/server/
+https://openmaptiles.org/docs/
+https://openmaptiles.org/docs/generate/generate-openmaptiles/
+
+```bash
+cd /opt/openmaptiles/
+cd data
+
+
   843  make start-tileserver
   844  docker container stop
   845  docker container stop41cc3f2729f9063b35814fa4f951f150d81a605c6c1d83579ad2cd4fe2231713
