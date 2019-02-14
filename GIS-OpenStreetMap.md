@@ -97,3 +97,6 @@ cd data
   869  cd data
   870  ll
 ```
+
+6. Export the tiles to the file system
+https://github.com/mapbox/mbutil
