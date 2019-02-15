@@ -2,7 +2,8 @@
 
 The **`hash`** is the way the platform implements a hashed field.
 
-`<elHash id="secretField">
+```
+<elHash id="secretField">
                                             <displays>
                                                 <display show="true" mode="edit" widget="hash">
                                                     <label show="true">
@@ -19,4 +20,5 @@ The **`hash`** is the way the platform implements a hashed field.
                                             <validations>
                                                 
                                             </validations>
-                                        </elHash>`
+                                        </elHash>
+```
