@@ -111,7 +111,7 @@ Refer to the [**`elRepeat`**](https://github.com/kwantu/platformconfiguration/wi
 
 ### 11. Hash
 The `hash` component is the way the platform implements hashed fields. <br>
-Refer to the [**`hash`**](https://github.com/kwantu/platformconfiguration/wiki/elRepeat) page.
+Refer to the [**`hash`**](https://github.com/kwantu/platformconfiguration/wiki/hash) page.
 <Be mindful of broken links if these headings are changed.>
 
 ***
