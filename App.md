@@ -3,6 +3,8 @@ An app is a profile with a collection of data objects, workflows, taxonomies and
 * application configuration file
 * workflow configuration file
 
+When a community adopts an application it also creates an application adoption configuration file.
+
 # Overview of an app
 
 Same needed for community...
