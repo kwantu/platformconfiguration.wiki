@@ -1,3 +1,5 @@
+When a community adopts a new application, an application adoption configuration file is created.  This allows the community owner to override some application parameters.  
+
 ```
 {
     "_id": "adoption:6a83693f-f91d-416f-9231-fd0eb3542bc5",
