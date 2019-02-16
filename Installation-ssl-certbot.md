@@ -5,6 +5,16 @@ https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-
 ## This resolves a specific problem that we had on Couchp03 to run certbot
 https://github.com/certbot/certbot/issues/3944
 
+```bash
+yum remove python-requests python-urllib3
+pip uninstall requests urllib3
+pip install requests==2.11.1 urllib3
+yum install certbot
+yum install python2-certbot-nginx
+certbot --nginx -d epwprs.co.za -d www.epwprs.co.za
+```
+
+
 ```
 IMPORTANT NOTES:
  - Congratulations! Your certificate and chain have been saved at:
