@@ -8,6 +8,14 @@ This manages the installation and configuration of the couchdb database server.<
 
 This manages the indexes for the profiles and sub-profiles searches. [The installation instructions can be found here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Couchdb-Lucene).
 
+## ssl Certificate using certbot on nginx
+
+[This process sets up the ssl certificate from certbot / letsencrypt](https://github.com/kwantu/platformconfiguration/wiki/Installation-ssl-certbot).<br>
+
+
+
+
+
 # Build and update processes
 [Checklist for updating a server](https://github.com/kwantu/platformconfiguration/wiki/Installation-Server-upgrade-checklist).<br>
 
