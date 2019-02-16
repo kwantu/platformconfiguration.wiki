@@ -1,7 +1,7 @@
 
 ## Here is a general tutorial
-https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-7
-https://certbot.eff.org/lets-encrypt/centosrhel7-nginx
+https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-7 <br>
+https://certbot.eff.org/lets-encrypt/centosrhel7-nginx <br>
 
 ## This resolves a specific problem that we had on Couchp03 to run certbot
 https://github.com/certbot/certbot/issues/3944
