@@ -34,3 +34,12 @@ bower install --allow-root
 npm install gulp-imagemin
 npm install express
 npm install -g gulp
+
+#To install pm2 as global service
+npm install -g pm2
+npm install node-jpath
+npm install json2csv
+npm install csvtojson
+npm install threads
+npm install node-schedule
+npm install mysql	
