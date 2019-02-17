@@ -17,6 +17,9 @@ This manages the indexes for the profiles and sub-profiles searches. [The instal
 
 
 # Build and update processes
+
+[Installin on a new server](https://github.com/kwantu/platformconfiguration/wiki/Installation-Server-install-new).<br>
+
 [Checklist for updating a server](https://github.com/kwantu/platformconfiguration/wiki/Installation-Server-upgrade-checklist).<br>
 
 Needs review and updating - https://drive.google.com/drive/search?q=Kwantu%201.8%20Application%20installation%20and%20settings
