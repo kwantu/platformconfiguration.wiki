@@ -1,0 +1,36 @@
+[back to Installation](https://github.com/kwantu/platformconfiguration/wiki/Installation)
+
+## Install Node
+
+First install the node application
+
+```bash
+cd /opt
+mkdir betterdata-mobile
+cd betterdata-mobile
+```
+Then install the betterdata app from github
+```bash
+git clone https://kwantuBuildUser:SOD96BRu1FcN@github.com/kwantu/mobile1.8.git
+```
+Note if there is a proxy server present, then tell github where to find it.
+```bash
+git config --global http.proxy http://10.131.100.135:3128
+```
+Then install npm<br>
+```bash
+yum install npm
+```
+Once again, if there is a proxy then tell npm where to find it.<br>
+```bash
+npm config set proxy http://10.131.100.135:3128
+```
+
+## Now we install all the node packages needed in npm
+```bash
+npm install
+npm install -g bower
+bower install --allow-root
+npm install gulp-imagemin
+npm install express
+npm install -g gulp
