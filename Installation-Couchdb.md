@@ -17,5 +17,10 @@ enabled=1
 
 RedHat/CentOS: Run the command:
 
+```bash
 $ sudo yum -y install epel-release && yum install couchdb
+```
 
+## Now make sure that couchdb is correctly configured
+
+[Configure couchdb installation](https://github.com/kwantu/platformconfiguration/wiki/Installation-Couchdb-Configuration)
