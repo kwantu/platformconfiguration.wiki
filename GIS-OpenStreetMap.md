@@ -1,4 +1,4 @@
-[back}
+[back to main page](https://github.com/kwantu/platformconfiguration/wiki)
 
 ## Docker configuration on Couchp02
 
