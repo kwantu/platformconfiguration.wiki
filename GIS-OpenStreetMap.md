@@ -100,3 +100,87 @@ cd data
 
 6. Export the tiles to the file system
 https://github.com/mapbox/mbutil
+
+# Utilities to calculate the tile numbers, or the bounding box
+http://tools.geofabrik.de/calc/#type=geofabrik_standard&bbox=13.32,52.47,13.42,52.55
+
+# Dealing with the issue of zoom levels
+## Methodology for the planet osm2vectortiles/osm2vectortiles
+https://github.com/osm2vectortiles/osm2vectortiles/blob/master/USAGE.md
+
+### Prepare
+ 1. Clone repository. If you want to build the containers yourself execute make fast or make. Otherwise you will use the public prebuilt Docker images by default.
+
+```bash
+git clone https://github.com/osm2vectortiles/osm2vectortiles.git && cd osm2vectortiles.
+```
+ 2. Start and initialize database 
+
+```bash
+docker-compose up -d postgis
+```
+ 3. Import external data sources 
+```bash
+docker-compose run import-external
+```
+
+### Import OSM
+
+ 1. Download planet file or extract from Planet OSM or Geofabrik and store it in import folder.
+
+```bash
+wget http://planet.osm.org/pbf/planet-latest.osm.pbf
+```
+ 2. Import OSM into PostGIS. Since the import happens in diff mode this can take up to 14hrs for the full planet.
+```bash
+docker-compose run import-osm
+```
+ 3. Provision SQL needed to render the different layers.
+```bash
+docker-compose run import-sql
+```
+### Create Extract using Local Worker
+
+You are now able to use a single local worker to render a extract. This can be used to create a extract for a specific reason or generating low level vector tiles.<br>
+
+ 1. First choose a specific bounding box or export global bounding box from http://tools.geofabrik.de/calc/.
+ 2. Run the local export which will store the resulting MBTiles in export/tiles.mbtiles
+
+```bash
+# Create low level extract from z0 to z8 for entire planet
+docker-compose run \
+  -e BBOX="-180, -85, 180, 85" \
+  -e MIN_ZOOM="0" \
+  -e MAX_ZOOM="8" \
+  export
+# Create extract for Albania from z10 to z14
+docker-compose run \
+  -e BBOX="19.6875,40.97989806962015,20.390625,41.50857729743933" \
+  -e MIN_ZOOM="10" \
+  -e MAX_ZOOM="14" \
+  export
+```
+### Distributed Planet Export
+
+You need to distribute the jobs to multiple workers for rendering the entire planet. To work with the message queues and jobs we recommend using pipecat. Start up message queue server. The message queue server will track the jobs and results.
+
+docker-compose up -d rabbitmq
+
+Divide the planet into jobs from z8 down to z14 and publish the jobs to RabbitMQ. To render the entire planet choose the top level tile 0/0/0 and choose job zoom level 8.
+
+docker-compose run \
+  -e TILE_X=0 -e TILE_Y=0 -e TILE_Z=0 \
+  -e JOB_ZOOM=8 \
+  generate-jobs
+
+Scale up the workers to render the jobs. Make sure the BUCKET_NAME, AWS_ACCESS_KEY, AWS_SECRET_ACCESS_KEY and AWS_S3_HOST are configured correctly in order for the worker to upload the results to S3.
+
+docker-compose scale export-worker=4
+
+Watch progress at RabbitMQ management interface. Check the exposed external Docker port of the RabbitMQ management interface at port 15672.
+
+
+## Other references relating to overzoom and zoom levels
+[Adjust the zoom extent of your tileset](https://docs.mapbox.com/help/troubleshooting/adjust-tileset-zoom-extent/)
+[How does overzooming work?](https://github.com/mapbox/vector-tiles/issues/21#issuecomment-240169793)
+[](https://github.com/mapbox/mapbox-unity-sdk/issues/490)
