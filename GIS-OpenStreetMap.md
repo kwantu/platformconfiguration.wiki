@@ -111,6 +111,6 @@ Note that this has now been withdrawn due to copyright issues
 
 
 ## Other references relating to overzoom and zoom levels
-[Adjust the zoom extent of your tileset](https://docs.mapbox.com/help/troubleshooting/adjust-tileset-zoom-extent/)
-[How does overzooming work?](https://github.com/mapbox/vector-tiles/issues/21#issuecomment-240169793)
-[Tilemap Zoom Extent #490](https://github.com/mapbox/mapbox-unity-sdk/issues/490)
+ 1. [Adjust the zoom extent of your tileset](https://docs.mapbox.com/help/troubleshooting/adjust-tileset-zoom-extent/)
+ 2. [How does overzooming work?](https://github.com/mapbox/vector-tiles/issues/21#issuecomment-240169793)
+ 3. [Tilemap Zoom Extent #490](https://github.com/mapbox/mapbox-unity-sdk/issues/490)
