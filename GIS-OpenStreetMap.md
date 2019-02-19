@@ -109,6 +109,9 @@ http://tools.geofabrik.de/calc/#type=geofabrik_standard&bbox=13.32,52.47,13.42,5
 https://github.com/osm2vectortiles/osm2vectortiles/blob/master/USAGE.md<br>
 Note that this has now been withdrawn due to copyright issues
 
+## Use Tippecanoe
+https://github.com/mapbox/tippecanoe <br>
+
 
 ## Other references relating to overzoom and zoom levels
  1. [Adjust the zoom extent of your tileset](https://docs.mapbox.com/help/troubleshooting/adjust-tileset-zoom-extent/)
