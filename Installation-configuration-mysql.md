@@ -1,4 +1,4 @@
-[back]()
+[back](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 
 ## Set the configuration details
 The settings for the MySQL database is kept in the `/etc/my.cnf` file. <br>
