@@ -8,8 +8,9 @@ The settings for the MySQL database is kept in the `/etc/my.cnf` file. <br>
 sudo chmod 777 /etc/my.cnf
 vim /etc/my.cnf
 ```
-2. Now update the details as follows:
-```bash
+2. Now update the details as follows: <br>
+
+```ini
 # Ansible managed: ( not {time,uid,host}stamped to avoid needless restart triggering )
 # Manual customization of this file is not recommended.
 
