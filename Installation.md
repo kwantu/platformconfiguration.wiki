@@ -13,8 +13,8 @@ This manages the indexes for the profiles and sub-profiles searches. [The instal
 [This process sets up the ssl certificate from certbot / letsencrypt](https://github.com/kwantu/platformconfiguration/wiki/Installation-ssl-certbot).<br>
 
 
-
-
+## MySQL installation and configuration
+[View the configuration details for MySQL here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-mysql)
 
 # Build and update processes
 
