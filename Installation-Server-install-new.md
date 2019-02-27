@@ -43,3 +43,8 @@ npm install csvtojson
 npm install threads
 npm install node-schedule
 npm install mysql	
+npm install redis
+npm install is-empty
+npm install stringutils
+npm install str-utils
+```
