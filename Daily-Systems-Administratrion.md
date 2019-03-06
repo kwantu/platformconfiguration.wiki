@@ -22,23 +22,21 @@ service sshd restart
 ## Application server
 The following services are running:
 
-```bash
-[root@sitacen-MnE01 ~]# cd /opt
-[root@sitacen-MnE01 opt]# ll
-total 72
-drwxr-xr-x  3 root    root       23 Feb 27  2018 betterdata-mobile
--rwxr-xr-x  1 root    root      171 Feb 27  2018 buildMobile1.8.sh
-drwxr-xr-x. 9 couchdb couchdb   144 Oct 10  2017 couchdb-moved
--rwxr-xr-x  1 root    root       44 Mar 11  2018 openVpn_restart.sh
--rwxr-xr-x  1 root    root      330 Jul  7  2018 rebuildCouchdbIndexes.sh
--rw-r--r--  1 root    root    40042 Feb  5 00:29 rebuildCouchdbIndexes.sh.create.txt
--rw-r--r--  1 root    root     4328 Feb  5 00:29 rebuildCouchdbIndexes.sh.delete.txt
--rwxr-xr-x  1 root    root      199 Feb 27  2018 start_exist.sh
--rwxr-xr-x  1 root    root      104 Feb 28  2018 startNode.sh
--rwxr-xr-x  1 root    root      209 Mar  6  2018 stop_exist.sh
+### betterdata-mobile: application directory
+### openVpn_restart.sh: Script to start our internal vpn
+This is only used for remote support if needed. 
+### rebuildCouchdbIndexes.sh: Script to automatically reindex the database
+This script will run a procedure that will re-index all the database server couchdb databases. Note that this might affect users so should be run after hours. It writes the results into the two files
+rebuildCouchdbIndexes.sh.delete.txt
+rebuildCouchdbIndexes.sh.create.txt
+### startNode.sh: Restarts the app, and does a build if there has been changes.
+### start_exist.sh / stop_exist.sh: Scripting engine with db server, and the reporting server.
+To stop: `./stop_exist.sh`<br>
+Once stopped, then make sure that the service stopped completely<br>
+`ps -ef | grep exist` <br>
+If there are any instances running stop with kill -9 <pid>
+To Start: `sh ./start_exist.sh &`
 
-```
 
-### 
 
 ## Database server
