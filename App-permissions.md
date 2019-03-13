@@ -30,7 +30,7 @@ The following table lists the available elements.
 |Profile|Page|ProfileDetails|The Details page|Click on the name of a profile in a list. This is the first page (which loads by default).|View|
 |Profile|List|Instances|List of profile instances on app page|Click on the name of an app that has been adopted by your community.|View|Add|Delete
 |Profile|Box|GeneralDetails|Details box on Details page|Visit a profile, note the section titled Details.|View|
-|Profile|Box|MemberDetails|Roles box on Details page|Visit a profile, note the section titled Profile Roles.|View|Add|Delete|
+|Profile|Box|MemberDetails|Roles box on Details page|Visit a profile, note the section titled Profile Roles.|View; Add; Delete|
 |Profile|Box|Instruction|||View|
 |Profile|Box|Linkages|Box that show parent profiles (eg linked participants)||View|
 System|Menu|Settings|Determines which role may see the settings page to view the language switcher||View|
