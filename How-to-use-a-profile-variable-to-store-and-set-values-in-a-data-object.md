@@ -15,7 +15,7 @@ In the example below a _value_ is read from a _data object_:
 |`status`|`pending`|Read from the pending or approved model|
 |`elementId`|`ecoregion/code`|The _element ID_ that you want to read from. In this case it is an `elSelect`, so we include the code|
 |`name`|`projectVariable`|The name for the variable that you are setting|
-|`scope`|`profile`|The scope at which the variable is set. Could be profile or _subprofile_|
+|`scope`|`profile`|The scope at which the variable is set. Could be profile or subProfileSubProcessInstance|
 |`variableType`|`adhoc`|Is the variable adhoc or periodic. If periodic then variables are stored in sequences to match the periodic nature of the DO (data object)|
 
 This action is **repeated twice** to set a different variable for the taxonomy label and code.
