@@ -52,6 +52,10 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 * Developer environment
 * [Configuration environment](https://github.com/kwantu/platformconfiguration/wiki/Configuration-environment)
 
+## Reports and Dashboards
+
+* [Configure graphs with Vega lite](https://github.com/kwantu/platformconfiguration/wiki/Reporting-graphs-vegaLite)
+
 ## GIS and OpenMapTiles data
 
 * [Build a map vector tiles with open street map](https://github.com/kwantu/platformconfiguration/wiki/GIS-OpenStreetMap)
