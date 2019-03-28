@@ -15,7 +15,10 @@ git clone https://kwantuBuildUser:SOD96BRu1FcN@github.com/kwantu/mobile1.8.git
 ```
 Note if there is a proxy server present, then tell github where to find it.
 ```bash
+#DRDLR
 git config --global http.proxy http://10.131.100.135:3128
+#DPW
+git config --global http.proxy http://10.123.227.33:3128
 ```
 Then install npm<br>
 ```bash
