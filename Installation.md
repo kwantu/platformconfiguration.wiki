@@ -1,5 +1,20 @@
 [back to the main page ...](https://github.com/kwantu/platformconfiguration/wiki)
+# Application Server Installation
+## NodeJS and The main application
+[Installing on a new server](https://github.com/kwantu/platformconfiguration/wiki/Installation-Server-install-new).<br>
+## Nginx
+[View the configuration details for MySQL here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-nginx)
 
+## Exist-db
+[View the configuration details for MySQL here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-exist-db)
+
+## Redis (to come)
+[View the configuration details for MySQL here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-mysql)
+
+## MySQL (For user accounts only)
+[View the configuration details for MySQL here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-mysql)
+
+# Database Server Installation
 ## Couchdb installation and configuration
 This manages the installation and configuration of the couchdb database server.<br>
 * [The installation instructions can be found here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Couchdb).<br>
@@ -14,11 +29,10 @@ This manages the indexes for the profiles and sub-profiles searches. [The instal
 
 
 ## MySQL installation and configuration
-[View the configuration details for MySQL here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-mysql)
+
 
 # Build and update processes
 
-[Installin on a new server](https://github.com/kwantu/platformconfiguration/wiki/Installation-Server-install-new).<br>
 
 [Checklist for updating a server](https://github.com/kwantu/platformconfiguration/wiki/Installation-Server-upgrade-checklist).<br>
 
