@@ -1,7 +1,7 @@
 [back to the main page ...](https://github.com/kwantu/platformconfiguration/wiki)
 # Application Server Installation
 ## NodeJS and The main application
-[Installing on a new server](https://github.com/kwantu/platformconfiguration/wiki/Installation-Server-install-new).<br>
+[Installing on a new server](https://github.com/kwantu/platformconfiguration/wiki/Installation-Nodejs-and-the-Main-Application).<br>
 ## Nginx
 [View the configuration details for MySQL here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-nginx)
 
