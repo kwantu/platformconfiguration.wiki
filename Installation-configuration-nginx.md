@@ -26,9 +26,6 @@ upstream lucene5985 {
 }
 
 server {
-    if ($host = www.epwprs.co.za) {
-        return 301 https://$host$request_uri;
-    } # managed by Certbot
 
         listen 80;
         server_name couchp03.kwantu.net www.kwantu.org *.kwantu.org kwantu.org;
@@ -36,8 +33,8 @@ server {
         # This call blocks all non ssl access to this server.
         return 301  https://$host$request_uri;
 
-        access_log  /var/log/nginx/access.log;
-        error_log  /var/log/nginx/error.log;
+        access_log  /var/log/nginx/access_80.log;
+        error_log  /var/log/nginx/error_80.log;
 
         client_max_body_size 20M;
 
@@ -49,24 +46,6 @@ server {
     allow all;
   }
 
-        # any call coming in with the /exist first part redirect it to the exist server
-        location /exist {
-                proxy_pass              http://exist8080/exist;
-                include /etc/nginx/proxy_default.conf;
-        }
-        # any call coming in with the /local first part redirect it to the lucene server
-        location /local {
-                proxy_pass              http://lucene5985;
-                include /etc/nginx/proxy_default.conf;
-        }
-
-
-        location /kwantu_ {
-                proxy_set_header        ns_server-ui yes;
-                proxy_pass        http://couchdb8003;
-                include /etc/nginx/proxy_default.conf;
-
-        }
         location / {
                 proxy_pass        http://mobile;
                 proxy_set_header        ns_server-ui yes;
@@ -193,4 +172,14 @@ server {
 	}
 }
 
+## Prepare for the installation of the letsEncrypt script
 
+1. create a folder in the following location: `/var/www/letsencrypt`
+2. create a folder `/etc/nginx/ssl`
+3. clone the letsencrypt into `/root/work/letsencrypt.sh` destination
+
+
+- name: clone letsencrypt.sh repo
+  git: repo=https://github.com/lukas2511/letsencrypt.sh.git
+       dest=/root/work/letsencrypt.sh
+update=no
