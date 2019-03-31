@@ -9,7 +9,7 @@ yum install nginx
 ## Set the default config file
 Then use the following config file as a basis for the installation.
 1. Firstly create a new folder `/etc/nginx/vhosts.d`. Nginx will read this folder for any `.conf` files and include them.
-2. Place the following config file in `/etc/nginx/vhosts.d`
+2. Place the following config file in `/etc/nginx/vhosts.d` It does not matter which name it is given, as long as it ends with `.conf` . We will use kwantu.conf by default for now. <br>
 
 ```bash
 upstream mobile {
