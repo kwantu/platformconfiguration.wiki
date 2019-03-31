@@ -1,3 +1,5 @@
+[back to main](https://github.com/kwantu/platformconfiguration/wiki)
+
 This article discusses the server requirements for hosting the Kwantu platform.  The platform is split into an application server and one or more database servers.
 
 # Application server
