@@ -12,20 +12,18 @@ The following parameters are used:
             "worker": {
                 "create": {
                     "channel": "follow",
-                    "action": "xlsxImport",
+                    "action": "genericXlsxImport",
                     "indicators": [
                         {
                             "label": "sourceIndicatorUUID",
                             "setId": "source setid",
                             "context": "subProcess",
-                            "version" : "1",
                             "uploadElementId" : "xxxx"
                         },
                         {
                             "label": "destinationIndicatorUUID",
                             "setId": "destinationid",
                             "context": "subProcess",
-                            "version" : "1",
                             "targetRepeatPath": "Path to repeat data"
                         }
                     ],
