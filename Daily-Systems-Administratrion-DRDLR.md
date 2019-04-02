@@ -30,7 +30,9 @@ This script will run a procedure that will re-index all the database server couc
 rebuildCouchdbIndexes.sh.delete.txt
 rebuildCouchdbIndexes.sh.create.txt
 ### startNode.sh: Restarts the app, and does a build if there has been changes.
-To start: `startNode.sh` <br>
+To start: 
+`Sudo su` <br>
+`startNode.sh` <br>
 This will close the app, see if there is any of the latest changes that need to be brought down using git, and then start the app running on node.js.<br>
 The logs for the app is in the following location: `~/.pm2/logs/`. <br>
 ```bash
