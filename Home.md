@@ -37,7 +37,7 @@ This section of the documentation covers Apps.
 6. They reference shared [data objects](https://github.com/kwantu/platformconfiguration/wiki/Data-Objects) and 
 7. [taxonomies](https://github.com/kwantu/platformconfiguration/wiki/Taxonomies).  
 8. Apps may be configured in multiple [languages].
-9. Some workflow actions may only be processed on the server. [Here is a reference of those actions.](https://github.com/kwantu/platformconfiguration/wiki/Workflow Configuration of Server side actions)
+9. Some workflow actions may only be processed on the server. [Here is a reference of those actions](https://github.com/kwantu/platformconfiguration/wiki/Workflow-Configuration-of-Server-side-actions)
 
 Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 
