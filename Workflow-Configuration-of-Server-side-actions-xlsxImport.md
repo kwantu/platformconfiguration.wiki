@@ -17,32 +17,38 @@ The following parameters are used:
                         {
                             "label": "sourceIndicatorUUID",
                             "setId": "source setid",
-                            "context": "subProcess"
+                            "context": "subProcess",
+                            "version" : "1",
+                            "uploadElementId" : "xxxx"
                         },
                         {
                             "label": "destinationIndicatorUUID",
                             "setId": "destinationid",
-                            "context": "subProcess"
+                            "context": "subProcess",
+                            "version" : "1",
+                            "targetRepeatPath": "Path to repeat data"
                         }
                     ],
                     "fixed": [
                         {
-                            "uploadElementId": "upload element id"
-                        },
-                        {
-                            "targetRepeatPath": "Path to repeat data"
-                        },
-                        {
-                            "sourceIndicatorSetId": "seID"
-                        },
-                        {
-                            "destinationIndicatorSetId": "setID"
-                        },
-                        {
                             "freeFormat": "false"
                         },
                         {
-                            "destinationIndicatorSetVersion": "1"
+                            "useFirstRowAsColumnMappings": "true"
+                        },
+                        {
+                            "limit": "1"
+                        }
+                    ],
+                      "mappings": [
+                        {
+                            "col_01": "some path"
+                        },
+                        {
+                           "col_02": "some path"
+                        },
+                        {
+                            "col_03": "some path"
                         }
                     ]
                 }
