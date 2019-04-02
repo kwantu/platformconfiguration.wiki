@@ -28,7 +28,16 @@ The operation of the Kwantu platform and its environment has is not much differe
 
 ## Apps
 
-This section of the documentation covers [Apps](https://github.com/kwantu/platformconfiguration/wiki/App).  Apps are containers with includes their own [pages](https://github.com/kwantu/platformconfiguration/wiki/App-pages), [roles](https://github.com/kwantu/platformconfiguration/wiki/Roles), [permissions](https://github.com/kwantu/platformconfiguration/wiki/App-permissions) and [workflow](https://github.com/kwantu/platformconfiguration/wiki/Workflow).  They reference shared [data objects](https://github.com/kwantu/platformconfiguration/wiki/Data-Objects) and [taxonomies](https://github.com/kwantu/platformconfiguration/wiki/Taxonomies).  Apps may be configured in multiple [languages].
+This section of the documentation covers Apps. 
+1. [Apps](https://github.com/kwantu/platformconfiguration/wiki/App).  
+2. Apps are containers with includes their own [pages](https://github.com/kwantu/platformconfiguration/wiki/App-pages), 
+3. App [roles](https://github.com/kwantu/platformconfiguration/wiki/Roles), 
+4. App [permissions](https://github.com/kwantu/platformconfiguration/wiki/App-permissions) and 
+5. App [workflow](https://github.com/kwantu/platformconfiguration/wiki/Workflow).  
+6. They reference shared [data objects](https://github.com/kwantu/platformconfiguration/wiki/Data-Objects) and 
+7. [taxonomies](https://github.com/kwantu/platformconfiguration/wiki/Taxonomies).  
+8. Apps may be configured in multiple [languages].
+9. Some workflow actions may only be processed on the server. [Here is a reference of those actions.](https://github.com/kwantu/platformconfiguration/wiki/Workflow Configuration of Server side actions)
 
 Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 
