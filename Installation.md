@@ -23,6 +23,10 @@ yum install java
 ## MySQL (For user accounts only)
 [View the configuration details for MySQL here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-mysql)
 
+## CertBot and letsEncrypt
+[View the installation and configuration details for CertBot and letsEncrypt here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-certbot-letsencrypt)
+
+
 # Database Server Installation
 ## Couchdb installation and configuration
 This manages the installation and configuration of the couchdb database server.<br>
