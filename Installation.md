@@ -1,15 +1,8 @@
 [back to the main page ...](https://github.com/kwantu/platformconfiguration/wiki)
-#General utilities on a new server
 
-```bash
-yum install wget # tool to fetch data from the internet
-yum install vim  # text editor
-yum install htop # to view all running processes and services stats
-yum install java # to run exist, jasper and lucene
-yum install ncdu # utility to analyse the use of disk space
-```
 
 # Application Server Installation
+The following checklist of activities manages the installation of the typical application server
 1. Basic packages
 2. Nginx
 3. Exist-db
@@ -20,6 +13,16 @@ yum install ncdu # utility to analyse the use of disk space
 8. Certbot scripts
 9. Scripts in /opt to start things.
 <br>
+
+## General utilities on a new server
+
+```bash
+yum install wget # tool to fetch data from the internet
+yum install vim  # text editor
+yum install htop # to view all running processes and services stats
+yum install java # to run exist, jasper and lucene
+yum install ncdu # utility to analyse the use of disk space
+```
 
 ## NodeJS and The main application
 [Installing on a new server](https://github.com/kwantu/platformconfiguration/wiki/Installation-Nodejs-and-the-Main-Application).<br>
