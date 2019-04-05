@@ -17,7 +17,7 @@ yum install java
 6. Redis (to come)
 7. MySQL
 8. Certbot scripts
-9. More?
+9. Scripts in /opt to start things.
 <br>
 
 ## NodeJS and The main application
