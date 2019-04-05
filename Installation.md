@@ -2,10 +2,11 @@
 #General utilities on a new server
 
 ```bash
-yum install wget
-yum install vim
-yum install htop
-yum install java
+yum install wget # tool to fetch data from the internet
+yum install vim  # text editor
+yum install htop # to view all running processes and services stats
+yum install java # to run exist, jasper and lucene
+yum install ncdu # utility to analyse the use of disk space
 ```
 
 # Application Server Installation
