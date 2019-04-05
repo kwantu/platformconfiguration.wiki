@@ -17,8 +17,9 @@ yum install java
 6. Redis (to come)
 7. MySQL
 8. Certbot scripts
-9. ...
+9. More?
 <br>
+
 ## NodeJS and The main application
 [Installing on a new server](https://github.com/kwantu/platformconfiguration/wiki/Installation-Nodejs-and-the-Main-Application).<br>
 ## Nginx
