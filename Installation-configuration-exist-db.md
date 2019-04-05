@@ -54,4 +54,8 @@ at "resource:org/exist/xquery/modules/expathrepo/repair.xql";
 repair:clean-all(),
 repair:repair()
 ```
-8. 
+8. Open exist IDE in the browser, and execute the script above
+
+```http
+http://localhost:8080/exist/apps/eXide/index.html
+```
