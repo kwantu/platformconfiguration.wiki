@@ -12,6 +12,7 @@ The following checklist of activities manages the installation of the typical ap
 7. MySQL
 8. Certbot scripts
 9. Scripts in /opt to start things.
+10. Set up the firewall. (Mostly IPTables)
 <br>
 
 ## General utilities on a new server
@@ -31,6 +32,9 @@ yum install ncdu # utility to analyse the use of disk space
 
 ## Exist-db
 [View the configuration details for exist-db here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-exist-db)
+
+## iptables firewall
+[View the installation and configuration details for iptables firewall here](https://github.com/kwantu/platformconfiguration/wiki/Installation-iptables)
 
 ## Redis (to come)
 [View the configuration details for MySQL here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-mysql)
