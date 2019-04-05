@@ -40,3 +40,18 @@ exit 0
 ```http
 http://<hostname>:8080/exist/apps/dashboard/index.html
 ```
+7. See the result of the backup. 
+```bash
+...
+Finished restore of backup.
+
+If you restored collections inside /db/apps, you may want
+to rebuild the application repository. To do so, run the following query
+as admin:
+
+import module namespace repair="http://exist-db.org/xquery/repo/repair"
+at "resource:org/exist/xquery/modules/expathrepo/repair.xql";
+repair:clean-all(),
+repair:repair()
+```
+8. 
