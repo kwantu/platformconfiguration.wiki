@@ -26,7 +26,7 @@ yum install java
 [View the configuration details for nginx here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-nginx)
 
 ## Exist-db
-[View the configuration details for MySQL here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-exist-db)
+[View the configuration details for exist-db here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-exist-db)
 
 ## Redis (to come)
 [View the configuration details for MySQL here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-mysql)
