@@ -74,6 +74,33 @@ service iptables restart
 
 ## Update the settings in the couchdb configuration file
 The couchdb configuration files are held in the `{COUCHDB_HOME}\etc\defaults\local.ini`. See the example configuration file below. <br>. The `local.ini` contains server specific settings that can be overwritten.
+```bash
+vim /opt/couchdb/etc/local.ini
+```
+
+1. In the [couchdb] section add the following
+
+```ini
+[couchdb]
+os_process_timeout = 1200000
+uuid = 9ef95bc799d2fb2784193426fa25fd7b
+database_dir = /usr/local/data/couchdb/data
+view_index_dir = /usr/local/data/couchdb/index
+max_dbs_open = 5000
+file_compression = snappy
+```
+2. In the [couch_peruser] section add the following
+
+```ini
+[couchdb]
+os_process_timeout = 1200000
+uuid = 9ef95bc799d2fb2784193426fa25fd7b
+database_dir = /usr/local/data/couchdb/data
+view_index_dir = /usr/local/data/couchdb/index
+max_dbs_open = 5000
+file_compression = snappy
+```
+
 
 The following changes have been affected:
 **1. **
@@ -82,20 +109,6 @@ Set CouchDB logging level to warning via settings panel.
 Max_churn = 200
 Max_jobs = 1000
 
-```ini
-; CouchDB Configuration Settings
-
-; Custom settings should be made in this file. They will override settings
-; in default.ini, but unlike changes made to default.ini, this file won't be
-; overwritten on server upgrade.
-
-[couchdb]
-os_process_timeout = 1200000
-uuid = 9ef95bc799d2fb2784193426fa25fd7b
-database_dir = /usr/local/data/couchdb/data
-view_index_dir = /usr/local/data/couchdb/index
-max_dbs_open = 5000
-file_compression = snappy
 
 [couch_peruser]
 enable = false
