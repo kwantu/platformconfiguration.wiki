@@ -1,7 +1,7 @@
 [back to installations ...](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 
 # Core couchdb installation
-[See the official documentation here](http://docs.couchdb.org/en/latest/install/unix.html#installation-using-the-apache-couchdb-convenience-binary-packages){:target="_blank"}
+<a href="http://docs.couchdb.org/en/latest/install/unix.html#installation-using-the-apache-couchdb-convenience-binary-packages" target="_blank">See the official documentation here</a>
 
 1.1.1.1. Enabling the Apache CouchDB package repository
 
