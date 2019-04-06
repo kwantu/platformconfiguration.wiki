@@ -30,11 +30,13 @@ exec chpst -u couchdb ${HOME}/bin/couchdb
 ### Make modifications to the sysctl.conf
 1. Reduce the default TIME_WAIT value. 
 See a description here http://www.linuxbrigade.com/reduce-time_wait-socket-connections. This is done for the current session in the run script. But can also be set to load for the system wide settings. On different distributions this will be in different places. <br>
-**Centos: ** Add below in /etc/sysctl.conf
+
+**Centos:** Add below in /etc/sysctl.conf
 ```bash
 vim /etc/sysctl.conf
 ```
-**RedHat: ** Create a file in `/usr/lib/sysctl.d` called `kwantu.conf` with the following content:<br>
+
+**RedHat:** Create a file in `/usr/lib/sysctl.d` called `kwantu.conf` with the following content:<br>
 ```bash
 vim /usr/lib/sysctl.d/kwantu.conf
 ```
