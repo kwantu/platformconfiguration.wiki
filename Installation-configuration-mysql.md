@@ -124,12 +124,10 @@ password=somepassword
 CREATE DATABASE `mobile1_8` /*!40100 DEFAULT CHARACTER SET utf8 */
 ```
 2. Then run the database creation script to create the database and tables.
-```sql
-mysql_Installation_script.sql
-```
+[mysql_Installation_script.sql](https://github.com/kwantu/platformconfiguration/blob/master/mysql_Installation_script.sql)
 3. Then load run the database creation script, with the intial system administrator user.
 ```sql
-mysql_Installation_script_insertRecords.sql
+[mysql_Installation_script_insertRecords.sql](https://github.com/kwantu/platformconfiguration/blob/master/mysql_Installation_script_insertRecords.sql)
 ```
 ### If you need to migrate communities and users
 Use the following template queries and replace the communityId with the relevant data, and create insert scripts with the results. Run this against the source database where the data must be migrated from.
