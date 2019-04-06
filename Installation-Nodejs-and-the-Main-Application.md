@@ -54,3 +54,7 @@ npm install is-empty
 npm install stringutils
 npm install str-utils
 ```
+
+## Prepare to start the application
+We need to update the startup script to make sure that it will pull the correct version of the built application. And then start it and monitor the logs to make sure that it starts. 
+But before we do that, we need to complete the DB server installation.
