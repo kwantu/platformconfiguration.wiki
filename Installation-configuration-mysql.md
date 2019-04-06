@@ -172,7 +172,6 @@ CREATE DATABASE `mobile1_8` /*!40100 DEFAULT CHARACTER SET utf8 */
 [mysql_Installation_script.sql](https://github.com/kwantu/platformconfiguration/blob/master/mysql_Installation_script.sql)<br>
 
 3. Then load run the database creation script, with the intial system administrator user.<br>
-
 [mysql_Installation_script_insertRecords.sql](https://github.com/kwantu/platformconfiguration/blob/master/mysql_Installation_script_insertRecords.sql)<br>
 
 ### If you need to migrate communities and users
