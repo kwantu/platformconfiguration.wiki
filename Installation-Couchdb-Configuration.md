@@ -195,6 +195,14 @@ upstream couchdb {
 ```
 
 
+
+
 ## Set up the configuration details through the fauxton interface.
 1. Log in to the fauxton interface with {serverURL}:8003/_utils
 2. Go to the `Setup Apache CouchDB` link and complete the details for the single server setup. Make sure to set the administrator name and passwords correct, and bind it to the host ip address, not 0.0.0.0 that will allow connections from anywhere.
+
+## Finally set the permissions on the INI files
+
+```bash
+chmod 0644 /opt/couchdb/etc/*
+```
