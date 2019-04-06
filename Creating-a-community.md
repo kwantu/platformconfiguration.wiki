@@ -13,7 +13,7 @@ Use the following service to create a new community.  This will create the commu
 | refNo | The reference you wish to use for the community profile| A string |
 | description | The description you wish to use for the community profile | A string |
 
-```
+```XML
 <apiImport>
     <authentication username=""XXX"" password=""XXX"">
         <apiRequest applicationId=""XXX"" communityId=""XXX"" 
