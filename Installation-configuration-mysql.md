@@ -31,7 +31,7 @@ Insert the following lines:
 
 [client]
 user=root
-password=c?Uan7Oe
+password=somepassword
 
 ```
 
