@@ -9,7 +9,7 @@ The concept of a pick-list in the user interface is configured through the `elSe
 *** 
 # B. The structure of the elSelect element
 <br>
-The following is a screenshot of the `elSelect` XML schema definition as viewed from the Oxygen XML editor provides an overview of the elSelect element that is defined by and elSelect tag and the element blocks.
+The following is a screenshot of the `elSelect` XML schema definition, as viewed from the Oxygen XML editor, provides an overview of the elSelect element that is defined by an elSelect tag and the "element blocks".
 
 | The elSelect tag: |
 | :---------------- |
