@@ -1,7 +1,8 @@
 [back to the main page ...](https://github.com/kwantu/platformconfiguration/wiki)
 
 
-# Application Server Installation
+# Checklists for installation of servers
+## Application Server Installation
 The following checklist of activities manages the installation of the typical application server
 1. Basic packages
 2. Nginx
@@ -15,6 +16,17 @@ The following checklist of activities manages the installation of the typical ap
 10. Set up the firewall. (Mostly IPTables)
 <br>
 
+## Database Server Installation
+The following checklist of activities manages the installation of the typical application server
+1. Basic packages
+2. Couchdb
+3. Lucene indexing
+4. Backups
+5. Scripts in /opt to start things
+6. Set up the firewall. (Mostly IPTables)
+<br>
+
+# Detailed list of applications and how to go about installing them
 ## General utilities on a new server
 
 ```bash
@@ -51,6 +63,7 @@ yum install ncdu # utility to analyse the use of disk space
 This manages the installation and configuration of the couchdb database server.<br>
 * [The installation instructions can be found here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Couchdb).<br>
 * [The configuration instructions can be found here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Couchdb-Configuration).<br>
+
 ## Couchdb Lucene (Rnewson)
 
 This manages the indexes for the profiles and sub-profiles searches. [The installation instructions can be found here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Couchdb-Lucene).
