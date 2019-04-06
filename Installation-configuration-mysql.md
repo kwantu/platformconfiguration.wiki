@@ -5,7 +5,7 @@
 1. We will use the yum installer, but we need to configure the repository first.
 
 ```bash
-vim /etc/yum.repos.d/mysql-community.repo
+sudo vim /etc/yum.repos.d/mysql-community.repo
 ```
 
 2. Add the following lines into that file:
@@ -28,13 +28,13 @@ sudo yum install mysql-community-server
 4. Start the mysql service daemon
 
 ```bash
-service mysqld start
+sudo service mysqld start
 ```
 
 5. Test that the service is running
 
 ```bash
-service mysqld status
+sudo service mysqld status
 ```
 ## Now secure the installation
 
@@ -43,7 +43,7 @@ _**Note that the port 3306 should not be opened to the world.**_ <br>
 1. Run the initial mysql script to secure the installation.
 
 ```bash
-mysql_secure_installation
+sudo mysql_secure_installation
 
 NOTE: RUNNING ALL PARTS OF THIS SCRIPT IS RECOMMENDED FOR ALL MySQL
       SERVERS IN PRODUCTION USE!  PLEASE READ EACH STEP CAREFULLY!
@@ -123,7 +123,7 @@ The settings for the MySQL database is kept in the `/etc/my.cnf` file. <br>
 1. Firstly, you will need to set the permissions on the file to something that is write-able, and then edit it with a text editor. We use `vim`.
 ```bash
 sudo chmod 777 /etc/my.cnf
-vim /etc/my.cnf
+sudo vim /etc/my.cnf
 ```
 2. Now update the details as follows: <br>
 
@@ -157,7 +157,7 @@ max_allowed_packet = 500M
 3. Set the file permissions back to read only and restart the database deamon
 ```bash
 sudo chmod 400 /etc/my.cnf
-service mysqld restart
+sudo service mysqld restart
 ```
 
 ## Create the users management database and load the initial information
