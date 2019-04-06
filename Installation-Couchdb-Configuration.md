@@ -51,24 +51,25 @@ net.ipv4.tcp_tw_reuse = 1
 
 ```
 
-## ​3​ Port and security considerations**
+### Set the iptables ports and firewall (for a non-clustered environment)
 
-Please note that to secure that site we have currently blocked outside contact to the server on port 5984 via localhost only. We need to review how that will affect the replication to pouchdb  still. Please advise.
-For the moment, please use ssh-tunnel to access that port as localhost. (Essentially similar to the way we have to connect to mySql)
+To secure that site we have currently blocked outside contact to the server on port 5984 via localhost only. If the solution uses iptables as a firewall, edit the following file <br>
 
-If the solution uses iptables as a firewall, edit the following file <br>
-`vim /etc/sysconfig/iptables` <br>
+```bash
+vim /etc/sysconfig/iptables
+```
 and set:<br>
 
 ```bash
-# allow drdlr_prod_app_hosts to couchdb
--A INPUT -p tcp -s 10.131.229.189 -m tcp --dport 8003 -m state --state NEW -j ACCEPT -m comment --comment "drdlr1"
-# allow drdlr_prod_app_hosts to couchdb-lucene
--A INPUT -p tcp -s 10.131.229.189 -m tcp --dport 5985 -m state --state NEW -j ACCEPT -m comment --comment "drdlr1"
+# allow Appserver to couchdb
+-A INPUT -p tcp -s 10.131.229.189 -m tcp --dport 8003 -m state --state NEW -j ACCEPT -m comment --comment "couchdb appserver"
+# allow Appserver to couchdb-lucene
+-A INPUT -p tcp -s 10.131.229.189 -m tcp --dport 5985 -m state --state NEW -j ACCEPT -m comment --comment "couchdb appserver"
 ```
 Remember to restart the iptables for the updates to take place.<br>
-`service iptables restart` <br>
-
+```bash
+service iptables restart
+```
 ## Update the settings in the couchdb configuration file
 The couchdb configuration files are held in the {COUCHDB_HOME}\etc\defaults\local.ini. See the example configuration file below. <br>. The `local.ini` contains server specific settings that can be overwritten.
 
