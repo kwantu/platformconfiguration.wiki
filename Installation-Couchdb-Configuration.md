@@ -82,6 +82,20 @@ Remember to restart the iptables for the updates to take place.<br>
 service iptables restart
 ```
 
+### For RedHat use firewall-cmd 
+(If the db server is not open to the world, then we do not need to hassle with ssl on the db server)
+
+```bash
+firewall-cmd --zone=public --add-port=8003/tcp --permanent
+firewall-cmd --zone=public --add-port=5985/tcp --permanent
+firewall-cmd --reload
+
+#And check whether the port was added to ipatables rules:
+iptables-save | grep 8003
+#should return
+#-A IN_public_allow -p tcp -m tcp --dport 80 -m conntrack --ctstate NEW -j ACCEPT
+```
+
 ## Update the settings in the couchdb configuration file
 The couchdb configuration files are held in the `{COUCHDB_HOME}\etc\defaults\local.ini`. See the example configuration file below. <br>. The `local.ini` contains server specific settings that can be overwritten.
 ```bash
