@@ -98,11 +98,11 @@ Set the root password for easy access as root user edit the .my.cnf file in the 
 sudo vim /root/.my.cnf
 
 Insert the following lines:
-
+```sql
 [client]
 user=root
 password=somepassword
-
+```
 ```
 ## Create the users management database and load the initial information
 
