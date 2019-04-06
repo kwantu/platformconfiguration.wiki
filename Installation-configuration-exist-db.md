@@ -54,7 +54,7 @@ at "resource:org/exist/xquery/modules/expathrepo/repair.xql";
 repair:clean-all(),
 repair:repair()
 ```
-8. Open exist IDE in the browser, and execute the script above
+8. Open exist IDE in the browser, and execute the script above replacing all references of the server url to the current.
 
 ```http
 http://localhost:8080/exist/apps/eXide/index.html
