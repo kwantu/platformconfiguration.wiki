@@ -1,14 +1,20 @@
 [back to installations page ...](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 
-## ​Issue with resources limites on couchdb
+## ​Set the resource limits
+
 Some assistance can be found in the following pages:
 * https://stackoverflow.com/questions/41103624/emfile-error-running-couchdb-on-ubuntu-16
-* https://stackoverflow.com/questions/39506149/ubuntu-16-04-systemd-redis-issues-with-ulimit/39506150#39506150
+* https://stackoverflow.com/questions/39506149/ubuntu-16-04-systemd-redis-issues-with-ulimit/39506150#39506150 <br>
 
 
-**1. Update the settings in the initiation scripts**
+### Update the settings in the initiation scripts
 These changes are in the `/etc/sv/couchdb/run` script
-
+```bash
+vim /etc/sv/couchdb/run
+```
+Make sure that that following line entries are placed. They do the following:
+1. Increase the ulimits
+2. Increase number of Erlang connections allowed. Even if you’ve increased the maximum connections CouchDB will allow, the Erlang runtime system will not allow more than 1024 connections by default. `ERL_MAX_PORTS` directive increases that<br>
 ```bash
 #!/bin/sh
 ulimit -n 10000
@@ -21,10 +27,18 @@ exec 2>&1
 exec chpst -u couchdb ${HOME}/bin/couchdb
 ```
 
-1. Increase the ulimits
-1. Increase number of Erlang connections allowed. Even if you’ve increased the maximum connections CouchDB will allow, the Erlang runtime system will not allow more than 1024 connections by default. `ERL_MAX_PORTS` directive increases that
-1.  Reduce the default TIME_WAIT value. See a description here http://www.linuxbrigade.com/reduce-time_wait-socket-connections. This is done for the current session in the run script. But can also be set to load for the system wide settings. On different distributions this will be in different places. Centos then added below in /etc/sysctl.conf, but in some redhat distributions create a file in `/usr/lib/sysctl.d` called `kwantu.conf` with the following content:<br>
-
+### Make modifications to the sysctl.conf
+1. Reduce the default TIME_WAIT value. 
+See a description here http://www.linuxbrigade.com/reduce-time_wait-socket-connections. This is done for the current session in the run script. But can also be set to load for the system wide settings. On different distributions this will be in different places. <br>
+**Centos: ** Add below in /etc/sysctl.conf
+```bash
+vim /etc/sysctl.conf
+```
+**RedHat: ** Create a file in `/usr/lib/sysctl.d` called `kwantu.conf` with the following content:<br>
+```bash
+vim /usr/lib/sysctl.d/kwantu.conf
+```
+This is the content to insert
 ```bash
 # Decrease TIME_WAIT seconds
 net.ipv4.tcp_fin_timeout = 30
@@ -32,6 +46,7 @@ net.ipv4.tcp_fin_timeout = 30
 # Recycle and Reuse TIME_WAIT sockets faster
 net.ipv4.tcp_tw_recycle = 1
 net.ipv4.tcp_tw_reuse = 1
+
 ```
 
 ## ​3​ Port and security considerations**
