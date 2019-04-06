@@ -30,7 +30,10 @@ To test that the service is running
 ```bash
 service mysqld status
 ```
-Now secure the installation:
+Now secure the installation
+_**Note that the port 3306 should not be opened to the world.**_
+Run the initial mysql script to secure the installation.
+
 ```bash
 mysql_secure_installation
 
