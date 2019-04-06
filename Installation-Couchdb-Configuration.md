@@ -1,5 +1,15 @@
 [back to installations page ...](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 
+## Create the data base folders
+
+```bash
+cd /usr/local
+sudo mkdir /usr/local/data
+sudo mkdir /usr/local/data/couchdb
+sudo chown couchdb:couchdb /usr/local/data/couchdb
+
+```
+
 ## ​Set the resource limits
 
 Some assistance can be found in the following pages:
