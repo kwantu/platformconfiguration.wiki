@@ -75,7 +75,7 @@ vim /etc/sv/couchdb/log/run
 exec svlogd -tt /var/log/couchdb
 ```
 
-4. Install the couchdb service
+5. Install the couchdb service
 ```bash
 vim /etc/sv/couchdb/run
 
@@ -91,8 +91,10 @@ exec 2>&1
 exec chpst -u couchdb ${HOME}/bin/couchdb
 
 ```
-
-
+6. Create a symlink to enable boot persistant and start
+```bash
+ln -s /etc/sv/couchdb /etc/service/couchdb
+```
 
 ## Now make sure that couchdb is correctly configured
 
