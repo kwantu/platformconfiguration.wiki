@@ -2,12 +2,13 @@
 
 ## Install (If not already done)
 
-We will use the yum installer, but we need to configure the repository first.
+1. We will use the yum installer, but we need to configure the repository first.
 
 ```bash
 vim /etc/yum.repos.d/mysql-community.repo
 ```
-Add the following lines into that file:
+
+2. Add the following lines into that file:
 
 ```bash
 # Enable to use MySQL 5.6
@@ -18,21 +19,28 @@ enabled=1
 gpgcheck=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-mysql
 ```
-Then run the install
+
+3. Then run the install
+
 ```bash
 sudo yum install mysql-community-server
 ```
-To start the mysql service daemon
+4. Start the mysql service daemon
+
 ```bash
 service mysqld start
 ```
-To test that the service is running
+
+5. Test that the service is running
+
 ```bash
 service mysqld status
 ```
-Now secure the installation
-_**Note that the port 3306 should not be opened to the world.**_
-Run the initial mysql script to secure the installation.
+## Now secure the installation
+
+_**Note that the port 3306 should not be opened to the world.**_ <br>
+
+1. Run the initial mysql script to secure the installation.
 
 ```bash
 mysql_secure_installation
@@ -97,26 +105,32 @@ installation should now be secure.
 Thanks for using MySQL!
 Cleaning up...
 ```
-Set the root password for easy access as root user edit the .my.cnf file in the root user.
-sudo vim /root/.my.cnf
 
-Insert the following lines:
+2. Set the root password for easy access as root user edit the .my.cnf file in the root user.
+```bash
+sudo vim /root/.my.cnf
+```
+3. Insert the following lines:
 ```sql
 [client]
 user=root
 password=somepassword
 ```
-```
+
 ## Create the users management database and load the initial information
 
 1. First create the mysql database `mobile1_8`. Make sure that the default character set is utf8, and utf8_general_ci
 ```sql
 CREATE DATABASE `mobile1_8` /*!40100 DEFAULT CHARACTER SET utf8 */
 ```
-2. Then run the database creation script, with the intial system administrator user.
-
-C:\Source\servers\_Standard_appserver\mysql_Installation_script.sql
-
+2. Then run the database creation script to create the database and tables.
+```sql
+mysql_Installation_script.sql
+```
+3. Then load run the database creation script, with the intial system administrator user.
+```sql
+mysql_Installation_script_insertRecords.sql
+```
 ### If you need to migrate communities and users
 Use the following template queries and replace the communityId with the relevant data, and create insert scripts with the results. Run this against the source database where the data must be migrated from.
 
