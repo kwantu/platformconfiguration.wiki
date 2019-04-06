@@ -124,11 +124,13 @@ password=somepassword
 CREATE DATABASE `mobile1_8` /*!40100 DEFAULT CHARACTER SET utf8 */
 ```
 2. Then run the database creation script to create the database and tables.
+<br>
 [mysql_Installation_script.sql](https://github.com/kwantu/platformconfiguration/blob/master/mysql_Installation_script.sql)
+<br>
 3. Then load run the database creation script, with the intial system administrator user.
-```sql
+<br>
 [mysql_Installation_script_insertRecords.sql](https://github.com/kwantu/platformconfiguration/blob/master/mysql_Installation_script_insertRecords.sql)
-```
+<br>
 ### If you need to migrate communities and users
 Use the following template queries and replace the communityId with the relevant data, and create insert scripts with the results. Run this against the source database where the data must be migrated from.
 
@@ -175,27 +177,12 @@ bind-address = 127.0.0.1
 
 # Disabling symbolic-links is recommended to prevent assorted security risks
 symbolic-links=0
-#
-# # Recommended in standard MySQL setup
-# #sql_mode=NO_ENGINE_SUBSTITUTION,STRICT_TRANS_TABLES
 character-set-server = utf8
 
 default-storage_engine = innodb
 lower_case_table_names = 1
-max_allowed_packet = 3000M
-table_cache = 4096
-join_buffer_size = 2048
-sort_buffer_size = 10M
-net_buffer_length = 10M
-read_buffer_size = 10M
-read_rnd_buffer_size = 14M
-myisam_sort_buffer_size = 64M
-query_cache_size= 2048M
-thread_cache_size=128
 thread_concurrency = 16
 max_connections=1000
-innodb_buffer_pool_size = 5120M
-innodb_additional_mem_pool_size = 20M
 
 [mysqld_safe]
 log-error=/var/log/mysqld.log
@@ -204,6 +191,8 @@ pid-file=/var/run/mysqld/mysqld.pid
 [mysqldump]
 max_allowed_packet = 500M
 ```
+<br>
+
 3. Set the file permissions back to read only and restart the database deamon
 ```bash
 sudo chmod 400 /etc/my.cnf
