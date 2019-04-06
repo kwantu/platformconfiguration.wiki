@@ -1,5 +1,41 @@
 [back](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 
+## Install (If not already done)
+
+We will use the yum installer, but we need to configure the repository first.
+
+```bash
+vim /etc/yum.repos.d/mysql-community.repo
+
+Add the following lines into that file:
+
+# Enable to use MySQL 5.6
+[mysql56-community]
+name=MySQL 5.6 Community Server
+baseurl=http://repo.mysql.com/yum/mysql-5.6-community/el/6/$basearch/
+enabled=1
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-mysql
+
+Then run the install
+
+sudo yum install mysql-community-server
+
+To start:
+service mysqld start
+
+Set the root password by editing the .my.cnf file in the root user.
+sudo vim /root/.my.cnf
+
+Insert the following lines:
+
+[client]
+user=root
+password=c?Uan7Oe
+
+```
+
+
 ## Set the configuration details
 The settings for the MySQL database is kept in the `/etc/my.cnf` file. <br>
 
