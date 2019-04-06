@@ -58,7 +58,7 @@ To secure that site we have currently blocked outside contact to the server on p
 ```bash
 vim /etc/sysconfig/iptables
 ```
-and set:<br>
+and set: (replace 10.131.229.189 with the ipaddress of the appserver)<br>
 
 ```bash
 # allow Appserver to couchdb
@@ -67,11 +67,13 @@ and set:<br>
 -A INPUT -p tcp -s 10.131.229.189 -m tcp --dport 5985 -m state --state NEW -j ACCEPT -m comment --comment "couchdb appserver"
 ```
 Remember to restart the iptables for the updates to take place.<br>
+
 ```bash
 service iptables restart
 ```
+
 ## Update the settings in the couchdb configuration file
-The couchdb configuration files are held in the {COUCHDB_HOME}\etc\defaults\local.ini. See the example configuration file below. <br>. The `local.ini` contains server specific settings that can be overwritten.
+The couchdb configuration files are held in the `{COUCHDB_HOME}\etc\defaults\local.ini`. See the example configuration file below. <br>. The `local.ini` contains server specific settings that can be overwritten.
 
 The following changes have been affected:
 **1. **
