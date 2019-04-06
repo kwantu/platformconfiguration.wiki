@@ -117,43 +117,6 @@ user=root
 password=somepassword
 ```
 
-## Create the users management database and load the initial information
-
-1. First create the mysql database `mobile1_8`. Make sure that the default character set is utf8, and utf8_general_ci
-```sql
-CREATE DATABASE `mobile1_8` /*!40100 DEFAULT CHARACTER SET utf8 */
-```
-2. Then run the database creation script to create the database and tables.
-<br>
-[mysql_Installation_script.sql](https://github.com/kwantu/platformconfiguration/blob/master/mysql_Installation_script.sql)
-<br>
-3. Then load run the database creation script, with the intial system administrator user.
-<br>
-[mysql_Installation_script_insertRecords.sql](https://github.com/kwantu/platformconfiguration/blob/master/mysql_Installation_script_insertRecords.sql)
-<br>
-### If you need to migrate communities and users
-Use the following template queries and replace the communityId with the relevant data, and create insert scripts with the results. Run this against the source database where the data must be migrated from.
-
-```sql
---- Migrate community records
-SELECT * FROM `mobile1_8`.`community` WHERE communityId IN 
-                      ( 'b9341c47-ce52-4c62-8701-d5a0c7f2ecd4',
-			'c2923ded-7e31-4f22-9991-f04d08285669',
-			'be1b7e46-aecd-4295-a4f3-c69efb25510b');
-
---- migrate user records. Their existing passwords will be maintained
-SELECT * FROM `mobile1_8`.`user_` WHERE userId IN 
-(SELECT userId FROM `mobile1_8`.`user_roles_map` 
- WHERE communityId IN ( 'b9341c47-ce52-4c62-8701-d5a0c7f2ecd4',
-			'c2923ded-7e31-4f22-9991-f04d08285669',
-			'be1b7e46-aecd-4295-a4f3-c69efb25510b'));
-
---- migrate user roles on the communities.
-SELECT * FROM `mobile1_8`.`user_roles_map` WHERE communityId IN ( 'b9341c47-ce52-4c62-8701-d5a0c7f2ecd4',
-			'c2923ded-7e31-4f22-9991-f04d08285669',
-			'be1b7e46-aecd-4295-a4f3-c69efb25510b');
-```
-
 ## Set the configuration details
 The settings for the MySQL database is kept in the `/etc/my.cnf` file. <br>
 
@@ -198,3 +161,41 @@ max_allowed_packet = 500M
 sudo chmod 400 /etc/my.cnf
 service mysqld restart
 ```
+
+## Create the users management database and load the initial information
+
+1. First create the mysql database `mobile1_8`. Make sure that the default character set is utf8, and utf8_general_ci
+```sql
+CREATE DATABASE `mobile1_8` /*!40100 DEFAULT CHARACTER SET utf8 */
+```
+2. Then run the database creation script to create the database and tables.
+ <br>
+[mysql_Installation_script.sql](https://github.com/kwantu/platformconfiguration/blob/master/mysql_Installation_script.sql)
+ <br>
+3. Then load run the database creation script, with the intial system administrator user.
+ <br>
+[mysql_Installation_script_insertRecords.sql](https://github.com/kwantu/platformconfiguration/blob/master/mysql_Installation_script_insertRecords.sql)
+ <br>
+### If you need to migrate communities and users
+Use the following template queries and replace the communityId with the relevant data, and create insert scripts with the results. Run this against the source database where the data must be migrated from.
+
+```sql
+--- Migrate community records
+SELECT * FROM `mobile1_8`.`community` WHERE communityId IN 
+                      ( 'b9341c47-ce52-4c62-8701-d5a0c7f2ecd4',
+			'c2923ded-7e31-4f22-9991-f04d08285669',
+			'be1b7e46-aecd-4295-a4f3-c69efb25510b');
+
+--- migrate user records. Their existing passwords will be maintained
+SELECT * FROM `mobile1_8`.`user_` WHERE userId IN 
+(SELECT userId FROM `mobile1_8`.`user_roles_map` 
+ WHERE communityId IN ( 'b9341c47-ce52-4c62-8701-d5a0c7f2ecd4',
+			'c2923ded-7e31-4f22-9991-f04d08285669',
+			'be1b7e46-aecd-4295-a4f3-c69efb25510b'));
+
+--- migrate user roles on the communities.
+SELECT * FROM `mobile1_8`.`user_roles_map` WHERE communityId IN ( 'b9341c47-ce52-4c62-8701-d5a0c7f2ecd4',
+			'c2923ded-7e31-4f22-9991-f04d08285669',
+			'be1b7e46-aecd-4295-a4f3-c69efb25510b');
+```
+
