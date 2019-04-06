@@ -137,6 +137,7 @@ timeout = 30000
 
 ```ini
 [admins]
+Administrator = -pbkdf2-b71449714a394e49852663f166b166ed0e788fb5,25453241613a7ae11bd1300d947e802b,10
 lucene = -pbkdf2-30b3df1f1974daf0ae559e8a70d56df7054c302c,2c5878bba5d7924ac7efbe365da4f601,10
 ```
 
