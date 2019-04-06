@@ -92,67 +92,33 @@ file_compression = snappy
 2. In the [couch_peruser] section add the following
 
 ```ini
-[couchdb]
-os_process_timeout = 1200000
-uuid = 9ef95bc799d2fb2784193426fa25fd7b
-database_dir = /usr/local/data/couchdb/data
-view_index_dir = /usr/local/data/couchdb/index
-max_dbs_open = 5000
-file_compression = snappy
-```
-
-
-The following changes have been affected:
-**1. **
-
-Set CouchDB logging level to warning via settings panel.
-Max_churn = 200
-Max_jobs = 1000
-
-
 [couch_peruser]
 enable = false
+```
+3. In the [chttpd] section add the following
 
+```ini
 [chttpd]
 bind_address = 197.242.156.57
 port = 8003
+```
+4. In the [couch_httpd_auth] section add the following
 
-[httpd]
-enable_cors = true
-
-[query_servers]
-
-
-[httpd_global_handlers]
-_fti = {couch_httpd_proxy, handle_proxy_req, <<"http://127.0.0.1:5985">>}
-
+```ini
 [couch_httpd_auth]
-secret = 4170c494262910a5a4b1af7b07dc1771
 timeout = 30000
+```
 
-[os_daemons]
+5. Insert the lucene user in the [admins] section
 
-[daemons]
-httpsd = {chttpd, start_link, [https]}
-
-[ssl]
-cert_file = /etc/nginx/ssl/kwantu.support.crt
-key_file = /etc/nginx/ssl/kwantu.support.key
-cacert_file = /etc/nginx/ssl/lets-encrypt-x3-cross-signed.pem
-tls_versions = ['tlsv1.2']
-
-[vhosts]
-
-[update_notification]
-
-
+```ini
 [admins]
-Administrator = {set correct admins password hash here}
 lucene = -pbkdf2-30b3df1f1974daf0ae559e8a70d56df7054c302c,2c5878bba5d7924ac7efbe365da4f601,10
+```
 
-[cluster]
-n = 1
+6. Insert the following sections at the bottom
 
+```ini
 [cors]
 origins = *
 methods = GET, PUT, POST, HEAD, DELETE
@@ -166,6 +132,16 @@ max_churn = 200
 
 [log]
 level = debug
+```
+
+6. Deal with the ssl stuff once the certificates are available
+
+```ini
+[ssl]
+cert_file = /etc/nginx/ssl/kwantu.support.crt
+key_file = /etc/nginx/ssl/kwantu.support.key
+cacert_file = /etc/nginx/ssl/lets-encrypt-x3-cross-signed.pem
+tls_versions = ['tlsv1.2']
 ```
 ### Update the nginx so that it points to the couchdb-lucene instance and port. 
 
