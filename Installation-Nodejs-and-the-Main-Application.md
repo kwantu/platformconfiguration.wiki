@@ -76,6 +76,13 @@ cd /opt/betterdata-mobile/mobile1.8
 sh /opt/betterdata-mobile/mobile1.8/installation/build.sh PROD01
 tail -f ~/.pm2/logs/mobile1-8-out-0.log
 ```
+Note that the parameter 'PROD01' should be the correct one for the version of the code that you are running.
+
+DEV - Development build <br>
+PROD01 - Production build <br>
+EPWPRS - EPWPRS build <br>
+DRDLR - DRDLR buiild <br>
+...
 
 To stop the application
 ```bash
