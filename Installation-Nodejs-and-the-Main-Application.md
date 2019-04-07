@@ -54,6 +54,19 @@ npm install is-empty
 npm install stringutils
 npm install str-utils
 ```
+If you have a problem with bower requiring a proxy server then create the following `.bowerrc` is next to the `bower.json`. And if there is no .bowerrc file near the bower.json file, you can create one by yourself.
+
+```bash
+vim /opt/betterdata-mobile/mobile1.8/.bowerrc
+```
+Insert the following lines
+```js
+#for EPWP
+{
+    "proxy":"http://10.123.227.33:3128",
+    "https-proxy":"http://10.123.227.33:3128"
+}
+```
 
 ## Prepare to start the application
 We need to update the startup script to make sure that it will pull the correct version of the built application. And then start it and monitor the logs to make sure that it starts. 
