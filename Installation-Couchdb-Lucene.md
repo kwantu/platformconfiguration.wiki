@@ -18,17 +18,15 @@ Please make sure that java is installed on the server. You can find the instruct
 1. Rename the folder couchdb-lucene-<version>-dist.* to couchdb-lucene
 
 ### Install from the kwantu installation environment.
-1. The kwantu environment is on our server kwantu10.kwantu.net.
-2. The folder is /opt/_installation/couchdb-lucene
+1. The kwantu environment is on our server kwantu4.kwantu.net.
+2. The folder is /willem/home/installation/couchdb-lucene
 3. Copy the file `couchdb-lucene.tar.gz` to the database server where couchdb is running
 4. Extract the contents of `couchdb-lucene.tar.gz` to the /opt/couchdb-lucene
 
 ### Specify the configuration details
 1. Copy the startup script `start-couchdb-lucene.sh` to /opt
 2. Create the data directory where the index data will be stored: `/usr/local/data/couchdb-lucene`
-3. Update the configuration file in `/opt/couchdb-lucene/conf/couchdb-lucene.ini`
-4. Create an administrator user in couchdb using the rest or fauxton interfaces
-5. Update the nginx settings so that /local/ redirects requests to the port specified on the database server.
+3. Update the configuration file in `/opt/couchdb-lucene/conf/couchdb-lucene.ini` replacing the ip address of the server running lucene and set the lucene user password
 
 `nnn.nnn.nnn.nnn` is the server Ip address that lucene binds to.<br>
 
@@ -60,6 +58,8 @@ allowLeadingWildcard=true
 [local]
 url = http://{luceneUser}:{luceneUserPasswd}@nnn.nnn.nnn.nnn:8003/
 ```
+4. Create an administrator user called lucene with the password identified above in couchdb using the rest or fauxton interfaces
+5. Update the nginx settings so that /local/ redirects requests to the port specified on the database server.
 
 ### Create the startup script
 The following startup script can be created to start the lucene indexing service.
