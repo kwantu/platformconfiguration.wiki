@@ -49,6 +49,9 @@ ln -s /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.201.b09-2.el7_6.x86_64.jre /usr/loca
 ## Nginx
 [View the configuration details for nginx here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-nginx)
 
+## CertBot and letsEncrypt
+[View the installation and configuration details for CertBot and letsEncrypt here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-certbot-letsencrypt)
+
 ## Exist-db
 [View the configuration details for exist-db here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-exist-db)
 
@@ -60,10 +63,6 @@ ln -s /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.201.b09-2.el7_6.x86_64.jre /usr/loca
 
 ## MySQL (For user accounts only)
 [View the configuration details for MySQL here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-mysql)
-
-## CertBot and letsEncrypt
-[View the installation and configuration details for CertBot and letsEncrypt here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-certbot-letsencrypt)
-
 
 # Database Server Installation
 ## Couchdb installation and configuration
