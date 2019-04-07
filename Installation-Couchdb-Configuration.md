@@ -221,3 +221,16 @@ upstream couchdb {
 ```bash
 chmod 0644 /opt/couchdb/etc/*
 ```
+
+## Create the key databases
+```
+#through fauxton
+_users
+_replicator
+_global_changes
+
+#or using curl replacing the 127.0.0.1 with the actual ip address of the couchdb server you need.
+curl -X PUT http://127.0.0.1:5984/_users
+curl -X PUT http://127.0.0.1:5984/_replicator
+curl -X PUT http://127.0.0.1:5984/_global_changes
+```
