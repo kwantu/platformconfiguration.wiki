@@ -40,7 +40,7 @@ yum install ncdu # utility to analyse the use of disk space
 ```
 1. Create a symlink for java to the installation where the actual path is what is on your installation
 ```bash
-ln -s /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.201.b09-2.el7_6.x86_64 /usr/local/java
+ln -s /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.201.b09-2.el7_6.x86_64.jre /usr/local/java
 ```
 
 
