@@ -71,3 +71,13 @@ Insert the following lines
 ## Prepare to start the application
 We need to update the startup script to make sure that it will pull the correct version of the built application. And then start it and monitor the logs to make sure that it starts. 
 But before we do that, we need to complete the DB server installation.
+```bash
+cd /opt/betterdata-mobile/mobile1.8 
+sh /opt/betterdata-mobile/mobile1.8/installation/build.sh PROD01
+tail -f ~/.pm2/logs/mobile1-8-out-0.log
+```
+
+To stop the application
+```bash
+pm2 stop all
+```
