@@ -34,6 +34,7 @@ List of file types that need to be replicated to work locally.
 
 **Config files**
 
+* adoptionConfig
 * Community Config ( For app versions)
 * applicationConfig_applicationId:version - App config
 * setId_version model file
