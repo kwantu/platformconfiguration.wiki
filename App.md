@@ -41,7 +41,8 @@ Your app can reference multiple data objects.  These may be unique to your app o
 
 ## Taxonomies
 
-
+## Lists appearing in the dashboard tab
+[See how to add a list to the dashboard tab](https://github.com/kwantu/platformconfiguration/wiki/Configuration-Apps-Lists)
 
 ## Workflow
 
