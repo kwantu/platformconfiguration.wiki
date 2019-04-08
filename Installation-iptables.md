@@ -48,3 +48,54 @@
 -A OUTPUT -p icmp -m icmp --icmp-type 11 -j ACCEPT
 
 # allow outbound NTP
+```
+## For RedHad using firewalld
+```bash
+# for mosh
+firewall-cmd --permanent --add-service=mosh 
+
+# allow certain ICMP types in/ out
+firewall-cmd --permanent --add-icmp-block={echo-request,echo-reply,destination-unreachable,time-exceeded}
+firewall-cmd --permanent --add-icmp-block-inversion
+
+# allow all on loopback
+firewall-cmd --permanent --add-interface=lo
+
+# allow inbound/outbound SSH
+firewall-cmd --permanent --add-service=ssh
+
+# allow inbound/outbound web
+firewall-cmd --permanent --add-port=80/tcp
+firewall-cmd --permanent --add-port=443/tcp
+
+# allow inbound monitoring checks
+firewall-cmd --permanent --add-rich-rule='rule family="ipv4" source address="213.138.111.110" port protocol="tcp" port="5666" accept'
+firewall-cmd --permanent --add-rich-rule='rule family="ipv4" source address="213.138.111.110" port protocol="tcp" port="4949" accept'
+
+# couchdb - these should later be removed
+firewall-cmd --permanent --add-port=6984/tcp
+firewall-cmd --permanent --add-port=8003/tcp
+firewall-cmd --permanent --add-port=8080/tcp
+
+# allow NTP
+firewall-cmd --permanent --add-port=123/tcp
+firewall-cmd --permanent --add-port=123/udp
+
+# allow outbound DNS
+firewall-cmd --permanent --add-port=53/tcp
+firewall-cmd --permanent --add-port=53/tcp
+
+#allow mail
+firewall-cmd --permanent --add-port=25/tcp
+firewall-cmd --permanent --add-port=110/tcp
+firewall-cmd --permanent --add-port=143/tcp
+firewall-cmd --permanent --add-port=465/tcp
+firewall-cmd --permanent --add-port=587/tcp
+firewall-cmd --permanent --add-port=993/tcp
+firewall-cmd --permanent --add-port=995/tcp
+
+#allow ftp
+firewall-cmd --permanent --add-port=21/tcp
+firewall-cmd --permanent --add-port=1024/tcp
+
+```
