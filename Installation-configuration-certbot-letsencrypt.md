@@ -166,3 +166,6 @@ chmod 0640 /etc/nginx/ssl/lets-encrypt-x3-cross-signed.pem
 mkdir /var/www/letsencrypt
 chmod 0755 /var/www/letsencrypt
 ```
+
+
+20 2 * * * /usr/local/bin/lockrun.sh -m 60 -- /usr/local/bin/update_letsencrypt.sh --update --renew kwantu.me >/dev/null
