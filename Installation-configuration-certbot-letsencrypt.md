@@ -167,5 +167,13 @@ mkdir /var/www/letsencrypt
 chmod 0755 /var/www/letsencrypt
 ```
 
+8. If there is a proxy server present, then tell letsencrypt where to find it.
+```bash
+#for DPW the following applies
+export https_proxy=http://10.123.227.33:3128
+``` 
+
+
+9. 
 
 20 2 * * * /usr/local/bin/lockrun.sh -m 60 -- /usr/local/bin/update_letsencrypt.sh --update --renew kwantu.me >/dev/null
