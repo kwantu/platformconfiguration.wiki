@@ -172,6 +172,8 @@ chmod 0755 /var/www/letsencrypt
 #for DPW the following applies
 export http_proxy=http://10.123.227.33:3128
 export https_proxy=http://10.123.227.33:3128
+export HTTP_PROXY=http://10.123.227.33:3128
+export HTTPS_PROXY=http://10.123.227.33:3128
 ``` 
 
 
