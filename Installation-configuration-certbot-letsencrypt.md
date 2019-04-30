@@ -170,6 +170,7 @@ chmod 0755 /var/www/letsencrypt
 8. If there is a proxy server present, then tell letsencrypt where to find it.
 ```bash
 #for DPW the following applies
+export http_proxy=http://10.123.227.33:3128
 export https_proxy=http://10.123.227.33:3128
 ``` 
 
