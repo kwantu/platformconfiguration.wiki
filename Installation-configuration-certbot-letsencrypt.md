@@ -175,8 +175,33 @@ export https_proxy=http://10.123.227.33:3128
 export HTTP_PROXY=http://10.123.227.33:3128
 export HTTPS_PROXY=http://10.123.227.33:3128
 ``` 
-
-
-9. 
-
+9. Run the update script (except if you are behind a reverse proxy where it will be more difficult)
 20 2 * * * /usr/local/bin/lockrun.sh -m 60 -- /usr/local/bin/update_letsencrypt.sh --update --renew kwantu.me >/dev/null
+
+### Run certbot if there are virtual hosts and reverse proxies.
+
+Note that if there are virtual hosts and reverse proxies, then the normal certbot process will not work, and the webroot method should be followed.
+https://community.letsencrypt.org/t/how-to-nginx-configuration-to-enable-acme-challenge-support-on-all-http-virtual-hosts/5622
+For that method, the nginx configuration must be sligthly different:
+```bash
+location ^~ /.well-known/acme-challenge/ {
+
+    # Set correct content type. According to this:
+    # https://community.letsencrypt.org/t/using-the-webroot-domain-verification-method/1445/29
+    # Current specification requires "text/plain" or no content header at all.
+    # It seems that "text/plain" is a safe option.
+    default_type "text/plain";
+
+    # This directory must be the same as in /etc/letsencrypt/cli.ini
+    # as "webroot-path" parameter. Also don't forget to set "authenticator" parameter
+    # there to "webroot".
+    # Do NOT use alias, use root! Target directory is located here:
+    # /var/www/common/letsencrypt/.well-known/acme-challenge/
+    root         /var/www/letsencrypt;
+}
+```
+Run the certbot utility, but remove the --test-cert once all is working.
+```bash
+certbot run -a webroot -i nginx -w /var/www/letsencrypt -d epwprs.dpw.gov.za --test-cert
+```
+
