@@ -8,6 +8,9 @@ This article explains how to configure the workflow to link a data object.  It i
 |Link source	|This is the object that is being linked. It must have a field that is a unique identifier.	|Participant, Farm or Facility|
 |ID	|This object allows the user to paste in a list of unique identifiers for the link source data object|	
 |Link destination	|This object has a repeat structure that is populated by the service with data from the link source object instances	|Monthly progress|
+
+Note.  When configuring bulk linking for the first time, you must also create the search index used.  If you are using the same source data object then this is not necessary.
+
 ## Guidance
 The configuration is split into the following three sections:
 
