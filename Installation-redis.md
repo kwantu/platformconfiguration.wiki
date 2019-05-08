@@ -48,7 +48,6 @@ appendfsync everysec
 
 port 6379
 loglevel notice  (set to debug for now but back to notice for production)
-databases 100 (#set the number of databases to the number of communities that are active. Was 16 I set it to 100)
 ```
 
 7. Redis security settings
