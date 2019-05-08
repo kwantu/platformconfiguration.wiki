@@ -25,7 +25,8 @@ sudo systemctl start redis
 ```
 4. Optional: To automatically start Redis on boot:
 ```bash
-sudo systemctl enable redis (centos 7)
+# (centos 7)
+sudo systemctl enable redis
 ```
 5. Verify the Installation
 ```bash
