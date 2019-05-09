@@ -11,7 +11,7 @@ The following checklist of activities manages the installation of the typical ap
 3. Exist-db
 4. Exist-db data
 5. Node.js and betterdata app
-6. Redis (to come)
+6. Redis
 7. MySQL
 8. Certbot scripts
 9. Scripts in /opt to start things.
