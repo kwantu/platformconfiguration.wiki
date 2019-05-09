@@ -7,6 +7,9 @@
 
 In CentOS open the following yum package repository
 ```bash
+# on ubuntu
+sudo mkdir /etc/yum.repos.d
+
 sudo vim /etc/yum.repos.d/bintray-apache-couchdb-rpm.repo
 ```
 Place the following text into the repo
