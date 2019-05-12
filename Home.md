@@ -68,3 +68,7 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 ## GIS and OpenMapTiles data
 
 * [Build a map vector tiles with open street map](https://github.com/kwantu/platformconfiguration/wiki/GIS-OpenStreetMap)
+
+# Other client specific applications
+## Oracle
+[Scripts and utilities for oracle](https://github.com/kwantu/platformconfiguration/wiki/Oracle_Scripts_Utilities)
