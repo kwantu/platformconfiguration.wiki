@@ -23,7 +23,7 @@
 ```bash
 curl --noproxy "*" -u Administrator:@@@@@@@ http://10.155.78.79:8003/kwantu_configs/_revs_limit
 curl --noproxy "*" -u Administrator:@@@@@@@ -X PUT -d "10" http://10.155.78.79:8003/kwantu_configs/_revs_limit
-
+```
 
 ## Managing Redis and transactions
 ### clearing out all old transactions data
