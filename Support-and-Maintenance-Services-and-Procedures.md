@@ -18,6 +18,16 @@
 | 4 | [Workflow to adopt an application into a community](https://github.com/kwantu/platformconfiguration/wiki/existdb-service-workflow-to-adopt-an-application) | This service allows the system administrator to execute a work flow that will adopt an application into a community.|
 | 5 | [Workflow to create a sub-profile instance for a profile](https://github.com/kwantu/platformconfiguration/wiki/Service-to-publish-configuration-for-a-community-to-the-production-server) | This service allows the system administrator to execute a work flow that will create a community.|
 
+## Managing Redis and transactions
+### clearing out all old transactions data
+To clear redis older data... please do following
+```bash
+sudo su -
+redis-cli
+flushall
+```
+then delete all the documents in    kwantu_transactions couchdb except any design document
+
 
 
 
