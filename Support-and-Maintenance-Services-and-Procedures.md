@@ -18,6 +18,13 @@
 | 4 | [Workflow to adopt an application into a community](https://github.com/kwantu/platformconfiguration/wiki/existdb-service-workflow-to-adopt-an-application) | This service allows the system administrator to execute a work flow that will adopt an application into a community.|
 | 5 | [Workflow to create a sub-profile instance for a profile](https://github.com/kwantu/platformconfiguration/wiki/Service-to-publish-configuration-for-a-community-to-the-production-server) | This service allows the system administrator to execute a work flow that will create a community.|
 
+## Managing Couchdb
+### Set the revision limits for a document
+```bash
+curl --noproxy "*" -u Administrator:@@@@@@@ http://10.155.78.79:8003/kwantu_configs/_revs_limit
+curl --noproxy "*" -u Administrator:@@@@@@@ -X PUT -d "10" http://10.155.78.79:8003/kwantu_configs/_revs_limit
+
+
 ## Managing Redis and transactions
 ### clearing out all old transactions data
 To clear redis older data... please do following
