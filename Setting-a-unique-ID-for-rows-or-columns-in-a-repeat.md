@@ -2,7 +2,8 @@ There are cases where you may need to generate a unique identifier for each row 
 
 Please refer to the example below.
 
-`<repeatColumn columnOrder="1" seq="1" width="20%">
+```
+<repeatColumn columnOrder="1" seq="1" width="20%">
                                                <repeatHeader span="1" labelsFromData="No">
                                                    <label>
                                                        <i18n xml:lang="en">Row ID</i18n>
@@ -37,4 +38,5 @@ Please refer to the example below.
                                                        </fieldData>
                                                    </elField>
                                                </repeatData>
-                                           </repeatColumn>`
+                                           </repeatColumn>
+```
