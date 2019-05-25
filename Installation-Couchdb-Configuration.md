@@ -16,6 +16,16 @@ Some assistance can be found in the following pages:
 * https://stackoverflow.com/questions/41103624/emfile-error-running-couchdb-on-ubuntu-16
 * https://stackoverflow.com/questions/39506149/ubuntu-16-04-systemd-redis-issues-with-ulimit/39506150#39506150 <br>
 
+If the system is set up to use the Pluggable Authentication Modules (PAM) system (as is the case with nearly all modern Linuxes), creating a file named /etc/security/limits.d/100-couchdb.conf with the following contents will ensure that CouchDB can open up to 10000 file descriptors at once:
+
+```bash
+vim /etc/security/limits.d/100-couchdb.conf
+```
+```bash
+#<domain>    <type>    <item>    <value>
+couchdb      hard      nofile    10000
+couchdb      soft      nofile    10000
+```
 
 ### Update the settings in the initiation scripts
 These changes are in the `/etc/sv/couchdb/run` script
