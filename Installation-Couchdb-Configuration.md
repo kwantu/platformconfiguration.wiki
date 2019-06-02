@@ -100,6 +100,14 @@ firewall-cmd --zone=public --add-port=8003/tcp --permanent
 firewall-cmd --zone=public --add-port=5985/tcp --permanent
 firewall-cmd --reload
 
+# To start firewalld
+systemctl enable firewalld
+systemctl start firewalld
+
+# To get its status
+systemctl status firewalld
+
+
 #And check whether the port was added to ipatables rules:
 iptables-save | grep 8003
 #should return
