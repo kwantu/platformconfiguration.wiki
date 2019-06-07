@@ -42,6 +42,10 @@ PONG
 vim /etc/redis.conf
 ```
 ```ini
+
+# set the location of the data file
+dir /usr/local/data/redis
+
 # Set the behaviour of the persist
 appendonly yes
 appendfsync everysec
