@@ -53,6 +53,13 @@ appendfsync everysec
 port 6379
 loglevel notice  (set to debug for now but back to notice for production)
 ```
+7. Create the data directory
+
+```bash
+sudo mkdir /usr/local/data/redis
+sudo chown redis:redis /usr/local/data/redis
+```
+
 
 7. Redis security settings
 https://redis.io/topics/security <br>
