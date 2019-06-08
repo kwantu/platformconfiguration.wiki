@@ -50,7 +50,7 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 
 ## Support and maintenance services and procedures<br>
 * This section deals with all those [support and maintenance services and procedures](https://github.com/kwantu/platformconfiguration/wiki/Support-and-Maintenance-Services-and-Procedures) used to perform updates on the databases and data, set up communities etc. 
-* [Configuration builds to production](https://github.com/kwantu/platformconfiguration/wiki/Configuration-builds-to production)
+* [Configuration builds to production](https://github.com/kwantu/platformconfiguration/wiki/Configuration-builds-to-production)
 * [Daily System Administration](https://github.com/kwantu/platformconfiguration/wiki/Daily-Systems-Administratrion)
 * [Daily System Administration for DRDLR](https://github.com/kwantu/platformconfiguration/wiki/Daily-Systems-Administratrion-DRDLR)
 
