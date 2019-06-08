@@ -53,6 +53,7 @@ npm install redis
 npm install is-empty
 npm install stringutils
 npm install str-utils
+npm install request
 ```
 If you have a problem with bower requiring a proxy server then create the following `.bowerrc` is next to the `bower.json`. And if there is no .bowerrc file near the bower.json file, you can create one by yourself.
 
