@@ -1,4 +1,4 @@
-[back to main page ...](https://github.com/kwantu/platformconfiguration/wiki/Configuration-builds-to-production)
+[back to main page ...](https://github.com/kwantu/platformconfiguration/wiki)
 
 # Configuration builds to production
 
