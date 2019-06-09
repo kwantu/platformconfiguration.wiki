@@ -83,8 +83,8 @@ Database altered.
 ```
 
 ## Now create the databases and user accounts
-1. EPWP3
-2. EPWP_RWH
+1. EPWP3 - The database and user (epwp3) that deals with the collector and assembling data
+2. EPWP_RWH - The database and user (epwp_rwh) that deals with the reporting warehouse aspects
 
 ## Create the virtual directory so that it can load the xml files.
 ```sql
