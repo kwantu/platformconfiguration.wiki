@@ -23,8 +23,8 @@ vim /etc/security/limits.d/100-couchdb.conf
 ```
 ```bash
 #<domain>    <type>    <item>    <value>
-couchdb      hard      nofile    10000
-couchdb      soft      nofile    10000
+couchdb      hard      nofile    64000
+couchdb      soft      nofile    64000
 ```
 
 ### Update the settings in the initiation scripts
@@ -37,8 +37,8 @@ Make sure that that following line entries are placed. They do the following:
 2. Increase number of Erlang connections allowed. Even if you’ve increased the maximum connections CouchDB will allow, the Erlang runtime system will not allow more than 1024 connections by default. `ERL_MAX_PORTS` directive increases that<br>
 ```bash
 #!/bin/sh
-ulimit -n 10000
-export ERL_MAX_PORTS=10000
+ulimit -n 64000
+export ERL_MAX_PORTS=64000
 echo 30 > /proc/sys/net/ipv4/tcp_fin_timeout
 echo 1 > /proc/sys/net/ipv4/tcp_tw_recycle
 echo 1 > /proc/sys/net/ipv4/tcp_tw_reuse
