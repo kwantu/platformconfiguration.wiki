@@ -78,6 +78,8 @@ This manages the indexes for the profiles and sub-profiles searches. [The instal
 
 [This process sets up the ssl certificate from certbot / letsencrypt](https://github.com/kwantu/platformconfiguration/wiki/Installation-ssl-certbot).<br>
 
+## ElasticSearch and Kibana
+[Install guides](https://github.com/kwantu/platformconfiguration/wiki/Installation-ElasticSearch-Kibana)
 
 ## MySQL installation and configuration
 
