@@ -1,0 +1,61 @@
+[back to installation](https://github.com/kwantu/platformconfiguration/wiki/Installation)
+
+## Installation of ElasticSearch
+
+https://opendistro.github.io/for-elasticsearch-docs/docs/install/rpm/
+```bash
+#prepare the yum repositories
+cd /etc/yum.repos.d/
+curl https://d3g5vo6xdbdb9a.cloudfront.net/yum/opendistroforelasticsearch-artifacts.repo -o opendistroforelasticsearch-artifacts.repo
+#install java jdk
+yum install java-1.8.0-openjdk-devel
+#install elasticSearch
+yum install opendistroforelasticsearch
+#create this link
+ln -s /usr/lib/jvm/java-1.8.0/lib/tools.jar /usr/share/elasticsearch/lib/
+#systemctl start elasticsearch.service
+
+#Create the data directory
+mkdir /usr/local/data/elasticsearch 
+chown elasticsearch:elasticsearch /usr/local/data/elasticsearch
+
+#edit the settings
+vim /etc/elasticsearch/elasticsearch.yml
+#
+# Path to directory where to store the data (separate multiple locations by comma):
+#
+path.data: /usr/local/data/elasticsearch
+#
+# Set the bind address to a specific IP (IPv4 or IPv6):
+#
+network.host: 197.242.158.124
+#
+# Set a custom port for HTTP:
+#
+http.port: 9200
+
+
+service elasticsearch start
+#test that it is working
+curl -XGET https://localhost:9200 -u admin:admin --insecure
+curl -XGET https://localhost:9200/_cat/nodes?v -u admin:admin --insecure
+curl -XGET https://localhost:9200/_cat/plugins?v -u admin:admin --insecure
+service elasticsearch status
+```
+
+## Installation of Kibana
+
+```bash
+yum install opendistroforelasticsearch-kibana
+service kibana start
+
+##set the ports
+vim /etc/sysconfig/iptables
+# elasticSearch and kibana
+-A INPUT -p tcp -m tcp --dport 9200 -m state --state NEW -j ACCEPT
+-A INPUT -p tcp -m tcp --dport 5601 -m state --state NEW -j ACCEPT
+
+ 1017  ifconfig
+ 1018  vim /etc/elasticsearch/elasticsearch.yml
+ 1019  service elasticsearch stop
+
