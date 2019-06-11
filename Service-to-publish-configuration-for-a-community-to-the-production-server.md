@@ -10,7 +10,7 @@ where:
 <destServer> is the code for the server to which the configuration must be pushed
 
 for example:
-http://kwantu9data.kwantu.net:8080/exist/rest/db/kwantu-resource/api/rest/publishCommunityConfiguration.xq?communityId=051a4973-d2fa-475d-ef66-e80b27c576f0&env=couchp01
+http://kwantu9data.kwantu.net:8080/exist/rest/db/kwantu-resource/api/rest/publishCommunityConfiguration.xq?communityId=051a4973-d2fa-475d-ef66-e80b27c576f0&env=EPWPRS
 ```
 ### The following is a list of server codes to be used.
 
