@@ -16,5 +16,6 @@ https://kwantu.support/exist/rest/db/kwantu-resource/api/rest/publishCommunityCo
 
 |Code|Server environment|
 |----|-------|
-|couchp01|Production server on kwantu.me|
-|k10|Production sever on kwantu.biz|
+| PROD01 |Production server on kwantu.me|
+| EPWPRS |Production server on municipalperformer.com|
+| EPWPRSDPW |Production server on EPWP|
