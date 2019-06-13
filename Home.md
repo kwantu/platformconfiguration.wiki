@@ -53,6 +53,7 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 * [Configuration builds to production](https://github.com/kwantu/platformconfiguration/wiki/Service-to-publish-configuration-for-a-community-to-the-production-server)
 * [Daily System Administration](https://github.com/kwantu/platformconfiguration/wiki/Daily-Systems-Administratrion)
 * [Daily System Administration for DRDLR](https://github.com/kwantu/platformconfiguration/wiki/Daily-Systems-Administratrion-DRDLR)
+* [Support for individual apps](https://github.com/kwantu/platformconfiguration/wiki/Support-for-Apps)
 
 ## Installation and upgrade
 
