@@ -24,7 +24,9 @@ vim /etc/security/limits.d/100-couchdb.conf
 ```bash
 #<domain>    <type>    <item>    <value>
 couchdb      hard      nofile    64000
-couchdb      soft      nofile    64000
+couchdb      soft      nofile    unlimited
+couchdb      soft      nproc     unlimited
+couchdb      hard      nproc     64000
 ```
 
 ### Update the settings in the initiation scripts
