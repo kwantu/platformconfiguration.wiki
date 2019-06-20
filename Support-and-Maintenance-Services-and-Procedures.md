@@ -26,6 +26,11 @@ curl --noproxy "*" -u Administrator:@@@@@@@ -X PUT -d "10" http://10.155.78.79:8
 ```
 
 ## Managing Redis and transactions
+### Making sure that redis is runnig and transactions are active on the server
+```http
+https://kwantu.support/redis/test
+```
+
 ### clearing out all old transactions data
 To clear redis older data... please do following
 ```bash
@@ -33,7 +38,7 @@ sudo su -
 redis-cli
 flushall
 ```
-then delete all the documents in    kwantu_transactions couchdb except any design document
+then delete all the documents in kwantu_transactions couchdb except any design document
 
 
 
