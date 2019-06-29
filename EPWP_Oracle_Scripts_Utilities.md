@@ -1,4 +1,4 @@
-[back to main page ...]()
+[back to main page ...](https://github.com/kwantu/platformconfiguration/wiki)
 
 ## Starting and stopping the database service
 1. Log in as sys user and start sqlplus. Go to the server as root, and sudo su oracle. In the oracle user home directory there is a `startSQLplus.sh` script that will initate the process.
