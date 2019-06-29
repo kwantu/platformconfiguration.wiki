@@ -85,6 +85,7 @@ Database altered.
 ## Now create the databases and user accounts
 1. EPWP3 - The database and user (epwp3) that deals with the collector and assembling data
 2. EPWP_RWH - The database and user (epwp_rwh) that deals with the reporting warehouse aspects
+3. [EPWP4](https://github.com/kwantu/platformconfiguration/wiki/Oracle_Scripts_epwp4) - The database and user (epwp4) that will deal with the new collector data for Version2
 
 ## Create the virtual directory so that it can load the xml files.
 1. First make sure that the directory is on the server
