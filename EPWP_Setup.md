@@ -2,7 +2,9 @@
 # EPWPRS for the DPW configuration details
 
 ## Server setups
-1. [Oracle Server](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Setup_Servers_Oracle)
+1. [App Server](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Setup_Servers_AppServer)
+2. [Oracle Server](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Setup_Servers_Oracle)
 
 ## App setups
 1. [Scripts and utilities for oracle](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Oracle_Scripts_Utilities)
+
