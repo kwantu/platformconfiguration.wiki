@@ -1,4 +1,4 @@
-[back to insallation](https://github.com/kwantu/platformconfiguration/wiki/Installation)
+[back to installation](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 
 # Configure iptables on the Application server
 
