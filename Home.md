@@ -72,5 +72,5 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 * [Build a map vector tiles with open street map](https://github.com/kwantu/platformconfiguration/wiki/GIS-OpenStreetMap)
 
 # Other client specific applications
-## Oracle
-[Scripts and utilities for oracle](https://github.com/kwantu/platformconfiguration/wiki/Oracle_Scripts_Utilities)
+1. [EPWP](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Setup)
+
