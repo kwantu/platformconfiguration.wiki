@@ -257,3 +257,9 @@ curl -X PUT http://127.0.0.1:5984/_global_changes
 
 # Troubleshooting
 emfile in the log means you've run out of file descriptors.
+
+## timeouts
+https://github.com/apache/couchdb/issues/859
+https://github.com/apache/couchdb/issues/1267
+
+netstat -nat | awk '{print $6}' | sort | uniq -c | sort -n
