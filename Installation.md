@@ -68,6 +68,7 @@ ln -s /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.201.b09-2.el7_6.x86_64.jre /usr/loca
 ## Couchdb installation and configuration
 This manages the installation and configuration of the couchdb database server.<br>
 * [The installation instructions can be found here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Couchdb).<br>
+* [Setting up the cluster](https://github.com/kwantu/platformconfiguration/wiki/Installation-Couchdb-Configuration).<br>
 * [The configuration instructions can be found here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Couchdb-Configuration).<br>
 
 ## Couchdb Lucene (Rnewson)
