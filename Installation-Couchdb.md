@@ -85,11 +85,11 @@ vim /etc/sv/couchdb/run
 
 #--------insert this----------
 #!/bin/sh
-ulimit -n 10000
+ulimit -n 246000
 echo 30 > /proc/sys/net/ipv4/tcp_fin_timeout
 echo 1 > /proc/sys/net/ipv4/tcp_tw_recycle
 echo 1 > /proc/sys/net/ipv4/tcp_tw_reuse
-export ERL_MAX_PORTS=10000
+export ERL_MAX_PORTS=246000
 export HOME=/opt/couchdb
 exec 2>&1
 exec chpst -u couchdb ${HOME}/bin/couchdb
