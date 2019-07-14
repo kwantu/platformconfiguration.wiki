@@ -39,6 +39,7 @@ mkdir /root/work
 curl -s https://packagecloud.io/install/repositories/imeyer/runit/script.rpm.sh > /root/work/runit.rpm.sh 
 chmod 755 /root/work/runit.rpm.sh
 /root/work/runit.rpm.sh
+yum install runit
 ```
 
 However, that seems to fail for RedHat.  Therefore followed this approach:
