@@ -1,6 +1,13 @@
 [back to installation](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 
 ## Installation of ElasticSearch
+```bash
+wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-oss-7.3.0-x86_64.rpm
+rpm -i elasticsearch-oss-7.3.0-x86_64.rpm
+wget https://artifacts.elastic.co/downloads/kibana/kibana-oss-7.3.0-x86_64.rpm
+rpm -i kibana-oss-7.3.0-x86_64.rpm
+curl -X GET "localhost:9200/?pretty"
+```
 
 https://opendistro.github.io/for-elasticsearch-docs/docs/install/rpm/
 ```bash
@@ -14,6 +21,8 @@ yum install opendistroforelasticsearch
 #create this link
 ln -s /usr/lib/jvm/java-1.8.0/lib/tools.jar /usr/share/elasticsearch/lib/
 #systemctl start elasticsearch.service
+
+https://opendistro.github.io/for-elasticsearch-docs/docs/install/plugins/
 
 #Create the data directory
 mkdir /usr/local/data/elasticsearch 
