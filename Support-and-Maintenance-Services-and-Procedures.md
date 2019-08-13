@@ -17,6 +17,8 @@
 | 3 | [Workflow to create a process in a profile](https://github.com/kwantu/platformconfiguration/wiki/existdb-service-workflow-to-create-a-process-within-a-profile) | This service allows the system administrator to execute a work flow that will create a create a workflow process including populating data objects.|
 | 4 | [Workflow to adopt an application into a community](https://github.com/kwantu/platformconfiguration/wiki/existdb-service-workflow-to-adopt-an-application) | This service allows the system administrator to execute a work flow that will adopt an application into a community.|
 | 5 | [Workflow to create a sub-profile instance for a profile](https://github.com/kwantu/platformconfiguration/wiki/Service-to-publish-configuration-for-a-community-to-the-production-server) | This service allows the system administrator to execute a work flow that will create a community.|
+| 6 | [Service to move process from one to another sub-profile instance](https://github.com/kwantu/platformconfiguration/wiki/Service-to-move-instance-to-new-subprofile-category) | This service allows to move a sub-process to a new sub-profile category.|
+
 
 ## Managing Couchdb
 ### Set the revision limits for a document
