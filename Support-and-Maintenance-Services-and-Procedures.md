@@ -7,6 +7,7 @@
 | 2 | [Migrate a new community to production](https://github.com/kwantu/platformconfiguration/wiki/Publishing-a-new-community-to-the-production-server) | This page specifies the steps needed to migrate a new community to the production server|
 | 3 | [Create the indexes for the community on the couchdb server](https://github.com/kwantu/platformconfiguration/wiki/Service-to-create-indexes-for-a-community-in-couchdb)|Creates or deletes indexes for a community or all communities on a server|
 | 4 | [Publish the configuration for a community to a production server from the staging server](https://github.com/kwantu/platformconfiguration/wiki/Service-to-publish-configuration-for-a-community-to-the-production-server)|This is the build process to publish the full configuration for all applications from the staging server to a production server|
+| 5 | [Service to move process from one to another sub-profile instance](https://github.com/kwantu/platformconfiguration/wiki/Service-to-move-instance-to-new-subprofile-category) | This service allows to move a sub-process to a new sub-profile category.|
 
 ## Workflow API Services to run work flows and manage data registry
 
@@ -17,7 +18,7 @@
 | 3 | [Workflow to create a process in a profile](https://github.com/kwantu/platformconfiguration/wiki/existdb-service-workflow-to-create-a-process-within-a-profile) | This service allows the system administrator to execute a work flow that will create a create a workflow process including populating data objects.|
 | 4 | [Workflow to adopt an application into a community](https://github.com/kwantu/platformconfiguration/wiki/existdb-service-workflow-to-adopt-an-application) | This service allows the system administrator to execute a work flow that will adopt an application into a community.|
 | 5 | [Workflow to create a sub-profile instance for a profile](https://github.com/kwantu/platformconfiguration/wiki/Service-to-publish-configuration-for-a-community-to-the-production-server) | This service allows the system administrator to execute a work flow that will create a community.|
-| 6 | [Service to move process from one to another sub-profile instance](https://github.com/kwantu/platformconfiguration/wiki/Service-to-move-instance-to-new-subprofile-category) | This service allows to move a sub-process to a new sub-profile category.|
+
 
 
 ## Managing Couchdb
