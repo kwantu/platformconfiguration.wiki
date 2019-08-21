@@ -8,6 +8,8 @@
 | 3 | [Create the indexes for the community on the couchdb server](https://github.com/kwantu/platformconfiguration/wiki/Service-to-create-indexes-for-a-community-in-couchdb)|Creates or deletes indexes for a community or all communities on a server|
 | 4 | [Publish the configuration for a community to a production server from the staging server](https://github.com/kwantu/platformconfiguration/wiki/Service-to-publish-configuration-for-a-community-to-the-production-server)|This is the build process to publish the full configuration for all applications from the staging server to a production server|
 | 5 | [Service to move process from one to another sub-profile instance](https://github.com/kwantu/platformconfiguration/wiki/Service-to-move-instance-to-new-subprofile-category) | This service allows to move a sub-process to a new sub-profile category.|
+| 6 | [Service to move process from sub-profile instance to root level](https://github.com/kwantu/platformconfiguration/wiki/Service-to-move-instance-from-subprofile-to-root) | This service allows to move a sub-process to the root of a profile from a sub-profile category.|
+| 7 | [Service to update the title of an SDO so that the search can pick it up](https://github.com/kwantu/platformconfiguration/wiki/Service-to-update-the-title-of-a-profile) | This service allows to update the title of an SDO.|
 
 ## Workflow API Services to run work flows and manage data registry
 
