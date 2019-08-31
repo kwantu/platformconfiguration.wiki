@@ -22,7 +22,7 @@ OK
 6. Clear kwantu_transactions bucket. Open the database in fauxton, delete and recreate the kwantu_transactions bucket.
 7. Migrate System_Settings in the configs bucket
 8. Do config builds (EPWP and others as needed)7. Node build
-9. Run script https://<SERVER>/exist/rest/db/kwantu-resource/api/build-script-23.xq
+9. Run script https://{servername}/exist/rest/db/kwantu-resource/api/build-script-23.xq
 10. Do node build
 
 ### Release 3.0.0
