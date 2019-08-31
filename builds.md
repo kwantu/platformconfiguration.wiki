@@ -1,5 +1,6 @@
 [back](https://github.com/kwantu/platformconfiguration/wiki)
 # Builds
+The builds log is stored in a google sheet that can be found [here](https://docs.google.com/spreadsheets/d/1Lfj2OvJGmRuJYlc24lY1OhmxVQzQ5_o6QCp_lZKlHQ4/edit?usp=sharing).
 
 ### Builds up to 3.0.23
 1. eXist build.
@@ -18,5 +19,30 @@ changes_timeout = 300000
 9. Do config builds (EPWP and others as needed)7. Node build
 10. Do node build
 
-
+### Release 3.0.0
+1. Build steps
+1. GitHub branch
+1. BuildCode
+1. Redis installation
+1. Lucene installation
+1. MySQL Schema build
+1. Redis configured
+1. Make sure Lucene configured properly
+1. eXist build for /db/kwantu-resource folder
+1. mod-server file merge
+1. Mysql buildAccess = 0 in user_ table
+1. Verify that all couchdb installations are on v2.3.1
+1. create kwantu_geo bucket
+1. create kwantu_transactions bucket
+1. run createIndex for all communities
+1. Configure server.js in github production01
+1. Update System_Settings document to kwantu_configs bucket
+1. cd /opt/betterdata-mobile/mobile1.8
+1. npm install redis
+1. npm install request
+1. Now do Node build using build code
+1. Do config build for communities
+1. SET port and network performance parameters on all servers
+1. Release cordova apps
+1. Update release lisk in mysql
 
