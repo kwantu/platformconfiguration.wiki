@@ -2,6 +2,20 @@
 # Builds
 The builds log is stored in a google sheet that can be found [here](https://docs.google.com/spreadsheets/d/1Lfj2OvJGmRuJYlc24lY1OhmxVQzQ5_o6QCp_lZKlHQ4/edit?usp=sharing).
 
+### Build 3.0.28
+
+1. Force PW change fix.
+2. Icons to indicate sync status.
+3. Performance app half yearly support.
+4. Performance app audit on separate frequency.
+
+Rollout: 
+1. Node build
+2. For Performance plan folders add the following in the <profile>:variables: "audit":"monthly/quarterly/halfyearly/annually
+
+
+
+
 ### Builds up to 3.0.23
 1. eXist build.
 2. Please run following attached (tables.sql) sql statements on all mysql servers.
