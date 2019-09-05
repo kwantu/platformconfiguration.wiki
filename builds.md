@@ -11,7 +11,7 @@ The builds log is stored in a google sheet that can be found [here](https://docs
 
 Rollout: 
 1. Node build
-2. For Performance plan folders add the following in the <profile>:variables: "audit":"monthly/quarterly/halfyearly/annually
+2. For Performance plan folders add the following in the {profile}:variables: "audit":"monthly/quarterly/halfyearly/annually
 
 
 
