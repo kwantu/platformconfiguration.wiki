@@ -42,6 +42,10 @@ Following is an example of the config used in the app config file.  The array ma
                         "maskLabel": {
                             "en": "Add course folder"
                         },
+                        "auto": {
+                            "subProcessId": "spProgramme",
+                            "processId": "programmes"
+                        },
                         "createProfile": true,
                         "label": {
                             "en": "Enter the folder name"
