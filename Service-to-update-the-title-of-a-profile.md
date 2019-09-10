@@ -9,7 +9,7 @@ https://<hostname>/exist/rest/db/kwantu-resource/_tools/fixSDOtitle.xql?communit
 where:
 <hostname> is the server that existdb is running on for the staging: eg. kwantu9data.kwantu.net for staging
 <communityId> is the uuid of the community to be migrated.
-<setId> is the indicator set ID. Only use for ChristianAidprogrammes/TACBranchMembers
+<setId> is the indicator set ID. Only use for ChristianAidprogrammes/TACBranchMembers/outcomeChristianAid
 <setTitle> is the new indicator title. (do not specify setId if setTitle is used)
 <indicatorUUID> is the UUID of the SDO whose title it to be updated
 <replaceCurrent> is the boolean flag to confirm that if there is some existing value in the title it should be replaced. (Default if the parameter is not specified is 'false'.)
