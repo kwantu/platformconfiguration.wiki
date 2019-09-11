@@ -2,6 +2,29 @@
 # Builds
 The builds log is stored in a google sheet that can be found [here](https://docs.google.com/spreadsheets/d/1Lfj2OvJGmRuJYlc24lY1OhmxVQzQ5_o6QCp_lZKlHQ4/edit?usp=sharing).
 
+
+### Build 3.0.30
+
+1. Link SDO service fix to deal with double entry.
+2. Icons messages updated.
+
+Rollout: 
+1. Node build
+
+
+
+### Build 3.0.29
+
+1. Verify password Modal dialog fix.
+2. Force password change dialog fixed.
+3. Build download link fixed for electron applications.
+
+Rollout: 
+1. Node build
+2. Electron rollout.
+
+
+
 ### Build 3.0.28
 
 1. Force PW change fix.
@@ -65,4 +88,3 @@ OK
 1. SET port and network performance parameters on all servers
 1. Release cordova apps
 1. Update release lisk in mysql
-
