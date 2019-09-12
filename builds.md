@@ -2,6 +2,17 @@
 # Builds
 The builds log is stored in a google sheet that can be found [here](https://docs.google.com/spreadsheets/d/1Lfj2OvJGmRuJYlc24lY1OhmxVQzQ5_o6QCp_lZKlHQ4/edit?usp=sharing).
 
+### Build 3.0.31
+
+1. Unique validation issue fixed.
+2. Icons messages aligned.
+3. New instance title issue fixed.
+4. Notification mark all read functionality added.
+
+Rollout: 
+1. Node build
+2. Electron rollout.
+
 
 ### Build 3.0.30
 
