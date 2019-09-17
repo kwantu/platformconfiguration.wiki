@@ -30,13 +30,7 @@ The following parameters may be used when configuring notifications.
 | messageType | Notifications may be to inform or to request an action | info or action |
 | priority | Specifies the priority of the notification.  Critical notifications are presented on an overlay which blocks the page until an action is taken. | normal, action or critical |
 | variables | You may personalise notifications using one or more of the variables. | Please see below for a list of variables |
-| recipients | 
-1.     role
-1.     profileRole
-1.     subProfileRole
-1.     userId
-1.     currentStepUser/Role
-Workflow may either be assigned directly to the user assigned the workflow for a step or to all users with the role associated with the step.  In the latter case replace "Capturer" with the relevant role ID | stepAssignee or role":"Capturer" |
+| recipients | 1. role, 2.profileRole, 3. subProfileRole, 4. userId, 5. currentStepUser/Role. Workflow may either be assigned directly to the user assigned the workflow for a step or to all users with the role associated with the step.  In the latter case replace "Capturer" with the relevant role ID | stepAssignee or role":"Capturer" |
 
 The following variables may be used to personalise the notification messaging.
 
