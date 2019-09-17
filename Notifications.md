@@ -2,6 +2,14 @@ Notifications alert users to information or a request so that they can act on it
 
 Notifications may be configured either at the process level or at the step level.  Process level notifications will trigger whenever a step in that process meets the relevant conditions are met.  Step level notifications only trigger when the relevant conditions are met for the specific step they are configured on.
 
+**There are two basic types of notifications**
+
+1. Implicit (Assignment/acceptance/ReAssignment) which goes automatically to the user and users list is pre-calculated by the system. In case of assignment, notification goes to the user to which workflow is assigned (by any of the functions: role, profileRole etc.
+1.  Explicit - Where you define via actions, preActions, postActions and you define user function as well (role, profileRole)
+
+Notification users are identified by notification functions that include
+
+
 The following table summarises the different types of notifications and at which level they operate at.
 
 | Notification type        | Explanation           | Level           |
@@ -22,7 +30,13 @@ The following parameters may be used when configuring notifications.
 | messageType | Notifications may be to inform or to request an action | info or action |
 | priority | Specifies the priority of the notification.  Critical notifications are presented on an overlay which blocks the page until an action is taken. | normal, action or critical |
 | variables | You may personalise notifications using one or more of the variables. | Please see below for a list of variables |
-| recipients | Workflow may either be assigned directly to the user assigned the workflow for a step or to all users with the role associated with the step.  In the latter case replace "Capturer" with the relevant role ID | stepAssignee or role":"Capturer" |
+| recipients | 
+1.     role
+1.     profileRole
+1.     subProfileRole
+1.     userId
+1.     currentStepUser/Role
+Workflow may either be assigned directly to the user assigned the workflow for a step or to all users with the role associated with the step.  In the latter case replace "Capturer" with the relevant role ID | stepAssignee or role":"Capturer" |
 
 The following variables may be used to personalise the notification messaging.
 
