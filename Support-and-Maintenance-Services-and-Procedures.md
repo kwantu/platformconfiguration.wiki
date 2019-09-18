@@ -21,7 +21,11 @@
 | 4 | [Workflow to adopt an application into a community](https://github.com/kwantu/platformconfiguration/wiki/existdb-service-workflow-to-adopt-an-application) | This service allows the system administrator to execute a work flow that will adopt an application into a community.|
 | 5 | [Workflow to create a sub-profile instance for a profile](https://github.com/kwantu/platformconfiguration/wiki/Service-to-publish-configuration-for-a-community-to-the-production-server) | This service allows the system administrator to execute a work flow that will create a community.|
 
+## Report related services to manage reports and views
 
+| Number | Service | Description |
+|------- |----------------------|--------------------------------------|
+| 1 | [Clear the views](https://github.com/kwantu/platformconfiguration/wiki/reports-procedure-to-remove-all-autocreated-views) | This service allows the to remove all the autocreated views so that duplicates can be cleared.|
 
 ## Managing Couchdb
 ### Set the revision limits for a document
