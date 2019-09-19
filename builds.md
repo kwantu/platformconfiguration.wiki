@@ -2,6 +2,21 @@
 # Builds
 The builds log is stored in a google sheet that can be found [here](https://docs.google.com/spreadsheets/d/1Lfj2OvJGmRuJYlc24lY1OhmxVQzQ5_o6QCp_lZKlHQ4/edit?usp=sharing).
 
+### Build 3.0.32
+
+1. Titles alignment across UI.
+2. Icons messages aligned.
+3. Repeat form validation fixes.
+4. Community level external pages support.
+5. Support for multiple external pages at one level. (for all community/profile/subprofile/application)
+6. Notifications alignment.
+7. Minor fixes.
+
+Rollout: 
+1. Node build.
+2. Performance app config release as needed.
+
+
 ### Build 3.0.31
 
 1. Unique validation issue fixed.
