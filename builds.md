@@ -2,6 +2,16 @@
 # Builds
 The builds log is stored in a google sheet that can be found [here](https://docs.google.com/spreadsheets/d/1Lfj2OvJGmRuJYlc24lY1OhmxVQzQ5_o6QCp_lZKlHQ4/edit?usp=sharing).
 
+### Build 3.0.34
+
+1. Performance application fix for _uuid issue.
+2. Minor UI fixes.
+
+### Build 3.0.33
+
+1. EPWP service fix.
+2. Only if condition fix.
+
 ### Build 3.0.32
 
 1. Titles alignment across UI.
