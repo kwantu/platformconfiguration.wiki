@@ -95,7 +95,7 @@ ES_JAVA_OPTS="-Djna.tmpdir=/usr/local/data/elasticsearch/tmp"
 ## Installation of Kibana
 
 ```bash
-yum install opendistroforelasticsearch-kibana
+yum install kibana
 service kibana start
 
 ##set the ports
