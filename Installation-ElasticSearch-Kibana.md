@@ -23,6 +23,7 @@ ln -s /usr/lib/jvm/java-1.8.0/lib/tools.jar /usr/share/elasticsearch/lib/
 #systemctl start elasticsearch.service
 
 https://opendistro.github.io/for-elasticsearch-docs/docs/install/plugins/
+```
 
 ## Installation of ElasticSearch for the free basic version.
 https://www.elastic.co/guide/en/elasticsearch/reference/7.4/rpm.html#rpm-repo
