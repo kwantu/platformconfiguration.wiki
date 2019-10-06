@@ -52,6 +52,22 @@ curl -XGET https://localhost:9200/_cat/plugins?v -u admin:admin --insecure
 service elasticsearch status
 ```
 
+###Note if upgrading to version 7.4.0
+It requires the temp directory to be explicitly set. 
+```bash
+# first create the temp directory
+cd /usr/local/data/elasticsearch
+mkdir tmp
+chown elasticsearch:elasticsearch tmp
+
+# then set the system to be able to read it
+vim /etc/sysconfig/elasticsearch
+....
+# Additional Java OPTS
+ES_JAVA_OPTS="-Djna.tmpdir=/usr/local/data/elasticsearch/tmp"
+
+```
+
 ## Installation of Kibana
 
 ```bash
