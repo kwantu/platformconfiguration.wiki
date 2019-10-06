@@ -1,6 +1,6 @@
 [back to installation](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 
-## Installation of ElasticSearch
+## Installation of ElasticSearch for the full open source version.
 ```bash
 wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-oss-7.3.0-x86_64.rpm
 rpm -i elasticsearch-oss-7.3.0-x86_64.rpm
@@ -8,7 +8,7 @@ wget https://artifacts.elastic.co/downloads/kibana/kibana-oss-7.3.0-x86_64.rpm
 rpm -i kibana-oss-7.3.0-x86_64.rpm
 curl -X GET "localhost:9200/?pretty"
 ```
-
+## Installation of ElasticSearch for the openDistro version.
 https://opendistro.github.io/for-elasticsearch-docs/docs/install/rpm/
 ```bash
 #prepare the yum repositories
@@ -23,6 +23,29 @@ ln -s /usr/lib/jvm/java-1.8.0/lib/tools.jar /usr/share/elasticsearch/lib/
 #systemctl start elasticsearch.service
 
 https://opendistro.github.io/for-elasticsearch-docs/docs/install/plugins/
+
+## Installation of ElasticSearch for the free basic version.
+https://www.elastic.co/guide/en/elasticsearch/reference/7.4/rpm.html#rpm-repo
+
+
+```bash
+rpm --import https://artifacts.elastic.co/GPG-KEY-elasticsearch
+# create the repo
+ vim /etc/yum.repos.d/elasticsearch.repo
+...
+[elasticsearch-7.x]
+name=Elasticsearch repository for 7.x packages
+baseurl=https://artifacts.elastic.co/packages/7.x/yum
+gpgcheck=1
+gpgkey=https://artifacts.elastic.co/GPG-KEY-elasticsearch
+enabled=1
+autorefresh=1
+type=rpm-md
+
+# then 
+sudo yum install elasticsearch
+
+curl -X GET "localhost:9200/?pretty"
 
 #Create the data directory
 mkdir /usr/local/data/elasticsearch 
