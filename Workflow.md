@@ -49,6 +49,11 @@ Each workflow process must either be defined as periodic, ad hoc or cover page. 
 | Ad hoc      | Ad hoc workflows are not linked to any periodicity.  This type of workflow is used when you need to create any number of new instances.  As each instance is further edited, new sequences are created.  For example, reporting site visits or requesting a cash advance. | See this article for more guidance |
 | Cover page | Cover page workflows are designed to model ongoing processes they may continue for some time.  For example, a planning process in which multiple people must contribute information or sign off on a checklist.  The workflow will create a new sequence each time the workflow is assigned to the next person | See this article for more guidance |
 
+## Transition
+More info needed here
+
+trainsition.showAlways = true
+
 ## Notifications
 
 Workflow may also generate notification messages.  These may be sent to the user assigned a step or to all users with the role designated for a step.  Notifications can be generated as part of a step pre or post action.  They may also be generated is a step is overdue after a specific time period.  [More on notifications](https://github.com/kwantu/platformconfiguration/wiki/Notifications)
