@@ -46,7 +46,7 @@ type=rpm-md
 # then 
 sudo yum install elasticsearch
 
-curl -X GET "localhost:9200/?pretty"
+curl -X GET "http://127.0.0.1:9200/?pretty"
 
 #Create the data directory
 mkdir /usr/local/data/elasticsearch 
