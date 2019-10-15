@@ -66,6 +66,7 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 
 ## Reports and Dashboards
 
+* [Setting up the ETL to ElasticSearch](https://github.com/kwantu/platformconfiguration/wiki/etl-to-elasticSearch)
 * [Configure graphs with Vega lite](https://github.com/kwantu/platformconfiguration/wiki/Reporting-graphs-vegaLite)
 
 ## GIS and OpenMapTiles data
