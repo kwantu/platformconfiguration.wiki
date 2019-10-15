@@ -108,3 +108,49 @@ vim /etc/sysconfig/iptables
  1018  vim /etc/elasticsearch/elasticsearch.yml
  1019  service elasticsearch stop
 
+vim /etc/kibana/kibana.yml
+#set the following
+server.port: 5601
+#specify the host on which the kibana server is running
+server.host: "197.242.156.94"
+#specify the host on which the elastic search server is running
+elasticsearch.hosts: ["http://197.242.156.94:9200"]
+
+server.basePath: "/kibana"
+server.rewriteBasePath: true
+
+
+#Now set the nginx redirect settings to make sure Kibana works correctly
+vim /etc/nginx/vhosts.d/kwantu.conf
+
+# define the locations
+upstream kibana5601 {
+    server 10.155.78.83:5601;
+}
+upstream elastic9200 {
+    server 10.155.78.83:9200;
+}
+
+# then specify the proxy settings
+        location /elastic {
+#                proxy_set_header        ns_server-ui yes;
+                proxy_pass        http://elastic9200;
+#                include /etc/nginx/proxy_default.conf;
+        }
+
+        location /kibana {
+#                proxy_set_header        ns_server-ui yes;
+                proxy_pass              http://kibana5601;
+#                include /etc/nginx/proxy_default.conf;
+                proxy_http_version 1.1;
+                proxy_set_header Upgrade $http_upgrade;
+                proxy_set_header Connection 'upgrade';
+                proxy_set_header Host $host;
+                proxy_cache_bypass $http_upgrade;
+        }
+
+service nginx restart
+
+
+
+
