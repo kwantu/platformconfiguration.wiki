@@ -67,3 +67,4 @@ Once you have created a data object and started using it to store data, you may 
 * [How to push a single data object to production](https://github.com/kwantu/platformconfiguration/wiki/How-to-push-a-single-data-object-to-production)
 * [How to configure a form without an accordion](https://github.com/kwantu/platformconfiguration/wiki/How-to-configure-a-form-without-an-accordion)
 * [How to follow naming conventions for element IDs](https://github.com/kwantu/platformconfiguration/wiki/How-to-follow-naming-conventions-for-element-IDs)
+* [How to set text pattern when defining a field widget](https://github.com/kwantu/platformconfiguration/wiki/SDO-How-to-define-text-patter-for-fields)
