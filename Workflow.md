@@ -50,9 +50,8 @@ Each workflow process must either be defined as periodic, ad hoc or cover page. 
 | Cover page | Cover page workflows are designed to model ongoing processes they may continue for some time.  For example, a planning process in which multiple people must contribute information or sign off on a checklist.  The workflow will create a new sequence each time the workflow is assigned to the next person | See this article for more guidance |
 
 ## Transition
-More info needed here
 
-trainsition.showAlways = true
+[More info here](https://github.com/kwantu/platformconfiguration/wiki/Workflow_Transitions_configuration)
 
 ## Notifications
 
