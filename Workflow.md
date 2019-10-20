@@ -51,6 +51,8 @@ Each workflow process must either be defined as periodic, ad hoc or cover page. 
 
 ## Transition
 
+Transitions manage the process whereby the workflow moves from one step to another. The transition tag in each step manages the process
+
 [More info here](https://github.com/kwantu/platformconfiguration/wiki/Workflow_Transitions_configuration)
 
 ## Notifications
