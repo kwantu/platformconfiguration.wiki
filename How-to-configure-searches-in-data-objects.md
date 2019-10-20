@@ -2,6 +2,88 @@ Created by Rob Worthington, last modified on Oct 30, 2017. Copied from Kwantu [w
 
 
 # 1 The search object
+
+The search object is stored in the kwantu_configs file, and the search document _id is as follows: <br>
+Id = “search_” + uuid in the config file.
+
+Channels are important for sync. Usually it will be “config_a_” plus appId. 
+
+If the appId is 1024 everybody will get it. 
+
+searchConfig:
+1. Output (default to the example)
+2. Query … this is the key area to modify
+3. Scope
+applicationId
+communityId
+id: (profile/community/application)
+Content
+Filters: here you can place a filter in the format below. (more detail needed)
+Categories. See below an example how to implement
+Target … where must it run,. Typically “local”.
+ComponentType … leave as below
+
+```json
+{
+  "_id": "search_ae66263b-49c1-41ca-d038-90175953c287",
+  "_rev": "22-c3646f60808e6d2b22b3eb9d75c17f0a",
+  "searchConfig": {
+    "output": {
+      "code": "data",
+      "label": "Data extract"
+    },
+    "query": {
+      "scope": {
+        "applicationId": "c5d4b0b9-2fc3-4259-96a5-95c8fb232f88",
+        "id": "profile"
+      },
+      "content": {
+        "filters": [
+          {
+            "model": "#ROOT['meta-data'].subprofileId",
+            "operator": "equals",
+            "value": "#SUBPROFILE_ID"
+          }
+        ],
+        "categories": [
+          {
+            "basepath": "modulesRepeat.repeatDef.data",
+            "id": "NTIPConfigTheorySubjectDetails",
+            "applicationId": "c5d4b0b9-2fc3-4259-96a5-95c8fb232f88",
+            "emit": [
+              {
+                "path": "moduleName",
+                "name": "label"
+              },
+              {
+                "path": "moduleCode",
+                "name": "moduleCode"
+              },
+              {
+                "path": "moduleType.code",
+                "name": "moduleTypeCode"
+              },
+              {
+                "path": "moduleType.label",
+                "name": "moduleTypeLabel"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "target": "local",
+    "componentType": {
+      "code": "query",
+      "label": "Query"
+    }
+  },
+  "channels": [
+    "config_a_c5d4b0b9-2fc3-4259-96a5-95c8fb232f88"
+  ]
+}
+```
+
 ## 1.1 URL where the search is stored
 
 http://couchp03.kwantu.net:8001/kwantu_configs/search_f0085098-7d5a-4a23-db3c-7a3ab39d71e0
