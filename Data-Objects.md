@@ -56,7 +56,8 @@ Once you have created a data object and started using it to store data, you may 
 # How to guides
 
 * [How to configure searches in data objects](https://github.com/kwantu/platformconfiguration/wiki/How-to-configure-searches-in-data-objects)
-* [How to validate a field as a URL](https://github.com/kwantu/platformconfiguration/wiki/How-to-validate-a-field-as-a-URL](http://w.kwantu.net/display/CON/How+to+calculate+the+total+for+values+in+a+column)
+* [How to validate a field as a URL](https://github.com/kwantu/platformconfiguration/wiki/How-to-validate-a-field-as-a-URL)
+* [How to calculate the total values for a column](http://w.kwantu.net/display/CON/How+to+calculate+the+total+for+values+in+a+column)
 * [How to validate a field as a South African ID number](https://github.com/kwantu/platformconfiguration/wiki/How-to-validate-a-field-as-a-South-African-ID-number)
 * [How to configure the file upload and photo widget](https://github.com/kwantu/platformconfiguration/wiki/How-to-configure-the-file-upload-and-photo-widget)
 * [How to validate that the end date is after the start date](https://github.com/kwantu/platformconfiguration/wiki/How-to-validate-that-the-end-date-is-after-the-start-date)
