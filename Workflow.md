@@ -66,3 +66,5 @@ Please refer to the following how to guides for guidance.
 * [How to configure a periodic workflow](https://github.com/kwantu/platformconfiguration/wiki/How-to-configure-a-periodic-workflow)
 
 * [How to set the title for a workflow sub process instance](https://github.com/kwantu/platformconfiguration/wiki/How-to-set-the-title-for-a-workflow-sub-process-instance)
+
+* [How to set variables in a workflow sub process instance - example of managing periods](https://github.com/kwantu/platformconfiguration/wiki/How-to-set-the-variables-for-a-workflow-to-manage-periods)
