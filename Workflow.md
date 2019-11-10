@@ -55,7 +55,7 @@ Indicators are linked to a subProcess through two tags:
 1. indicators
 2. referenceIndicators
 <br>
-[See more details here](https://github.com/kwantu/platformconfiguration/wiki/Workflow_link_indicators_to_workflow)
+[See more details here](https://github.com/kwantu/platformconfiguration/wiki/link_indicators_to_workflow)
 
 ## Transition
 
