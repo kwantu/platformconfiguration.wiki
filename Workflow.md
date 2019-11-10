@@ -49,6 +49,48 @@ Each workflow process must either be defined as periodic, ad hoc or cover page. 
 | Ad hoc      | Ad hoc workflows are not linked to any periodicity.  This type of workflow is used when you need to create any number of new instances.  As each instance is further edited, new sequences are created.  For example, reporting site visits or requesting a cash advance. | See this article for more guidance |
 | Cover page | Cover page workflows are designed to model ongoing processes they may continue for some time.  For example, a planning process in which multiple people must contribute information or sign off on a checklist.  The workflow will create a new sequence each time the workflow is assigned to the next person | See this article for more guidance |
 
+## Linking Indicators to the workflow
+
+Indicators are linked to a subProcess through two tags:
+### Indicators
+Provides a list of indicators with their setId, Name to reference in the workflow and an InitiateData instruction. The data objects in the "indicators" array will be initiated once the workflow starts.
+
+```json
+"indicators": [
+  {
+      "initiateData": "history",
+      "name": {
+          "i18n": {
+              "en": "Monthly attendance bulk upload",
+              "_id": "uuid"
+          }
+      },
+      "_id": "EPWPMonthlyAttendanceBulkUpload",
+      "seq": 1
+  },
+  {}]
+```
+
+### ReferenceIndicators 
+
+Provides a list of indicators with their setId, Name to reference in the workflow and an InitiateData instruction. The data objects in the "indicators" array will NOT be initiated once the workflow starts, but will be accessible to the workflow process. This would be used where one workflow or server based process provides data that another process needs to use, but cannot update.
+
+```json
+"referenceIndicators": [
+  {
+      "initiateData": "history",
+      "name": {
+          "i18n": {
+              "en": "Active participants per locality",
+              "_id": "uuid"
+          }
+      },
+      "_id": "EPWPActiveParticipants",
+      "seq": 0
+  }
+]
+```
+
 ## Transition
 
 Transitions manage the process whereby the workflow moves from one step to another. The transition tag in each step manages the process
