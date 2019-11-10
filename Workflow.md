@@ -54,7 +54,8 @@ Each workflow process must either be defined as periodic, ad hoc or cover page. 
 Indicators are linked to a subProcess through two tags:
 1. indicators
 2. referenceIndicators
-[See more details here](https://github.com/kwantu/platformconfiguration/wiki/Workflow/link_indicators_to_workflow)
+<br>
+[See more details here](https://github.com/kwantu/platformconfiguration/wiki/Workflow_link_indicators_to_workflow)
 
 ## Transition
 
