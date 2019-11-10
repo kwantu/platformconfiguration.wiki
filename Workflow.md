@@ -52,44 +52,9 @@ Each workflow process must either be defined as periodic, ad hoc or cover page. 
 ## Linking Indicators to the workflow
 
 Indicators are linked to a subProcess through two tags:
-### Indicators
-Provides a list of indicators with their setId, Name to reference in the workflow and an InitiateData instruction. The data objects in the "indicators" array will be initiated once the workflow starts.
-
-```json
-"indicators": [
-  {
-      "initiateData": "history",
-      "name": {
-          "i18n": {
-              "en": "Monthly attendance bulk upload",
-              "_id": "uuid"
-          }
-      },
-      "_id": "EPWPMonthlyAttendanceBulkUpload",
-      "seq": 1
-  },
-  {}]
-```
-
-### ReferenceIndicators 
-
-Provides a list of indicators with their setId, Name to reference in the workflow and an InitiateData instruction. The data objects in the "indicators" array will NOT be initiated once the workflow starts, but will be accessible to the workflow process. This would be used where one workflow or server based process provides data that another process needs to use, but cannot update.
-
-```json
-"referenceIndicators": [
-  {
-      "initiateData": "history",
-      "name": {
-          "i18n": {
-              "en": "Active participants per locality",
-              "_id": "uuid"
-          }
-      },
-      "_id": "EPWPActiveParticipants",
-      "seq": 0
-  }
-]
-```
+1. indicators
+2. referenceIndicators
+[See more details here](https://github.com/kwantu/platformconfiguration/wiki/Workflow/link_indicators_to_workflow)
 
 ## Transition
 
