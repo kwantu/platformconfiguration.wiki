@@ -90,12 +90,12 @@ Database altered.
 ## Create the virtual directory so that it can load the xml files.
 1. First make sure that the directory is on the server
 ```bash
-mkdir /usr/local/xmldata
-chown oracle /usr/local/xmldata
+mkdir /usr/local/data/xmldata
+chown oracle /usr/local/data/xmldata
 ```
 2. Then register the directory in oracle
 ```sql
-CREATE OR REPLACE DIRECTORY XMLSRCCLOBDIR AS '/usr/local/xmldata';
+CREATE OR REPLACE DIRECTORY XMLSRCCLOBDIR AS '/usr/local/data/xmldata';
 GRANT ALL ON DIRECTORY XMLSRCCLOBDIR TO epwp3;
 COMMIT;
 ```
