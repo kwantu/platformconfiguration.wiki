@@ -1,1 +1,1 @@
-[back...](https://github.com/kwantu/platformconfiguration/wiki/GIS-configuration)
+[back...](https://github.com/kwantu/platformconfiguration/wiki)
