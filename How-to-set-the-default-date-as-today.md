@@ -2,7 +2,7 @@ When configuring a date element in a data object you and use the 'today()' funct
 
 Following is an example of the configuration:
 
-`
+```
 <fieldData dataType="string">
       <default>
               <calculated>
@@ -11,4 +11,4 @@ Following is an example of the configuration:
            </calculated>
      </default>
 </fieldData>
-`
+```
