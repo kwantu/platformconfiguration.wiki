@@ -26,6 +26,8 @@ The following is a list of the data types used in the platform.  The choice of t
 * `<xs:enumeration value="boolean"/>` 
 * `<xs:enumeration value="number"/>`
 
+Please see this guide on how to configure [the date element to show today's date as default](https://github.com/kwantu/platformconfiguration/wiki/How-to-set-the-default-date-as-today)
+
 # Data Formats
 
 The following data formats are used.  This determine how to interpret the data correctly.  For example, dates may be formatted in different ways.  The same applies to currencies.
