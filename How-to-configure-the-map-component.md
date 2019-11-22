@@ -11,9 +11,7 @@ The following parameters are available.
 |The scope for the map|May be application, profile or subprofile|```"scope": "application"```|
 |The type of data collected|May be point (GPS point coordinates) or polygon|```"type": "Point"```|
 |The search to return the data objects for which coordinates will be specified|Must be the ID for a search specified in the taxonomy section of the app config file|```"id": "facilityDetails"```|
-|The roles that may access it|Must be a role specified in the app config file|```"limitAccessTo": [
-                            "Manager"
-                        ]```|
+|The roles that may access it|Must be a role specified in the app config file|```"limitAccessTo": ["Manager"]```|
 
 # Example
 
