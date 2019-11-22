@@ -81,12 +81,102 @@ In the example below the first workflow action sets the title for the sub proces
                                         }
                                     }
 ```
+Please refer to [this example](https://github.com/kwantu/platformconfiguration/wiki/How-to-set-the-title-for-a-workflow-sub-process-instance) for other parameters that you can use when setting the title.  These include fields from the data object.
 
-2. When a workflow has transitioned to the approval step
+3 Updating the title when the workflow has transitioned to the approval step
 
+In this scenario the user has now saved the form and transitioned to the next step in the workflow.  This allows us to read fields from the form data model, which we can now use to set a more meaningful title.
 
-3. When a workflow is completed
+In the following example a combination of fields are being combined with the separator specified in the order in which the fields are specified.  This example includes a value that explains which stage in the workflow has been reached.
 
+```,
+                                    {
+                                        "_id": "spTitle",
+                                        "_seq": 2,
+                                        "description": {
+                                            "i18n": {
+                                                "_id": "",
+                                                "en": "test"
+                                            }
+                                        },
+                                        "method": {
+                                            "subProcessInstance": {
+                                                "setTitle": {
+                                                    "calculated": {
+                                                        "elements": [
+                                                            {
+                                                                "elementProperty": {
+                                                                    "indicatorSetId": "TACInfectionControl",
+                                                                    "elementId": "outcomeTitle"
+                                                                }
+                                                            },
+                                                            {
+                                                                "elementProperty": {
+                                                                    "indicatorSetId": "TACInfectionControl",
+                                                                    "elementId": "whenDidThisHappen"
+                                                                }
+                                                            },
+                                                            {
+                                                                "constantValue": {
+                                                                    "value": "(Pending approval)"
+                                                                }
+                                                            }
+                                                        ],
+                                                        "separator": " / "
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "_seq": 3,
+                                        "method": {
+                                            "indicator": {
+                                                "setWrapperElement": {
+                                                    "path": "title",
+                                                    "data": {
+                                                        "calculated": {
+                                                            "separator": " / ",
+                                                            "elements": [
+                                                                {
+                                                                    "elementProperty": {
+                                                                        "indicatorSetId": "TACInfectionControl",
+                                                                        "elementId": "outcomeTitle"
+                                                                    }
+                                                                },
+                                                                {
+                                                                    "elementProperty": {
+                                                                        "indicatorSetId": "TACInfectionControl",
+                                                                        "elementId": "whenDidThisHappen"
+                                                                    }
+                                                                },
+                                                                {
+                                                                    "constantValue": {
+                                                                        "value": "(Pending approval)"
+                                                                    }
+                                                                }
+                                                            ]
+                                                        }
+                                                    },
+                                                    "indicatorSetId": "TACInfectionControl"
+                                                },
+                                                "indicatorSetId": "TACInfectionControl"
+                                            }
+                                        },
+                                        "_id": "appTitleForListing",
+                                        "description": {
+                                            "i18n": {
+                                                "en": "test",
+                                                "_id": "uuid"
+                                            }
+                                        }
+                                    }
+```
+
+# Updating the title field when a workflow is completed
+
+In this final example, the workflow has now completed and a new value is appended to clarify this.
+```
 ,
                                     {
                                         "_id": "spTitle",
@@ -169,3 +259,4 @@ In the example below the first workflow action sets the title for the sub proces
                                             }
                                         }
                                     }
+```
