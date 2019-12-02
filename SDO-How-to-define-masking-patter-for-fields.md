@@ -2,33 +2,60 @@
 # Sample Config:
 
 `<elField id="documentName">
-                                            <displays>
-                                                <display show="true" mode="edit" widget="mask" maskFormat="(999)-000-0000" hidePromptOnLeave="true">
-                                                    <label show="true">
-                                                        <i18n xml:lang="en">Document name</i18n>
-                                                        <i18n xml:lang="pt">Document name</i18n>
-                                                    </label>
-                                                    <style width="90%"/>
-                                                </display>
-                                                <display show="true" mode="readonly" widget="label">
-                                                    <label show="true">
-                                                        <i18n xml:lang="en">Document name</i18n>
-                                                        <i18n xml:lang="pt">Document name</i18n>
-                                                    </label>
-                                                    <style width="90%"/>
-                                                </display>
-                                            </displays>
-                                            <fieldData dataType="string"/>
-                                            <validations>
-                                                <validation seq="1">
-                                                    <simple type="required" dataType="boolean" value="true"/>
-                                                    <errorMessage>
-                                                        <i18n xml:lang="en">Please enter Document name</i18n>
-                                                        <i18n xml:lang="pt">Please enter Document name</i18n>
-                                                    </errorMessage>
-                                                </validation>
-                                            </validations>
-                                        </elField>`
+<displays>
+                                               
+ <display show="true" mode="edit" widget="mask" maskFormat="(999)-000-0000" hidePromptOnLeave="true">
+                                                   
+ <label show="true">
+                                                      
+  <i18n xml:lang="en">Document name</i18n>
+                                                     
+   <i18n xml:lang="pt">Document name</i18n>
+                                                  
+  </label>
+                                                  
+  <style width="90%"/>
+                                            
+    </display>
+                                               
+ <display show="true" mode="readonly" widget="label">
+                                              
+      <label show="true">
+                                                      
+  <i18n xml:lang="en">Document name</i18n>
+                                                    
+    <i18n xml:lang="pt">Document name</i18n>
+                                                
+    </label>
+                                                
+    <style width="90%"/>
+                                           
+     </display>
+                                       
+     </displays>
+                                          
+  <fieldData dataType="string"/>
+                                         
+   <validations>
+                                             
+   <validation seq="1">
+                                                  
+  <simple type="required" dataType="boolean" value="true"/>
+                                                
+    <errorMessage>
+                                                   
+     <i18n xml:lang="en">Please enter Document name</i18n>
+                                                    
+    <i18n xml:lang="pt">Please enter Document name</i18n>
+                                               
+     </errorMessage>
+                                            
+    </validation>
+                                       
+     </validations>
+                                      
+  </elField>`
+
 
 
 <div id="i-remarks-section-content" class="i-section-content" style="display: block;"><p>The property can be a string composed of one or more of the masking elements as shown in the following table.</p>
