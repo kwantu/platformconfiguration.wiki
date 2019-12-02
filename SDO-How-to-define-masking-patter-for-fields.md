@@ -1,60 +1,59 @@
 
 # Sample Config:
 
-`<elField id="documentName">
-<displays>
-                                               
- <display show="true" mode="edit" widget="mask" maskFormat="(999)-000-0000" hidePromptOnLeave="true">
+`<elField id="documentName">`
+`<displays>                  `                           
+ `<display show="true" mode="edit" widget="mask" maskFormat="(999)-000-0000" hidePromptOnLeave="true">`
                                                    
- <label show="true">
+ `<label show="true">`
                                                       
-  <i18n xml:lang="en">Document name</i18n>
+  `<i18n xml:lang="en">Document name</i18n>`
                                                      
-   <i18n xml:lang="pt">Document name</i18n>
+   `<i18n xml:lang="pt">Document name</i18n>`
                                                   
-  </label>
+  `</label>`
                                                   
-  <style width="90%"/>
+  `<style width="90%"/>`
                                             
-    </display>
+   ` </display>`
                                                
- <display show="true" mode="readonly" widget="label">
+ `<display show="true" mode="readonly" widget="label">`
                                               
-      <label show="true">
+  `    <label show="true">`
                                                       
-  <i18n xml:lang="en">Document name</i18n>
+  `<i18n xml:lang="en">Document name</i18n>`
                                                     
-    <i18n xml:lang="pt">Document name</i18n>
+  `  <i18n xml:lang="pt">Document name</i18n>`
                                                 
-    </label>
+   ` </label>`
                                                 
-    <style width="90%"/>
+    `<style width="90%"/>`
                                            
-     </display>
+     `</display>`
                                        
-     </displays>
+     `</displays>`
                                           
-  <fieldData dataType="string"/>
+  `<fieldData dataType="string"/>`
                                          
-   <validations>
+  ` <validations>`
                                              
-   <validation seq="1">
+ `  <validation seq="1">`
                                                   
-  <simple type="required" dataType="boolean" value="true"/>
+ ` <simple type="required" dataType="boolean" value="true"/>`
                                                 
-    <errorMessage>
+  `  <errorMessage>`
                                                    
-     <i18n xml:lang="en">Please enter Document name</i18n>
+   `  <i18n xml:lang="en">Please enter Document name</i18n>`
                                                     
-    <i18n xml:lang="pt">Please enter Document name</i18n>
+   ` <i18n xml:lang="pt">Please enter Document name</i18n>`
                                                
-     </errorMessage>
+  `   </errorMessage>`
                                             
-    </validation>
+  `  </validation>`
                                        
-     </validations>
+   `  </validations>`
                                       
-  </elField>`
+ ` </elField>`
 
 
 
