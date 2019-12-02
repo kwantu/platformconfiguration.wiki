@@ -8,3 +8,5 @@
 ## App setups
 1. [Scripts and utilities for oracle](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Oracle_Scripts_Utilities)
 
+## Support issues
+1. [Script to check the status of duplicate id numbers](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Support_duplicate_participants)
