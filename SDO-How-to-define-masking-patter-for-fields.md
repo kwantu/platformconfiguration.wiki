@@ -4,13 +4,17 @@
 `<elField id="documentName">`
 `<displays>                  `                           
  `<display show="true" mode="edit" widget="mask" maskFormat="(999)-000-0000" hidePromptOnLeave="true">`
-                                                   
+    
+                                               
  `<label show="true">`
-                                                      
+                      
+                                
   `<i18n xml:lang="en">Document name</i18n>`
-                                                     
+                       
+                              
    `<i18n xml:lang="pt">Document name</i18n>`
-                                                  
+                   
+                               
   `</label>`
                                                   
   `<style width="90%"/>`
@@ -20,13 +24,17 @@
  `<display show="true" mode="readonly" widget="label">`
                                               
   `    <label show="true">`
-                                                      
+             
+                                         
   `<i18n xml:lang="en">Document name</i18n>`
-                                                    
+            
+                                        
   `  <i18n xml:lang="pt">Document name</i18n>`
-                                                
+              
+                                  
    ` </label>`
-                                                
+               
+                                 
     `<style width="90%"/>`
                                            
      `</display>`
