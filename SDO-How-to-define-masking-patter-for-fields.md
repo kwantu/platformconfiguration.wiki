@@ -1,7 +1,7 @@
 
 # Sample Config:
 
-<elField id="documentName">
+`<elField id="documentName">
                                             <displays>
                                                 <display show="true" mode="edit" widget="mask" maskFormat="(999)-000-0000" hidePromptOnLeave="true">
                                                     <label show="true">
@@ -28,7 +28,7 @@
                                                     </errorMessage>
                                                 </validation>
                                             </validations>
-                                        </elField>
+                                        </elField>`
 
 
 <div id="i-remarks-section-content" class="i-section-content" style="display: block;"><p>The property can be a string composed of one or more of the masking elements as shown in the following table.</p>
