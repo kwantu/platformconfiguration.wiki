@@ -1,4 +1,4 @@
-[back](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Setup_Servers_AppServer)
+[back](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Setup)
 
 This service finds issues where the system reports a message that the idnumber already exists:
 
