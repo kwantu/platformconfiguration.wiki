@@ -33,19 +33,14 @@
               
                                   
    ` </label>`
-       
-                          
-    `<style width="90%"/>`
+   
+`<style width="90%"/>`
 
-                                           
-
-     `</display>`
-                                       
-
-     `</displays>`
-                                          
-
-  `<fieldData dataType="string"/>`
+`</display>`
+    
+`</displays>`
+   
+ `<fieldData dataType="string"/>`
                                          
   ` <validations>`
                                              
