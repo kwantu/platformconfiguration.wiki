@@ -608,10 +608,10 @@ Adoption profiles exist in the `apex` level. An example from the code below look
 
 | # | Tab id | Description and effect in the app|
 |--:| --------- | -------------------------------- |
-|1| `details` | [Profile details page](https://github.com/kwantu/platformconfiguration/wiki/appConfig/How-to-set-an-app-specific-name-for-the-profile-details-page) |
-|2| `processes` | [Profile processes or workflow page](https://github.com/kwantu/platformconfiguration/wiki/appConfig/How-to-set-an-app-specific-name-for-the-processes-page) |
-|3| `data` | [Profile data page](https://github.com/kwantu/platformconfiguration/wiki/appConfig/How-to-set-an-app-specific-name-for-the-profile-data-page) |
-|4| `instances` | [Search page](https://github.com/kwantu/platformconfiguration/wiki/appConfig/How-to-set-an-app-specific-name-for-the-profile-search-page) |
+|1| `details` | [Profile details page](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file/How-to-set-an-app-specific-name-for-the-profile-details-page) |
+|2| `processes` | [Profile processes or workflow page](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file/How-to-set-an-app-specific-name-for-the-processes-page) |
+|3| `data` | [Profile data page](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file/How-to-set-an-app-specific-name-for-the-profile-data-page) |
+|4| `instances` | [Search page](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file/How-to-set-an-app-specific-name-for-the-profile-search-page) |
 
 
 
