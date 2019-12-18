@@ -1,3 +1,7 @@
+[back](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file)
+
+## Profile search page configuration
+
 The profile search page displays a list of profile instances for an app.  By default it uses the name 'Profile search'.  This article explains how to set a custom name for that page.
 
 In the profileSettings section, find the tab object. Insert an object with the "id":"instances". This deals with the search page.
