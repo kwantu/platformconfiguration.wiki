@@ -604,7 +604,18 @@ Adoption profiles exist in the `apex` level. An example from the code below look
         ]
     },
 ```
+### Types of pages under the "Tab" list
 
+| # | Tab id | Description and effect in the app|
+|--:| --------- | -------------------------------- |
+|1| `details` | [Profile details page](https://github.com/kwantu/platformconfiguration/wiki/appConfig/How-to-set-an-app-specific-name-for-the-profile-details-page) |
+|2| `processes` | [Profile processes or workflow page](https://github.com/kwantu/platformconfiguration/wiki/appConfig/How-to-set-an-app-specific-name-for-the-processes-page) |
+|3| `data` | [Profile data page](https://github.com/kwantu/platformconfiguration/wiki/appConfig/How-to-set-an-app-specific-name-for-the-profile-data-page) |
+|4| `instances` | [Search page](https://github.com/kwantu/platformconfiguration/wiki/appConfig/How-to-set-an-app-specific-name-for-the-profile-search-page) |
+
+
+
+[How to set a different name for the search page for an app](https://github.com/kwantu/platformconfiguration/wiki/appConfig/How-to-set-an-app-specific-name-for-the-profile-search-page)
 
 
 | # | Attribute | Description and effect in the app|
@@ -616,7 +627,7 @@ Adoption profiles exist in the `apex` level. An example from the code below look
 |15.0| `languages` | Languages in which the app is available. An example looks like this: <br>  `"languages": [ <rob> ],` |
 
 ***
-[How to set a different name for the search page for an app](https://github.com/kwantu/platformconfiguration/wiki/appConfig/How-to-set-an-app-specific-name-for-the-profile-search-page)
+
 [How to automatically start the workflow when the user clicks the profile creation button](https://github.com/kwantu/platformconfiguration/wiki/How-to-automatically-start-the-workflow-when-the-user-clicks-the-profile-creation-button)
 
 [How to update the adoption profile title](https://github.com/kwantu/platformconfiguration/wiki/How-to-update-the-adoption-profile-title)
