@@ -43,4 +43,4 @@ You may also specify the background colour of the accordion panel.
                                                         <style  style="background:#FFFFFF; font-size: 19px;"/>
                                                     </display>
 ```
-
+Change the colour code to set the background colour.
