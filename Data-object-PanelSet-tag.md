@@ -24,5 +24,23 @@ The label of panel which is the term / label on the accordion panel can be speci
       <i18n xml:lang="pt">General Information</i18n>
 </label>
 ```
-
+You may also specify the background colour of the accordion panel.
+```
+<uiLayout id="edit">
+                                            <panelSet id="accCepFifteen">
+                                                <panelType>
+                                                    <accordion>
+                                                        <requireOpenedPane>false</requireOpenedPane>
+                                                        <selectedIndex>0</selectedIndex>
+                                                    </accordion>
+                                                </panelType>
+                                                <panel id="panel1">
+                                                    <display show="true">
+                                                        <label>
+                                                            <i18n xml:lang="en">General Information</i18n>
+                                                            
+                                                        </label>
+                                                        <style  style="background:#FFFFFF; font-size: 19px;"/>
+                                                    </display>
+```
 
