@@ -27,7 +27,7 @@ Messages displayed in the workflow user interface are now configurable.  The fol
 |Step name	||`"stepName": {` <br> `"i18n": {` <br> `"_id": "",` <br> `"en": "Step name"` <br> `}` <br> `},`|
 |Step number	||`"stepNumber": {` <br> `"i18n": {` <br> `"_id": "",` <br> `"en": "Step number"` <br> `}` <br> `},`|
 |Sync error	||`"syncError": {` <br> `"i18n": {` <br> `"_id": "",` <br> `"en": "This sub process is out of sync"` <br> `}` <br> `},`|
-|View label	||`"view": {` <br> `"i18n": {` <br> `"_id": "",` <br> `"en": "This sub process is out of sync"` <br> `}` <br> `},`|
+|View label	||`"view": {` <br> `"i18n": {` <br> `"_id": "",` <br> `"en": "Label to view form goes here"` <br> `}` <br> `},`|
 
 The following config shows where these labels are set in the workflow.  It is situated after the steps and starts with the tag `subprocessLabels`
 
