@@ -40,6 +40,16 @@ Each community may include a logo.  This is displayed in the top right corner.  
 ```
 This will prompt you with a page in which you must enter the UIID of your community and attach the file for your logo.  Currently only PNG files are supported.
 
+## Setting the centre point for maps
+
+In cases where a map is embedded in a form in an app, you may wish to define a specific default centre point for the map.  These are the coordinates that will load when the user opens the form to specify a location.
+
+The following configuration is added at the root level in the community configuration file.
+
+'''mapDefaults : {"Lat": -33.918861 "Lng": 18.423300, "Zoom": 14}'''
+
+The zoom should be between 6 and 16
+
 # Adopting Apps
 
 Your community may adopt one or more apps.  Each app extends the functionality of your community and typically cover different business processes or programme processes.
