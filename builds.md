@@ -2,6 +2,12 @@
 # Builds
 The builds log is stored in a google sheet that can be found [here](https://docs.google.com/spreadsheets/d/1Lfj2OvJGmRuJYlc24lY1OhmxVQzQ5_o6QCp_lZKlHQ4/edit?usp=sharing).
 
+### Build 3.0.38
+
+1. Local file sync issues fixed.
+2. Rollback logging fixed.
+
+
 ### Build 3.0.37
 
 1. Out of sync issues fixed.
