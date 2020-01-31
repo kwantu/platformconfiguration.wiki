@@ -46,13 +46,13 @@ In cases where a map is embedded in a form in an app, you may wish to define a s
 
 The following configuration is added at the root level in the community configuration file.
 
-'''
+```
 "mapDefaults": {
         "Lat": -33.918861,
         "Lng": 18.4233,
         "Zoom": 14
     },
-'''
+```
 
 The zoom should be between 6 and 16
 
