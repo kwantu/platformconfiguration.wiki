@@ -628,6 +628,10 @@ Adoption profiles exist in the `apex` level. An example from the code below look
 
 ***
 
-[How to automatically start the workflow when the user clicks the profile creation button](https://github.com/kwantu/platformconfiguration/wiki/How-to-automatically-start-the-workflow-when-the-user-clicks-the-profile-creation-button)
+# How to questions
 
-[How to update the adoption profile title](https://github.com/kwantu/platformconfiguration/wiki/How-to-update-the-adoption-profile-title)
+* [How to automatically start the workflow when the user clicks the profile creation button](https://github.com/kwantu/platformconfiguration/wiki/How-to-automatically-start-the-workflow-when-the-user-clicks-the-profile-creation-button)
+
+* [How to update the adoption profile title](https://github.com/kwantu/platformconfiguration/wiki/How-to-update-the-adoption-profile-title)
+
+* [How to configure the name of the "profile search" page](https://github.com/kwantu/platformconfiguration/wiki/How-to-configure-the-name-of-the-profile-search-page)
