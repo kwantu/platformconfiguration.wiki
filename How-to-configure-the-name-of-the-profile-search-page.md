@@ -1,4 +1,4 @@
-[back]()
+[back](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file)
 # Configure the label and page name for the 'Profile search'
 
 In the 
