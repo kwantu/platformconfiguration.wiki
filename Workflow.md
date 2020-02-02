@@ -78,5 +78,3 @@ Please refer to the following how to guides for guidance.
 * [How to set variables in a workflow sub process instance - example of managing periods](https://github.com/kwantu/platformconfiguration/wiki/How-to-set-the-variables-for-a-workflow-to-manage-periods)
 
 * [How to limit workflow re-assignment to only users assigned the role for the current step](https://github.com/kwantu/platformconfiguration/wiki/How-to-limit-role-assignments-to-users-assigned-a-role)
-
-* [How to configure the name of the "profile search" page](https://github.com/kwantu/platformconfiguration/wiki/How-to-configure-the-name-of-the-profile-search-page)
