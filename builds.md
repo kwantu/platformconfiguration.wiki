@@ -2,6 +2,10 @@
 # Builds
 The builds log is stored in a google sheet that can be found [here](https://docs.google.com/spreadsheets/d/1Lfj2OvJGmRuJYlc24lY1OhmxVQzQ5_o6QCp_lZKlHQ4/edit?usp=sharing).
 
+### Build 3.0.42
+
+1. Offline notification worker fixed.
+
 ### Build 3.0.41
 
 1. Dashboards
