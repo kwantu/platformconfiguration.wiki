@@ -2,6 +2,11 @@
 # Builds
 The builds log is stored in a google sheet that can be found [here](https://docs.google.com/spreadsheets/d/1Lfj2OvJGmRuJYlc24lY1OhmxVQzQ5_o6QCp_lZKlHQ4/edit?usp=sharing).
 
+### Build 3.0.44
+
+1. Performance Audit lock fix.
+2. Dashboard fixes.
+
 ### Build 3.0.43
 
 1. Performance Audit creation fix.
