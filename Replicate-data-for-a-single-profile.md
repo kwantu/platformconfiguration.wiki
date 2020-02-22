@@ -1,7 +1,7 @@
 [back...](https://github.com/kwantu/platformconfiguration/wiki/Platform-support-and-maintenance-tools)
 # Replicate data for a single profile
 If we want to select only the data from a single profile to be replicated, we can use this rest function to get a full list of document ids that should be replicated.
-```bash
+```rest
 <hostname>/exist/rest/db/kwantu-resource/api/rest/getProfileManifest.xq?communityId=<communityId>&profileId=<profileId>&mode=full
 
 <hostname> is the host name of the exist server with the port if necessary
