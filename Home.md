@@ -70,6 +70,10 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 * [Setting up the ETL to ElasticSearch](https://github.com/kwantu/platformconfiguration/wiki/etl-to-elasticSearch)
 * [Configure graphs with Vega lite](https://github.com/kwantu/platformconfiguration/wiki/Reporting-graphs-vegaLite)
 
+## Tools and utilities
+
+* [Various tools to assist with maintenance and support functions](https://github.com/kwantu/platformconfiguration/wiki/Platform-support-and-maintenance-tools)
+
 ## GIS and OpenMapTiles data
 
 * [Build a map vector tiles with open street map](https://github.com/kwantu/platformconfiguration/wiki/GIS-OpenStreetMap)
