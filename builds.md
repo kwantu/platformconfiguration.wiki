@@ -2,6 +2,19 @@
 # Builds
 The builds log is stored in a google sheet that can be found [here](https://docs.google.com/spreadsheets/d/1Lfj2OvJGmRuJYlc24lY1OhmxVQzQ5_o6QCp_lZKlHQ4/edit?usp=sharing).
 
+### Build 3.0.45
+
+1. New UI for performance indicators.
+2. Details page changes for performance application.
+3. Fix for SDO opening on screen unlock.
+4. Changes to make screen lock configurable.
+5. Default screen inactivity timeout increased to 30 mins.
+6. Performance tree editor introduced.
+7. Color scheme and level definition changes in performance app.
+8. Auto outline added in performance application.
+9. Performance improvement and minor bug fixes.
+
+
 ### Build 3.0.44
 
 1. Performance Audit lock fix.
