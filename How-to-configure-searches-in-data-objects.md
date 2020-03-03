@@ -195,3 +195,12 @@ http://couchp03.kwantu.net:8001/kwantu_configs/search_f0085098-7d5a-4a23-db3c-7a
 |Option|Description|Notes|
 |--|--|--|
 |local|||
+
+# Examples
+
+If you need to filter on a value in the repeat, and the base path is set to the repeat, then the following examples will apply
+```
+#ROOT.sss.sss to start from document root
+#MODEL.ddd.ddd if we need anything from outside repeat
+and no suffix.... only relative path if we use inside repeat
+```
