@@ -37,6 +37,7 @@ There are two servers from which scheduled processes are running
 #process the global database changes feed
 */5 * * * * /Script/toOracle/runAllDBprocess.sh > /dev/null 2>&1
 
+#run the etl migrations to oracle and elasticSearch
 * * * * * /Script/toOracle/runOracleMigration00.sh > /dev/null 2>&1
 * * * * * /Script/toOracle/runOracleMigration01.sh > /dev/null 2>&1
 * * * * * /Script/toOracle/runOracleMigration02.sh > /dev/null 2>&1
