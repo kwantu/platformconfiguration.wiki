@@ -2,11 +2,11 @@
 # Summary of all the scheduled processes, what they are doing and where they are running
 
 There are two servers from which scheduled processes are running
-1. Version 1 Couchbase server
-2. Version 2 Oracle server
+
+## Version 1 Couchbase server
 
 ``` bash
-## Version 1 Couchbase server
+
 #collector to process participants
 #* * * * *  /usr/local/bin/lockrun.sh -m 60 --  /Script/epwp3/participant.sh >/dev/null 2>&1
 * * * * * /Script/epwp3/participant.sh >/dev/null 2>&1
