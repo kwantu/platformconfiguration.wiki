@@ -34,6 +34,7 @@ There are two servers from which scheduled processes are running
 ```bash
 #clear out the temporary xml files
 0 * * * * /Script/clearXMLdataDir.sh  > /dev/null 2>&1
+
 #process the global database changes feed
 */5 * * * * /Script/toOracle/runAllDBprocess.sh > /dev/null 2>&1
 
