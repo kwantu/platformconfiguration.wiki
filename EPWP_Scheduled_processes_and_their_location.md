@@ -28,7 +28,7 @@ There are two servers from which scheduled processes are running
 ### [Process the home affairs background service](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Scheduled_processes_Process_the_home_affairs_background_service)
 ``` bash
 #process the home affairs background service
-* * * * *  /Script/kwantu4/epwp3HomeAffairs.sh >/dev/null 2>&1
+#moved to V2 oracle server#** * * * *  /Script/kwantu4/epwp3HomeAffairs.sh >/dev/null 2>&1
 * * * * *  /Script/kwantu4/epwp3HomeAffairsPending.sh >/dev/null 2>&1
 * * * * *  /Script/kwantu4/testAdHocParticipant.sh >/dev/null 2>&1
 ```
@@ -56,4 +56,8 @@ There are two servers from which scheduled processes are running
 
 #run script to validate participant data
 * * * * * /Script/participant/runParticipantVerification.sh  > /dev/null 2>&1
+
+#run the home affairs re-migration tests on oracle
+* * * * * /Script/homeaffairs/epwpHomeAffairs.sh > /dev/null 2>&1
+
 ```
