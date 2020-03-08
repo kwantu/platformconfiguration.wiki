@@ -11,18 +11,6 @@ echo "done"
 ```
 This processes all pending participants waiting for approval on Version 1. This runs on MySQL and is unchanged.
 
-## Process all participants for review at DHA
-This scheduler calls the following service 
-```bash
-/Script/kwantu4/epwp3HomeAffairs.sh
-------------------
-curl -u admin:admin "http://epwpmun.dpw.gov.za/9080/exist/rest/db/homeAffairs/processHomeAffairs.xq" > /Script/kwantu4/epwp3HomeAffairs.log
-echo "done"
-```
-This service used to run on mySQL, but has been moved to Oracle to deal with all participants, including those from V2.
-
-
-
 ## Process an ad hoc list of participants at DHA in batch
 This scheduler calls the following service 
 ```bash
