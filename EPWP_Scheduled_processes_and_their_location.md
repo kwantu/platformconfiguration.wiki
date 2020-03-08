@@ -56,7 +56,9 @@ There are two servers from which scheduled processes are running
 
 #run script to validate participant data
 * * * * * /Script/participant/runParticipantVerification.sh  > /dev/null 2>&1
-
+```
+### [Home affairs re-verification on oracle](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Scheduled_processes_Home_affairs_re-verification_oracle)
+``` bash
 #run the home affairs re-migration tests on oracle
 * * * * * /Script/homeaffairs/epwpHomeAffairs.sh > /dev/null 2>&1
 
