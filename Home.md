@@ -39,6 +39,7 @@ This section of the documentation covers Apps.
 8. Apps may be configured in multiple [languages].
 9. Some workflow actions may only be processed on the server. [Here is a reference of those actions](https://github.com/kwantu/platformconfiguration/wiki/Workflow-Configuration-of-Server-side-actions)
 10. There is a GIS tool included that allows for the display and edit of [map data.](https://github.com/kwantu/platformconfiguration/wiki/GIS-configuration)
+11. Creating and configuring [help files for an app.](https://github.com/kwantu/platformconfiguration/wiki/App-configuration-Help-Files)
 
 Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 
