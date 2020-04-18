@@ -99,3 +99,13 @@ CREATE OR REPLACE DIRECTORY XMLSRCCLOBDIR AS '/usr/local/data/xmldata';
 GRANT ALL ON DIRECTORY XMLSRCCLOBDIR TO epwp3;
 COMMIT;
 ```
+
+## Set the date format to YYYY-MM-DD 
+
+This script sets the default display date format for the database:
+
+```sql
+CREATE OR REPLACE TRIGGER CHANGE_DATE_FORMAT
+AFTER LOGON ON DATABASE
+call DBMS_SESSION.SET_NLS('NLS_DATE_FORMAT','YYYY-MM-DD')
+```
