@@ -9,11 +9,13 @@ To configure public access to a form any community can now publish a public link
 ```json
 "tokenAccess": {
     "TOKEN101": {
+      "cardinality": "single/multiple",   //default is multiple. It validates from user favourite as of now
       "application": {           //SCOPE   application/profile/subprofile, examples below
         "applicationId": "AAAAAA",
         "create": {
           "category": {         //ACTION    category/newinstance, examples below
-            "id": "XXXXXX"
+            "id": "XXXXXX",
+            "processId": "cccc"  //ID of primary process of sub profile
           }
         }
       }
@@ -25,11 +27,13 @@ To configure public access to a form any community can now publish a public link
 ```json
 "tokenAccess": {
     "TOKEN101": {
+      "cardinality": "single/multiple",
       "profile": {
         "profileId": "BBBBBBBBB",
         "create": {
           "category": {
-            "id": "XXXXXX"
+            "id": "XXXXXX",
+            "processId": "cccc"
           }
         }
       }
@@ -41,6 +45,7 @@ To configure public access to a form any community can now publish a public link
 ```json
 "tokenAccess": {
     "TOKEN101": {
+      "cardinality": "single/multiple",
       "application": {
         "applicationId": "AAAAAA",
         "create": {
@@ -57,6 +62,7 @@ To configure public access to a form any community can now publish a public link
 ```json
 "tokenAccess": {
     "TOKEN101": {
+      "cardinality": "single/multiple",
       "profile": {
         "profileId": "AAAAAA",
         "create": {
@@ -73,6 +79,7 @@ To configure public access to a form any community can now publish a public link
 ```json
 "tokenAccess": {
     "TOKEN101": {
+      "cardinality": "single/multiple",
       "subprofile": {
         "profileId": "AAAAAA",
          "subprofileId": "AAAAAA",
