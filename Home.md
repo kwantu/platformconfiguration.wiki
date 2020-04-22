@@ -25,6 +25,7 @@ The operation of the Kwantu platform and its environment has is not much differe
 ## Communities
 
 * [Community](https://github.com/kwantu/platformconfiguration/wiki/Community)
+* [Adoption level functions](https://github.com/kwantu/platformconfiguration/wiki/Adoption-level-functions)
 
 ## Apps
 
