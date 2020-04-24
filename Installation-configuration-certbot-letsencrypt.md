@@ -178,6 +178,51 @@ export HTTPS_PROXY=http://10.123.227.33:3128
 9. Run the update script (except if you are behind a reverse proxy where it will be more difficult)
 20 2 * * * /usr/local/bin/lockrun.sh -m 60 -- /usr/local/bin/update_letsencrypt.sh --update --renew kwantu.me >/dev/null
 
+## Certbot installation from couchdb support
+
+I have these notes on configuring SSL using certbot:
+```bash
+#Configuring the Firewall
+sudo ufw allow 5984
+sudo ufw allow 6984
+
+
+## Configure SSL - Lets Encrypt
+sudo apt-get update && sudo apt-get upgrade
+sudo apt-get install software-properties-common
+sudo add-apt-repository ppa:certbot/certbot
+sudo apt-get update
+sudo apt-get install python-certbot-apache 
+
+sudo mkdir /opt/couchdb/letsencrypt
+sudo certbot certonly --webroot -w /var/www/YOUR.com --config-dir /opt/couchdb/letsencrypt --logs-dir /var/log/couchdb -d YOUR.com
+
+sudo certbot certonly --webroot -w /var/www/html --config-dir /opt/couchdb/letsencrypt --logs-dir /var/log/couchdb -d YOUR.com
+
+sudo chmod 600 /opt/couchdb/letsencrypt/live/YOUR.com/cert.pem
+sudo chmod 600 /opt/couchdb/letsencrypt/live/YOUR.com/privkey.pem
+sudo chmod 600 /opt/couchdb/letsencrypt/live/YOUR.com/fullchain.pem
+
+# set the permissions on the files to the following:
+
+sudo chmod 600 /opt/couchdb/letsencrypt/live/YOUR.com/cert.pem
+sudo chmod 600 /opt/couchdb/letsencrypt/live/YOUR.com/privkey.pem
+sudo chmod 600 /opt/couchdb/letsencrypt/live/YOUR.com/fullchain.pem
+
+sudo chown -R couchdb /opt/couchdb/letsencrypt/
+sudo nano /opt/couchdb/etc/local.ini
+
+# You will need to modify the following entries:
+
+port = 6984
+cert_file = /opt/couchdb/letsencrypt/live/YOUR.com/cert.pem
+key_file = /opt/couchdb/letsencrypt/live/YOUR.com/privkey.pem
+cacert_file = /opt/couchdb/letsencrypt/live/YOUR.com/fullchain.pem <http://your.com/fullchain.pem>
+
+test it at: https://YOUR.com:6984/_utils/
+```
+
+
 ### Run certbot if there are virtual hosts and reverse proxies.
 
 Note that if there are virtual hosts and reverse proxies, then the normal certbot process will not work, and the webroot method should be followed.
@@ -204,4 +249,5 @@ Run the certbot utility, but remove the --test-cert once all is working.
 ```bash
 certbot run -a webroot -i nginx -w /var/www/letsencrypt -d epwprs.dpw.gov.za --test-cert
 ```
+
 
