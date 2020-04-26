@@ -46,6 +46,7 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 
 ## Data registry
 
+* [External API: Accessing data objects through the API as a feed](https://github.com/kwantu/platformconfiguration/wiki/Accessing-data-objects-through-the-external-API)
 * Interoperability
 * Shared apps
 * Shared resources
