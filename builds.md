@@ -10,13 +10,13 @@ The builds log is stored in a google sheet that can be found [here](https://docs
 5. Left navigation re alignment
 6. Breadcrumb implementation
 7. New grids for profile/subprofile and new instances
-8. Some performance improvments in community switch and application & profile loading.
-9. Performance improvment in authentication serivce and user list loading.
+8. Some performance improvements in community switch and application & profile loading.
+9. Performance improvement in authentication serivce and user list loading.
 10. Delete all nodes button is now available on all nodes of performance plan
-11. Performance plan improvment in tree layout and some other features in tree navigation
+11. Performance plan improvement in tree layout and some other features in tree navigation
 12. New charts for performance plan using SDO-Widget (version 5)
 13. Few bug fixes
-14. Local searches will now use DB indexes for subprofile filterting. (Performance improvement)
+14. Local searches will now use DB indexes for subprofile filtering. (Performance improvement)
 
 
 ### Build 3.0.45
