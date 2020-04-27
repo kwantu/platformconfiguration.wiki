@@ -2,6 +2,23 @@
 # Builds
 The builds log is stored in a google sheet that can be found [here](https://docs.google.com/spreadsheets/d/1Lfj2OvJGmRuJYlc24lY1OhmxVQzQ5_o6QCp_lZKlHQ4/edit?usp=sharing).
 
+### Build 4.0.0
+Left navigation work and tabs work
+Recent implementation for sub profiles and new instances lists
+Some fixes in NTIP service (I am not aware - May be Pavan can better describe in case you have any question)
+Javascript security for client side.
+Left navigation
+Breadcrumb
+New grids for profile/subprofile and new instances
+Some performance improvments in community switch and application & profile loading.
+Performance improvment in authentication serivce and user list loading.
+Delete all nodes button is now available on all nodes of performance plan
+Performance plan improvment in tree layout and some other features in tree navigation
+New charts for performance plan using SDO-Widget (version 5)
+Few bug fixes
+Local searches will now use DB indexes for subprofile filterting. (Performance improvement)
+
+
 ### Build 3.0.45
 
 1. New UI for performance indicators.
