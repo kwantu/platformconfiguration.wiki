@@ -49,6 +49,48 @@ tail -f  /var/log/elasticsearch/elasticsearch.log
 3. Set the built-in users' passwords
 
 ```bash
-cd /var/log/elasticsearch
+cd /usr/share/elasticsearch
 ./bin/elasticsearch-setup-passwords interactive
+Initiating the setup of passwords for reserved users elastic,apm_system,kibana,logstash_system,beats_system,remote_monitoring_user.
+You will be prompted to enter passwords as the process progresses.
+Please confirm that you would like to continue [y/N]y
+
+Enter password for [elastic]: <redacted>
+Reenter password for [elastic]:<redacted>
+Enter password for [apm_system]:<redacted>
+Reenter password for [apm_system]:<redacted>
+Enter password for [kibana]:<redacted>
+Reenter password for [kibana]:<redacted>
+Enter password for [logstash_system]:<redacted>
+Reenter password for [logstash_system]:<redacted>
+Enter password for [beats_system]:<redacted>
+Reenter password for [beats_system]:<redacted>
+Enter password for [remote_monitoring_user]:<redacted>
+Reenter password for [remote_monitoring_user]:<redacted>
+Changed password for user [apm_system]
+Changed password for user [kibana]
+Changed password for user [logstash_system]
+Changed password for user [beats_system]
+Changed password for user [remote_monitoring_user]
+Changed password for user [elastic]
+```
+
+4. Specify the elastic user and password for kibana to use
+This can either be set in the /etc/kibana/kibana.yml config file, or in the more secure keystore
+```bash
+cd /usr/share/kibana
+./bin/kibana-keystore create --allow-root
+Created Kibana keystore in /var/lib/kibana/kibana.keystore
+./bin/kibana-keystore add elasticsearch.username --allow-root
+Enter value for elasticsearch.username: *******
+./bin/kibana-keystore add elasticsearch.password --allow-root
+Enter value for elasticsearch.password: ************
+chown -R kibana:kibana /usr/share/kibana
+
+# Restart kibana
+service kibana restart
+# Check the logs to make sure it started OK
+cd /var/log/kibana
+tail -f kibana.stderr
+tail -f kibana.stderr
 ```
