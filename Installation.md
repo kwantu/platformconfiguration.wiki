@@ -81,6 +81,7 @@ This manages the indexes for the profiles and sub-profiles searches. [The instal
 
 ## ElasticSearch and Kibana
 [Install guides](https://github.com/kwantu/platformconfiguration/wiki/Installation-ElasticSearch-Kibana)
+<br>
 [Security configuration](https://github.com/kwantu/platformconfiguration/wiki/Installation-ElasticSearch-Kibana-security)
 
 ## MySQL installation and configuration
