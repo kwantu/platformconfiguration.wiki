@@ -2,6 +2,12 @@
 # Builds
 The builds log is stored in a google sheet that can be found [here](https://docs.google.com/spreadsheets/d/1Lfj2OvJGmRuJYlc24lY1OhmxVQzQ5_o6QCp_lZKlHQ4/edit?usp=sharing).
 
+### Build 4.0.12
+1. Dashboard domain bug fix
+
+### Build 4.0.11
+1. Bug Fixes
+
 ### Build 4.0.0
 1. Left navigation work and tabs work
 2. Recent implementation for sub profiles and new instances lists
