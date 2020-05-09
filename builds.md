@@ -2,6 +2,10 @@
 # Builds
 The builds log is stored in a google sheet that can be found [here](https://docs.google.com/spreadsheets/d/1Lfj2OvJGmRuJYlc24lY1OhmxVQzQ5_o6QCp_lZKlHQ4/edit?usp=sharing).
 
+To check build steps please click here [here]
+(https://github.com/kwantu/platformconfiguration/wiki/Build-Steps).
+
+
 ### Build 4.0.13
 1. Same process search based dropdown issue fix.
 2. Malawi services.
