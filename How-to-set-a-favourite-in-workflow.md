@@ -39,6 +39,7 @@ There is a workflow action to set a favourite to a user
 }
 ```
 2. Select the user assigned to a specific step
+```json
 "user": {
           "stepAssignedFromStep": {
           "stepId": "xxxStepId"
