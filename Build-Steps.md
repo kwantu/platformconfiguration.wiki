@@ -109,3 +109,14 @@ CREATE TABLE `password_requests` (
 3. Node build
 
 
+# Next release
+
+### Migration for enabling grids 
+1. Migration of recent file adding primaryId
+2. Verify primary indicators for subProcessUUID in model.pending section
+
+### Others
+3. Processes file - deleted processes migration
+
+
+
