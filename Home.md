@@ -68,6 +68,10 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 * Developer environment
 * [Configuration environment](https://github.com/kwantu/platformconfiguration/wiki/Configuration-environment)
 
+## Load and performance testing
+
+* [Configure performance and load testing services](https://github.com/kwantu/platformconfiguration/wiki/load-testing)
+
 ## Reports and Dashboards
 
 * [Setting up the ETL to ElasticSearch](https://github.com/kwantu/platformconfiguration/wiki/etl-to-elasticSearch)
