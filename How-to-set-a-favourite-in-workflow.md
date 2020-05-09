@@ -9,7 +9,13 @@ There is a workflow action to set a favourite to a user
   "method": {
     "generalFunctions": {
       "addToFavourites": {
-        "context": <profile/subprofile/subprocess>
+        "context": <profile/subprofile/subprocess>,
+        "user": {
+          "indicator": {
+            "indicatorSetId": "desteaBusinessDetails",
+            "elementId": "userId"
+          }
+        }
       }
     }
   },
@@ -20,5 +26,22 @@ There is a workflow action to set a favourite to a user
       "_id": ""
     }
   }
+}
+```
+## User to assign favourites to:
+1. Read the user value from an element in the data model
+```json
+"user": {
+          "indicator": {
+            "indicatorSetId": "desteaBusinessDetails",
+            "elementId": "userId"
+          }
+}
+```
+2. Select the user assigned to a specific step
+"user": {
+          "stepAssignedFromStep": {
+          "stepId": "xxxStepId"
+        }
 }
 ```
