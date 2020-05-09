@@ -25,6 +25,43 @@
             nodeResult_chart3_template
             nodeResult_chart4_template
 
+```json
+{
+  "_id": "system_settings_to_kwantu.biz",
+  "_rev": "9-66041c3c869f9f7f124f820029daeafe",
+  "user_ctx": {
+    "name": "Administrator",
+    "roles": [
+      "_admin",
+      "_reader",
+      "_writer"
+    ]
+  },
+  "source": {
+    "headers": {
+      "Authorization": "Basic <replace this>"
+    },
+    "url": "https://kwantu.support:6984/kwantu_configs"
+  },
+  "target": {
+    "headers": {
+      "Authorization": "Basic <replace this>"
+    },
+    "url": "https://kwantu.biz:6984/kwantu_configs"
+  },
+  "create_target": false,
+  "continuous": false,
+  "owner": "Administrator",
+  "doc_ids": [
+    "nodeResult_chart1_template",
+    "nodeResult_chart2_template",
+    "nodeResult_chart3_template",
+    "nodeResult_chart4_template",
+    "System_Settings"
+  ]
+}
+```
+
 6. Node build.
 7. Migration
 
