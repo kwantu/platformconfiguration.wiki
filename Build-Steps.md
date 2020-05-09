@@ -43,7 +43,15 @@ If this service returns a message with an error count on completion, that means 
 ### Upgrade revision 4.0.11 - upgrade to - 4.0.13
 
 1. npm install string --save
-2. Replicate System_Settings in kwantu_configs bucket from support server
+2. Copy following documents from support server to target prod server's kwantu_configs bucket
+
+            nodeResult_chart1_template
+            nodeResult_chart2_template
+            nodeResult_chart3_template
+            nodeResult_chart4_template
+            System_Settings
+
+
 3. Node build
 
 
