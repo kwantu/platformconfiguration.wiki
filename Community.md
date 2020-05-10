@@ -56,6 +56,13 @@ The following configuration is added at the root level in the community configur
 
 The zoom should be between 6 and 16
 
+## Various settings
+1. Set the maximum document size for document uploads for the community
+In the community configuration file set the following. The size is in MB, so the example below is for 5MB maximum
+```json
+   ...,
+    "settings":{"attachmentSizeLimit": 5},
+```
 # Adopting Apps
 
 Your community may adopt one or more apps.  Each app extends the functionality of your community and typically cover different business processes or programme processes.
