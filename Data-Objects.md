@@ -53,6 +53,9 @@ As the workflow is instantiated, a new instance of the data object (or data obje
 
 Once you have created a data object and started using it to store data, you may need to make changes.  Data objects may be versioned as you make updates.  This separates the data entered by version to avoid inconsistencies.
 
+# Calculations in data objects
+[Overview of calculations and xpath functions](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-1.8-System-calculations-and-xpath-functions)
+
 # How to guides
 
 * [How to configure searches in data objects](https://github.com/kwantu/platformconfiguration/wiki/How-to-configure-searches-in-data-objects)
