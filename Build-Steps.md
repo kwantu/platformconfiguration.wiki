@@ -117,6 +117,8 @@ CREATE TABLE `password_requests` (
 
 ### Others
 3. Processes file - deleted processes migration
+4. Push create index Xquery service
+5. Run create index for f2074118-1a17-4e22-923c-ce22ea047afa
 
 
 
