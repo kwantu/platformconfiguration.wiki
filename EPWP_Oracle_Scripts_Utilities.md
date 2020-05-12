@@ -107,5 +107,5 @@ This script sets the default display date format for the database:
 ```sql
 CREATE OR REPLACE TRIGGER CHANGE_DATE_FORMAT
 AFTER LOGON ON DATABASE
-call DBMS_SESSION.SET_NLS('NLS_DATE_FORMAT','YYYY-MM-DD')
+call DBMS_SESSION.SET_NLS('NLS_DATE_FORMAT','YYYY-MM-DD');
 ```
