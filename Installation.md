@@ -4,6 +4,8 @@
 # Checklists for installation of servers
 Note that a collection if installation items are stored in /home/willem/installation<br>
 
+## [Ansible Playbooks](https://github.com/kwantu/platformconfiguration/wiki/Installation/Ansible+Playbooks)
+
 ## Application Server Installation
 The following checklist of activities manages the installation of the typical application server
 1. Basic packages
