@@ -59,6 +59,7 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 * [Daily System Administration](https://github.com/kwantu/platformconfiguration/wiki/Daily-Systems-Administratrion)
 * [Daily System Administration for DRDLR](https://github.com/kwantu/platformconfiguration/wiki/Daily-Systems-Administratrion-DRDLR)
 * [Support for individual apps](https://github.com/kwantu/platformconfiguration/wiki/Support-for-Apps)
+* [Restart servers](https://github.com/kwantu/platformconfiguration/wiki/Restart-servers)
 
 ## Installation and upgrade
 
