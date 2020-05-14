@@ -120,6 +120,7 @@ CREATE TABLE `password_requests` (
 4. Push create index Xquery service
 5. Run create index for f2074118-1a17-4e22-923c-ce22ea047afa
 6. npm install  --save pouchdb
+7. Replicate kwantu_geo database
 
 
 
