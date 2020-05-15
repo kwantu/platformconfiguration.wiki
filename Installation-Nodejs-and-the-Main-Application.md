@@ -38,9 +38,8 @@ npm install --only=prod
 npm install -g bower
 bower install --allow-root
 npm install -g gulp
-
-#To install pm2 as global service
 npm install -g pm2
+
 
 
 ## Other packages - (already added in dependency)
