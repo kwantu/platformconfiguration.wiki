@@ -34,7 +34,7 @@ npm config set proxy http://10.123.227.33:3128
 
 ## Now we install all the node packages needed in npm
 ```bash
-npm install
+npm install --only=prod
 npm install -g bower
 bower install --allow-root
 npm install gulp-imagemin
