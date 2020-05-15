@@ -34,11 +34,14 @@ npm config set proxy http://10.123.227.33:3128
 
 ## Now we install all the node packages needed in npm
 ```bash
-npm install --only=prod
+
+cd /opt/betterdata-mobile/mobile1.8
+
 npm install -g bower
-bower install --allow-root
 npm install -g gulp
 npm install -g pm2
+npm install --only=prod
+bower install --allow-root
 
 
 
