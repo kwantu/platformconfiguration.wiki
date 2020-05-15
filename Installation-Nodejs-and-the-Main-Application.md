@@ -37,23 +37,26 @@ npm config set proxy http://10.123.227.33:3128
 npm install --only=prod
 npm install -g bower
 bower install --allow-root
-npm install gulp-imagemin
-npm install express
 npm install -g gulp
 
 #To install pm2 as global service
 npm install -g pm2
-npm install node-jpath
-npm install json2csv
-npm install csvtojson
-npm install threads
-npm install node-schedule
-npm install mysql	
-npm install redis
-npm install is-empty
-npm install stringutils
-npm install str-utils
-npm install request
+
+
+## Other packages - (already added in dependency)
+## npm install gulp-imagemin
+## npm install express
+## npm install node-jpath
+## npm install json2csv
+## npm install csvtojson
+## npm install threads
+## npm install node-schedule
+## npm install mysql	
+## npm install redis
+## npm install is-empty
+## npm install stringutils
+## npm install str-utils
+## npm install request
 ```
 If you have a problem with bower requiring a proxy server then create the following `.bowerrc` is next to the `bower.json`. And if there is no .bowerrc file near the bower.json file, you can create one by yourself.
 
