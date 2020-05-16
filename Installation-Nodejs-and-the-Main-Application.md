@@ -54,7 +54,7 @@ echo 1 > /proc/sys/net/ipv4/tcp_tw_recycle
 echo 1 > /proc/sys/net/ipv4/tcp_tw_reuse
 
 
-2. Then added below in    /etc/sysctl.conf
+2. Then add below in    /etc/sysctl.conf
 
 
 # Decrease TIME_WAIT seconds
