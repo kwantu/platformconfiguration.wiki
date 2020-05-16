@@ -43,6 +43,7 @@ npm install -g pm2
 npm install --only=prod
 bower install --allow-root
 
+```
 ## System performance setup - To run on servers hosting CouchDB
 
 To run on servers hosting CouchDB
