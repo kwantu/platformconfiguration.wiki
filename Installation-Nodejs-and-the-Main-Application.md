@@ -95,9 +95,10 @@ tail -f ~/.pm2/logs/mobile1-8-out-0.log
 Note that the parameter 'PROD01' should be the correct one for the version of the code that you are running.
 
 Once server is up we need to run
-1. create index service
+1. create index service for all communities
 2. Publish community configuration for 29000 community
 3. set build access to 38 user to 0
+4. Run clearOutAllOldWorkers.xq for communities
 
 
 DEV - Development build <br>
