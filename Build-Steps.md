@@ -1,5 +1,7 @@
 # Build Steps to follow
 
+To setup new environment refer [here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Nodejs-and-the-Main-Application)
+
 ## *Stop node before any build
 
 ### Upgrade revision 3.x.xx - upgrade to - 4.0.11
