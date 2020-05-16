@@ -44,7 +44,10 @@ npm install --only=prod
 bower install --allow-root
 
 ## System performance setup - To run on servers hosting CouchDB
-1. Run following commands...
+
+To run on servers hosting CouchDB
+
+1. Run following commands... 
 
 echo 30 > /proc/sys/net/ipv4/tcp_fin_timeout
 echo 1 > /proc/sys/net/ipv4/tcp_tw_recycle
