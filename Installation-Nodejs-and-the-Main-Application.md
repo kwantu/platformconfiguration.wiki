@@ -43,6 +43,23 @@ npm install -g pm2
 npm install --only=prod
 bower install --allow-root
 
+## System performance setup - To run on servers hosting CouchDB
+1. Run following commands...
+
+echo 30 > /proc/sys/net/ipv4/tcp_fin_timeout
+echo 1 > /proc/sys/net/ipv4/tcp_tw_recycle
+echo 1 > /proc/sys/net/ipv4/tcp_tw_reuse
+
+
+2. Then added below in    /etc/sysctl.conf
+
+
+# Decrease TIME_WAIT seconds
+net.ipv4.tcp_fin_timeout = 30
+ 
+# Recycle and Reuse TIME_WAIT sockets faster
+net.ipv4.tcp_tw_recycle = 1
+net.ipv4.tcp_tw_reuse = 1
 
 
 ## Other packages - (already added in dependency)
