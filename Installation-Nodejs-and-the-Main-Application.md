@@ -71,7 +71,7 @@ net.ipv4.tcp_tw_reuse = 1
      add  
       client_max_body_size 200M;
     inside    **http -->> server** block   
-
+5. service nginx reload
 
 ```
 If you have a problem with bower requiring a proxy server then create the following `.bowerrc` is next to the `bower.json`. And if there is no .bowerrc file near the bower.json file, you can create one by yourself.
