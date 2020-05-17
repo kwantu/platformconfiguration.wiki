@@ -67,10 +67,11 @@ net.ipv4.tcp_tw_reuse = 1
 
 3. Set ngnix timeout settings to 10 minutes
 4. Set hynix max doc size to 200M following below:
-    Goto  /etc/nginx/nginx.conf
-     add  
-      client_max_body_size 200M;
-    inside    **http -->> server** block   
+    Goto  /etc/nginx/proxy_default.conf  
+
+    update/add following
+     client_max_body_size    200m
+     
 5. service nginx reload
 
 ```
