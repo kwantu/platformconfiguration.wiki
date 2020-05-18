@@ -57,16 +57,12 @@ echo 1 > /proc/sys/net/ipv4/tcp_tw_reuse
 
 2. Then add below in    /etc/sysctl.conf
 
-
-# Decrease TIME_WAIT seconds
 net.ipv4.tcp_fin_timeout = 30
- 
-# Recycle and Reuse TIME_WAIT sockets faster
 net.ipv4.tcp_tw_recycle = 1
 net.ipv4.tcp_tw_reuse = 1
 
-3. Set ngnix timeout settings to 10 minutes
-4. Set hynix max doc size to 200M following below:
+3. Set nginx timeout settings to 10 minutes
+4. Set nginx max doc size to 200M following below:
  
 /etc/nginx/conf.d/kwantu_80.conf:        client_max_body_size 200M;
 /etc/nginx/conf.d/kwantu_9443.conf:        client_max_body_size 200M;
