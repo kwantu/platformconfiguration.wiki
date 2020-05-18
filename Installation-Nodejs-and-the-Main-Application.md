@@ -69,6 +69,12 @@ net.ipv4.tcp_tw_reuse = 1
 /etc/nginx/conf.d/kwantu_443.conf:        client_max_body_size 200M;
 /etc/nginx/proxy_default.conf:          client_max_body_size    200m;
    
+Set timeout to 10 min in /etc/nginx/proxy_default.conf
+
+proxy_connect_timeout   10m;
+proxy_send_timeout      10m;
+proxy_read_timeout      10m;
+
 5. service nginx reload
 
 ```
