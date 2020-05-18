@@ -6,6 +6,10 @@ To setup new environment refer [here](https://github.com/kwantu/platformconfigur
 
 To check build steps please click here [here](https://github.com/kwantu/platformconfiguration/wiki/Build-Steps).
 
+### Build 4.0.15
+1. Few issue fixes.
+
+
 ### Build 4.0.14
 1. Forgot password implementation.
 2. Boundary enhancement in MAP element.
