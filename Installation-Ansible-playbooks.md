@@ -28,7 +28,7 @@ This will run the "basic" Ansible role against the host group labelled "test" fo
 ./playbook.sh prod basics test
 
 Advanced playbook runs tweaking environment variables
------------------------------------------------------\
+-----------------------------------------------------
 With this method the script will accept an additional parameter for defining the state of environment variables at runtime. These values have the ability to override the ones set in the role and thus can be leveraged to do more advanced tasks that generally aren't wanted/expected during normal playbook execution. Each role will have it's 
 
 ./playbook.sh prod basics test -e "restart_service=true clean_temp=false"
