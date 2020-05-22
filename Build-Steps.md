@@ -127,22 +127,22 @@ CREATE TABLE `password_requests` (
 
 
 
-mkdir ~/glibc_install 
-cd ~/glibc_install 
-wget http://ftp.gnu.org/gnu/glibc/glibc-2.14.tar.gz
-tar zxvf glibc-2.14.tar.gz
-cd glibc-2.14
-mkdir build
-cd build
-../configure --prefix=/opt/glibc-2.14
-make -j4
-sudo make install
-export LD_LIBRARY_PATH="/opt/glibc-2.14/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+8. mkdir ~/glibc_install 
+9. cd ~/glibc_install 
+10. wget http://ftp.gnu.org/gnu/glibc/glibc-2.14.tar.gz
+11. tar zxvf glibc-2.14.tar.gz
+12. cd glibc-2.14
+13. mkdir build
+14. cd build
+15. ../configure --prefix=/opt/glibc-2.14
+16. make -j4
+17. sudo make install
+18. export LD_LIBRARY_PATH="/opt/glibc-2.14/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 
-yum install centos-release-scl
-yum upgrade
-yum install -y devtoolset-7
-scl enable devtoolset-7 bash
-export CC=/opt/rh/devtoolset-7/root/usr/bin/gcc
-export CXX=/opt/rh/devtoolset-7/root/usr/bin/g++
-npm install pouchdb --save 
+19. yum install centos-release-scl
+20. yum upgrade
+21. yum install -y devtoolset-7
+22. scl enable devtoolset-7 bash
+23. export CC=/opt/rh/devtoolset-7/root/usr/bin/gcc
+24. export CXX=/opt/rh/devtoolset-7/root/usr/bin/g++
+25. npm install pouchdb --save 
