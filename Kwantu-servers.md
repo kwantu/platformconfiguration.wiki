@@ -3,9 +3,11 @@
 
 ## Configuration server
 This holds the ansible scripts to set up and configure the other servers
-Original Server Name: kwantucontrol.dedicated.co.za
-Kwantu Server Name: kwantucontrol.kwantu.net
-IP: 154.0.171.175
+| Attribute | Description and effect in the app|
+|--:| ------------------------------------ |
+|Afrihost | kwantucontrol.dedicated.co.za |
+|Kwantu| kwantucontrol.kwantu.net
+|IP| 154.0.171.175|
 
 ## Dev Server
 This server will move from the current two servers to a single server that holds all dev apps and data. It will contain builds that are still under production and not to be used.
