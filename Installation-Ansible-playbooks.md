@@ -47,7 +47,7 @@ This will run the "basic" Ansible role against a single host named "servername.d
 ```bash
 sudo su - admin
 cd ansible
-./playbook.sh prod basics servername.domain.co.za
+./playbook.sh <environment> <role> <servergroup>
 ```
 
 This will run the "basic" Ansible role against the host group labelled "test" found under the prod environment.
