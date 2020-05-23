@@ -17,14 +17,12 @@ This server will move from the current two servers to a single server that holds
 This is a new staging server that will be refreshed at any time with data from production for testing and reviewing functionality. It will contain early release code for production, but that is not stable. It will be used for client UAT and can be used for training if a separate training server is needed.
 | IP| Hostname |Apps|
 |:----------| -------------------------------- |------- |
-|154.0.175.164 | 
-(kwantu04.dedicated.co.za), kwantu04.kwantu.net,kwantu.support |
-Nginx, Node, Existdb, Redis, Mysql, Couchdb (standalone), couchdb-lucene (later to be replaced with Jenkins), Elasticsearch, Kibana, Moodle|
+|154.0.175.164 | (kwantu04.dedicated.co.za), kwantu04.kwantu.net | Nginx, Node, Existdb, Redis, Mysql, Couchdb (standalone), couchdb-lucene (later to be replaced with Jenkins), Elasticsearch, Kibana, Moodle|
 
 ## Production Server (Cluster)
 This is the main new clustered production server. 
 | IP|Function| Hostname |Apps|
-|:----------| -------------------------------- |------- |
+|:----------| ---------| -------------------------------- |------- |
 |154.0.170.230| Appserver| (kwantuinformationtechnology27.dedicated.co.za), kwantu00.kwantu.net, fsdestea.kwantu.me, kwantu.me | Node, Existdb (authentication and services only), Redis, Mysql|
 |154.0.170.230| DBserver01| (kwantu03.dedicated.co.za), kwantu03.kwantu.net| Couchdb (cluster), couchdb-lucene (later to be replaced with Jenkins)|
 |154.0.170.230| DBserver02| (kwantu03.dedicated.co.za), kwantu03.kwantu.net| Couchdb (cluster), Nginx - accessed to read the database and run searches | 
