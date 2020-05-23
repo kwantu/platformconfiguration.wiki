@@ -17,6 +17,17 @@ Once the key is uploaded to the server using the remote account Ansible will be 
 Specific playbooks have been written to setup these servers to get them into a standardized state that will allow the subsiquint playbooks to be executed in the manner in which they where intended. These initial playbooks are designed to setup the initial user accounts and change the behaviour of SSH, namely disallowing remote root access and only allowing password-less certificate based authentication.<br/>
 <br/>
 
+## Environments
+There are three environments to choose from when running the script. 
+1. dev
+2. staging
+3. environment<br/>
+Within each of these environments, you can choose the following host groups
+1. application: For all functions that need to go to the application server
+2. couchdb: for all functions that must to go each of the couchdb servers
+3. nginx: for all functions that must go to the server running nginx
+4. kibana: for all functions that goes to the reporting server
+
 ## Setup additional hosts for Ansible
 
 ```bash
