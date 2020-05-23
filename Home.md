@@ -68,6 +68,8 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 * [Builds](https://github.com/kwantu/platformconfiguration/wiki/builds)
 * Developer environment
 * [Configuration environment](https://github.com/kwantu/platformconfiguration/wiki/Configuration-environment)
+* [Kwantu Servers](https://github.com/kwantu/platformconfiguration/wiki/Kwantu-servers)
+
 
 ## Load and performance testing
 
