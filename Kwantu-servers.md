@@ -3,18 +3,15 @@
 
 ## Configuration server
 This holds the ansible scripts to set up and configure the other servers
-| Attribute | Details|Apps|
-|:----------| -------------------------------- |----------- |
-|Afrihost | kwantucontrol.dedicated.co.za | |
-|Kwantu| kwantucontrol.kwantu.net | |
-|IP| 154.0.171.175 | Ansible |
-
-## Dev Server
-This server will move from the current two servers to a single server that holds all dev apps and data. It will contain builds that are still under production and not to be used.
-
 | IP| Hostname |Apps|
 |:----------| -------------------------------- |----------- |
-|154.0.175.164 |(kwantu06.dedicated.co.za), kwantu06.kwantu.net,kwantu.support |Nginx, Node, Existdb, Redis, Mysql, Couchdb (standalone), couchdb-lucene (later to be replaced with Jenkins), Elasticsearch, kibana |
+|154.0.171.175| (kwantucontrol.dedicated.co.za),kwantucontrol.kwantu.net | Ansible |
+
+## Dev Server
+This server will move from the current two servers to a single server that holds all dev apps and data. It will contain builds that are still under production and not to be used. Note that this server will contain the dedicated ip address that accesses the EPWP network. (This is a dedicated hosted server, for the purpose of testing physical rather than vm based servers)
+| IP| Hostname |Apps|
+|:----------| -------------------------------- |----------- |
+|41.76.211.217 |(kwantu01.dedicated.co.za), kwantu01.kwantu.net,kwantu.support |Nginx, Node, Existdb, Redis, Mysql, Couchdb (standalone), couchdb-lucene (later to be replaced with Jenkins), Elasticsearch, kibana |
 
 ## Staging Server
 This is a new staging server that will be refreshed at any time with data from production for testing and reviewing functionality. It will contain early release code for production, but that is not stable. It will be used for client UAT and can be used for training if a separate training server is needed.
@@ -22,6 +19,15 @@ This is a new staging server that will be refreshed at any time with data from p
 |:----------| -------------------------------- |------- |
 |154.0.175.164 | 
 (kwantu04.dedicated.co.za), kwantu04.kwantu.net,kwantu.support |
-Nginx, Node, Existdb, Redis, Mysql, Couchdb (standalone), couchdb-lucene (later to be replaced with Jenkins), Elasticsearch, kibana |
+Nginx, Node, Existdb, Redis, Mysql, Couchdb (standalone), couchdb-lucene (later to be replaced with Jenkins), Elasticsearch, Kibana, Moodle|
 
-## Production Server
+## Production Server (Cluster)
+This is the main new clustered production server. 
+| IP|Function| Hostname |Apps|
+|:----------| -------------------------------- |------- |
+|154.0.170.230| Appserver| (kwantuinformationtechnology27.dedicated.co.za), kwantu00.kwantu.net, fsdestea.kwantu.me, kwantu.me | Node, Existdb (authentication and services only), Redis, Mysql|
+|154.0.170.230| DBserver01| (kwantu03.dedicated.co.za), kwantu03.kwantu.net| Couchdb (cluster), couchdb-lucene (later to be replaced with Jenkins)|
+|154.0.170.230| DBserver02| (kwantu03.dedicated.co.za), kwantu03.kwantu.net| Couchdb (cluster), Nginx - accessed to read the database and run searches | 
+|154.0.174.153| DBserver03| (kwantu05.dedicated.co.za), kwantu05.kwantu.net| Couchdb (cluster) - For writing to by the node services, and writing by the replicating clients|
+|154.0.175.164| Reports | (kwantu06.dedicated.co.za), kwantu06.kwantu.net| Exist-db (reporting), Elasticsearch, Kibana |
+
