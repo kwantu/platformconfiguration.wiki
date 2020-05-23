@@ -23,7 +23,9 @@ There are three environments to choose from when running the script.
 2. staging
 3. environment<br/>
 <br/>
-Within each of these environments, you can choose the following host groups<br/>
+
+Within each of these environments, you can choose the following host groups <br/>
+
 1. application: For all functions that need to go to the application server
 2. couchdb: for all functions that must to go each of the couchdb servers
 3. nginx: for all functions that must go to the server running nginx
