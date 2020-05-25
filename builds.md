@@ -6,6 +6,11 @@ To setup new environment refer [here](https://github.com/kwantu/platformconfigur
 
 To check build steps please click here [here](https://github.com/kwantu/platformconfiguration/wiki/Build-Steps).
 
+### Build 4.0.16
+1. Few issue fixes.
+2. Workflow prerequisite work.
+3. Assigned to fixes in SDO model.
+
 ### Build 4.0.15
 1. Few issue fixes.
 
