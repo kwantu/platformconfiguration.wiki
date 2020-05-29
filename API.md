@@ -2,6 +2,8 @@ The application programming interface (API) uses a RESTful interface to access o
 
 # Accessing data
 
-Please see this page for guidance.
+Please see [this page](https://github.com/kwantu/platformconfiguration/wiki/GETAPI) for guidance.
 
 # Updating data
+
+Please see [this page](https://github.com/kwantu/platformconfiguration/wiki/POSTAPI) for guidance.
