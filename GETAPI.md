@@ -12,12 +12,12 @@
 }
 ```
 
-Default sorting based on title internally
-Default limit 25
-Default Offset 0
-Optional: incude_data: true/false : by default false
-Optional: limit (number)
-Optional: offset (number)
+Default sorting based on title internally\
+Default limit 25\
+Default Offset 0\
+Optional: include_data: true/false : by default false\
+Optional: limit (number)\
+Optional: offset (number)\
 
 Response:
 
