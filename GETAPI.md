@@ -1,6 +1,6 @@
 # 1. POST /api/profiles
 
-'''
+```
 {
     "applicationId":"66862981-9164-4319-c1c2-4bbd7380f919",
   	"communityId":"3af49348-f52f-487c-9666-78a65bd16a96",
@@ -10,7 +10,7 @@
   	"filter":"111"
   
 }
-'''
+```
 
 Default sorting based on title internally
 Default limit 25
