@@ -21,7 +21,8 @@ Optional: offset (number)
 
 Response:
 
-```{
+```
+{
     "isError":false,
     "message": "",
     "response":{
@@ -54,18 +55,22 @@ Response:
              
         ]
     }
-}```
+}
+```
 
 # 2. /api/processtypes
 
-```{
+```
+{
     "applicationId":"66862981-9164-4319-c1c2-4bbd7380f919",
   	"communityId":"3af49348-f52f-487c-9666-78a65bd16a96"
-}```
+}
+```
 
 Response
 
-```{
+```
+{
     "isError": false,
     "message": "",
     "response": {
@@ -96,18 +101,22 @@ Response
             .......
         ]
     }
-} ``` 
+}
+``` 
 
 # 3. /api/subprofiletypes
 
-```{
+```
+{
     "applicationId":"66862981-9164-4319-c1c2-4bbd7380f919",
   	"communityId":"3af49348-f52f-487c-9666-78a65bd16a96"
-}```
+}
+```
 
 Response
 
-```{
+```
+{
 
  	"isError": false,
     "message": "",
@@ -125,4 +134,5 @@ Response
     		}
     	]
     }
-}```
+}
+```
