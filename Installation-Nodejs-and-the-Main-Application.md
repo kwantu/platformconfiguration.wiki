@@ -1,6 +1,6 @@
 [back to Installation](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 
-## Install Node
+## Install Node (Version 9.4.0)
 
 First install the node application
 
