@@ -6,6 +6,12 @@ To setup new environment refer [here](https://github.com/kwantu/platformconfigur
 
 To check build steps please click here [here](https://github.com/kwantu/platformconfiguration/wiki/Build-Steps).
 
+### Build 4.0.18
+1. Performance Navigation fixed
+2. Map widget boundary implemented.
+3. Minor issue fixes.
+
+
 ### Build 4.0.17
 1. Stability issue fixes.
 
