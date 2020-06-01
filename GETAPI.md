@@ -40,6 +40,8 @@ Default sorting based on SDO title
 
 Response:
 
+Status: 200
+
 ```
 {
     "isError": false,
@@ -110,6 +112,7 @@ Default sorting based on SDO title
 
 Response:
 
+Status: 200
 ```
 {
     "isError": false,
@@ -192,6 +195,7 @@ Default sorting based on SDO title
 
 Response:
 
+Status: 200
 ```
 {
     "isError": false,
@@ -247,6 +251,7 @@ communityId
 
 Response:
 
+Status: 200
 ```
 {
     "isError": false,
@@ -288,6 +293,7 @@ communityId
 
 Response:
 
+Status: 200
 ```
 {
     "isError": false,
