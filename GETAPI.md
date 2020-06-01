@@ -1,58 +1,55 @@
-# 1. POST /api/profiles
+# Overview
+This describes the resources that make up the kwantu data API. All these below endpoints will be used to fetch application data.
 
+# /api/profiles
+
+
+METHOD: POST
 ```
 {
-    "applicationId":"66862981-9164-4319-c1c2-4bbd7380f919",
+        "applicationId":"66862981-9164-4319-c1c2-4bbd7380f919",
   	"communityId":"3af49348-f52f-487c-9666-78a65bd16a96",
-  	"limit":"50",
+  	"limit":"100",
   	"offset":"0",
-    "include_data":"false",
-  	"filter":"111"
-  
+        "include_data":"false",
+  	"filter":""
 }
 ```
+Required
+`
+applicationId 
+communityId
+`
 
-Default sorting based on title internally\
-Default limit 25\
-Default Offset 0\
-Optional: include_data: true/false : by default false\
-Optional: limit (number)\
-Optional: offset (number)\
+Optional: `limit`: number (default 25)
+
+Optional: `offset`: number (default 0)
+
+Optional: `include_data`: boolean (default false)
+
+Optional: `filter`: string (default none)
+
+Default sorting based on SDO title
+
+
 
 Response:
 
 ```
 {
-    "isError":false,
+    "isError": false,
     "message": "",
-    "response":{
-        "total_rows": 573,
-        "etag": "15bde160810a9e",
-        "limit": 25,
+    "response": {
+        "total_rows": 1,
+        "etag": "16f80e471b5689",
+        "limit": 100,
         "offset": 0,
-        "rows: [
-             {
-                "id": "3df9c4fe-41d3-4ba2-a4dd-a970207dbef8",
-                "sdo": "ChristianAidPartnerDetails-f3275c5b-59dc-4cfb-b16a-11938712b768",
-                "title": "BMF",
-                "model": {
-                    "ChristianAidPartnerDetails": {
-                        "describeYourself": {
-                            "code": "",
-                            "label": ""
-                        },
-                        "PartnerFullName": "Benchmarks Foundation",
-                        "Country": {
-                            "code": "",
-                            "label": ""
-                        },
-                        "partnerUUID": "9B5806FD-5F1F-E111-8768-005056BE001C",
-                        "PartnerName": "BMF"
-                    }
-                }
+        "rows": [
+            {
+                "id": "c9c37b8a-8c81-459f-a97b-136b4559d9ce",
+                "sdo": "ChristianAidPartnerDetails-91c11f0a-7f7f-4120-9556-dc7aa6303e7a",
+                "title": "KCIU"
             }
-            ......
-             
         ]
     }
 }
