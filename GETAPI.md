@@ -175,7 +175,6 @@ applicationId
 communityId
 profileId
 processId
-subProcessId
 `
 
 `processId` and `subProcessId` can be found by [processtypes](#apiprocesstypes)
