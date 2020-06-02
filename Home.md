@@ -46,11 +46,12 @@ This section of the documentation covers Apps.
 Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 
 ## API to access the workflow directly
-[GET api](https://github.com/kwantu/platformconfiguration/wiki/GETAPI)
+
+* [GET api](https://github.com/kwantu/platformconfiguration/wiki/GETAPI)
+* [External API: Accessing data objects through the API as a feed](https://github.com/kwantu/platformconfiguration/wiki/Accessing-data-objects-through-the-external-API)
 
 ## Data registry
 
-* [External API: Accessing data objects through the API as a feed](https://github.com/kwantu/platformconfiguration/wiki/Accessing-data-objects-through-the-external-API)
 * Interoperability
 * Shared apps
 * Shared resources
