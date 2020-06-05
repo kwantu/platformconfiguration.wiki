@@ -9,24 +9,24 @@ To setup new environment refer [here](https://github.com/kwantu/platformconfigur
 1. eXist build
 2. Run createIndex service for all communities (without community parameter)
 3. Run following insert on mysql
-
+```code
             INSERT INTO `roles` (`roleId`, `roleName`, `description`) VALUES (3, 'Guest', 'Guest');
-
+```
 4. run following npm commands, standing inside "mobile1.8" folder
-
+```code
             npm config set strict-ssl false
             sudo npm install --save gulp-order
             sudo npm install --save gulp-uglify-es
             sudo npm install --save ajv
 
-
+```
 5. Copy following documents from support server to target prod server's kwantu_configs bucket
-
+```code
             nodeResult_chart1_template
             nodeResult_chart2_template
             nodeResult_chart3_template
             nodeResult_chart4_template
-
+```
 ```json
 {
   "_id": "system_settings_to_kwantu.biz",
@@ -83,13 +83,13 @@ If this service returns a message with an error count on completion, that means 
 
 1. npm install string --save
 2. Copy following documents from support server to target prod server's kwantu_configs bucket
-
+```code
             nodeResult_chart1_template
             nodeResult_chart2_template
             nodeResult_chart3_template
             nodeResult_chart4_template
             System_Settings
-
+```
 
 3. Node build
 
@@ -98,7 +98,7 @@ If this service returns a message with an error count on completion, that means 
 
 1. eXist build
 2. Run DDL on MySql
-
+```code
 CREATE TABLE `password_requests` (
   `userId` varchar(50) COLLATE utf8_unicode_ci NOT NULL,
   `email` varchar(100) COLLATE utf8_unicode_ci NOT NULL,
@@ -107,7 +107,7 @@ CREATE TABLE `password_requests` (
   `isUsed` tinyint(4) DEFAULT '0',
   KEY `userId` (`userId`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
-
+```
 3. Node build
 
 
