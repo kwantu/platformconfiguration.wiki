@@ -152,4 +152,6 @@ CREATE TABLE `password_requests` (
 ALTER TABLE user_
 ADD COLUMN  `lastVisited` datetime DEFAULT '2000-01-01 00:00:00',
 ADD COLUMN  `lastDevice` varchar(20) COLLATE utf8_unicode_ci DEFAULT NULL;
+
+UPDATE user_ SET lastVisited = '2000-01-01 00:00:00';
 ```
