@@ -150,6 +150,6 @@ CREATE TABLE `password_requests` (
 
 ```code
 ALTER TABLE user_
-ADD COLUMN  `lastVisited` datetime DEFAULT NULL,
+ADD COLUMN  `lastVisited` datetime DEFAULT '2000-01-01 00:00:00',
 ADD COLUMN  `lastDevice` varchar(20) COLLATE utf8_unicode_ci DEFAULT NULL;
 ```
