@@ -111,7 +111,7 @@ CREATE TABLE `password_requests` (
 3. Node build
 
 
-# Next release
+# Upcoming release notes
 
 ### Migration for enabling grids 
 1. Migration of recent file adding primaryId
