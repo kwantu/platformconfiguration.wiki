@@ -146,7 +146,7 @@ CREATE TABLE `password_requests` (
 23. export CC=/opt/rh/devtoolset-7/root/usr/bin/gcc
 24. export CXX=/opt/rh/devtoolset-7/root/usr/bin/g++
 25. npm install pouchdb --save 
-26 SQL
+26. SQL
 
 ```code
 ALTER TABLE user_
