@@ -146,3 +146,10 @@ CREATE TABLE `password_requests` (
 23. export CC=/opt/rh/devtoolset-7/root/usr/bin/gcc
 24. export CXX=/opt/rh/devtoolset-7/root/usr/bin/g++
 25. npm install pouchdb --save 
+26 SQL
+
+```code
+ALTER TABLE user_
+ADD COLUMN  `lastVisited` datetime DEFAULT NULL,
+ADD COLUMN  `lastDevice` varchar(20) COLLATE utf8_unicode_ci DEFAULT NULL;
+```
