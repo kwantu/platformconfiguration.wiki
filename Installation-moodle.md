@@ -92,12 +92,19 @@ Here we are using mysql not Maria at the moment, so we will just do the configur
 
 ### Edit the configuration file my.cnf.
 ```bash
+# First enable writing to the file
+ chmod 777 /etc/my.cnf
+
+# Then edit it
 vim /etc/my.cnf
 
 #At the end of the '[mysqld]' section, paste the configuration below.
 default_storage_engine = innodb
 innodb_file_per_table = 1
 innodb_file_format = Barracuda
+
+# Then secure it again
+ chmod 400 /etc/my.cnf
 ```
 Save and exit, then restart MySQL.
 
