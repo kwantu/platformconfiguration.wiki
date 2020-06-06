@@ -81,7 +81,7 @@ cd ansible/roles
 |COUCHDB_OPTIMIZE| Set up the optimisation parameters and file limits | ???|
 |ELASTIC| Installs Elastic stack and Kibana | -e "elastic_setup=true kibana_setup=true" when setting up a new instance|
 |MYSQL| Installs MySQL version 5.7.30 | -e "mysql_harden=true mysql_setup=true" |
-|NGINX| Installs Nginx | ??? |
+|NGINX| Installs Nginx | -e "nginx_setup=true" |
 |NODEJS| Installs node js and the core betterdata application | ??? |
 |REDIS| Installs Redis | ?? |
 |RHEL-CIS| Not sure | ??? |
