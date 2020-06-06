@@ -87,7 +87,19 @@ unix  2      [ ACC ]     STREAM     LISTENING     99769    /run/php-fpm/php-fpm.
 [root@lmsntip php-fpm.d]#
 
 ```
+## Configure MySQL
+Here we are using mysql not Maria at the moment, so we will just do the configurations. Most of the setups will have been taken care of by Ansible
 
+### Edit the configuration file my.cnf.
+```bash
+vim /etc/my.cnf
+
+#At the end of the '[mysqld]' section, paste the configuration below.
+default_storage_engine = innodb
+innodb_file_per_table = 1
+innodb_file_format = Barracuda
+```
+Save and exit, then restart MySQL.
 
 
 ```bash
