@@ -35,7 +35,7 @@ Within each of these environments, you can choose the following host groups <br/
 
 ```bash
 sudo su - admin
-copy-ssh-id root@<server ip/fqdn>
+ssh-copy-id root@<server ip/fqdn>
 cd ansible
 ansible-playbook -i environments/setup/hosts update_admin_key.yml
 ansible-playbook -i environments/setup/hosts update_host_software.yml <-- This is an optional step and isn't enforced, however it is always recommended to be running the latest patch level on a server. Unless there is a very specific reason this step is highly recommended.
