@@ -19,6 +19,9 @@ rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
 ```bash
 yum install -y graphviz aspell php70w-fpm php70w-cli php70w-pspell php70w-curl php70w-gd php70w-intl php70w-mysql php70w-xml php70w-xmlrpc php70w-ldap php70w-zip php70w-json php70w-opcache php70w-readline php70w-mbstring php70w-soap
 ```
+Use this link to upgrade to 7.4 needed for Moodle 3.8
+https://www.mysterydata.com/how-to-install-upgrade-to-php-7-4-on-rhel-centos-vestacp/
+
 ### Edit php.ini
 When the installation has been completed, edit the PHP configuration file php.ini with vim.
 ```bash
@@ -156,6 +159,67 @@ chown -R nginx:nginx /var/www/moodle
 chmod 755 /var/www/moodle
 ```
 Moodle has been Downloaded.
+
+## Configure SELinux and Firewalld
+In this step, we will configure SELinux and Firewalld. If your SELinux is off and you don't want to use it, then you can skip this step and start to configure Firewalld. Check your SELinux status and make sure firewalld installed.
+
+### Checking SELinux status on CentOS 7
+
+Check SELinux status with the command below.
+
+```bash
+sestatus
+
+SELinux status:                 enabled
+SELinuxfs mount:                /sys/fs/selinux
+SELinux root directory:         /etc/selinux
+Loaded policy name:             targeted
+Current mode:                   enforcing
+Mode from config file:          enforcing
+Policy MLS status:              enabled
+Policy deny_unknown status:     allowed
+Max kernel policy version:      31
+
+# SELinux is enabled with 'Enforcing' mode.
+
+```
+### To configure SELinux, we need the SELinux management tools installed on the system.
+```bash
+# Install 'policycoreutils-python' with yum. This should have been included in the basics installation
+yum -y install policycoreutils-python
+```
+### Now change the SELinux context files and directory settings for the moodle web root directory and the moodle data directory with the semanage command below.
+```bash
+semanage fcontext -a -t httpd_sys_rw_content_t '/var/www/moodle(/.*)?'
+restorecon -Rv '/var/www/moodle/'
+ 
+semanage fcontext -a -t httpd_sys_rw_content_t '/usr/local/data/moodledata(/.*)?'
+restorecon -Rv '/usr/local/data/moodledata/'
+```
+SELinux configuration for moodle has been completed, now we must configure Firewalld.
+
+### Install firewalld packages if you do not have that. 
+This will have been done by the basics role in ansible.
+```bash
+yum -y install firewalld
+
+#Start firewalld and add firewalld automatically to start at boot time.
+systemctl start firewalld
+systemctl enable firewalld
+
+#Next, open the ports for HTTP, HTTPS and SSH with the firewall-cmd command below.
+
+firewall-cmd --permanent --add-service=http
+firewall-cmd --permanent --add-service=https
+firewall-cmd --permanent --add-service=ssh
+
+Reload firewalld and check HTTP and HTTPS is on the services list.
+
+firewall-cmd --reload
+firewall-cmd --list-all
+```
+Firewalld configuration completed.
+
 
 
 ```bash
