@@ -18,10 +18,12 @@ Specific playbooks have been written to setup these servers to get them into a s
 <br/>
 
 ## Environments
-There are three environments to choose from when running the script. 
-1. dev
-2. staging
-3. environment<br/>
+There are the following environments to choose from when running the script. 
+1. setup - Only for first time server installations
+2. dev - dev server
+3. staging - staging server
+4. prod - production servers
+5. ntip - ntip lmsntip server
 <br/>
 
 Within each of these environments, you can choose the following host groups <br/>
@@ -31,15 +33,27 @@ Within each of these environments, you can choose the following host groups <br/
 3. nginx: for all functions that must go to the server running nginx
 4. kibana: for all functions that goes to the reporting server
 
-## Setup additional hosts for Ansible
+# Setup a new server using Ansible
 
+1. Go to the environments, and edit environments/setup/hosts file to add the new host to be set up. Clear other hosts that have already been set up.
+2. Copy the public keys for the admin user to the new server
 ```bash
 sudo su - admin
 ssh-copy-id root@<server ip/fqdn>
+```
+3. Run the initial setup scripts
+```bash
 cd ansible
 ansible-playbook -i environments/setup/hosts update_admin_key.yml
-ansible-playbook -i environments/setup/hosts update_host_software.yml <-- This is an optional step and isn't enforced, however it is always recommended to be running the latest patch level on a server. Unless there is a very specific reason this step is highly recommended.
+# The next updates all the packages. It is an optional step and isn't enforced, however it is always recommended to be running the latest patch level on a server. Unless there is a very specific reason this step is highly recommended.
+ansible-playbook -i environments/setup/hosts update_host_software.yml 
 ```
+4. Then run the basics playbook to set up all the basics. 
+```bash 
+./playbook.sh <environment> basics <hosts in the environment> -e "restart_service=true clean_temp=false reboot=false"
+```
+5. Because SELinux is enabled in this script the new server must be rebooted to take effect.
+Login to the 
 
 ## Running playbook for specific roles
 
