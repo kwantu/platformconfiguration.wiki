@@ -81,6 +81,11 @@ systemctl enable php-fpm
 PHP-FPM will run under a socket file, check it to make sure PHP-FPM is running with netstat again.
 ```bash
 netstat -lx | grep php-fpm.sock
+...
+[root@lmsntip php-fpm.d]# netstat -lx | grep php-fpm.sock
+unix  2      [ ACC ]     STREAM     LISTENING     99769    /run/php-fpm/php-fpm.sock
+[root@lmsntip php-fpm.d]#
+
 ```
 
 
