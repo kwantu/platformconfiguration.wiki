@@ -130,8 +130,8 @@ cd moodle/
 git branch -a
 
 # List the Moodle stable branches, choose the latest stable branch and checkout latest stable branch version.
-git branch --track MOODLE_32_STABLE orogin/MOODLE_32_STABLE
-git checkout MOODLE_32_STABLE
+git branch --track MOODLE_38_STABLE remotes/origin/MOODLE_38_STABLE
+git checkout MOODLE_38_STABLE
 
 # Now you should be in the latest stable branch of Moodle, you can check that with the git command below.
 
@@ -139,22 +139,22 @@ git status
 ```
 You will see results below.
 
-# On branch MOODLE_32_STABLE
+# On branch MOODLE_38_STABLE
 nothing to commit, working directory clean
+```
+## Create the local data directories
+### Now create a new directory 'moodledata' and make sure the owner of the directory is the 'nginx' user and group.
+```bash
+mkdir -p /usr/local/data/moodledata
+chown -R nginx:nginx /usr/local/data/moodledata
+chmod 777 /usr/local/data/moodledata
+```
 
-Download and Configure Moodle
-
-Now create a new directory 'moodledata' and make sure the owner of the directory is the 'nginx' user and group.
-
-mkdir -p /var/moodledata
-chown -R nginx:nginx /var/moodledata
-chmod 777 /var/moodledata
-
-Change the owner of the moodle directory to the 'nginx' user.
-
+### Change the owner of the moodle directory to the 'nginx' user.
+```bash
 chown -R nginx:nginx /var/www/moodle
 chmod 755 /var/www/moodle
-
+```
 Moodle has been Downloaded.
 
 
