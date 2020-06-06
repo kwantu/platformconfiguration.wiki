@@ -105,8 +105,57 @@ innodb_file_format = Barracuda
 
 # Then secure it again
  chmod 400 /etc/my.cnf
+
+# Restart mysqld to make sure all is well
+ systemctl restart mysqld
+
 ```
 Save and exit, then restart MySQL.
+
+## Download and Configure Moodle
+We will download Moodle directly from the GitHub repository, so we need the git command on the system. Install git with yum as shown below. (This is covered by the basics role in ansible so we can skip it)
+```bash
+# yum -y install git
+```
+### Next, create a new web root '/var/www/' directory and clone moodle into it.
+```bash
+mkdir -p /var/www/
+
+# Go to the '/var/www/' directory and clone Moodle from the GitHub repository.
+cd /var/www/
+git clone https://github.com/moodle/moodle.git
+
+# Then go to the 'moodle' directory and check the available Moodle branches.
+cd moodle/
+git branch -a
+
+# List the Moodle stable branches, choose the latest stable branch and checkout latest stable branch version.
+git branch --track MOODLE_32_STABLE orogin/MOODLE_32_STABLE
+git checkout MOODLE_32_STABLE
+
+# Now you should be in the latest stable branch of Moodle, you can check that with the git command below.
+
+git status
+```
+You will see results below.
+
+# On branch MOODLE_32_STABLE
+nothing to commit, working directory clean
+
+Download and Configure Moodle
+
+Now create a new directory 'moodledata' and make sure the owner of the directory is the 'nginx' user and group.
+
+mkdir -p /var/moodledata
+chown -R nginx:nginx /var/moodledata
+chmod 777 /var/moodledata
+
+Change the owner of the moodle directory to the 'nginx' user.
+
+chown -R nginx:nginx /var/www/moodle
+chmod 755 /var/www/moodle
+
+Moodle has been Downloaded.
 
 
 ```bash
