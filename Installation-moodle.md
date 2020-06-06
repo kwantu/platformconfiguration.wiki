@@ -2,8 +2,85 @@
 
 # Install Moodle
 
-## Prepare the server
-Ansible scripts are used to initiate the server
+## 1. Prepare the server
+Ansible scripts are used to initiate the server. Run the following playbooks:
+1. Basics
+2. MySQL
+3. NginX
+
+## 2. Step 2 - Install and Configure PHP-FPM
+Moodle 3.2+ supports the new PHP 7 version, so we will use PHP 7.3. PHP-FPM 7.3 is not available in the default CentOS repository. There is a third-party repository from 'webtatic' for PHP7 though that I will use here.
+* Add the new webtatic repository to the system with the rpm command.
+```bash
+rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
+```
+Next, install PHP-FPM 7.3 with all extensions and packages needed by Moodle.
+```bash
+yum install -y graphviz aspell php70w-fpm php70w-cli php70w-pspell php70w-curl php70w-gd php70w-intl php70w-mysql php70w-xml php70w-xmlrpc php70w-ldap php70w-zip php70w-json php70w-opcache php70w-readline php70w-mbstring php70w-soap
+```
+When the installation has been completed, edit the PHP configuration file php.ini with vim.
+When the installation has been completed, edit the PHP configuration file php.ini with vim.
+```bash
+vim /etc/php.ini
+
+#Uncomment the cgi.fix_pathinfo line and change value to 0.
+cgi.fix_pathinfo=0
+```
+Save the php.ini file and exit vim.<br/>
+<br/>
+Go to the php-fpm configuration directory and edit the php-fpm configuration file www.conf.<br/>
+```bash
+cd /etc/php-fpm.d/
+vim www.conf
+
+#Change the user and group lines to 'nginx' so that the web server is running under user and group 'nginx'.
+
+user = nginx
+group = nginx
+
+#Instead of using the server port, we will use a socket file for php-fpm. Change the value of the listen line to '/run/php-fpm/php-fpm.sock'.Advertisements
+
+listen = /run/php-fpm/php-fpm.sock
+
+#Next, uncomment the socket file owner, group and default permission line and alter them as shown as below.
+
+listen.owner = nginx
+listen.group = nginx
+listen.mode = 0660
+
+#Configure the file extensions that PHP will parse.
+#Allow only .php files.
+
+security.limit_extensions = .php
+
+#Uncomment the PHP-FPM environment variable lines below.
+
+env[HOSTNAME] = $HOSTNAME
+env[PATH] = /usr/local/bin:/usr/bin:/bin
+env[TMP] = /tmp
+env[TMPDIR] = /tmp
+env[TEMP] = /tmp
+```
+Save the file and exit the editor.
+
+Now we need to create a new directory for the php session path. Create the new directory and change the owner of the directory to the 'nginx' user and group.
+
+mkdir -p /var/lib/php/session/
+chown -R nginx:nginx /var/lib/php/session/
+
+Change owner of the php-fpm socket file directory to nginx user too.
+
+chown -R nginx:nginx /run/php-fpm/
+
+The PHP-FPM configuration has been completed. Start PHP-FPM and add it to automatically start at boot time with the following two systemctl commands.
+
+systemctl start php-fpm
+systemctl enable php-fpm
+
+PHP-FPM will run under a socket file, check it to make sure PHP-FPM is running with netstat again.
+
+netstat -lx | grep php-fpm.sock
+
 ```bash
 ./playbook.sh ntip basic all
 where 
