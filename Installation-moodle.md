@@ -235,5 +235,5 @@ https://www.howtoforge.com/tutorial/how-to-install-moodle-32-on-centos-7/
 ## Troubleshoot
 1. If you get the error: The Zip PHP extension is now required by Moodle, info-ZIP binaries or PclZip library are not used anymore.
 ```bash
-yum install php php-zip
+yum install  php74-php-pecl-zip
 ```
