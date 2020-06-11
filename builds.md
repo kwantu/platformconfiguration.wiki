@@ -6,6 +6,15 @@ To setup new environment refer [here](https://github.com/kwantu/platformconfigur
 
 To check build steps please click here [here](https://github.com/kwantu/platformconfiguration/wiki/Build-Steps).
 
+### Build 4.0.19
+1. Reports and dashboard sharing across community.
+2. Server side transitions.
+3. Heat Map implementation.
+4. Boundary work for dashboard map.
+5. Issue fixes.
+6. Performance improvement.
+
+
 ### Build 4.0.18
 1. Performance Navigation fixed
 2. Map widget boundary implemented.
