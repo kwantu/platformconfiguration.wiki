@@ -125,7 +125,7 @@ CREATE TABLE `password_requests` (
 7. Make sure you have c++ version 11+ otherwise install it as below
 ------------------
 19. yum install centos-release-scl
-20. yum upgrade
+20. yum upgrade --skip-broken
 21. yum install -y devtoolset-7
 22. scl enable devtoolset-7 bash
 23. export CC=/opt/rh/devtoolset-7/root/usr/bin/gcc
