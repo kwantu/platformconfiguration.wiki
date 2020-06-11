@@ -143,6 +143,7 @@ CREATE TABLE `password_requests` (
 17. sudo make install
 18. export LD_LIBRARY_PATH="/opt/glibc-2.14/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 ----------------
+24. cd /opt/betterdata-mobile/mobile1.8/
 25. npm install pouchdb --save 
 26. SQL
 
