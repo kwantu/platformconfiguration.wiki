@@ -123,6 +123,14 @@ CREATE TABLE `password_requests` (
 5. Run create index for f2074118-1a17-4e22-923c-ce22ea047afa
 6. Replicate kwantu_geo database
 7. Make sure you have c++ version 11+ otherwise install it as below
+------------------
+19. yum install centos-release-scl
+20. yum upgrade
+21. yum install -y devtoolset-7
+22. scl enable devtoolset-7 bash
+23. export CC=/opt/rh/devtoolset-7/root/usr/bin/gcc
+24. export CXX=/opt/rh/devtoolset-7/root/usr/bin/g++
+--------------------------
 8. mkdir ~/glibc_install 
 9. cd ~/glibc_install 
 10. wget http://ftp.gnu.org/gnu/glibc/glibc-2.14.tar.gz
@@ -134,12 +142,6 @@ CREATE TABLE `password_requests` (
 16. make -j4
 17. sudo make install
 18. export LD_LIBRARY_PATH="/opt/glibc-2.14/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
-19. yum install centos-release-scl
-20. yum upgrade
-21. yum install -y devtoolset-7
-22. scl enable devtoolset-7 bash
-23. export CC=/opt/rh/devtoolset-7/root/usr/bin/gcc
-24. export CXX=/opt/rh/devtoolset-7/root/usr/bin/g++
 ----------------
 25. npm install pouchdb --save 
 26. SQL
