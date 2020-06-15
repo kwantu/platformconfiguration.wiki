@@ -91,7 +91,7 @@ cd ansible/roles
 | Name | Function | Tag options |
 |----|------|-------|
 |BASICS| Basic initial server configuration.| restart_service=true (Restarts the services after running)<br/> clean_temp=false Clears the /tmp/ dir)|
-|COUCHDB| Installs Couchdb Setup. Currently 2.3.1 | ??|
+|COUCHDB| Installs Couchdb Setup. Currently 2.3.1 | -e "couchdb_clustered=true"|
 |COUCHDB_OPTIMIZE| Set up the optimisation parameters and file limits | ???|
 |ELASTIC| Installs Elastic stack and Kibana | -e "elastic_setup=true kibana_setup=true" when setting up a new instance|
 |MYSQL| Installs MySQL version 5.7.30 | -e "mysql_harden=true mysql_setup=true" |
