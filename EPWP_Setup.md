@@ -1,9 +1,14 @@
 
 # EPWPRS for the DPW configuration details
 
-## Server setups
+## Server setups - production
 1. [App Server](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Setup_Servers_AppServer)
 2. [Oracle Server](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Setup_Servers_Oracle)
+
+## Server setups - Staging
+1. [Staging App Server](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Setup_Servers_AppServer_staging)
+2. [Oracle Server](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Setup_Servers_Oracle_staging)
+3. [Couchdb Cluster Server](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Setup_Servers_couchdb_cluster_staging)
 
 ## App setups
 1. [Scripts and utilities for oracle](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Oracle_Scripts_Utilities)
