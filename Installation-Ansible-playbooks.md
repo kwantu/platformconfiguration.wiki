@@ -109,6 +109,14 @@ prod = environment
 basics = role
 test = servers in environment?
 
+
+## FirewallD
+### Start Firewalld
+```bash
+systemctl enable firewalld
+systemctl start firewalld
+systemctl status firewalld
+```
 To view currently allowed ports:
 firewall-cmd --list-all
 
