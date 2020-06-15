@@ -100,15 +100,6 @@ cd ansible/roles
 |REDIS| Installs Redis | ?? |
 |RHEL-CIS| Not sure | ??? |
 
-```
-1. Install Couchdb
-
-./playbook.sh prod basics test
-
-prod = environment
-basics = role
-test = servers in environment?
-
 
 ## FirewallD
 ### Start Firewalld
@@ -118,11 +109,11 @@ systemctl start firewalld
 systemctl status firewalld
 ```
 To view currently allowed ports:
+```bash
 firewall-cmd --list-all
 
-
-[22:36, 5/14/2020] Ryan: firewall-cmd --add-port=6984/tcp --permanent
-[22:37, 5/14/2020] Ryan: firewall-cmd --reload
+firewall-cmd --add-port=6984/tcp --permanent
+firewall-cmd --reload
 
 firewall-cmd --add-port=8080/tcp --permanent
 firewall-cmd --reload
