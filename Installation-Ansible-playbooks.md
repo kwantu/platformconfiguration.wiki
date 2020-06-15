@@ -134,7 +134,7 @@ firewall-cmd --reload
 for first time installation
 ./playbook.sh prod mysql application -e "mysql_harden=true mysql_setup=true"
 # If error then remove mysql first.
-had to change the default password to s0meP@ssword123
+had to change the default password to 
 
 
 
@@ -156,28 +156,13 @@ firewall-cmd --reload
 firewall-cmd --add-port=8003/tcp --permanent
 firewall-cmd --reload
 
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-Congratulations! You have successfully enabled https://kwantu04.kwantu.net
-
-You should test your configuration at:
-https://www.ssllabs.com/ssltest/analyze.html?d=kwantu04.kwantu.net
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-
-IMPORTANT NOTES:
- - Congratulations! Your certificate and chain have been saved at:
-   /etc/letsencrypt/live/kwantu04.kwantu.net/fullchain.pem
-   Your key file has been saved at:
-   /etc/letsencrypt/live/kwantu04.kwantu.net/privkey.pem
-   Your cert will expire on 2020-08-13. To obtain a new or tweaked
-   version of this certificate in the future, simply run certbot again
-   with the "certonly" option. To non-interactively renew *all* of
-   your certificates, run "certbot renew"
- - If you like Certbot, please consider supporting our work by:
-
-   Donating to ISRG / Let's Encrypt:   https://letsencrypt.org/donate
-   Donating to EFF:                    https://eff.org/donate-le
 
 
+
+
+### Servers configuration
+Production setup
+================
 
 Appserver: Redis, Mysql, Node, exist-db
 kwantu02 197.242.147.53
@@ -193,8 +178,9 @@ Node Services: kwantu05 154.0.174.153
 Reports: existdb, kibana, elastic
 kwantu06 154.0.175.164
 
-DataBackup:
+Staging Server:
 kwantu04 154.0.174.125
 
 ```
+
 
