@@ -43,6 +43,7 @@ The following variables may be used to personalise the notification messaging.
 | "#APPLICATION_ID#" | Displays the UUID of the app in which the workflow is located | 
 | "#APPLICATION_NAME#" | Displays the name of the app in which the workflow is located | 
 | "#CURRENT_USER_ID#" | Displays the UUID of the user to which the notification is being sent | 
+| "#LOGIN_USER_NAME#" | Displays the login username for the current user |
 | "#CURRENT_USER_NAME#" | Displays the name of the user to which the notification is being sent | 
 | "#SUB_PROCESS_ID#" | Displays the UUID of the sub process for the workflow | 
 | "#SUB_PROCESS_NAME#" | Displays the name of the sub process for the workflow | 
