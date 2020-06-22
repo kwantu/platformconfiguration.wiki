@@ -79,6 +79,14 @@ IMPORTANT NOTES:
 
 ```
 
+## check for renewal
+```bash
+crontab -e
+----
+# Insert this 
+echo "0 0,12 * * * root python -c 'import random; import time; time.sleep(random.random() * 3600)' && certbot renew  > /dev/null
+```
+
 ## Steps to implement the certificate.
 
 1. Create the directory in nginx that will host the ssl details
