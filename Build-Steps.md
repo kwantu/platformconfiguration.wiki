@@ -155,3 +155,10 @@ ADD COLUMN  `mobile` varchar(20) COLLATE utf8_unicode_ci DEFAULT NULL;
 
 UPDATE user_ SET lastVisited = '2000-01-01 00:00:00';
 ```
+
+## Build 4.0.20
+
+```code
+npm install @hapi/joi
+npm install basic-auth
+```
