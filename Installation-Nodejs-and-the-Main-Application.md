@@ -32,6 +32,47 @@ npm config set proxy http://10.131.100.135:3128
 npm config set proxy http://10.123.227.33:3128
 ```
 
+TO INSTALL GLIBC on centos6
+-----------------------------------
+
+mkdir ~/glibc_install
+
+cd ~/glibc_install
+
+wget http://ftp.gnu.org/gnu/glibc/glibc-2.14.tar.gz
+
+tar zxvf glibc-2.14.tar.gz
+
+cd glibc-2.14
+
+mkdir build
+
+cd build
+
+../configure --prefix=/opt/glibc-2.14
+
+make -j4
+
+sudo make install
+
+export LD_LIBRARY_PATH="/opt/glibc-2.14/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+
+
+INSTALL devtoolset-7 for C++11
+----------------------------------------
+
+yum install centos-release-scl
+
+yum upgrade
+
+yum install -y devtoolset-7
+
+scl enable devtoolset-7 bash
+
+export CC=/opt/rh/devtoolset-7/root/usr/bin/gcc
+
+export CXX=/opt/rh/devtoolset-7/root/usr/bin/g++
+
 ## Now we install all the node packages needed in npm
 ```bash
 
@@ -120,43 +161,4 @@ To stop the application
 pm2 stop all
 ```
 
-TO INSTALL GLIBC on centos6
------------------------------------
 
-mkdir ~/glibc_install
-
-cd ~/glibc_install
-
-wget http://ftp.gnu.org/gnu/glibc/glibc-2.14.tar.gz
-
-tar zxvf glibc-2.14.tar.gz
-
-cd glibc-2.14
-
-mkdir build
-
-cd build
-
-../configure --prefix=/opt/glibc-2.14
-
-make -j4
-
-sudo make install
-
-export LD_LIBRARY_PATH="/opt/glibc-2.14/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
-
-
-INSTALL devtoolset-7 for C++11
-----------------------------------------
-
-yum install centos-release-scl
-
-yum upgrade
-
-yum install -y devtoolset-7
-
-scl enable devtoolset-7 bash
-
-export CC=/opt/rh/devtoolset-7/root/usr/bin/gcc
-
-export CXX=/opt/rh/devtoolset-7/root/usr/bin/g++
