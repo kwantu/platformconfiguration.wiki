@@ -93,7 +93,8 @@ cd ansible/roles
 |BASICS| Basic initial server configuration.| restart_service=true (Restarts the services after running)<br/> clean_temp=false Clears the /tmp/ dir)|
 |COUCHDB| Installs Couchdb Setup. Currently 2.3.1 | -e "couchdb_clustered=true"|
 |COUCHDB_OPTIMIZE| Set up the optimisation parameters and file limits | ???|
-|ELASTIC| Installs Elastic stack and Kibana | -e "elastic_setup=true kibana_setup=true" when setting up a new instance. -e "kibana_upgrade_latest=true elastic_upgrade_latest=true" when you want to run the upgrade after all the preparations for upgrade has been done|
+|ELASTIC| Installs Elastic stack | -e "elastic_setup=true elastic_set_passwords=true" when setting up a new instance. -e "elastic_upgrade_latest=true" when you want to run the upgrade after all the preparations for upgrade has been done|
+|ELASTIC| Installs Kibana | -e "kibana_setup=true"  when setting up a new instance. -e= "kibana_upgrade_latest=true" when you want to run the upgrade after all the preparations for upgrade has been done|
 |MYSQL| Installs MySQL version 5.7.30 | -e "mysql_harden=true mysql_setup=true" |
 |NGINX| Installs Nginx | -e "nginx_setup=true" |
 |NODEJS| Installs node js and the core betterdata application | ??? |
