@@ -148,6 +148,7 @@ Once server is up we need to run
 2. Publish community configuration for 29000 community
 3. set build access to 38 user to 0
 4. Run clearOutAllOldWorkers.xq for communities
+5. Run _tools/updatePermissions.xq on new exist to set public services access.
 
 
 DEV - Development build <br>
