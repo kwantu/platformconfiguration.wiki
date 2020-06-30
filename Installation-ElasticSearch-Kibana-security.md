@@ -6,6 +6,18 @@ https://www.elastic.co/guide/en/elasticsearch/reference/current/get-started-enab
 https://blog.pythian.com/how-to-secure-your-elastic-stack-plus-kibana-logstash-and-beats/
 https://www.vultr.com/docs/how-to-install-and-configure-elastic-stack-elasticsearch-logstash-and-kibana-on-ubuntu-17-04
 
+## The elastic and kibana key stores.
+```bash
+/etc/elasticsearch/elasticsearch.keystore
+/var/lib/kibana/kibana.keystore
+
+# Note this should be run as kibana user
+sudo -u kibana /usr/share/kibana/bin/kibana-keystore create
+sudo -u kibana /usr/share/kibana/bin/kibana-keystore add elasticsearch.username
+sudo -u kibana /usr/share/kibana/bin/kibana-keystore add elasticsearch.username
+sudo -u kibana /usr/share/kibana/bin/kibana-keystore add elasticsearch.password
+```
+
 ## Installing X-Pack
 This is not needed, the basic distribution has it by default.
 
