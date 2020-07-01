@@ -113,6 +113,9 @@ To view currently allowed ports:
 ```bash
 firewall-cmd --list-all
 
+#to get active zones
+firewall-cmd --get-active-zones  
+
 firewall-cmd --add-port=6984/tcp --permanent
 firewall-cmd --reload
 
