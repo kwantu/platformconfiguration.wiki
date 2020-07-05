@@ -30,6 +30,7 @@ Once again, if there is a proxy then tell npm where to find it.<br>
 npm config set proxy http://10.131.100.135:3128
 #DPW
 npm config set proxy http://10.123.227.33:3128
+npm config set strict-ssl false
 ```
 
 TO INSTALL GLIBC on centos6
