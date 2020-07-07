@@ -73,7 +73,10 @@ For recent and favourites files migration
 2. Do config build for community
 3. Run following script
 
-https://kwantu.support/exist/rest/db/kwantu-resource/migration/recentFilesUpdate.xq?communityId=<COMMUNITY_ID>
+```
+https://<servername>/exist/rest/db/kwantu-resource/migration/recentFilesUpdate.xq?communityId=<COMMUNITY_ID>
+https://<servername>/exist/rest/db/kwantu-resource/migration/processesFileCleanup.xq?communityId=<COMMUNITY_ID>
+```
 
 If this service returns a message with an error count on completion, that means some of the configs are still missing...... click on details to check the process id etc.. fix that and run script again...
 
