@@ -6,6 +6,18 @@ To setup new environment refer [here](https://github.com/kwantu/platformconfigur
 
 To check build steps please click here [here](https://github.com/kwantu/platformconfiguration/wiki/Build-Steps).
 
+### Build 4.0.21
+1. Location taxonomy standardisation.
+2. API work.
+3. Issue fixes.
+4. Performance improvement.
+
+### Build 4.0.20
+1. Chatbox changes.
+2. API work.
+3. Issue fixes.
+4. Performance improvement.
+
 ### Build 4.0.19
 1. Reports and dashboard sharing across community.
 2. Server side transitions.
@@ -13,7 +25,6 @@ To check build steps please click here [here](https://github.com/kwantu/platform
 4. Boundary work for dashboard map.
 5. Issue fixes.
 6. Performance improvement.
-
 
 ### Build 4.0.18
 1. Performance Navigation fixed
