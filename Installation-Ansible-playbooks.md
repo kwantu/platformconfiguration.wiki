@@ -155,6 +155,8 @@ sudo firewall-cmd --zone=trusted --add-source=154.0.174.153/32 --permanent
 
 sudo firewall-cmd --zone=trusted --add-source=154.0.170.247/32 --permanent
 
+sudo firewall-cmd --zone=trusted --remove-source=10.155.78.84/32 --permanent
+
 firewall-cmd --reload
 
 firewall-cmd --add-port=8003/tcp --permanent
