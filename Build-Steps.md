@@ -165,3 +165,9 @@ UPDATE user_ SET lastVisited = '2000-01-01 00:00:00';
 npm install @hapi/joi
 npm install basic-auth
 ```
+
+## Build 4.0.21
+
+```code
+npm install sharp
+```
