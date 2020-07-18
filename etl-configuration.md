@@ -1,4 +1,4 @@
-[back](https://github.com/kwantu/platformconfiguration/wiki/etl-configuration)
+[back](https://github.com/kwantu/platformconfiguration/wiki/etl-to-elasticSearch)
 
 ## Setup the mysql tables to manage the process
 
