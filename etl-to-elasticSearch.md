@@ -1,11 +1,13 @@
 [back to main ...](https://github.com/kwantu/platformconfiguration/wiki)
 
-# ETL process and configuration
+# ETL Engine
+
+## ETL process and configuration
 
 * [The process is managed by some exist services and MySQL tables. See here for the details.](https://github.com/kwantu/platformconfiguration/wiki/etl-configuration)
 * [There is a scheduler based on cron that drives the process.](https://github.com/kwantu/platformconfiguration/wiki/etl-configuration-scheduler)
 
-# Service to track global database changes: etl_type: "all_dbs"
+## Service to track global database changes: etl_type: "all_dbs"
 
 There is a service managed by the etl_type = "all_dbs" that prioritizes the trigger of updates. The process involves the following.
 1. The global changes feed is extracted by a service in exist-db.
@@ -15,13 +17,10 @@ There is a service managed by the etl_type = "all_dbs" that prioritizes the trig
 5. Once it starts processing a specific community, it processes all the changes for that community to completion before moving on to a next community.
 6. See the Scheduler section 
 
+## To create a new etl type 
 The
 
-# ETL to Elasticsearch configuration
-
-
-
-
+## ETL to Elasticsearch configuration
 
 For each type of process to run, there is an etl_type that manages the process. This maps to the etl service in exist-db that knows how to deal with it.
 
