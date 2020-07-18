@@ -1,4 +1,4 @@
-[back](https://github.com/kwantu/platformconfiguration/wiki/etl-configuration-scheduler)
+[back](https://github.com/kwantu/platformconfiguration/wiki/etl-to-elasticSearch)
 
 # The scheduler
 
