@@ -18,7 +18,40 @@ There is a service managed by the etl_type = "all_dbs" that prioritizes the trig
 6. See the Scheduler section 
 
 ## To create a new etl type 
-The
+The process to create a etl process involves the following:
+1. Stop the etl process cron jobs from running.
+2. Create the etl_type code in the etl_types table.
+3. Make sure that all the apps that you need are listed in the etl_appcodes table. Here we define an appcode for each app to use. It has to be unique, and changing it after creating indexes will require a recreation of all the indexes.
+4. Select the apps that are linked to this etl_type in the etl_types_appid_mapping table. This might not apply to all etl_types, so it is managed through a table. There is a service in "/db/kwantu-resource/etl/etl_module.xqm" called etl:populateEtlAppidMappingForAType that will add all the apps to the selected etl type
+5. Use the service to populate the elt_type for all the communities. ** We need to create a service that will limit communities to only those that have the app installed - this is still to do. ** For now use the service '/db/kwantu-resource/etl/populate_etlcontrol_for_all_communities.xql' to do the insert.
+6. Now insert the etl_type in the main etl_control service so that it knows which index to create and which external service to call to process the results of the search. The main structure here is a single search per etl_type that returns changed records, and then we process those records one by one. "/db/kwantu-resource/etl/etl_module.xqm" (later we must make this more modular).
+6a. Define the index to be created in etl:createIndexJson($etl_type as xs:string). 
+```
+        case 'mainOracle' return
+            map {
+             "index": 
+                map { "fields": array {( map { "type":"asc" },
+                                         map {"meta-data.applicationId":"asc"},
+                                         map {"complete": "asc"},
+                                         map {"id": "asc"}
+                                )}
+                      },
+             "type" : "json",
+             "ddoc": "etl-exportToOracle-index",
+             "name": "etl-exportToOracle-index"
+            }
+```
+6b. Define the search query in etl:mangoQuery(...). Make sure that you use the use_index statement and that the index name is defined in the service that defines the search query.
+
+```
+        case 'elasticSpInstance' return
+            map {
+                 "selector": map {
+                                  "type":"workflowInstanceSubProcess"
+                 },
+                 "use_index": "etl-elastic-type"
+                }
+```
 
 ## ETL to Elasticsearch configuration
 
@@ -36,3 +69,16 @@ The process creates the following elasticSearch indexes that tracks each workflo
 ### 3. "elasticRoles" that processes all the user assignment actions to Elastic search
 The process creates the following elasticSearch indexes that tracks each workflow instance. 
 
+
+etl_type|elt_type_function|is_active|notes
+---|---|---|---
+deleteProject|deleteProject|T|EPWP Specific service
+elasticRoles|elasticRoles|T|To be finalised
+elasticSDO|elasticSDO|T|
+elasticSpInstance|elasticSpInstance|T|
+elasticWorkerObject|elasticWorkerObject|T|
+enterpriseDev|enterpriseDev|T|EPWP Specific service
+mainOracle|mainOracle|T|EPWP Specific service
+participant|participant|T|EPWP Specific service
+pendingPart|pendingPart|T|EPWP Specific service
+processError|processError|T|Generic service for error proceses
