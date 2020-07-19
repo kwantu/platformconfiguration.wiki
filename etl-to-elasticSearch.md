@@ -1,6 +1,22 @@
 [back to main ...](https://github.com/kwantu/platformconfiguration/wiki)
 
 # ETL Engine
+Setting up the ETL engine is as follows:
+1. Stop the etl process cron jobs from running.
+2. Make sure that the **etl_type** code for the job(s) you want to set up are defined in the etl_types table.
+3. Make sure that all the apps that you need are listed in the **etl_appcodes** table. Here we define an appcode for each app to use - by default it is the first 8 characters of the application uuid. But you can change it here if you want to. It has to be unique, and changing it after creating indexes will require a recreation of all the indexes.
+4. Select the apps that are linked to this etl_type in the **etl_types_appid_mapping** table. This might not apply to all etl_types, so it is managed through a table. There is a service in "/db/kwantu-resource/etl/etl_module.xqm" called etl:populateEtlAppidMappingForAType that will add all the apps adopted in the community config to the selected etl type. (We need to update this service to populate the et_appcodes if the app is not yet present there.
+5. Use the service to populate the elt_type for all the communities. 
+6. Now insert the etl_type in the main etl_control service so that it knows which index to create and which external service to call to process the results of the search. The main structure here is a single search per etl_type that returns changed records, and then we process those records one by one. "/db/kwantu-resource/etl/etl_module.xqm" (later we must make this more modular).
+### Service to do the setup (To be improved)
+You can use the service '<hostname>://exist/rest/db/kwantu-resource/etl/populate_etlcontrol_for_all_communities.xql' to do the insert. (For now you need to set the following parameters in the service)
+```
+    $etlType := '<etl_type>',
+    $pendingApproved := '<pending/approved/all>',
+    $isActive := '<T/F>'
+```
+7. Once the records are inserted, you can turn the scheduler services on. They execute the services in /db/kwantu-resource/etl/runBuild/*. 
+8. Track the progress of these services in the etl_control table. There is a record for each etl_type and community. The status will start as notStarted. This will trigger the index function to be called. Once the index has been generated, then the next time that the service is called, it will identify a community-etl_code combination that has not yet been updated, lock it for the processor in question, and process till completion. The `result` column is locked for the processor, and once the processor starts with that record it will process it till completion.
 
 ## ETL process and configuration
 
