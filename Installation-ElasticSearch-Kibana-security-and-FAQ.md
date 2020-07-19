@@ -1,5 +1,5 @@
 [back](https://github.com/kwantu/platformconfiguration/wiki/Installation)
-# Installation ElasticSearch Kibana: Security Confuguration
+# Installation ElasticSearch Kibana: Security Confuguration and FAQ
 
 https://www.elastic.co/guide/en/elasticsearch/reference/7.4/secure-settings.html
 https://www.elastic.co/guide/en/elasticsearch/reference/current/get-started-enable-security.html
@@ -105,4 +105,11 @@ service kibana restart
 cd /var/log/kibana
 tail -f kibana.stderr
 tail -f kibana.stderr
+```
+
+# Frequently asked questions
+
+If there is an error with the maximum number of shards that are open, you can use this to increaase the default from 1000 to 3000
+```bash
+curl -u elastic:EUBpIM6kCXOSp66V9ozL -X PUT localhost:9200/_cluster/settings -H "Content-Type: application/json" -d '{ "persistent": { "cluster.max_shards_per_node": "3000" } }'
 ```
