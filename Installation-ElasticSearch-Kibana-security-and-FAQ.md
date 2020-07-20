@@ -111,5 +111,5 @@ tail -f kibana.stderr
 
 If there is an error with the maximum number of shards that are open, you can use this to increaase the default from 1000 to 3000
 ```bash
-curl -u elastic:EUBpIM6kCXOSp66V9ozL -X PUT localhost:9200/_cluster/settings -H "Content-Type: application/json" -d '{ "persistent": { "cluster.max_shards_per_node": "3000" } }'
+curl -u elastic:<password-here> -X PUT localhost:9200/_cluster/settings -H "Content-Type: application/json" -d '{ "persistent": { "cluster.max_shards_per_node": "3000" } }'
 ```
