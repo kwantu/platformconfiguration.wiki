@@ -6,6 +6,9 @@ To setup new environment refer [here](https://github.com/kwantu/platformconfigur
 
 To check build steps please click here [here](https://github.com/kwantu/platformconfiguration/wiki/Build-Steps).
 
+### Build 4.0.22
+1. Issue fixes.
+
 ### Build 4.0.21
 1. Location taxonomy standardisation.
 2. API work.
