@@ -91,6 +91,9 @@ This manages the indexes for the profiles and sub-profiles searches. [The instal
 
 ## MySQL installation and configuration
 
+## Strapi
+[Install strapi and mongo](https://github.com/kwantu/platformconfiguration/wiki/Installation-Strapi)
+
 
 # Build and update processes
 
