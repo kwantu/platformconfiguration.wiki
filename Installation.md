@@ -48,6 +48,7 @@ ln -s /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.201.b09-2.el7_6.x86_64.jre /usr/loca
 
 ## NodeJS and The main application
 [Installing on a new server](https://github.com/kwantu/platformconfiguration/wiki/Installation-Nodejs-and-the-Main-Application).<br>
+[Configuring and versions](https://www.digitalocean.com/community/tutorials/nodejs-node-version-manager)
 ## Nginx
 [View the configuration details for nginx here](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-nginx)
 
