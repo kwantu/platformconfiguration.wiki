@@ -19,6 +19,7 @@ gpgkey=https://www.mongodb.org/static/pgp/server-4.4.asc
 sudo yum install -y mongodb-org
 ## note that package seemed broken, the following worked.
 sudo yum install -y mongodb-org-4.4.0 mongodb-org-server-4.4.0 mongodb-org-shell-4.4.0 mongodb-org-mongos-4.4.0 mongodb-org-tools-4.4.0
+sudo yum install -y mongodb-database-tools
 ```
 ### Create the location of the data files:
 ```
@@ -30,6 +31,10 @@ Then point the /etc/mongod.conf to this location
 ### Start mongo
 ```
 systemctl start mongod
+```
+### Restore the database
+```
+mongorestore --db cms /usr/local/data/cms
 ```
 
 # Install Strapi
