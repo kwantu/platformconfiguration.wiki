@@ -32,10 +32,45 @@ Then point the /etc/mongod.conf to this location
 systemctl start mongod
 ```
 
+# Install Strapi
+## Make sure that node is running version 12.8
+Install with nvm
+https://itnext.io/nvm-the-easiest-way-to-switch-node-js-environments-on-your-machine-in-a-flash-17babb7d5f1b
+1. in root user wget https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh
+2. chmod 755 install.sh
+3. ./install.sh
+4. install node version 12.8 nvm install 12.8
 
- yum group install "Development Tools"
+## make sure that the dev tools for Centos are installed
+
+yum group install "Development Tools"
 
 yum install gcc gcc-c++ kernel-devel make
+
+## Then install Strapi
+```
+mkdir /opt/kwantuCMS
+cd /opt/kwantuCMS
+
+? Choose your installation type Custom (manual settings)
+? Choose your default database client
+  sqlite
+  postgres
+  mysql
+❯ mongo
+
+? Choose your default database client mongo
+? Database name: cms
+? Host: 127.0.0.1
+? +srv connection: false
+? Port (It will be ignored if you enable +srv): 27017
+? Username:
+? Password:
+? Authentication database (Maybe "admin" or blank): admin
+? Enable SSL connection: No
+
+
+
 
 http://localhost:1337/admin
 
