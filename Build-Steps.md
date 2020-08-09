@@ -192,7 +192,7 @@ rm -f user/commons-beanutils*.jar
 rm -f user/com.fasterxml.jackson*.jar
 rm -f user/gs.jar
 ```
-5. Copy jars 16+2 from DEV server following location /Script/build/exist-jars/lib
+5. Copy jars 16+2 from DEV server from following location /Script/build/exist-jars/lib
 
 6. Install fonts
 
