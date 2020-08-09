@@ -236,7 +236,14 @@ yum install vips vips-devel vips-tools
 cd /opt/betterdata-mobile/mobile1.8/
 npm install sharp
 ```
+In some cases the installation fails because it cannot find python
+```
+gyp ERR! find Python
+gyp ERR! find Python checking Python explicitly set from command line or npm configuration
 
+# then specify the location of python explicitly
+npm --python=/usr/bin/python install sharp
+---
 
 4. Update Jasper Jars
 ```code
