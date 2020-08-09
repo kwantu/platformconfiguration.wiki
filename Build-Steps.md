@@ -166,8 +166,11 @@ npm install @hapi/joi
 npm install basic-auth
 ```
 
-## Build 4.0.21
+## Build 4.0.23
 
 ```code
-npm install sharp
+npm install -g n
+n lts
+cd /opt/betterdata-mobile/mobile1.8/
+npm install --only-prod
 ```
