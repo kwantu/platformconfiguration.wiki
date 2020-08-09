@@ -6,6 +6,11 @@ To setup new environment refer [here](https://github.com/kwantu/platformconfigur
 
 To check build steps please click here [here](https://github.com/kwantu/platformconfiguration/wiki/Build-Steps).
 
+### Build 4.0.24
+1. Elastic based reports.
+2. Elastic based dashboards.
+3. Dynamic dashboard filters.
+
 ### Build 4.0.23
 1. Issue fixes.
 
