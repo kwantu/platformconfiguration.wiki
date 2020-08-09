@@ -218,7 +218,21 @@ nvm install 12.8
 yum group install "Development Tools"
 yum install gcc gcc-c++ kernel-devel make
 ```
+Another error was then reported with installation of libvips. (https://github.com/libvips/libvips/issues/1184)
+(https://tufora.com/tutorials/linux/general/install-vips-vips-tools-and-vips-devel-libvips-on-centos-7)
+```bash
+# Install the Remi repository configuration package
+yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm
 
+# Install the yum-utils package (for the yum-config-manager command)
+yum install yum-utils
+
+# Command to enable the repository
+yum-config-manager --enable remi
+
+# Install libvips (+ development files and command-line tools)
+yum install vips vips-devel vips-tools
+```
 
 
 4. Update Jasper Jars
