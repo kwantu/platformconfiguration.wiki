@@ -232,6 +232,9 @@ yum-config-manager --enable remi
 
 # Install libvips (+ development files and command-line tools)
 yum install vips vips-devel vips-tools
+
+cd /opt/betterdata-mobile/mobile1.8/
+npm install sharp
 ```
 
 
