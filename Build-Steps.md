@@ -166,7 +166,7 @@ npm install @hapi/joi
 npm install basic-auth
 ```
 
-## Build 4.0.23
+## Build 4.0.24
 
 1. Update MySQL Schema
 2. eXist code build
