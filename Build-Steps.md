@@ -169,14 +169,38 @@ npm install basic-auth
 ## Build 4.0.23
 
 1. Update MySQL Schema
-2. eXist build
+2. eXist code build
 3. below commands
 
 ```code
 npm install -g n
 n lts
 cd /opt/betterdata-mobile/mobile1.8/
+git fetch --all
+git reset --hard origin/Production01
 npm install --only-prod
 ```
 
-4. Node build
+
+4. Update Jasper Jars
+```code
+cd /usr/local/exist/lib
+rm -f user/jasperreports*.jar
+rm -f user/poi-3*.jar
+rm -f user/poi-ooxml-*.jar
+rm -f user/commons-beanutils*.jar
+rm -f user/com.fasterxml.jackson*.jar
+rm -f user/gs.jar
+```
+5. Copy jars 15+2 from DEV server following location /Script/build/exist-jars/lib
+
+6. Install fonts
+
+```code
+yum install curl cabextract xorg-x11-font-utils fontconfig
+yum install https://downloads.sourceforge.net/project/mscorefonts2/rpms/msttcore-fonts-installer-2.6-1.noarch.rpm
+```
+
+7. Restart exist server.
+
+8. Node build
