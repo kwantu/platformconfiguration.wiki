@@ -168,9 +168,15 @@ npm install basic-auth
 
 ## Build 4.0.23
 
+1. Update MySQL Schema
+2. eXist build
+3. below commands
+
 ```code
 npm install -g n
 n lts
 cd /opt/betterdata-mobile/mobile1.8/
 npm install --only-prod
 ```
+
+4. Node build
