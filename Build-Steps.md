@@ -180,6 +180,45 @@ git fetch --all
 git reset --hard origin/Production01
 npm install --only-prod
 ```
+Note: There might be an error when installing above. The typical error code is the following. It seems to be specific to RHEL/Centos7
+```
+make: Entering directory `/opt/betterdata-mobile/mobile1.8/node_modules/sharp/build'
+  CC(target) Release/obj.target/nothing/../node-addon-api/nothing.o
+  AR(target) Release/obj.target/../node-addon-api/nothing.a
+  COPY Release/nothing.a
+  TOUCH Release/obj.target/libvips-cpp.stamp
+  CXX(target) Release/obj.target/sharp/src/common.o
+make: g++: Command not found
+make: *** [Release/obj.target/sharp/src/common.o] Error 127
+make: Leaving directory `/opt/betterdata-mobile/mobile1.8/node_modules/sharp/build'
+gyp ERR! build error
+gyp ERR! stack Error: `make` failed with exit code: 2
+gyp ERR! stack     at ChildProcess.onExit (/root/.nvm/versions/node/v9.11.2/lib/node_modules/npm/node_modules/node-gyp/lib/build.js:258:23)
+gyp ERR! stack     at ChildProcess.emit (events.js:180:13)
+gyp ERR! stack     at Process.ChildProcess._handle.onexit (internal/child_process.js:209:12)
+gyp ERR! System Linux 3.10.0-957.12.1.el7.x86_64
+gyp ERR! command "/root/.nvm/versions/node/v9.11.2/bin/node" "/root/.nvm/versions/node/v9.11.2/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js" "rebuild"
+gyp ERR! cwd /opt/betterdata-mobile/mobile1.8/node_modules/sharp
+gyp ERR! node -v v9.11.2
+gyp ERR! node-gyp -v v3.6.2
+gyp ERR! not ok
+```
+To address this, make sure that the node version is 12.8 and that the following support tools have been installed:
+(https://github.com/kwantu/platformconfiguration/wiki/Installation-Strapi#install-strapi)
+
+Install with nvm https://itnext.io/nvm-the-easiest-way-to-switch-node-js-environments-on-your-machine-in-a-flash-17babb7d5f1b
+
+    in root user 
+```bash
+wget https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh
+chmod 755 install.sh
+./install.sh
+nvm install 12.8
+
+yum group install "Development Tools"
+yum install gcc gcc-c++ kernel-devel make
+```
+
 
 
 4. Update Jasper Jars
