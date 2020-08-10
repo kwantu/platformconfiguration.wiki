@@ -15,9 +15,9 @@ To setup new environment refer [here](https://github.com/kwantu/platformconfigur
 4. run following npm commands, standing inside "mobile1.8" folder
 ```code
             npm config set strict-ssl false
-            sudo npm install --save gulp-order
-            sudo npm install --save gulp-uglify-es
-            sudo npm install --save ajv
+            npm install --save gulp-order
+            npm install --save gulp-uglify-es
+            npm install --save ajv
 
 ```
 5. Copy following documents from support server to target prod server's kwantu_configs bucket
