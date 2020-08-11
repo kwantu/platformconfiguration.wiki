@@ -1,5 +1,16 @@
 [back to Installation](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 
+## Enable yum to run behind the proxy for DPW
+This can be easily achieved with yum config file “/etc/yum.conf“. Under main section define the proxy settings like below:
+```bash
+vim /etc/yum.conf
+...
+[main]
+proxy=http://10.123.227.33:3128
+https-proxy=http://10.123.227.33:3128
+
+```
+
 ## Install Node (Version 9.4.0)
 
 First install the node application
