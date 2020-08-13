@@ -262,7 +262,17 @@ rm -f user/gs.jar
 ```code
 yum install curl cabextract xorg-x11-font-utils fontconfig
 yum install https://downloads.sourceforge.net/project/mscorefonts2/rpms/msttcore-fonts-installer-2.6-1.noarch.rpm
+
+To verify if your fonts are installed properly run following commands
+
+sudo fc-cache -fv
+fc-list | grep "Arial"
+
+If you do not find any result in grep then install above packages using "reinstall" command again.
+
 ```
+
+
 
 7. Restart exist server.
 
