@@ -68,3 +68,20 @@ The second is the read only view.
 Note, that the community, application and data object ID need to be replaced in the URL. Note that in a browser, it is better to use the view source option to get the actual file.
 
 With these steps the preparation of the files for the DOs have been complete.
+
+## Taxonomies to access the SDO metadata
+
+When transforming the SDO, the following taxonomies are created to allow access to the SDO models through the UI.
+
+
+**Applications of community:**
+Application_Community_<COMMUNITY_ID>
+
+**Indicators of application:**
+Indicator_Application_<APPID>:<APP_VER>
+
+**Fields of sdo (Except repeats)**
+Field_Indicator_<SETID>:<SET_VER>
+
+
+
