@@ -282,6 +282,9 @@ If you do not find any result in grep then install above packages using "reinsta
 ## Build 4.0.26
 
 1. Execute following SQL
+
+```code
+
 CREATE TABLE `changes_feed_control` (
   `db_name` varchar(200) COLLATE utf8_unicode_ci NOT NULL DEFAULT '',
   `bookmark` varchar(1000) COLLATE utf8_unicode_ci DEFAULT NULL,
@@ -304,6 +307,6 @@ CREATE TABLE `changes_feed_control` (
 
 INSERT INTO `changes_feed_control` (`db_name`, `bookmark`, `status`, `mode`, `lastRun`, `lastUpdated`,  `is_active`, `type`) 
 VALUES ('all_dbs', '0', 'Updated', 'setup', now(), now(), 1, 'all_dbs');
-```code
+
 
 ```
