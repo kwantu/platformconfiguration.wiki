@@ -277,3 +277,33 @@ If you do not find any result in grep then install above packages using "reinsta
 7. Restart exist server.
 
 8. Node build
+
+
+## Build 4.0.26
+
+1. Execute following SQL
+CREATE TABLE `changes_feed_control` (
+  `db_name` varchar(200) COLLATE utf8_unicode_ci NOT NULL DEFAULT '',
+  `bookmark` varchar(1000) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `status` varchar(20) COLLATE utf8_unicode_ci DEFAULT 'idle',
+  `mode` varchar(20) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `lastRun` datetime DEFAULT NULL,
+  `lastUpdated` datetime DEFAULT NULL,
+  `result` varchar(5000) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `processedTo` bigint(20) DEFAULT '0',
+  `serverSince` bigint(20) DEFAULT '0',
+  `serverBookmark` varchar(1000) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `is_active` tinyint(4) NOT NULL DEFAULT '1',
+  `type` varchar(20) COLLATE utf8_unicode_ci NOT NULL DEFAULT '',
+  PRIMARY KEY (`db_name`),
+  KEY `lastRun` (`lastRun`),
+  KEY `status` (`status`),
+  KEY `type` (`type`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+
+
+INSERT INTO `changes_feed_control` (`db_name`, `bookmark`, `status`, `mode`, `lastRun`, `lastUpdated`,  `is_active`, `type`) 
+VALUES ('all_dbs', '0', 'Updated', 'setup', now(), now(), 1, 'all_dbs');
+```code
+
+```
