@@ -310,3 +310,9 @@ VALUES ('all_dbs', '0', 'Updated', 'setup', now(), now(), 1, 'all_dbs');
 
 
 ```
+
+2. After eXist build run createIndex service.
+
+3. Allow indices to settle for 15 mins.
+
+4. Node build.
