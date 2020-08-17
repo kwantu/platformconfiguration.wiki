@@ -16,3 +16,6 @@
 
 ## Support issues
 1. [Script to check the status of duplicate id numbers](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Support_duplicate_participants)
+
+## Build Processes
+1. [Data issues for build to version 4.0.25](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Support_build_4.0.25)
