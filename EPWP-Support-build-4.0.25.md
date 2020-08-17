@@ -1,4 +1,4 @@
-[back]()
+[back](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Setup)
 
 # Data migration issues for EPWP
 Page documenting the actions to be taken for data migration purposes.
