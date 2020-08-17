@@ -1,9 +1,14 @@
 [back]()
 
-# Data migration issues for EPWP to version 4.0.25
+# Data migration issues for EPWP
 Page documenting the actions to be taken for data migration purposes.
 
+## Actions to take to update to version 4.0.25
 1. Migrate and fix the kwantuObjectId that is in the incorrect sequence
+
+1. Migrate and update the community configs
+* Map centroids
+* Community Permissions
 
 
 2. Update the data structure for the Apex role assignment
