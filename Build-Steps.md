@@ -280,7 +280,8 @@ If you do not find any result in grep then install above packages using "reinsta
 
 
 ## Build 4.0.26
-### This is critical release so we need to stop node and make couchdb inaccessible from global domain using ngnix to stop any replication from outside
+
+### This is critical release so we need to stop node before build and make couchdb inaccessible from global domain using ngnix to stop any replication from outside
 
 
 1. Execute following SQL
@@ -313,7 +314,7 @@ VALUES ('all_dbs', '0', 'Updated', 'setup', now(), now(), 1, 'all_dbs');
 
 ```
 
-2. After eXist build run createIndex service (RUN IT FOR ALL COMMUNITIES - **INCLUDING INACTIVE COMMUNITIES** ).
+2. After eXist build run createIndex service (**IMPORTANT:** RUN IT FOR ALL COMMUNITIES - *INCLUDING INACTIVE COMMUNITIES* ).
 
 3. Allow indices to settle for 15 mins.
 
