@@ -311,6 +311,10 @@ CREATE TABLE `changes_feed_control` (
 INSERT INTO `changes_feed_control` (`db_name`, `bookmark`, `status`, `mode`, `lastRun`, `lastUpdated`,  `is_active`, `type`) 
 VALUES ('all_dbs', '0', 'Updated', 'setup', now(), now(), 1, 'all_dbs');
 
+INSERT INTO `roles` (`roleId`, `roleName`, `description`)
+VALUES
+	(4, 'UserManager', 'UserManager');
+
 
 ```
 
@@ -358,13 +362,4 @@ VALUES
 UPDATE `community` SET `elasticCode` = MID(communityid,1,LOCATE("-",communityid)-1); 
 5. Make sure that the appcodes for each app is in the `etl_appcodes` table
 ---------------------------------
-## Upcoming
 
-```code
-
-INSERT INTO `roles` (`roleId`, `roleName`, `description`)
-VALUES
-	(4, 'UserManager', 'UserManager');
-
-
-```
