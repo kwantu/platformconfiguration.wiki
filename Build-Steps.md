@@ -324,3 +324,28 @@ bower install page --save
 ```
 
 4. Node build.
+
+
+5. To activate ETL where needed
+
+```code
+we need to do some inserts
+
+1.
+
+ INSERT INTO `etl_types` (`etl_type`, `elt_type_function`, `is_active`, `notes`)
+VALUES
+	('elasticSubprocess', 'elasticSubprocess', 'T', 'New type for spo with all sdo');
+
+
+2. Insert needed app codes in etl_appcodes
+
+3. Insert control entry for community in  etl_control
+
+example :   
+
+INSERT INTO `etl_control` (`etl_type`, `communityId`, `pending_approved`)
+VALUES
+	('elasticSubprocess', '644a37d3-cf43-4b62-94b2-48c25923de4d', 'approved');
+
+```
