@@ -319,8 +319,8 @@ VALUES ('all_dbs', '0', 'Updated', 'setup', now(), now(), 1, 'all_dbs');
 
 ```code
 cd /opt/betterdata-mobile/mobile1.8/
-bower uninstall page --save
-bower install page --save
+bower uninstall page --save --allow-root
+bower install page --save --allow-root
 ```
 
 4. Node build.
