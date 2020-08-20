@@ -280,6 +280,8 @@ If you do not find any result in grep then install above packages using "reinsta
 
 
 ## Build 4.0.26
+### This is critical release so we need to stop node and make couchdb inaccessible from global domain using ngnix to stop any replication from outside
+
 
 1. Execute following SQL
 
