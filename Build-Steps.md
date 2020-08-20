@@ -349,6 +349,9 @@ VALUES
 	('elasticSubprocess', '644a37d3-cf43-4b62-94b2-48c25923de4d', 'approved');
 
 ```
+4. Set up the community short codes for elasticSearch.
+UPDATE `community` SET `elasticCode` = MID(communityid,1,LOCATE("-",communityid)-1); 
+5. Make sure that the appcodes for each app is in the `etl_appcodes` table
 ---------------------------------
 ## Upcoming
 
