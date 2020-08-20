@@ -349,3 +349,14 @@ VALUES
 	('elasticSubprocess', '644a37d3-cf43-4b62-94b2-48c25923de4d', 'approved');
 
 ```
+---------------------------------
+## Upcoming
+
+```code
+
+INSERT INTO `roles` (`roleId`, `roleName`, `description`)
+VALUES
+	(4, 'UserManager', 'UserManager');
+
+
+```
