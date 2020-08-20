@@ -340,7 +340,9 @@ VALUES
 
 2. Insert needed app codes in etl_appcodes
 
-3. Insert control entry for community in  etl_control
+3. Copy required SDO config files to ETL folder.
+
+4. Insert control entry for community in  etl_control
 
 example :   
 
