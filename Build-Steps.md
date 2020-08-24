@@ -75,7 +75,7 @@ For recent and favourites files migration
 
 ```
 https://<servername>/exist/rest/db/kwantu-resource/migration/recentFilesUpdate.xq?communityId=<COMMUNITY_ID>
-https://<servername>/exist/rest/db/kwantu-resource/migration/processesFileCleanup.xq?communityId=<COMMUNITY_ID>
+
 ```
 
 If this service returns a message with an error count on completion, that means some of the configs are still missing...... click on details to check the process id etc.. fix that and run script again...
@@ -121,7 +121,14 @@ CREATE TABLE `password_requests` (
 2. Verify primary indicators for subProcessUUID in model.pending section
 
 ### Others
-3. Processes file - deleted processes migration - Run  /db/kwantu-resource/migration/processesFileCleanup.xq
+3. Processes file - deleted processes migration
+```code
+This migration needs to be ran using ETL processor... to run ETL insert folloing entry for each community in the database. Do run this for all active and inactive communities
+
+INSERT INTO `etl_control` (`etl_type`, `communityId`, `pending_approved`) VALUES ('processesIterator', '<COMMUNITY_ID>', 'type01');
+
+
+```
 4. Push create index Xquery service
 5. Run create index for f2074118-1a17-4e22-923c-ce22ea047afa
 6. Replicate kwantu_geo database
