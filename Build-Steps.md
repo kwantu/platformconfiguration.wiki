@@ -375,3 +375,131 @@ update community set `elasticCode` = 'epwprs' where communityid = '962dd628-36b5
 6. Make sure that the appcodes for each app is in the `etl_appcodes` table
 ---------------------------------
 
+#CONSOLIDATED STEPS FOR EPWP UPGRADE
+
+1. Stop node
+2. Stop exist
+3. Change nginx to stop global access of couchdb from outside
+4. Take backup of CouchDB
+5. Take backup of MySQL
+
+6. Do config build for required communities community
+7. Sync MYSQL schema from DEV server
+8. Install elastic and Kibana
+
+
+9. Copy jars 16+2 from DEV server from following location /Script/build/exist-jars/lib
+10. Install fonts
+
+```code
+        yum install curl cabextract xorg-x11-font-utils fontconfig
+        yum install https://downloads.sourceforge.net/project/mscorefonts2/rpms/msttcore-fonts-installer-2.6-1.noarch.rpm
+
+        To verify if your fonts are installed properly run following commands
+
+        sudo fc-cache -fv
+        fc-list | grep "Arial"
+
+        If you do not find any result in grep then install above packages using "reinstall" command again.
+```
+
+11. Do eXist build and merge mod server
+
+12. Run following MYSQL commands
+
+    INSERT INTO `changes_feed_control` (`db_name`, `bookmark`, `status`, `mode`, `lastRun`, `lastUpdated`,  `is_active`, `type`) 
+    VALUES ('all_dbs', '0', 'Updated', 'setup', now(), now(), 1, 'all_dbs');
+    INSERT INTO `roles` (`roleId`, `roleName`, `description`) VALUES (3, 'Guest', 'Guest');
+    INSERT INTO `roles` (`roleId`, `roleName`, `description`) VALUES (3, 'UserManager', 'UserManager');
+    UPDATE user_ SET lastVisited = '2000-01-01 00:00:00';
+    update community set `elasticCode` = mid(communityid,1,locate("-",communityid,1)-1);
+    update community set `elasticCode` = MID(communityid,1, LOCATE("-",communityid,7)-1) WHERE `elasticCode` IN ('ec','nat','fs','wc','nc','nw','mp','lp','gp','kn');
+    update community set `elasticCode` = 'epwprs' where communityid = '962dd628-36b5-4a41-b959-a6e8827b6a7e';
+
+13. Replicate kwantu_configs for folling docs
+
+            "System_Settings",
+            "nodeResult_chart1_template",
+            "nodeResult_chart2_template",
+            "nodeResult_chart3_template",
+            "nodeResult_chart4_template",
+
+14. Replicate kwantu_geo database
+
+15. Make sure you have c++ version 11+ otherwise install it as below
+
+```code
+                    yum install centos-release-scl
+                    yum upgrade --skip-broken
+                    yum install -y devtoolset-7
+                    scl enable devtoolset-7 bash
+                    export CC=/opt/rh/devtoolset-7/root/usr/bin/gcc
+                    export CXX=/opt/rh/devtoolset-7/root/usr/bin/g++
+
+```
+16. Install glibc
+
+```code
+                    mkdir ~/glibc_install
+                    cd ~/glibc_install
+                    wget http://ftp.gnu.org/gnu/glibc/glibc-2.14.tar.gz
+                    tar zxvf glibc-2.14.tar.gz
+                    cd glibc-2.14
+                    mkdir build
+                    cd build
+                    ../configure --prefix=/opt/glibc-2.14
+                    make -j4
+                    sudo make install
+                    export LD_LIBRARY_PATH="/opt/glibc-2.14/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+```
+
+17. Run follwing on terminal
+
+```code
+            cd /opt/betterdata-mobile/mobile1.8/
+            git fetch --all
+            git reset --hard origin/Production02
+            npm config set strict-ssl false
+            npm install --only-prod
+            bower uninstall page --save --allow-root
+            bower install page --save --allow-root
+```
+
+18. Install latest node with 
+ 
+```code           
+            nvm install --lts
+            nvm use --lts
+              
+              OR
+
+            npm install -g n
+            n lts
+```
+            
+19. Run createIndex service for all active and non-active communities
+
+20. Leave server for 15 mins to settle indices
+
+21. Run following for all communities
+```code    
+    https://<servername>/exist/rest/db/kwantu-resource/migration/recentFilesUpdate.xq?communityId=<COMMUNITY_ID>
+```
+22. Processes file - deleted processes migration for all communities
+```code
+        This migration needs to be ran using ETL processor... to run ETL insert folloing entry for each community in the database. 
+
+        Do run this for all active and inactive communities
+
+        INSERT INTO `etl_control` (`etl_type`, `communityId`, `pending_approved`) VALUES ('processesIterator', '<COMMUNITY_ID>', 'type01');
+```
+
+#### IMPORTANT: DO "NOT" make couchDB accessible to outside
+
+23. restart exist
+24. start node
+25. wait till the time changes_feed_control all_dbs entry is in setup mode.
+26. Once changes_feed_control moves to execute mode then only
+27. make CouchDB accessible to outside world
+
+
