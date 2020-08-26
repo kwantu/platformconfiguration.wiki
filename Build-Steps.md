@@ -410,7 +410,7 @@ update community set `elasticCode` = 'epwprs' where communityid = '962dd628-36b5
     INSERT INTO `changes_feed_control` (`db_name`, `bookmark`, `status`, `mode`, `lastRun`, `lastUpdated`,  `is_active`, `type`) 
     VALUES ('all_dbs', '0', 'Updated', 'setup', now(), now(), 1, 'all_dbs');
     INSERT INTO `roles` (`roleId`, `roleName`, `description`) VALUES (3, 'Guest', 'Guest');
-    INSERT INTO `roles` (`roleId`, `roleName`, `description`) VALUES (3, 'UserManager', 'UserManager');
+    INSERT INTO `roles` (`roleId`, `roleName`, `description`) VALUES (4, 'UserManager', 'UserManager');
     UPDATE user_ SET lastVisited = '2000-01-01 00:00:00';
     update community set `elasticCode` = mid(communityid,1,locate("-",communityid,1)-1);
     update community set `elasticCode` = MID(communityid,1, LOCATE("-",communityid,7)-1) WHERE `elasticCode` IN ('ec','nat','fs','wc','nc','nw','mp','lp','gp','kn');
