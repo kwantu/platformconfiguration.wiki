@@ -375,7 +375,7 @@ update community set `elasticCode` = 'epwprs' where communityid = '962dd628-36b5
 6. Make sure that the appcodes for each app is in the `etl_appcodes` table
 ---------------------------------
 
-#CONSOLIDATED STEPS FOR EPWP UPGRADE
+# CONSOLIDATED STEPS FOR EPWP UPGRADE
 
 1. Stop node
 2. Stop exist
