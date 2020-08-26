@@ -406,7 +406,7 @@ update community set `elasticCode` = 'epwprs' where communityid = '962dd628-36b5
 11. Do eXist build and merge mod server
 
 12. Run following MYSQL commands
-
+```code
     INSERT INTO `changes_feed_control` (`db_name`, `bookmark`, `status`, `mode`, `lastRun`, `lastUpdated`,  `is_active`, `type`) 
     VALUES ('all_dbs', '0', 'Updated', 'setup', now(), now(), 1, 'all_dbs');
     INSERT INTO `roles` (`roleId`, `roleName`, `description`) VALUES (3, 'Guest', 'Guest');
@@ -415,7 +415,7 @@ update community set `elasticCode` = 'epwprs' where communityid = '962dd628-36b5
     update community set `elasticCode` = mid(communityid,1,locate("-",communityid,1)-1);
     update community set `elasticCode` = MID(communityid,1, LOCATE("-",communityid,7)-1) WHERE `elasticCode` IN ('ec','nat','fs','wc','nc','nw','mp','lp','gp','kn');
     update community set `elasticCode` = 'epwprs' where communityid = '962dd628-36b5-4a41-b959-a6e8827b6a7e';
-
+```
 13. Replicate kwantu_configs for folling docs
 
             "System_Settings",
