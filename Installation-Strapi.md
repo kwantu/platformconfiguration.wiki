@@ -82,3 +82,12 @@ http://localhost:1337/admin
 
 firewall-cmd --add-port=1337/tcp --permanent
 firewall-cmd --reload
+
+# setup next.js
+
+cd /opt
+git clone https://github.com/kwantu/kwantuPortal.git
+cd kwantuPortal/
+npm install
+chmod 755 build.sh
+
