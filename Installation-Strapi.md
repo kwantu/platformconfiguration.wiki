@@ -1,4 +1,4 @@
-
+[back](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 
 ## Install Mongodb
 
