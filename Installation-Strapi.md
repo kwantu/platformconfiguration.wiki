@@ -57,6 +57,8 @@ yum install gcc gcc-c++ kernel-devel make
 mkdir /opt/kwantuCMS
 cd /opt/kwantuCMS
 
+git clone https://github.com/kwantu/cms.git
+
 ? Choose your installation type Custom (manual settings)
 ? Choose your default database client
   sqlite
