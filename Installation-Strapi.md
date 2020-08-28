@@ -32,9 +32,11 @@ Then point the /etc/mongod.conf to this location
 ```
 systemctl start mongod
 ```
+
 ### Restore the database
+This must be done after the installation of the Strapi so that the database backup is taken from the cloned git repository
 ```
-mongorestore --db cms /usr/local/data/cms
+/usr/bin/mongorestore -d cms /opt/kwantuCMS/cms/cms_master_data/cms
 ```
 
 # Install Strapi
@@ -57,26 +59,23 @@ yum install gcc gcc-c++ kernel-devel make
 mkdir /opt/kwantuCMS
 cd /opt/kwantuCMS
 
+# make sure that the userid and password is set (if get git credential issue)
+mkdir ~/.git
+git config credential.helper store
+
 git clone https://github.com/kwantu/cms.git
 
-? Choose your installation type Custom (manual settings)
-? Choose your default database client
-  sqlite
-  postgres
-  mysql
-❯ mongo
-
-? Choose your default database client mongo
-? Database name: cms
-? Host: 127.0.0.1
-? +srv connection: false
-? Port (It will be ignored if you enable +srv): 27017
-? Username:
-? Password:
-? Authentication database (Maybe "admin" or blank): admin
-? Enable SSL connection: No
+cd /opt/kwantuCMS/cms/
+npm install
 
 
+
+# start strapi with one of two parameters: (configuration,production)
+
+chmod 755 build.sh
+./build.sh configuration
+
+## Setup Nginx for the requirements
 
 
 http://localhost:1337/admin
