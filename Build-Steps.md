@@ -376,14 +376,14 @@ VALUES
 	('elasticSubprocess', '644a37d3-cf43-4b62-94b2-48c25923de4d', 'approved');
 
 ```
-5. Set up the community short codes for elasticSearch.
+8. Set up the community short codes for elasticSearch.
 Please run the queries in this order for EPWP only. For other contexts run the first only.
 ```sql
 update community set `elasticCode` = mid(communityid,1,locate("-",communityid,1)-1);
 update community set `elasticCode` = MID(communityid,1, LOCATE("-",communityid,7)-1) WHERE `elasticCode` IN ('ec','nat','fs','wc','nc','nw','mp','lp','gp','kn');
 update community set `elasticCode` = 'epwprs' where communityid = '962dd628-36b5-4a41-b959-a6e8827b6a7e';
 ```
-6. Make sure that the appcodes for each app is in the `etl_appcodes` table
+9. Make sure that the appcodes for each app is in the `etl_appcodes` table
 ---------------------------------
 
 # CONSOLIDATED STEPS FOR EPWP UPGRADE
