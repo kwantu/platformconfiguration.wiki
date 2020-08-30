@@ -121,9 +121,11 @@ CREATE TABLE `password_requests` (
 2. Verify primary indicators for subProcessUUID in model.pending section
 
 ### Others
-3. Processes file - deleted processes migration
+3. Processes file - variable file and deleted processes migration - Mandatory for all communities
 ```code
-This migration needs to be ran using ETL processor... to run ETL insert folloing entry for each community in the database. Do run this for all active and inactive communities
+Important: This migration also includes variable file migration so this is mandatory for all such communities which are using EPWPRS project.
+
+This migration needs to be ran using ETL processor... to run ETL insert following entry for each community in the database. Do run this for all active and inactive communities
 
 INSERT INTO `etl_control` (`etl_type`, `communityId`, `pending_approved`) VALUES ('processesIterator', '<COMMUNITY_ID>', 'type01');
 
@@ -329,6 +331,15 @@ VALUES
 
 3. Allow indices to settle for 15 mins.
 
+4. Processes file - variable file migration - Mandatory for all communities which are using EPWPRS application
+
+```code
+
+This migration needs to be ran using ETL processor... to run ETL insert following entry for each community in the database. 
+
+INSERT INTO `etl_control` (`etl_type`, `communityId`, `pending_approved`) VALUES ('processesIterator', '<COMMUNITY_ID>', 'type01');
+```
+
 4. Run following
 
 ```code
@@ -485,13 +496,13 @@ update community set `elasticCode` = 'epwprs' where communityid = '962dd628-36b5
 ```code    
     https://<servername>/exist/rest/db/kwantu-resource/migration/recentFilesUpdate.xq?communityId=<COMMUNITY_ID>
 ```
-22. Processes file - deleted processes migration for all communities
+22. Processes file - variable file and deleted processes migration - Mandatory for all communities
 ```code
-        This migration needs to be ran using ETL processor... to run ETL insert folloing entry for each community in the database. 
+Important: This migration also includes variable file migration so this is mandatory for all such communities which are using EPWPRS project.
 
-        Do run this for all active and inactive communities
+This migration needs to be ran using ETL processor... to run ETL insert following entry for each community in the database. Do run this for all active and inactive communities
 
-        INSERT INTO `etl_control` (`etl_type`, `communityId`, `pending_approved`) VALUES ('processesIterator', '<COMMUNITY_ID>', 'type01');
+INSERT INTO `etl_control` (`etl_type`, `communityId`, `pending_approved`) VALUES ('processesIterator', '<COMMUNITY_ID>', 'type01');
 ```
 
 #### IMPORTANT: DO "NOT" make couchDB accessible to outside
