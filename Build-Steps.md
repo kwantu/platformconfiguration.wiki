@@ -340,7 +340,7 @@ This migration needs to be ran using ETL processor... to run ETL insert followin
 INSERT INTO `etl_control` (`etl_type`, `communityId`, `pending_approved`) VALUES ('processesIterator', '<COMMUNITY_ID>', 'type01');
 ```
 
-4. Run following
+5. Run following
 
 ```code
 cd /opt/betterdata-mobile/mobile1.8/
@@ -348,10 +348,10 @@ bower uninstall page --save --allow-root
 bower install page --save --allow-root
 ```
 
-4. Node build.
+6. Node build.
 
 
-5. To activate ETL where needed
+7. To activate ETL where needed
 
 ```code
 we need to do some inserts
