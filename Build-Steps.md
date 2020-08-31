@@ -502,7 +502,9 @@ Important: This migration also includes variable file migration so this is manda
 
 This migration needs to be ran using ETL processor... to run ETL insert following entry for each community in the database. Do run this for all active and inactive communities
 
-INSERT INTO `etl_control` (`etl_type`, `communityId`, `pending_approved`) VALUES ('processesIterator', '<COMMUNITY_ID>', 'type01');
+# INSERT INTO `etl_control` (`etl_type`, `communityId`, `pending_approved`) VALUES ('processesIterator', '<COMMUNITY_ID>', 'type01');
+INSERT INTO `etl_control` (`etl_type`, `communityId`, `pending_approved`) 
+SELECT 'processesIterator', communityId, 'type01' FROM community;    
 ```
 
 #### IMPORTANT: DO "NOT" make couchDB accessible to outside
