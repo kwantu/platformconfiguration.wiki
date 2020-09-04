@@ -75,6 +75,7 @@ This manages the installation and configuration of the couchdb database server.<
 * [The installation instructions can be found here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Couchdb).<br>
 * [Setting up the cluster](https://github.com/kwantu/platformconfiguration/wiki/Installation-Couchdb-Cluster).<br>
 * [The configuration instructions can be found here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Couchdb-Configuration).<br>
+* [HAProxy installation for cluster](https://github.com/kwantu/platformconfiguration/wiki/Installation-Couchdb-HAProxy).<br>
 
 ## Couchdb Lucene (Rnewson)
 
