@@ -498,6 +498,11 @@ update community set `elasticCode` = 'epwprs' where communityid = '962dd628-36b5
 21. Run following for all communities
 ```code    
     https://<servername>/exist/rest/db/kwantu-resource/migration/recentFilesUpdate.xq?communityId=<COMMUNITY_ID>
+
+# this query will prepare the curl script
+SELECT CONCAT('curl --noproxy "*" "http://localhost:8080/exist/rest/db/kwantu-resource/migration/recentFilesUpdate.xq?communityId=',communityid,'"  >> tocurl.out') 
+FROM mobile1_8.community;
+
 ```
 22. Processes file - variable file and deleted processes migration - Mandatory for all communities
 ```code
