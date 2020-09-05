@@ -6,6 +6,23 @@ To setup new environment refer [here](https://github.com/kwantu/platformconfigur
 
 To check build steps please click here [here](https://github.com/kwantu/platformconfiguration/wiki/Build-Steps).
 
+### Build 4.0.28
+1. Dashbaord fitlers
+2. Elastic based dashboard (Map, HeatMap, Grid, Vega) components
+3. User managment role
+4. Global feed processor
+5. Copy session info quick link in help section - For easy support
+6. Workflow prereq implementation for Valid date on a variable
+7. Variable based calculated valid date
+8. Download capability from grid itself
+9. Service worker (already up)
+10. Grid preset filters for Workflow status (one or more)
+11. Grid preset filters for assigned to me 
+12. Server side transition capability for sendWorker type workers.
+13. Server workflow enhancements
+14. EPWP valid dates validation
+15. EPWP Valid date for summary auto calculated
+
 ### Build 4.0.25
 1. Issue fixes.
 
