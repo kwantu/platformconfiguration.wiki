@@ -324,6 +324,8 @@ INSERT INTO `roles` (`roleId`, `roleName`, `description`)
 VALUES
 	(4, 'UserManager', 'UserManager');
 
+INSERT INTO `etl_types` ( `etl_type`, `elt_type_function`, `is_active`, `notes`)
+VALUES   (    'processesIterator',    'processesIterator',    'T',    'Service to call update processes accross communities'  );
 
 ```
 
