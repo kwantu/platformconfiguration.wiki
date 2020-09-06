@@ -97,7 +97,11 @@ Created Kibana keystore in /var/lib/kibana/kibana.keystore
 Enter value for elasticsearch.username: *******
 ./bin/kibana-keystore add elasticsearch.password --allow-root
 Enter value for elasticsearch.password: ************
+
+# make sure that the keystore is readable by the kibana user. From version 7.9.1 it moved to /etc/kibana, so make sure you find it in the right place
 chown -R kibana:kibana /usr/share/kibana
+chown -R kibana:kibana /etc/kibana
+
 
 # Restart kibana
 service kibana restart
