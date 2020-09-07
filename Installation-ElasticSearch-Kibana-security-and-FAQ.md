@@ -113,7 +113,53 @@ tail -f kibana.stderr
 
 # Frequently asked questions
 
+## Number of shards error
 If there is an error with the maximum number of shards that are open, you can use this to increaase the default from 1000 to 3000
 ```bash
-curl -u elastic:<password-here> -X PUT localhost:9200/_cluster/settings -H "Content-Type: application/json" -d '{ "persistent": { "cluster.max_shards_per_node": "3000" } }'
+curl -u elastic:<password-here> -X PUT localhost:9200/_cluster/settings -H "Content-Type: application/json" -d '{ "persistent": { "cluster.max_shards_per_node": "10000" } }'
+```
+
+## Circuit breaking exception error
+```
+2020-09-07 18:19:51,025 [qtp923013679-24002] WARN (LogFunction.java [writeLog]:196) - (Line: 475 /db/kwantu-resource/modules/reportDataSource.xqm) debug $elastic call finish {
+"message" : "Error in calling REST PUT service: 429",
+"url" : "http://154.0.175.164:9200/view_c737263b1cf60482dac3959c4b5585e1-1",
+"inData" : {
+"settings" : {
+"index.mapping.ignore_malformed" : true
+},
+"mappings" : {
+"properties" : {
+"meta_rowId" : {
+"type" : "keyword"
+}
+}
+}
+},
+"errorCode" : "mod-server.xqm 3 server:doPutRestCall() http Statuscode = 429",
+"result" : {
+"error" : {
+"bytes_wanted" : 1.0268482E9,
+"reason" : "[parent] Data too large, data for [<http_request>] would be [1026848200/979.2mb], which is larger than the limit of [1020054732/972.7mb], real usage: [1026847976/979.2mb], new bytes reserved: [224/224b], usages [request=0/0b, fielddata=153371/149.7kb, in_flight_requests=224/224b, accounting=37488160/35.7mb]",
+"bytes_limit" : 1.020054732E9,
+"durability" : "PERMANENT",
+"root_cause" : [ {
+"bytes_wanted" : 1.0268482E9,
+"reason" : "[parent] Data too large, data for [<http_request>] would be [1026848200/979.2mb], which is larger than the limit of [1020054732/972.7mb], real usage: [1026847976/979.2mb], new bytes reserved: [224/224b], usages [request=0/0b, fielddata=153371/149.7kb, in_flight_requests=224/224b, accounting=37488160/35.7mb]",
+"bytes_limit" : 1.020054732E9,
+"durability" : "PERMANENT",
+"type" : "circuit_breaking_exception"
+} ],
+"type" : "circuit_breaking_exception"
+},
+"status" : 429
+},
+"isError" : true
+}
+```
+https://www.elastic.co/guide/en/elasticsearch/reference/current//circuit-breaker.html
+
+To address this, set the following in elasticsearch.yml
+```
+indices.breaker.total.use_real_memory: false
 ```
