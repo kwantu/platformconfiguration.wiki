@@ -528,3 +528,8 @@ SELECT 'processesIterator', communityId, 'type01' FROM community;
 27. make CouchDB accessible to outside world
 
 
+---------------------------------------------------------------
+#4.0.30 (Upcoming - Under development)
+
+1. Replicate System_Settings doc in kwantu_configs bucket
+2. EPWP Budget Control migration for new fields
