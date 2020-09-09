@@ -533,3 +533,4 @@ SELECT 'processesIterator', communityId, 'type01' FROM community;
 
 1. Replicate System_Settings doc in kwantu_configs bucket
 2. EPWP Budget Control migration for new fields
+3. Sync MySQL
