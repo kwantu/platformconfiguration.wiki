@@ -555,3 +555,5 @@ and now add two lines
         
 
 ```
+
+6. User preferences object migration
