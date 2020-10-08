@@ -534,3 +534,24 @@ SELECT 'processesIterator', communityId, 'type01' FROM community;
 1. Replicate System_Settings doc in kwantu_configs bucket
 2. EPWP Budget Control migration for new fields
 3. Sync MySQL
+4. Execute following
+```code
+cd /opt/betterdata-mobile/mobile1.8/
+git fetch --all
+git reset --hard origin/Production01
+npm install --only-prod
+```
+5. Enable http2 support 
+```code
+In your nginx config for the domain
+
+comment line
+      listen 443;
+
+and now add two lines
+
+	listen [::]:443 ssl ipv6only=on http2;
+        listen 443 ssl http2;
+        
+
+```
