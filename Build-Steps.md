@@ -545,15 +545,11 @@ npm install --only-prod
 ```code
 In your nginx config for the domain
 
-comment line
+edit
       listen 443;
-
-and now add two lines
-
-	listen [::]:443 ssl ipv6only=on http2;
-        listen 443 ssl http2;
+to
+      listen 443 ssl http2;
         
-
 ```
 
 6. User preferences object migration
