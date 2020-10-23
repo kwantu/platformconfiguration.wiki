@@ -529,10 +529,11 @@ SELECT 'processesIterator', communityId, 'type01' FROM community;
 
 
 ---------------------------------------------------------------
-#4.0.30 (Upcoming - Under development)
+#4.0.32 (Upcoming - Under development)
 
+0. eXist build first.
 1. Replicate System_Settings doc in kwantu_configs bucket
-2. EPWP Budget Control migration for new fields
+2. User preferences migration _tools/userpreferencesMigration.xq
 3. Sync MySQL
 4. Execute following
 ```code
