@@ -538,7 +538,7 @@ SELECT 'processesIterator', communityId, 'type01' FROM community;
 ```code
 cd /opt/betterdata-mobile/mobile1.8/
 git fetch --all
-git reset --hard origin/Production01
+git reset --hard origin/Production01 (02 for EPWP servers)
 npm install --only=prod
 ```
 5. Enable http2 support 
