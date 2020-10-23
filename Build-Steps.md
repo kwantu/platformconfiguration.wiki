@@ -539,7 +539,7 @@ SELECT 'processesIterator', communityId, 'type01' FROM community;
 cd /opt/betterdata-mobile/mobile1.8/
 git fetch --all
 git reset --hard origin/Production01
-npm install --only-prod
+npm install --only=prod
 ```
 5. Enable http2 support 
 ```code
