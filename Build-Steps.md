@@ -529,28 +529,31 @@ SELECT 'processesIterator', communityId, 'type01' FROM community;
 
 
 ---------------------------------------------------------------
-#4.0.32 (Upcoming - Under development)
+#4.0.33
 
-0. eXist build first.
-1. Replicate System_Settings doc in kwantu_configs bucket
-2. User preferences migration _tools/userpreferencesMigration.xq
-3. Sync MySQL
-4. Execute following
-```code
-cd /opt/betterdata-mobile/mobile1.8/
-git fetch --all
-git reset --hard origin/Production01 (02 for EPWP servers)
-npm install --only=prod
-```
-5. Enable http2 support 
-```code
-In your nginx config for the domain
+Build Steps
+----------------
+0. Prepare databases for kwantu_configs and taxonomies on staging server. This includes several steps so please discuss with Satinder.
+1. eXist build
+2. MySQL sync
+3. Replicate new databases for config and taxonomies from staging server to the target server
+4. Run /db/kwantu-resource/_tools/userpreferencesMigration.xq 
+(It will take around 15 mins, so monitor its completion from monex as browser or rest client will timeout after 10m as per setting in nginx but it will keep running behind the scene till completion.)
+
+5. Update nginx for http2: In your nginx config for the domain
 
 edit
       listen 443;
 to
       listen 443 ssl http2;
-        
-```
 
-6. User preferences object migration
+
+6. Now restart nginx
+
+7. Run following
+
+cd /opt/betterdata-mobile/mobile1.8/
+git fetch --all
+git reset --hard origin/Production01
+npm install --only=prod
+sh /opt/buildNode.sh
