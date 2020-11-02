@@ -537,10 +537,13 @@ Build Steps
 1. eXist build
 2. MySQL sync
 3. Replicate new databases for config and taxonomies from staging server to the target server
-4. Run /db/kwantu-resource/_tools/userpreferencesMigration.xq 
+4. Run Query
+update user_ set buildAccess = 0;
+
+5. Run /db/kwantu-resource/_tools/userpreferencesMigration.xq 
 (It will take around 15 mins, so monitor its completion from monex as browser or rest client will timeout after 10m as per setting in nginx but it will keep running behind the scene till completion.)
 
-5. Update nginx for http2: In your nginx config for the domain
+6. Update nginx for http2: In your nginx config for the domain
 
 edit
       listen 443;
@@ -548,9 +551,9 @@ to
       listen 443 ssl http2;
 
 
-6. Now restart nginx
+7. Now restart nginx
 
-7. Run following
+8. Run following
 
 cd /opt/betterdata-mobile/mobile1.8/
 git fetch --all
