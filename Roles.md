@@ -1,5 +1,52 @@
 Created by Rob Worthington, last modified on Dec 15, 2017.  Copied from Kwantu [wiki](http://w.kwantu.net/display/CON/Roles) 2018-12-10.
 
+# Types of roles and how they are stored
+### Community level roles
+Stored in the community in a file with the following name format: <userid>:<communityId>:network
+```json
+{
+  "_id": "38:962dd628-36b5-4a41-b959-a6e8827b6a7e:network",
+  "_rev": "1-ae431eb97ef048cded6fd748ca575d9f",
+  "channels": [
+    "community_962dd628-36b5-4a41-b959-a6e8827b6a7e",
+    "application_9002"
+  ],
+  "sourceProfile": {
+    "id": "38",
+    "name": "Kwantu Administrator"
+  },
+  "targetProfile": {
+    "id": "962dd628-36b5-4a41-b959-a6e8827b6a7e",
+    "name": {
+      "i18n": {
+        "en": "EPWPRS Hub"
+      }
+    }
+  },
+  "sourceApplicationId": "9002",
+  "targetApplicationId": "1023",
+  "roles": [
+    {
+      "name": "Community Administrator",
+      "id": "Administrator"
+    }
+  ],
+  "type": "network"
+}
+
+```
+
+### Apex level roles
+These are top level role assignments for the application in the community. The role is stored in the <adoption profile uuid>:roles file.
+These apex level roles are identified by the tag  "type": "applicationRoles",
+
+### Profile level roles
+"type":"profileRoles"
+
+### Sub-profile level roles
+"type":"subProfileRoles"
+
+
 # Permissions
 **The following table documents the available modules and elements.**
 
