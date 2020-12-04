@@ -88,6 +88,7 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 ## Tools and utilities
 
 * [Various tools to assist with maintenance and support functions](https://github.com/kwantu/platformconfiguration/wiki/Platform-support-and-maintenance-tools)
+* [Configuring backups](https://github.com/kwantu/platformconfiguration/wiki/Platform-configuring-backups)
 
 ## GIS and OpenMapTiles data
 
