@@ -91,6 +91,7 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 
 ## GIS and OpenMapTiles data
 
+* [Configure maps using leaflet and dashboards](https://github.com/kwantu/platformconfiguration/wiki/configuration-maps-leaflet-dashboards)
 * [Build a map vector tiles with open street map](https://github.com/kwantu/platformconfiguration/wiki/GIS-OpenStreetMap)
 * [Convert map boundaries for a country](https://github.com/kwantu/platformconfiguration/wiki/GIS-Convert-map-boundaries-for-a-country)
 
