@@ -25,16 +25,39 @@ Acceptance and re-assignment notifications may only be configured at the process
 # Workflow parameters
 
 The following parameters may be used when configuring notifications.
+## Parameters
+### Parameter: notificationAction 
 
-| Parameter        | Explanation           | Option           |
-| ------------- |:-------------:|:-------------:|
-| notificationAction | This determines the action that will be taken when the user clicks on the link in the notification.  It may either call a specific URL or open the workflow. | URL (opens a URL you specify), "goto": "profile" (opens the default page for the profile in which the workflow is located), "goto": "processListing" (opens the workflow page for the profile), "goto": "subProcessInstance" (opens the sub process instance for the workflow), "goto": "subProfile" (used in cases where the workflow is at the sub profile level), "goto": "subProfileListing" (used in cases where the workflow is at the sub profile level), "goto": "subProfileSubProcessInstance" (used in cases where the workflow is at the sub profile level) |
-| messageType | Notifications may be to inform or to request an action | info or action |
-| priority | Specifies the priority of the notification.  Critical notifications are presented on an overlay which blocks the page until an action is taken. | normal, action or critical |
-| variables | You may personalise notifications using one or more of the variables. | Please see below for a list of variables |
-| recipients | 1. role, 2.profileRole, 3. subProfileRole, 4. userId, 5. currentStepUser/Role. Workflow may either be assigned directly to the user assigned the workflow for a step or to all users with the role associated with the step.  In the latter case replace "Capturer" with the relevant role ID | stepAssignee or role":"Capturer" |
+This determines the action that will be taken when the user clicks on the link in the notification.  It may either call a specific URL or open the workflow. URL (opens a URL you specify), 
+* "goto": "profile" (opens the default page for the profile in which the workflow is located), 
+* "goto": "processListing" (opens the workflow page for the profile), 
+* "goto": "subProcessInstance" (opens the sub process instance for the workflow), 
+* "goto": "subProfile" (used in cases where the workflow is at the sub profile level), 
+* "goto": "subProfileListing" (used in cases where the workflow is at the sub profile level), 
+* "goto": "subProfileSubProcessInstance" (used in cases where the workflow is at the sub profile level)
 
-The following variables may be used to personalise the notification messaging.
+### Parameter: messageType 
+Notifications may be to inform or to request an action. Options are:
+* info
+* action
+
+### Parameter: priority
+Specifies the priority of the notification.  Critical notifications are presented on an overlay which blocks the page until an action is taken. Options are
+* normal
+* action
+* critical
+
+### Parameter: recipients 
+This parameter manages who receives the notifications. It may either be assigned directly to the user assigned the workflow for a step or to all users with the role associated with the step.  In the latter case replace "Capturer" with the relevant role ID 
+Options are
+* role
+* profileRole, 
+* subProfileRole, 
+* userId, 
+* currentStepUser/Role. Replace "Capturer" with the relevant role ID eg stepAssignee or role":"Capturer"
+
+## Variables
+You may personalise notifications using one or more of the variables. The following variables may be used to personalise the notification messaging.
 
 | Variable        | Explanation           |
 | ------------- |:-------------:|
@@ -225,12 +248,6 @@ The following example code is for a step level assignment notification.  This wi
     }
 }
 ```
-
-Notifications can be configured in the workflow to alert users to information or request that they take an action.  Notifications will appear on the notifications page for the relevant users.  Users will also receive notifications by email unless they turn this feature off.  This is currently managed from the languages page.
-
-A working example of workflow definition file is [http://kwantu8.kwantu.net:8001/kwantu_configs/eb01fb7f-8ac6-41e7-be32-bd6f022cef33:1:processDefinition](http://kwantu8.kwantu.net:8001/kwantu_configs/eb01fb7f-8ac6-41e7-be32-bd6f022cef33:1:processDefinition)
-
-*There is one process with id `“newInsProcess`” which has both the versions of implicit and action based notifications.
 
 Notification test cases are [documented here](https://docs.google.com/spreadsheets/d/13hg5FTI581GnES79voNLBwhr7_jKaJglABYcyrut5R0/edit#gid=1519503712).
 
