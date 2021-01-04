@@ -29,32 +29,37 @@ The following parameters may be used when configuring notifications.
 ### Parameter: notificationAction 
 
 This determines the action that will be taken when the user clicks on the link in the notification.  It may either call a specific URL or open the workflow. URL (opens a URL you specify), 
-* "goto": "profile" (opens the default page for the profile in which the workflow is located), 
-* "goto": "processListing" (opens the workflow page for the profile), 
-* "goto": "subProcessInstance" (opens the sub process instance for the workflow), 
-* "goto": "subProfile" (used in cases where the workflow is at the sub profile level), 
-* "goto": "subProfileListing" (used in cases where the workflow is at the sub profile level), 
-* "goto": "subProfileSubProcessInstance" (used in cases where the workflow is at the sub profile level)
+| Parameter | Details |
+| "goto": "profile" | Opens the default page for the profile in which the workflow is located|
+| "goto": "processListing" | Opens the workflow page for the profile.|
+| "goto": "subProcessInstance" | Opens the sub process instance for the workflow|
+| "goto": "subProfile" |Used in cases where the workflow is at the sub profile level. |
+| "goto": "subProfileListing" | Used in cases where the workflow is at the sub profile level. |
+| "goto": "subProfileSubProcessInstance" | Used in cases where the workflow is at the sub profile level. |
 
 ### Parameter: messageType 
 Notifications may be to inform or to request an action. Options are:
-* info
-* action
+| Parameter | Details |
+| info| Information type|
+| action| Action type|
 
 ### Parameter: priority
-Specifies the priority of the notification.  Critical notifications are presented on an overlay which blocks the page until an action is taken. Options are
-* normal
-* action
-* critical
+Specifies the priority of the notification.   Options are
+| Parameter | Details |
+| normal | Default for normal notifications |
+| action | Flags that the notification expects some action to be taken |
+| critical | Critical notifications are presented on an overlay which blocks the page until an action is taken.|
 
 ### Parameter: recipients 
 This parameter manages who receives the notifications. It may either be assigned directly to the user assigned the workflow for a step or to all users with the role associated with the step.  In the latter case replace "Capturer" with the relevant role ID 
 Options are
-* role
-* profileRole, 
-* subProfileRole, 
-* userId, 
-* currentStepUser/Role. Replace "Capturer" with the relevant role ID eg stepAssignee or role":"Capturer"
+| Parameter | Details |
+| role | with the role assigned |
+| profileRole | All users with the role assigned in the context of the current profile|
+| subProfileRole | All users with the role assigned in the context of the current subProfile |
+| userId | The user with that userId| 
+| currentStepUser | The user that was assigned to the step |
+| currentStepRole | Replace "Capturer" with the relevant role ID eg stepAssignee or role":"Capturer"|
 
 ## Variables
 You may personalise notifications using one or more of the variables. The following variables may be used to personalise the notification messaging.
