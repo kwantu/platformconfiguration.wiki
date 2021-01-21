@@ -51,7 +51,6 @@ https://itnext.io/nvm-the-easiest-way-to-switch-node-js-environments-on-your-mac
 ## make sure that the dev tools for Centos are installed
 
 yum group install "Development Tools"
-
 yum install gcc gcc-c++ kernel-devel make
 
 ## Then install Strapi
@@ -66,6 +65,8 @@ git config credential.helper store
 git clone https://github.com/kwantu/cms.git
 
 cd /opt/kwantuCMS/cms/
+#set the access to python executable if  you get an error
+npm config set python  /usr/bin/python2.7
 npm install
 
 
