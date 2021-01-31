@@ -59,6 +59,7 @@ mkdir /opt/kwantuCMS
 cd /opt/kwantuCMS
 
 # make sure that the userid and password is set (if get git credential issue)
+cd ~
 mkdir ~/.git
 git config credential.helper store
 
