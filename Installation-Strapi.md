@@ -53,16 +53,15 @@ https://itnext.io/nvm-the-easiest-way-to-switch-node-js-environments-on-your-mac
 yum group install "Development Tools"
 yum install gcc gcc-c++ kernel-devel make
 
-## Then install Strapi
-```
-mkdir /opt/kwantuCMS
-cd /opt/kwantuCMS
-
-# make sure that the userid and password is set (if get git credential issue)
+## make sure that the userid and password is set (if get git credential issue)
 cd ~
 mkdir ~/.git
 git config credential.helper store
 
+## Then install Strapi
+```
+mkdir /opt/kwantuCMS
+cd /opt/kwantuCMS
 git clone https://github.com/kwantu/cms.git
 
 cd /opt/kwantuCMS/cms/
