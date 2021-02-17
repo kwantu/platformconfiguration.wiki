@@ -28,7 +28,7 @@ The following checklist of activities manages the installation of the typical ap
 4. Backups
 5. Scripts in /opt to start things
 6. Set up the firewall. (Mostly IPTables)
-7. [selinux setup issues](https://github.com/kwantu/platformconfiguration/wiki/Installation/selinux-issues)
+7. [selinux setup issues](https://github.com/kwantu/platformconfiguration/wiki/Installation-selinux-issues)
 <br>
 
 # Detailed list of applications and how to go about installing them
