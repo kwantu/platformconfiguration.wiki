@@ -22,6 +22,14 @@ The following code example shows how to define which roles may view the user man
                             "Administrator"
                         ]
                     }
+                },
+                {
+                    "menu": "manageLayouts",
+                    "actions": {
+                        "view": [
+                            "Administrator"
+                        ]
+                    }
                 }
             ]
         }
