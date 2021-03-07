@@ -1,7 +1,7 @@
 Grids can be configured for profile listings, sub profile listings and new instance listing.  Each follow the same config pattern.
 
 | Tag        | Explanation  | Parameters |
-| :------------- |-------------|
+| :------------- |-------------|-------------|
 | addRemoveFavourite | Does star to add a favourite show | true or false |
 | currentStep | Does current workflow step show | true or false |
 | validDate | Does the valid date show | true or false |
