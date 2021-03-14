@@ -18,6 +18,8 @@ The following checklist of activities manages the installation of the typical ap
 8. Certbot scripts
 9. Scripts in /opt to start things.
 10. Set up the firewall. (Mostly IPTables)
+11. [Adding user for app that does not have login rights as root](https://github.com/kwantu/platformconfiguration/wiki/Installation-add-user-no-root-access)
+
 <br>
 
 ## Database Server Installation
