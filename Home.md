@@ -23,6 +23,10 @@ The operation of the Kwantu platform and its environment has is not much differe
 * [Entity relationships](https://github.com/kwantu/platformconfiguration/wiki/Entity-relationships)
 * [Application programming interface](https://github.com/kwantu/platformconfiguration/wiki/API)
 
+## Public portal
+The public portal uses STRAPI and nextjs to render a portal website with extracted data for use either publically or internally.
+* [Strapi configuration](https://github.com/kwantu/platformconfiguration/wiki/Strapi)
+
 ## Communities
 
 * [Community](https://github.com/kwantu/platformconfiguration/wiki/Community)
