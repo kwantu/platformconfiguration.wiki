@@ -1,6 +1,6 @@
 [back](https://github.com/kwantu/platformconfiguration/wiki/)
 
-#Strapi configuration
+# Strapi configuration
 
 The structure of configuring a website is to follow the sequence of steps:
 1. component: build the components that will be on the page
