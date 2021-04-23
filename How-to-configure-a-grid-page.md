@@ -31,7 +31,7 @@ Grids can be configured for profile listings, sub profile listings and new insta
 | title | The title for the grid | string |
 | okLabel | The confirmation label when adding a new item | string |
 | uiView | The ui view of the set id that renders the grid | ui view id |
-| uiView | The ui view of the set id that renders the grid on Kwantu Go| ui view id |
+| goView | The ui view of the set id that renders the grid on Kwantu Go| ui view id |
 | cancelLabel | The confirmation label when cancelling adding a new item | string |
 | setId | The set ID for the data object that renders the grid | set id |
 
