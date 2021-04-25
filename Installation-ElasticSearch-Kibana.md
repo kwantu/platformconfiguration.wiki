@@ -1,5 +1,8 @@
 [back to installation](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 
+##FAQ
+[Configure backup repository](https://github.com/kwantu/platformconfiguration/wiki/ElasticSearch-backups-repository-configuration)
+
 ## Installation of ElasticSearch for the full open source version.
 ```bash
 wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-oss-7.3.0-x86_64.rpm
