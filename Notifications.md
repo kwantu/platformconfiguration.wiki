@@ -270,8 +270,6 @@ Parameters
 
 | | `{"role":"Capturer"}` | Notification be sent to any user with the designated role (Users with role of Capturer in this case) | 
 | | "indicator": {  "indicatorSetId": "desteaClientInteractionsRecord", "elementId": "agencySupportStaff"} | Select the userid from the data object |
-| | | |
-
 
 ## 1. Notifications configuration
 Notifications are configured at the process level or the step level.  Process level notifications are designed to cover a range of generic circumstances where notifications are needed.  Step levels notifications may be customised to the specific step.
