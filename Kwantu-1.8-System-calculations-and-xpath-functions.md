@@ -45,39 +45,39 @@ The platform has a powerful calculation capability using XPATH technology.
 
 ```XML
 <calculated>
-	<xpathFunction>
-		<elementAtomic dataType="string" id="three">
-			<indicatorSet indicatorId="ProjectDetailIndicator" setId="ProjectDetail" Scope="atomicLinkType" dataType="string">
-				<element elementId="projectType/label"/>
-			</indicatorSet>
-		</elementAtomic>
-	</xpathFunction>
+  <xpathFunction>
+    <elementAtomic dataType="string" id="three">
+      <indicatorSet indicatorId="ProjectDetailIndicator" setId="ProjectDetail" Scope="atomicLinkType" dataType="string">
+      <element elementId="projectType/label"/>
+      </indicatorSet>
+    </elementAtomic>
+  </xpathFunction>
 </calculated>
 
 
 <calculated>
-	<sum uniqueOnly="">
-		<elementAtomic dataType="currency">
-			<indicatorSet indicatorId="" setId="" Scope="currentUUID" dataType="">
-				<element elementId="TotalPaymentWages"/>
-			</indicatorSet>
-		</elementAtomic>
-		<elementAtomic dataType="currency">
-			<indicatorSet indicatorId="" setId="" Scope="currentUUID" dataType="">
-				<element elementId="TotalPaymentOther"/>
-			</indicatorSet>
-		</elementAtomic>
-	</sum>
+  <sum uniqueOnly="">
+    <elementAtomic dataType="currency">
+      <indicatorSet indicatorId="" setId="" Scope="currentUUID" dataType="">
+        <element elementId="TotalPaymentWages"/>
+      </indicatorSet>
+    </elementAtomic>
+    <elementAtomic dataType="currency">
+      <indicatorSet indicatorId="" setId="" Scope="currentUUID" dataType="">
+        <element elementId="TotalPaymentOther"/>
+      </indicatorSet>
+    </elementAtomic>
+  </sum>
 </calculated>
 
 <calculated>
-    <xpathFunction function="#external?/value[./code eq /current/Title/code]/initial">
-        <elementAtomic dataType="element" id="external">
-            <indicatorSet indicatorId="" setId="" Scope="linkType" dataType="string" SearchDataId="beneficiarySearch">
-                <xpath/>
-            </indicatorSet>
-        </elementAtomic>
-    </xpathFunction>
+  <xpathFunction function="#external?/value[./code eq /current/Title/code]/initial">
+    <elementAtomic dataType="element" id="external">
+      <indicatorSet indicatorId="" setId="" Scope="linkType" dataType="string" SearchDataId="beneficiarySearch">
+        <xpath/>
+      </indicatorSet>
+    </elementAtomic>
+  </xpathFunction>
 </calculated>
 
 ```
