@@ -4,11 +4,13 @@ The builds log is stored in a google sheet that can be found [here](https://docs
 
 To setup new environment refer [here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Nodejs-and-the-Main-Application)
 
-To check build steps please click here [here](https://github.com/kwantu/platformconfiguration/wiki/Build-Steps).
+To check [build steps up to Build 4.0.33](https://github.com/kwantu/platformconfiguration/wiki/Build-Steps-4-0-33). The latest build steps [here](https://github.com/kwantu/platformconfiguration/wiki/Build-Steps-latest)
 
 ### Build 4.0.37
 
 (to be completed)
+
+### Build 4.0.33
 
 ### Build 4.0.28
 1. Dashbaord fitlers
