@@ -6,6 +6,10 @@ To setup new environment refer [here](https://github.com/kwantu/platformconfigur
 
 To check build steps please click here [here](https://github.com/kwantu/platformconfiguration/wiki/Build-Steps).
 
+### Build 4.0.37
+
+(to be completed)
+
 ### Build 4.0.28
 1. Dashbaord fitlers
 2. Elastic based dashboard (Map, HeatMap, Grid, Vega) components
