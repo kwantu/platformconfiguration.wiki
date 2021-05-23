@@ -4,6 +4,8 @@
 
 ## Build for 4.0.37
 
+**Note: The builds for exist are now taken from staging.kwantu.net and no longer dev.kwantu.net**
+
 0. stop node
 1. exist build
 2. check for MySQL schema change
