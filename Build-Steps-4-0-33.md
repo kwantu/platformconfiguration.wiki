@@ -1,4 +1,4 @@
-# Build Steps to follow
+# Build Steps to follow to build up to 4.0.33
 
 To setup new environment refer [here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Nodejs-and-the-Main-Application)
 
