@@ -8,7 +8,9 @@ To check [build steps up to Build 4.0.33](https://github.com/kwantu/platformconf
 
 ### Build 4.0.37
 
-(to be completed)
+1. New grids 
+2. Filter and recent made more user freindly
+3. KwantuGo support in the platform
 
 ### Build 4.0.33
 
