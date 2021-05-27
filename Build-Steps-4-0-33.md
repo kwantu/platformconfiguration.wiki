@@ -1,5 +1,8 @@
 [back](https://github.com/kwantu/platformconfiguration/wiki/builds)
 
+#ARCHIVED
+New build step document link is [here](https://github.com/kwantu/platformconfiguration/wiki/Build-Steps-latest)
+
 # Build Steps to follow to build up to 4.0.33
 
 To setup new environment refer [here](https://github.com/kwantu/platformconfiguration/wiki/Installation-Nodejs-and-the-Main-Application)
@@ -562,3 +565,8 @@ git fetch --all
 git reset --hard origin/Production01
 npm install --only=prod
 sh /opt/buildNode.sh
+
+
+
+#ARCHIVED
+New build step document link is [here](https://github.com/kwantu/platformconfiguration/wiki/Build-Steps-latest)
