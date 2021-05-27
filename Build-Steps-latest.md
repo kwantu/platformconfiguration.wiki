@@ -13,3 +13,15 @@
 4. Node build
 6. replicate System_Settings document in kwantu_configs bucket 
 7. Start node
+
+
+
+--------------------------------
+
+## Upcoming
+
+1. Drop constraint on mysql user_.mobile
+2. Replicate System_Settings in kwantu_configs
+3. Make sure DESTEA Incentive users are changed to mobile as username
+4. Exist build
+5. Node build
