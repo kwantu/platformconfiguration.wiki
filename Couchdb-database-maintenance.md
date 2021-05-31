@@ -4,8 +4,11 @@
 
 ## Service to copy a db without any of the conflict revisions to a new database
 
+
 ```
-https://kwantu.me/exist/rest/db/kwantu-resource/_tools/shalowCopyDatabase.xq?source=kwantu_apps_aaaaaaaaaaaa&target=kwantu_apps_bbbbbbbbbbbb
+https://kwantu.me/exist/rest/db/kwantu-resource/_tools/shallowCopyDatabase.xq?source=kwantu_apps_aaaaaaaaaaaa&target=kwantu_apps_bbbbbbbbbbbb
+
+
 ```
 
 ## Service to deal with conflicts
