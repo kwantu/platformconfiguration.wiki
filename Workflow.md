@@ -67,6 +67,21 @@ Transitions manage the process whereby the workflow moves from one step to anoth
 
 Workflow may also generate notification messages.  These may be sent to the user assigned a step or to all users with the role designated for a step.  Notifications can be generated as part of a step pre or post action.  They may also be generated is a step is overdue after a specific time period.  [More on notifications](https://github.com/kwantu/platformconfiguration/wiki/Notifications)
 
+## Displaying the valid date in Processes and ProcessInstance pages
+
+The valid date is not displayed by default. This can be turned on using the following structure:
+```
+"displaySettings": {
+            "validDate": {
+              "show": true,
+              "prefix": "Current month:",
+              "sufix": "",
+              "format": "MMM YYYY"
+            }
+          },
+```
+The text formats that may be used are specified here: https://momentjs.com/docs/
+
 # How to articles
 
 Please refer to the following how to guides for guidance.
