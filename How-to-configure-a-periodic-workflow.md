@@ -69,3 +69,18 @@ The label for the 'create' action should be set to something meaningful for both
 ```"maxInstances": 999,```
 
 This value must be set to how many periods you defined in the periodic section.  This element determines how many times the button to start a new period will show.  If you set it to 1, then the button will appear only for the first period, after which it wont be visible.
+
+## Displaying the valid date in Processes and ProcessInstance pages
+
+The valid date is not displayed by default. This can be turned on using the following structure:
+```
+"displaySettings": {
+            "validDate": {
+              "show": true,
+              "prefix": "Current month:",
+              "sufix": "",
+              "format": "MMM YYYY"
+            }
+          },
+```
+The text formats that may be used are specified here: https://momentjs.com/docs/
