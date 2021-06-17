@@ -18,10 +18,12 @@
 
 --------------------------------
 
-## Upcoming
+4.0.39
 
 1. Drop constraint on mysql user_.mobile
 2. Replicate System_Settings in kwantu_configs
 3. Make sure DESTEA Incentive users are changed to mobile as username
 4. Exist build
 5. Node build
+6. create kwantu_media database
+7. Make sure ngnix file size is 200m
