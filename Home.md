@@ -70,7 +70,7 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 * [Support for individual apps](https://github.com/kwantu/platformconfiguration/wiki/Support-for-Apps)
 * [Restart servers](https://github.com/kwantu/platformconfiguration/wiki/Restart-servers)
 * [Couchdb database maintenance](https://github.com/kwantu/platformconfiguration/wiki/Couchdb-database-maintenance)
-
+* [Strapi and mongodb administration](https://github.com/kwantu/platformconfiguration/wiki/Strapi-mongo-administration)
 
 ## Installation and upgrade
 
