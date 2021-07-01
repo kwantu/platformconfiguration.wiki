@@ -26,13 +26,16 @@
 4. Node build
 5. create kwantu_media database
 6. Make sure ngnix file size is 200m - for video upload capability where required
+7. Taxonomy replication
 
 ### Specific for DESTEA
 
-7. Make sure DESTEA Incentive users are changed to mobile as username
+1. Make sure DESTEA Incentive users are changed to mobile as username
 
 ### Specific for EPWP to deal with biometrics
 
-8. EPWPMonthlyAttendanceBulkUpload (v1)
-9. EPWPMonthlyEmploymentPerLocality (v2)
-10. EPWPLocality (v2)
+1. EPWPMonthlyAttendanceBulkUpload (v1)
+2. EPWPMonthlyEmploymentPerLocality (v2)
+3. EPWPLocality (v2)
+4. Taxonomy replication
+5. Config build
