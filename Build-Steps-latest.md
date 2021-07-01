@@ -18,7 +18,7 @@
 
 --------------------------------
 
-4.0.39
+## Build for 4.0.39
 
 1. Drop constraint on mysql user_.mobile
 2. Replicate System_Settings in kwantu_configs
@@ -27,11 +27,11 @@
 5. create kwantu_media database
 6. Make sure ngnix file size is 200m - for video upload capability where required
 
-Specific for DESTEA
+### Specific for DESTEA
 --------------------
-8. Make sure DESTEA Incentive users are changed to mobile as username
+7. Make sure DESTEA Incentive users are changed to mobile as username
 
-Specific for EPWP to deal with biometrics
+### Specific for EPWP to deal with biometrics
 -----------------------------------------
 8. EPWPMonthlyAttendanceBulkUpload (v1)
 9. EPWPMonthlyEmploymentPerLocality (v2)
