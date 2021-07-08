@@ -14,8 +14,6 @@
 6. replicate System_Settings document in kwantu_configs bucket 
 7. Start node
 
-
-
 --------------------------------
 
 ## Build for 4.0.39
@@ -39,3 +37,16 @@
 3. EPWPLocality (v2)
 4. Taxonomy replication
 5. Config build
+
+--------------------------------
+
+## Build for 4.0.40
+
+1. MySQL schema sync
+2. eXist build
+3. Replication System_Settings, nodeResult_chart4_template
+4. Community config builds as needed
+5. Node build
+
+--------------------------------
+
