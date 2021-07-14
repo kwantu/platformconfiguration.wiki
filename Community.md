@@ -61,8 +61,10 @@ The zoom should be between 6 and 16
 In the community configuration file set the following. The size is in MB, so the example below is for 5MB maximum
 ```json
    ...,
-    "settings":{"attachmentSizeLimit": 5},
+    "settings":{"attachmentSizeLimit": 5, "currencySymbol": "$"},
 ```
+2. Similarly we can set community currency Symbol to be used in reports, grids and dashboards.
+
 # Adopting Apps
 
 Your community may adopt one or more apps.  Each app extends the functionality of your community and typically cover different business processes or programme processes.
