@@ -63,7 +63,7 @@ In the community configuration file set the following. The size is in MB, so the
    ...,
     "settings":{"attachmentSizeLimit": 5, "currencySymbol": "$"},
 ```
-2. Similarly we can set community currency Symbol to be used in reports, grids and dashboards.
+2. Similarly we can set community currency symbol to be used in reports, grids and dashboards.
 
 # Adopting Apps
 
