@@ -11,3 +11,18 @@ POST
 }
 
 ```
+
+## Create node activity processes for old plans where this has not been created: will use default settings
+```
+https://staging.kwantu.net/apicall/nodeActivityCreationService
+
+POST
+{
+  "communityId": "75b6528e-f7de-4f84-ab22-8428a20e28a1",
+  "applicationId": "407b6ee2-c682-41e0-a165-e7d9bc566a31",
+  "profileId": "1de44ad3-aa89-48de-9ab4-b1d66f3bf19a",
+  "subprofileId": "e8e17b93-47ec-40ae-8c83-9df83b729f68",
+  "userId": "38",
+  "userName": "Kwantu Administrator"
+}
+```
