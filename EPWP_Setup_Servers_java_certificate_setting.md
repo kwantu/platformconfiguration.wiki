@@ -1,0 +1,3 @@
+
+
+cd /etc/pki/ca-trust/extracted/java/cacerts
