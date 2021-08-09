@@ -104,3 +104,87 @@ Grids can be configured for profile listings, sub profile listings and new insta
         },
 ```
 
+```
+ "showAllLabel": {
+            "i18n": {
+              "en": "Show all",
+              "fr": "Show all",
+              "ny": "Show all",
+              "ne": "सबै देखाऊ"
+            }
+          },
+          "filterQuery": {
+            "i18n": {
+              "en": "Filter query",
+              "fr": "Filter query",
+              "ny": "Filter query",
+              "ne": "फिल्टर "
+            }
+          },
+          "gridShow": {
+            "en": "Show",
+            "fr": "Show",
+            "ny": "Show",
+            "ne": "देखाउनु"
+          },
+          "gridActions": {
+            "en": "Actions",
+            "fr": "Filter query",
+            "ny": "Filter query",
+            "ne": "कार्यहरु"
+          },
+          "gridAssignee": {
+            "en": "Assignee",
+            "fr": "Assignee",
+            "ny": "Assignee",
+            "ne": "जिम्मेवार"
+          },
+          "gridStatus": {
+            "en": "Status",
+            "fr": "Status",
+            "ny": "Status",
+            "ne": "स्थिति"
+          },
+          "onlinePaginationSearch": {
+            "en": "Showing <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> entries (Total entries <b>_VAR</b>)",
+            "fr": "Showing <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> entries (Total entries <b>_VAR</b>)",
+            "ny": "Showing <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> entries (Total entries <b>_VAR</b>)",
+            "ne": "<b> _TOTAL_ </b> को <b> _START_ </b> बाट <b> _END_ </b> (कुल प्रविष्टि <b> _VAR </b>) देखाउँदैि <b> _VAR </b>)"
+          },
+          "onlinePaginationRecents": {
+            "en": "Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries (Total entries <b>_VAR</b>)",
+            "fr": "Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries (Total entries <b>_VAR</b>)",
+            "ny": "Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries (Total entries <b>_VAR</b>)",
+            "ne": "भर्खरै देखीएको <b> _TOTAL_ </b> को <b> _START_ </b> लाई <b> _END_ </b> देखाउन फिल्टर गरीएको (कुल प्रविष्टि <b> _VAR </b>)"
+          },
+          "offlinePaginationSearch": {
+            "en": "Showing <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> entries (Total <b>_VAR</b> profiles synchronised on your local device in offline mode.)",
+            "fr": "Showing <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> entries (Total <b>_VAR</b> profiles synchronised on your local device in offline mode.)",
+            "ny": "Showing <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> entries (Total <b>_VAR</b> profiles synchronised on your local device in offline mode.)",
+            "ne": "<b> _TOTAL_ </b> प्रविष्टिहरु को <b> _START_ </b> देखि <b> _END_ </b> (कुल <b> _VAR </b> प्रोफाईलहरु तपाइँको स्थानीय यन्त्रमा अफलाइन मोडमा सिnch्क्रोनाइज हुँदैछ।)"
+          },
+          "offlinePaginationRecents": {
+            "en": "Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries (Total <b>_VAR</b> recents synchronised on your local device in offline mode.)",
+            "fr": "Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries (Total <b>_VAR</b> recents synchronised on your local device in offline mode.)",
+            "ny": "Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries (Total <b>_VAR</b> recents synchronised on your local device in offline mode.)",
+            "ne": "भर्खरै देखीएको <b> _TOTAL_ </b> को <b> _START_ </b> <b> _END_ </b> लाई <b> _VAR </b> देखाउन फिल्टर गरीएको छ (कुल <b> _VAR </b> भर्खरै अफलाइनमा तपाइँको स्थानीय उपकरणमा सिnch्क्रोनाइज्ड मोड।)"
+          },
+          "zeroRecords": {
+            "en": "Showing 0 to 0 of 0 entries",
+            "fr": "Showing 0 to 0 of 0 entries",
+            "ny": "Showing 0 to 0 of 0 entries",
+            "ne": "0 प्रविष्टिहरु मध्ये 0 देखि 0 देखाईरहेको छ"
+          }
+```
+
+NOTE:
+While adding the pagination text there are few replacements that needs to be taken care of. For example
+
+ex. Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries (Total <b>_VAR</b> recents synchronised on your local device in offline mode.)
+
+START (underscored as prefix and suffix - might be replaced by markdown)
+END (underscored as prefix and suffix - might be replaced by markdown)
+TOTAL (underscored as prefix and suffix - might be replaced by markdown)
+The above three are replaced by the record number and total records loaded...
+
+_VAR is replaced by total records in the system.
