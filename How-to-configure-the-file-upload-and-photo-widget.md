@@ -32,3 +32,24 @@ Example:
                                             </validations>-->
                                         </elUpload>
 ```
+
+Additional config to incorporate:
+
+buttonLabel or label - For camera text
+downloadLabel - For download button
+uploadLabel - for Upload button
+removeLabel - for removeButton 
+
+in the display section with i18n tags as under
+```
+<display show="true">
+                                                <label>
+                                                    <i18n xml:lang="en">Member(s) / shareholder(s) details. Please upload the ID document copies</i18n>
+                                                </label>
+
+<uploadLabel>
+                                                    <i18n xml:lang="en">Member(s) / shareholder(s) details. Please upload the ID document copies</i18n>
+                                                </uploadLabel>
+
+                                            </display>
+```
