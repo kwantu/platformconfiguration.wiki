@@ -190,9 +190,11 @@ Grids can be configured for profile listings, sub profile listings and new insta
         },
 
 NOTE:
-While adding the pagination text there are few replacements that needs to be taken care of. For example
+While adding the pagination text there are few replacements that needs to be taken care of. 
+For example
 
-ex. Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries (Total <b>_VAR</b> recents synchronised on your local device in offline mode.)
+ex. Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries 
+(Total <b>_VAR</b> recents synchronised on your local device in offline mode.)
 
 START (underscored as prefix and suffix - might be replaced by markdown)
 END (underscored as prefix and suffix - might be replaced by markdown)
