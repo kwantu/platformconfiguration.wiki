@@ -19,6 +19,17 @@ Grids can be configured for profile listings, sub profile listings and new insta
 | mayAdd | Does the button to add an item show | true or false |
 | description | Not currently used | string |
 | maskLabel | The label for the text box shown when adding an instance | string |
+| showAllLabel | The multi language text shown for the show all. | string |
+| filterQuery | The multi language text shown for the filter query. | string |
+| gridShow | The multi language text shown for the grid show. | string |
+| gridActions | The multi language text shown for the grid actions. | string |
+| gridAssignee | The multi language text shown for the grid assignee. | string |
+| gridStatus | The multi language text shown for the grid status. | string |
+| onlinePaginationSearch | The multi language text shown for the online pagination search. The text is written within (b) tag display in bold size. _VAR is replaced by total records in the system. | string |
+| onlinePaginationRecents | The multi language text shown for the online pagination recents. The text is written within (b) tag display in bold size. _VAR is replaced by total records in the system. | string |
+| offlinePaginationSearch | The multi language text shown for the offline pagination search. The text is written within (b) tag display in bold size. _VAR is replaced by total records in the system. | string |
+| offlinePaginationRecents | The multi language text shown for the offline pagination recents. The text is written within (b) tag display in bold size. _VAR is replaced by total records in the system. | string |
+| zeroRecords | The multi language text shown for the zero records. | string |
 | profileCreationLabel | The label for the button to add a new item | string |
 | recentTabText | The text shown below the recents tab | string |
 | searchTabText | The text shown below the search tab | string |
@@ -44,138 +55,139 @@ Grids can be configured for profile listings, sub profile listings and new insta
                 "validDate": false,
                 "searchLabel": {
                     "i18n": {
-                        "en": "Search for projects"
+                        "en": "Search for units",
+                        "fr": "Rechercher des unités",
+                        "ny": "Kufunafuna Chigawo",
+                        "ne": "ईकाइ खोजी"
                     }
                 },
                 "mayEdit": true,
-                "assignee": false,
+                "assignee": true,
                 "mayDelete": true,
-                "workflowStatus": false,
+                "workflowStatus": true,
                 "dateAdded": false,
                 "offlineStatus": true,
                 "markCancelOfflineSync": true,
                 "favouriteStatus": true,
                 "recentsLabel": {
                     "i18n": {
-                        "en": "Recent projects"
-                    }
-                },
-                "offlineLabel": {
-                    "i18n": {
-                        "en": "Offline projects"
+                        "en": "Recent units",
+                        "fr": "Unités récentes",
+                        "ny": "Zigawo zaTsopano",
+                        "ne": "पछिल्लो ईकाइ "
                     }
                 },
                 "mayAdd": true,
                 "description": {
                     "i18n": {
-                        "en": "Following are a list of projects."
+                        "en": "Following are a list of units.",
+                        "fr": "Voici une liste d'unités.",
+                        "ny": "Izi ndi zigawo zonse",
+                        "ne": "ईकाइ सूची तल दिइएको छ "
                     }
+                },
+                "showAllLabel": {
+                    "i18n": {
+                        "en": "Show all",
+                        "fr": "Show all",
+                        "ny": "Show all",
+                        "ne": "सबै देखाऊ"
+                    }
+                },
+                "filterQuery": {
+                    "i18n": {
+                        "en": "Filter query",
+                        "fr": "Filter query",
+                        "ny": "Filter query",
+                        "ne": "फिल्टर "
+                    }
+                },
+                "gridShow": {
+                    "en": "Show",
+                    "fr": "Show",
+                    "ny": "Show",
+                    "ne": "देखाउनु"
+                },
+                "gridActions": {
+                    "en": "Actions",
+                    "fr": "Filter query",
+                    "ny": "Filter query",
+                    "ne": "कार्यहरु"
+                },
+                "gridAssignee": {
+                    "en": "Assignee",
+                    "fr": "Assignee",
+                    "ny": "Assignee",
+                    "ne": "जिम्मेवार"
+                },
+                "gridStatus": {
+                    "en": "Status",
+                    "fr": "Status",
+                    "ny": "Status",
+                    "ne": "स्थिति"
+                },
+                "onlinePaginationSearch": {
+                    "en": "Showing <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> entries (Total entries <b>_VAR</b>)",
+                    "fr": "Showing <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> entries (Total entries <b>_VAR</b>)",
+                    "ny": "Showing <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> entries (Total entries <b>_VAR</b>)",
+                    "ne": "<b> _TOTAL_ </b> को <b> _START_ </b> बाट <b> _END_ </b> (कुल प्रविष्टि <b> _VAR </b>) देखाउँदैि <b> _VAR </b>)"
+                },
+                "onlinePaginationRecents": {
+                    "en": "Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries (Total entries <b>_VAR</b>)",
+                    "fr": "Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries (Total entries <b>_VAR</b>)",
+                    "ny": "Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries (Total entries <b>_VAR</b>)",
+                    "ne": "भर्खरै देखीएको <b> _TOTAL_ </b> को <b> _START_ </b> लाई <b> _END_ </b> देखाउन फिल्टर गरीएको (कुल प्रविष्टि <b> _VAR </b>)"
+                },
+                "offlinePaginationSearch": {
+                    "en": "Showing <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> entries (Total <b>_VAR</b> profiles synchronised on your local device in offline mode.)",
+                    "fr": "Showing <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> entries (Total <b>_VAR</b> profiles synchronised on your local device in offline mode.)",
+                    "ny": "Showing <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> entries (Total <b>_VAR</b> profiles synchronised on your local device in offline mode.)",
+                    "ne": "<b> _TOTAL_ </b> प्रविष्टिहरु को <b> _START_ </b> देखि <b> _END_ </b> (कुल <b> _VAR </b> प्रोफाईलहरु तपाइँको स्थानीय यन्त्रमा अफलाइन मोडमा सिnch्क्रोनाइज हुँदैछ।)"
+                },
+                "offlinePaginationRecents": {
+                    "en": "Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries (Total <b>_VAR</b> recents synchronised on your local device in offline mode.)",
+                    "fr": "Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries (Total <b>_VAR</b> recents synchronised on your local device in offline mode.)",
+                    "ny": "Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries (Total <b>_VAR</b> recents synchronised on your local device in offline mode.)",
+                    "ne": "भर्खरै देखीएको <b> _TOTAL_ </b> को <b> _START_ </b> <b> _END_ </b> लाई <b> _VAR </b> देखाउन फिल्टर गरीएको छ (कुल <b> _VAR </b> भर्खरै अफलाइनमा तपाइँको स्थानीय उपकरणमा सिnch्क्रोनाइज्ड मोड।)"
+                },
+                "zeroRecords": {
+                    "en": "Showing 0 to 0 of 0 entries",
+                    "fr": "Showing 0 to 0 of 0 entries",
+                    "ny": "Showing 0 to 0 of 0 entries",
+                    "ne": "0 प्रविष्टिहरु मध्ये 0 देखि 0 देखाईरहेको छ"
                 }
             },
             "maskLabel": {
-                "en": "Enter project name"
+                "en": "Enter unit name",
+                "fr": "Entrez le nom de l'unité",
+                "ny": "Lowesani dzina la chigawo",
+                "ne": " ईकाइको नाम प्रविष्टी गर्नुहोस् "
             },
             "profileCreationLabel": {
-                "en": "Add project"
-            },
-            "recentTabText": {
-                "en": "Add project"
-            },
-            "searchTabText": {
-                "en": "Add project"
-            },
-            "offlineTabText": {
-                "en": "Add project"
+                "en": "Add unit",
+                "fr": "Ajouter une unité",
+                "ny": "Kuwonjezera chigawo",
+                "ne": " ईकाइ थप गर्नुहोस् "
             },
             "createProfile": true,
-            "defaultLoad": search,
-            "clickableField": ,
             "style": "prominent",
             "defaultTitle": true,
-            "title": "Project",
+            "title": "Unit",
             "okLabel": {
-                "en": "OK"
+                "en": "OK",
+                "fr": "D'accord",
+                "ny": "Chabwino",
+                "ne": " ठिक छ "
             },
-            "uiView": "Grid",
+            "uiView": "grid",
             "cancelLabel": {
-                "en": "Cancel"
+                "en": "Cancel",
+                "fr": "Annuler",
+                "ny": "kuchotsa",
+                "ne": " रद् गर्नुहोस् "
             },
-            "setId": "hivosProject"
+            "setId": "CAREfacilityDetails"
         },
-```
-
-```
- "showAllLabel": {
-            "i18n": {
-              "en": "Show all",
-              "fr": "Show all",
-              "ny": "Show all",
-              "ne": "सबै देखाऊ"
-            }
-          },
-          "filterQuery": {
-            "i18n": {
-              "en": "Filter query",
-              "fr": "Filter query",
-              "ny": "Filter query",
-              "ne": "फिल्टर "
-            }
-          },
-          "gridShow": {
-            "en": "Show",
-            "fr": "Show",
-            "ny": "Show",
-            "ne": "देखाउनु"
-          },
-          "gridActions": {
-            "en": "Actions",
-            "fr": "Filter query",
-            "ny": "Filter query",
-            "ne": "कार्यहरु"
-          },
-          "gridAssignee": {
-            "en": "Assignee",
-            "fr": "Assignee",
-            "ny": "Assignee",
-            "ne": "जिम्मेवार"
-          },
-          "gridStatus": {
-            "en": "Status",
-            "fr": "Status",
-            "ny": "Status",
-            "ne": "स्थिति"
-          },
-          "onlinePaginationSearch": {
-            "en": "Showing <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> entries (Total entries <b>_VAR</b>)",
-            "fr": "Showing <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> entries (Total entries <b>_VAR</b>)",
-            "ny": "Showing <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> entries (Total entries <b>_VAR</b>)",
-            "ne": "<b> _TOTAL_ </b> को <b> _START_ </b> बाट <b> _END_ </b> (कुल प्रविष्टि <b> _VAR </b>) देखाउँदैि <b> _VAR </b>)"
-          },
-          "onlinePaginationRecents": {
-            "en": "Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries (Total entries <b>_VAR</b>)",
-            "fr": "Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries (Total entries <b>_VAR</b>)",
-            "ny": "Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries (Total entries <b>_VAR</b>)",
-            "ne": "भर्खरै देखीएको <b> _TOTAL_ </b> को <b> _START_ </b> लाई <b> _END_ </b> देखाउन फिल्टर गरीएको (कुल प्रविष्टि <b> _VAR </b>)"
-          },
-          "offlinePaginationSearch": {
-            "en": "Showing <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> entries (Total <b>_VAR</b> profiles synchronised on your local device in offline mode.)",
-            "fr": "Showing <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> entries (Total <b>_VAR</b> profiles synchronised on your local device in offline mode.)",
-            "ny": "Showing <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> entries (Total <b>_VAR</b> profiles synchronised on your local device in offline mode.)",
-            "ne": "<b> _TOTAL_ </b> प्रविष्टिहरु को <b> _START_ </b> देखि <b> _END_ </b> (कुल <b> _VAR </b> प्रोफाईलहरु तपाइँको स्थानीय यन्त्रमा अफलाइन मोडमा सिnch्क्रोनाइज हुँदैछ।)"
-          },
-          "offlinePaginationRecents": {
-            "en": "Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries (Total <b>_VAR</b> recents synchronised on your local device in offline mode.)",
-            "fr": "Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries (Total <b>_VAR</b> recents synchronised on your local device in offline mode.)",
-            "ny": "Filtered to show <b>_START_</b> to <b>_END_</b> of <b>_TOTAL_</b> recently viewed entries (Total <b>_VAR</b> recents synchronised on your local device in offline mode.)",
-            "ne": "भर्खरै देखीएको <b> _TOTAL_ </b> को <b> _START_ </b> <b> _END_ </b> लाई <b> _VAR </b> देखाउन फिल्टर गरीएको छ (कुल <b> _VAR </b> भर्खरै अफलाइनमा तपाइँको स्थानीय उपकरणमा सिnch्क्रोनाइज्ड मोड।)"
-          },
-          "zeroRecords": {
-            "en": "Showing 0 to 0 of 0 entries",
-            "fr": "Showing 0 to 0 of 0 entries",
-            "ny": "Showing 0 to 0 of 0 entries",
-            "ne": "0 प्रविष्टिहरु मध्ये 0 देखि 0 देखाईरहेको छ"
-          }
-```
 
 NOTE:
 While adding the pagination text there are few replacements that needs to be taken care of. For example
