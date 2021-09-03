@@ -32,7 +32,7 @@ This page describes an app configuration file contents and how the contents conf
 ### List of data objects
 | # | Attribute | Description and effect in the app|
 |--:| --------- | -------------------------------- |
-|8.0| `indicators` | see as follows |
+|10.0| `indicators` | see as follows |
 
 The application config file lists the indicators from the Data Object Registry that will be used in this app. In the app config file, the tag `indicators` is an array of data object references. Each "data object reference" in the array is a JSON object with 5 tags:
 * setId : This is the unique reference to the data object in the Data Object Registry
