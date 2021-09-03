@@ -12,20 +12,26 @@ When a community adopts a new application, an application adoption configuration
 |6.0| `profileCreationLabel` | This is a label which will be displayed in the app on the button to create an new instance of a data object. An example from the code below looks like this:  <br> `"profileCreationLabel": "add new",` |
 |7.0| `subscription` | An example from the code below looks like this: <br> `"subscription": "community"` |
 |8.0| `showHelp ` | Values may be true or false.  Determines if SDO help is shown on or off by default |
-|9.0| `"icon": "fa fa-<NAME"` | Specifies the icon for the app |
+|9.0| `"icon": "fileName"` | Specifies the icon for the app |
 
 ```
 {
     "_id": "adoption:6a83693f-f91d-416f-9231-fd0eb3542bc5",
     "_rev": "1-c395c27e57b57e6a6df440cae234ccd9",
-    "permissions": [
-    ],
+    "permissions": [],
     "communityId": "7d53b075-b49a-4f09-9c7d-9ef870e1ac77",
     "name": {
         "i18n": {
             "en": "Reports"
         }
     },
+    "desc": {
+        "i18n": {
+            "en": "testest"
+        }
+    },
+    "icon": "fileNameGoesHere",
+    "showHelp": true,
     "taxonomies": [
         {
             "appConfig": {
@@ -40,8 +46,7 @@ When a community adopts a new application, an application adoption configuration
     "adoptionProfile": "6a83693f-f91d-416f-9231-fd0eb3542bc5",
     "version": "1",
     "appId": "9a82a215-8a80-40c6-f1ac-7012b65a5556",
-    "rolesMap": [
-    ],
-    “restrictAvailability": true 
+    "rolesMap": [],
+    "restrictAvailability": true
 }
 ```
