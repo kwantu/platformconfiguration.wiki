@@ -12,7 +12,7 @@ When a community adopts a new application, an application adoption configuration
 |6.0| `profileCreationLabel` | This is a label which will be displayed in the app on the button to create an new instance of a data object. An example from the code below looks like this:  <br> `"profileCreationLabel": "add new",` |
 |7.0| `subscription` | An example from the code below looks like this: <br> `"subscription": "community"` |
 |8.0| `showHelp ` | Values may be true or false.  Determines if SDO help is shown on or off by default |
-|9.0| `"icon": "fileName"` | Specifies the icon for the app |
+|9.0| `"icon": "fileName"` | Specifies the icon for the app.  They may be sourced from here - https://fontawesome.com/v4.7/icons/ |
 
 ```
 {
