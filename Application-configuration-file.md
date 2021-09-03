@@ -24,6 +24,9 @@ This page describes an app configuration file contents and how the contents conf
 |5.0| `applicationId` | This is a unique identifier of the app. An example from the code below looks like this: <br> `"applicationId": "fa8644f6-0aef-415c-9e84-1cd4902447e3",`
 |6.0| `profileCreationLabel` | This is a label which will be displayed in the app on the button to create an new instance of a data object. An example from the code below looks like this:  <br> `"profileCreationLabel": "add new",` |
 |7.0| `subscription` | An example from the code below looks like this: <br> `"subscription": "community"` |
+|8.0| `"icon": "fileName"` | Specifies the icon for the app.  They may be sourced from here - https://fontawesome.com/v4.7/icons/. This can be overridden for the community by defining the applicable value in adoption config. |
+|9.0| `"desc": "<i18n object>"` | Specifies the description for the app. (Supports multi-language). This can be overridden for the community by defining the applicable value in adoption config.|
+
 
 
 ### List of data objects
