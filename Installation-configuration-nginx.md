@@ -183,3 +183,6 @@ server {
   git: repo=https://github.com/lukas2511/letsencrypt.sh.git
        dest=/root/work/letsencrypt.sh
 update=no
+```
+## Issues regarding loading and converting of certificates
+[Prepare windows certificates for use in nginx](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-nginx-windows-certificates)
