@@ -1,9 +1,9 @@
 [back](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-nginx)
 # How to convert windows certificates to use with nginx
 Here are some links to assist
-https://blog.knoldus.com/easiest-way-to-setup-ssl-on-nginx-using-pfx-files/
-https://blog.intelligentbee.com/2017/09/22/install-pxf-windows-ssl-certificate-linux-web-server/
-https://www.youtube.com/watch?v=RwZfDCDuyfg
+1. https://blog.knoldus.com/easiest-way-to-setup-ssl-on-nginx-using-pfx-files/
+2. https://blog.intelligentbee.com/2017/09/22/install-pxf-windows-ssl-certificate-linux-web-server/
+3. https://www.youtube.com/watch?v=RwZfDCDuyfg
 
 ## Steps to follow
 1. We’ll start by extracting the CRT file using openssl with the following command
