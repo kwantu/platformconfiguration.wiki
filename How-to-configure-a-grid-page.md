@@ -169,6 +169,8 @@ Grids can be configured for profile listings, sub profile listings and new insta
                 "ny": "Kuwonjezera chigawo",
                 "ne": " ईकाइ थप गर्नुहोस् "
             },
+            "clickableField": "element",
+            "defaultLoad": "search",
             "createProfile": true,
             "style": "prominent",
             "defaultTitle": true,
