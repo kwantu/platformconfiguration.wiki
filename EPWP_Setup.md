@@ -20,3 +20,7 @@
 
 ## Build Processes
 1. [Data issues for build to version 4.0.25](https://github.com/kwantu/platformconfiguration/wiki/EPWP-Support-build-4.0.25)
+
+## Migration From V1 to V2
+1. [Participants migration](https://github.com/kwantu/platformconfiguration/wiki/EPWP-migration-participants)
+2. [Projects migration](https://github.com/kwantu/platformconfiguration/wiki/EPWP-migration-projects)
