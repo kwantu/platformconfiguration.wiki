@@ -26,7 +26,7 @@ Steps:
 3. PUT `https://staging.kwantu.net/kwantu_configs/community_(uuid)` with the updated config.
 **Note:**
 The “adoptionProfile” field will be needed from this file for the App Adoption File
-Updating App Adoption File
+## Updating App Adoption File
 Steps:
 1. GET `https://staging.kwantu.net/kwantu_configs/adoption:(adoptionProfile)`
 2. Find the `“version”` field and update to the new version. `“version”:(new version)`
