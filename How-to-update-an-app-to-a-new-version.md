@@ -21,9 +21,9 @@ Steps:
 4. PUT `https://staging.kwantu.net/kwantu_configs/(uuid):(new version):processDefinition` with the updated config.
 ## Updating communityConfig
 Steps:
-1. * GET `https://staging.kwantu.net/kwantu_configs/community_(uuid)`
-2. * For the app you’re updating, find `“version”` and update to the new version. `“version”:(new version)`
-3. * PUT `https://staging.kwantu.net/kwantu_configs/community_(uuid)` with the updated config.
+1. GET `https://staging.kwantu.net/kwantu_configs/community_(uuid)`
+2. For the app you’re updating, find `“version”` and update to the new version. `“version”:(new version)`
+3. PUT `https://staging.kwantu.net/kwantu_configs/community_(uuid)` with the updated config.
 **Note:**
 The “adoptionProfile” field will be needed from this file for the App Adoption File
 Updating App Adoption File
