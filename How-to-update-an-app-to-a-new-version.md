@@ -3,7 +3,7 @@
 ## Updating Data Objects
 Steps:
 1. Open config_1_(Data Object <setId>) file
-2. Save this file as config_2_(Data Object <setId>)
+2. Save this file as config_2_(Data Object <setId>).entry.atom
 3. Update the <id> field to config_2_(Data Object <setId>)
 4. Make your version changes.
 ## Updating appConfig
