@@ -11,16 +11,17 @@ The application server manages the the application the transaction management. I
 | Redis database server for the transaction manager |This is a critical performance tool. If there are load issue, we may need to segment it into a number of severs. |
 | Exist-db 3.0 |This will run some basic server based operations|
 | Node.js |To run the application |
-|Nginx |Load balancer and proxy server |
+|Nginx | Reverse proxy server |
+|HaProxy |Load balancer|
 
-# Database server
+# Database server (s)
 
 The database servers holds a database per community. This means that we can easily separate different communities onto different servers, or we can cluster the servers and add a load-balancer in front. The optimal scenario will depend on your context.  We recommend three servers running in a cluster with Linux 24GB, 8 cores
 (Note that the ram levels are related to caching of content, and is a factor of performance requirements.
 
 | Software  | Notes  |
 | :-----| :-----|
-| CouchDB server version 2.2 |This is a critical performance tool. If there are load issue, we may need to segment it into a number of severs. |
+| CouchDB server version 3.1.1 |This is a critical performance tool. If there are load issue, we may need to segment it into a number of severs. |
 | Java |For use by the Lucene indexer|
 | Lucene indexer | |
 
