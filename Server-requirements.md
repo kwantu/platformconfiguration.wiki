@@ -13,6 +13,7 @@ The application server manages the the application the transaction management. I
 | Node.js |To run the application |
 |Nginx | Reverse proxy server |
 |HaProxy |Load balancer|
+|Strapi |CMS manager for the portal|
 
 # Database server (s)
 
@@ -25,6 +26,16 @@ The database servers holds a database per community. This means that we can easi
 | Java |For use by the Lucene indexer|
 | Lucene indexer | |
 
+# Reports server (s)
+
+The report servers holds an elasticsearch database for fast search and dashboards. And an exist-db instance, with a linked in jasperReports engine to perform etl and report generation.
+(Note that the ram levels are related to caching of content, and is a factor of performance requirements.
+
+| Software  | Notes  |
+| :-----| :-----|
+| CouchDB server version 3.1.1 |This is a critical performance tool. If there are load issue, we may need to segment it into a number of severs. |
+| Java |For use by the Lucene indexer|
+| Lucene indexer | |
 # Minimum requirements
 
 The minimum recommended requirements are:
