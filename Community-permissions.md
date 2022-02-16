@@ -31,6 +31,7 @@ The following code example shows how to define which roles may view the user man
                         ]
                     }
                 }
+canDoAction('Application', 'menu', 'publish', 'view')
             ]
         }
     ],
