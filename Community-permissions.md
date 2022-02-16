@@ -30,8 +30,18 @@ The following code example shows how to define which roles may view the user man
                             "Administrator"
                         ]
                     }
+                },
+                ,
+                {
+                    "menu": "canDoAction",
+                    "actions": {
+                        "view": [
+                            "Administrator",
+                        "publish": [
+                            "Administrator"
+                        ]
+                    }
                 }
-canDoAction('Application', 'menu', 'publish', 'view')
             ]
         }
     ],
