@@ -33,9 +33,9 @@ The report servers holds an elasticsearch database for fast search and dashboard
 
 | Software  | Notes  |
 | :-----| :-----|
-| CouchDB server version 3.1.1 |This is a critical performance tool. If there are load issue, we may need to segment it into a number of severs. |
-| Java |For use by the Lucene indexer|
-| Lucene indexer | |
+| ElasticSearch version 7x |If the reporting load is too big, this could be clustered |
+| Java |For use by the etl and reporting engines|
+| Kibana version 7.x | user interface to the elasticsearch engine|
 # Minimum requirements
 
 The minimum recommended requirements are:
