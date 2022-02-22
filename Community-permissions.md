@@ -3,7 +3,7 @@ Permissions may be defined at the community level to manage access by user role.
 The following code example shows how to define which roles may view the user management area and which may view the community level role assignment.  Add additional roles with other role IDs to grant additional roles access to view this area.
 
 ```JSON
-    "permissions": [
+"permissions": [
         {
             "module": "System",
             "elements": [
@@ -16,12 +16,12 @@ The following code example shows how to define which roles may view the user man
                     }
                 },
                 {
-                    "menu": "CommunityRoles",
                     "actions": {
                         "view": [
                             "Administrator"
                         ]
-                    }
+                    },
+                    "menu": "CommunityRoles"
                 },
                 {
                     "menu": "manageLayouts",
@@ -30,14 +30,16 @@ The following code example shows how to define which roles may view the user man
                             "Administrator"
                         ]
                     }
-                },
-                ,
+                }
+            ]
+        },
+        {
+            "module": "Application",
+            "elements": [
                 {
-                    "menu": "canDoAction",
+                    "menu": "publish",
                     "actions": {
                         "view": [
-                            "Administrator",
-                        "publish": [
                             "Administrator"
                         ]
                     }
