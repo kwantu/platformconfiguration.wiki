@@ -21,6 +21,25 @@ Permissions are managed by specifying which user role may carry out which action
 | | No users may carry out this action, regardless of role |
 | role id | Only users assigned this role may carry out the action |
 
+# Limiting Access to an Apex Page
+
+To only allow access to certain roles on an apex page you must include `"limitAccessTo"`. The following is an example: 
+
+    "apex": {
+            '"available": true,'
+            "limitAccessTo": [
+                "Appowner",
+                "projectCreator"
+            ],
+            "label": {
+                "i18n": {
+                    "en": "Settings",
+                    "_id": "uuid"
+                }
+            }
+        }
+
+
 # Permissions
 
 The following table lists the available elements.
