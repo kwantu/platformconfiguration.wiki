@@ -43,7 +43,7 @@ To only allow access to certain roles on an apex page you must include `"limitAc
 
 Any dashboards configured will appear in the app adoption config file.  The following data structure will appear in the file:
 
-{
+```{
             "available": true,
             "context": "profile",
             "label": {
@@ -63,8 +63,9 @@ Any dashboards configured will appear in the app adoption config file.  The foll
             "id": "dashboard:bc137507-2413-4b1e-c8e9-af5a188de4d2:layout",
             "accessType": "owner"
         }
+```
 
-Use the limitAccessTo tag to specify which roles CAN view the dashboard page.  Any roles excluded will not see the page.
+Use the ```limitAccessTo``` tag to specify which roles CAN view the dashboard page.  Any roles excluded will not see the page.
 
 # Permissions
 
