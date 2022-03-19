@@ -19,5 +19,7 @@ There is an <etl/oracle> tag in the configuration file that holds the settings n
 
 Here is an example of the tag with some data
 ```xml
-<oracle tableName="EDV_ENTERPRISES" addProfile="true" addSubProfile="false" addCommunity="true" addUUID="true" primaryKey="uuid"/>
+<etl>
+   <oracle tableName="EDV_ENTERPRISES" addProfile="true" addSubProfile="false" addCommunity="true" addUUID="true" primaryKey="uuid"/>
+</etl>
 ```
