@@ -88,7 +88,7 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 ## Reports and Dashboards
 
 * [Setting up the ETL to ElasticSearch](https://github.com/kwantu/platformconfiguration/wiki/etl-to-elasticSearch)
-* [Setting up the ETL for Couchdb to Oracle transformatiom](https://github.com/kwantu/platformconfiguration/wiki/etl-for-couchdb-to-Oracle)
+* [Setting up the ETL for Couchdb to Oracle transformatiom](https://github.com/kwantu/platformconfiguration/wiki/Setting-up-ETL-for-couchdb-to-Oracle)
 * [Setting up the ETL for Couchdb to MySQL transformatiom](https://github.com/kwantu/platformconfiguration/wiki/etl-for-couchdb-to-MySQL)
 * [Configure graphs with Vega lite](https://github.com/kwantu/platformconfiguration/wiki/Reporting-graphs-vegaLite)
 
