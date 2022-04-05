@@ -47,7 +47,7 @@ Most fields in the above field are self-explanatory. Below are some fields that 
 | Elasticgrid | Displays an Elastic grid from betterdata |
 | Elasticheatmap | Displays an Elastic heat map from betterdata |
 | Elastickpi | Displays an Elastic kpi from betterdata |
-| Displays an Elastic kpi from betterdata |  |
+| Elasticquery |  |
 | Featureimages | Displays an image with text and a button. |
 | Filters | Displays a filter that will filter nodes from the same dashboard. |
 | Grid - reports |  |
