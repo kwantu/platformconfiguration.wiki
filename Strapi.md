@@ -52,11 +52,27 @@ Most fields in the above field are self-explanatory. Below are some fields that 
 | Filters | Displays a filter that will filter nodes from the same dashboard. |
 | Grid - reports |  |
 | Heatmaps |  |
-| Hubspotforms |  |
+| Hubspotforms | Will display a hubspot form |
 | KPIS |  |
-|  |  |
-|  |  |
-|  |  |
+| Lists |  |
+| PageTitles | Will display a Title with the label you input |
+| Paragraphs | Allows you to create a paragraph of text using markup (better to use a text_component as this can be created and edited on the page). |
+| Payments |  |
+| Permission |  |
+| Role |  |
+| SDOS |  |
+| Sdomaps |  |
+| Search |  |
+| SingleImages |  |
+| Singlesdomaps |  |
+| Tables |  |
+| Tabswithicons | Displays a tabbed container that can have any number of tabs that contains linkedText (you don’t have to add a url for each line of text) There are different types of tabs. singleImage, DoubleImage, TextTab, TextTabNoList. These are self explanatory. |
+| Taxonomy |  |
+| Trees |  |
+| Team |  |
+| Twocolumnsliimages |  |
+| Users |  |
+| Videos | Displays a video |
 
 # How to guides
 
