@@ -33,6 +33,31 @@ Most fields in the above field are self-explanatory. Below are some fields that 
 | Basepath | This is the basepath of the url. https://staging.kwantu.net/portal/<basepath> |
 | Parent | This defines whether the page for this menuitem is a child of another. This will put this page into a drop down under the parent item on the menubar. |
 
+# Components
+
+| Component Name | Description |
+| ---------| --------- |
+| Banner | A banner is a component that contains an adjustable number of slides. Each slide has an image, a text component and a button. |
+| Bulletpointfeature | This component displays a list with a button at the bottom for the user to click at the bottom |
+| Chart | This component displays a chart from betterdata |
+| Contact |  |
+| Contextsdo |  |
+| Elasticchart | Displays an elastic chart from betterdata |
+| Elasticcrosstab | Displays an elastic cross tab from betterdata |
+| Elasticgrid | Displays an Elastic grid from betterdata |
+| Elasticheatmap | Displays an Elastic heat map from betterdata |
+| Elastickpi | Displays an Elastic kpi from betterdata |
+| Displays an Elastic kpi from betterdata |  |
+| Featureimages | Displays an image with text and a button. |
+| Filters | Displays a filter that will filter nodes from the same dashboard. |
+| Grid - reports |  |
+| Heatmaps |  |
+| Hubspotforms |  |
+| KPIS |  |
+|  |  |
+|  |  |
+|  |  |
+
 # How to guides
 
 1. [How to configure a blog](https://github.com/kwantu/platformconfiguration/wiki/Strapi---How-to-configure-a-blog)
