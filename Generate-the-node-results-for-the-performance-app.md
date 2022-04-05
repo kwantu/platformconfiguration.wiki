@@ -26,3 +26,17 @@ POST
   "userName": "Kwantu Administrator"
 }
 ```
+
+## Run this service to process all the nodes for a Plan
+```
+oxygen:/eXist-db-3.3$kwantu04-staging/db/kwantu-resource/_tools/performanceAppActivateNodesForDashboards.xql
+
+-- Note that these parameters should be set correctly
+declare variable $local:host := "https://kwantu.me";
+declare variable $local:communityId := '75b6528e-f7de-4f84-ab22-8428a20e28a1';
+declare variable $local:applicationId := '407b6ee2-c682-41e0-a165-e7d9bc566a31';
+declare variable $local:profileId := 'f17fce3a-5e58-4bf1-e374-58fb4f769ee4';
+declare variable $local:userId := '38';
+declare variable $local:userName := 'Kwantu Administrator';
+declare variable $local:useCouchdb := "kwantu_apps_"||$local:communityId;
+```
