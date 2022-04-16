@@ -97,7 +97,7 @@ cd ansible/roles
 |COUCHDB_OPTIMIZE| Set up the optimisation parameters and file limits | ???|
 |ELASTIC| Installs Elastic stack | -e "elastic_setup=true elastic_set_passwords=true" when setting up a new instance. -e "elastic_upgrade_latest=true" when you want to run the upgrade after all the preparations for upgrade has been done|
 |KIBANA| Installs Kibana | -e "kibana_set_passwords=true kibana_setup=true KIBANA_ELASTIC_password=xxxxxxxx"  when setting up a new instance. -e= "kibana_upgrade_latest=true" when you want to run the upgrade after all the preparations for upgrade has been done|
-|MYSQL| Installs MySQL version 5.7.30 | -e "mysql_harden=true mysql_setup=true" Note if there is an issue that the server does not want to start, make sure that selinux is set to permissive mode |
+|MYSQL| Installs MySQL version 5.7.30 | -e "mysql_harden=true mysql_setup=true" Note if there is an issue that the server does not want to start, make sure that selinux is set to permissive mode ([selinux](https://github.com/kwantu/platformconfiguration/wiki/Installation-Ansible-playbooks-selinux))  |
 |NGINX| Installs Nginx | -e "nginx_setup=true" |
 |NODEJS| Installs node js and the core betterdata application | ??? |
 |REDIS| Installs Redis | ?? |
