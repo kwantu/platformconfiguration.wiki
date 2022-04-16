@@ -41,7 +41,9 @@ Within each of these environments, you can choose the following host groups <br/
 sudo su - admin
 ssh-copy-id root@<server ip/fqdn>
 ```
-3. Run the initial setup scripts
+3. Setup the hosts to be set up in the environments/setup/hosts
+
+4. Run the initial setup scripts
 ```bash
 cd ansible
 ansible-playbook -i environments/setup/hosts update_admin_key.yml
