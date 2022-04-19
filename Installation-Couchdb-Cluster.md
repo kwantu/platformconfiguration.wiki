@@ -3,7 +3,7 @@
 #Couchdb Cluster Configuration
 
 1. Install couchdb on each server that will form part of the cluster.
-2. 
+2. Make sure that each server in the cluster is part of the trusted [firewalld](https://github.com/kwantu/platformconfiguration/wiki/Installation-Firewalld) zone to communicate with each other
 
 ## Verify that the cluster can communicate with each other
 ```bash
