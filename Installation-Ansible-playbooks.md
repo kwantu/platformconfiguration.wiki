@@ -104,71 +104,10 @@ cd ansible/roles
 |RHEL-CIS| Not sure | ??? |
 
 
-## FirewallD
-### Start Firewalld
-```bash
-systemctl enable firewalld
-systemctl start firewalld
-systemctl status firewalld
-```
-To view currently allowed ports:
-```bash
-firewall-cmd --list-all
-
-#to get active zones
-firewall-cmd --get-active-zones  
-
-firewall-cmd --add-port=6984/tcp --permanent
-firewall-cmd --reload
-
-firewall-cmd --add-port=8080/tcp --permanent
-firewall-cmd --reload
-
-firewall-cmd --add-port=80/tcp --permanent
-firewall-cmd --add-port=443/tcp --permanent
-firewall-cmd --add-port=9443/tcp --permanent
-firewall-cmd --reload
-
-# install nodejs on application
-./playbook.sh prod nodejs application
-./playbook.sh prod mysql application
-./playbook.sh prod redis application
-
-# install for the first time nginx
-./playbook.sh prod nginx nginx -e "nginx_setup=true"
-
-for first time installation
-./playbook.sh prod mysql application -e "mysql_harden=true mysql_setup=true"
-# If error then remove mysql first.
-had to change the default password to 
+## [FirewallD](https://github.com/kwantu/platformconfiguration/wiki/Installation-Firewalld)
 
 
-
-./playbook.sh prod nginx -e "mysql_harden=true mysql_setup=true"
-
-# install couchdb
-./playbook.sh prod couchdb couchdb kwantu06.dedicated.co.za
-./playbook.sh prod couchdb couchdb kwantu05.dedicated.co.za
-
-to add the db to a local trusted zone
-sudo firewall-cmd --zone=trusted --add-source=197.242.147.53/32 --permanent
-sudo firewall-cmd --zone=trusted --add-source=154.0.170.230/32 --permanent
-sudo firewall-cmd --zone=trusted --add-source=154.0.174.153/32 --permanent
-
-sudo firewall-cmd --zone=trusted --add-source=154.0.170.247/32 --permanent
-
-sudo firewall-cmd --zone=trusted --remove-source=10.155.78.84/32 --permanent
-
-firewall-cmd --reload
-
-firewall-cmd --add-port=8003/tcp --permanent
-firewall-cmd --reload
-
-
-
-
-
-### Servers configuration
+## Servers configuration
 Production setup
 ================
 
