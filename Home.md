@@ -85,8 +85,9 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 
 * [Configure performance and load testing services](https://github.com/kwantu/platformconfiguration/wiki/load-testing)
 
-## Reports and Dashboards
+## ETL, Reports and Dashboards
 
+* [Managing the ETL environment](https://github.com/kwantu/platformconfiguration/wiki/etl-environment-mysql)
 * [Setting up the ETL to ElasticSearch](https://github.com/kwantu/platformconfiguration/wiki/etl-to-elasticSearch)
 * [Setting up the ETL for Couchdb to Oracle transformatiom](https://github.com/kwantu/platformconfiguration/wiki/Setting-up-ETL-for-couchdb-to-Oracle)
 * [Setting up the ETL for Couchdb to MySQL transformatiom](https://github.com/kwantu/platformconfiguration/wiki/etl-for-couchdb-to-MySQL)
