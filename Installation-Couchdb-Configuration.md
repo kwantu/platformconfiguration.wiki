@@ -263,3 +263,18 @@ https://github.com/apache/couchdb/issues/859
 https://github.com/apache/couchdb/issues/1267
 
 netstat -nat | awk '{print $6}' | sort | uniq -c | sort -n
+
+
+### Disk and File System Performance¶
+
+Increase the responsiveness of your CouchDB server when disk performance is a bottleneck. From the Erlang documentation for the file module:
+
+On operating systems with thread support, it is possible to let file operations be performed in threads of their own, allowing other Erlang processes to continue executing in parallel with the file operations. See the command line flag +A in erl(1).
+
+Setting this argument to a number greater than zero can keep your CouchDB installation responsive even during periods of heavy disk utilization. The easiest way to set this option is through the ERL_FLAGS environment variable. For example, to give Erlang four threads with which to perform I/O operations add the following to (prefix)(or equivalent):
+
+```
+vim /etc/defaults/couchdb 
+export ERL_FLAGS="+A 4"
+```
+
