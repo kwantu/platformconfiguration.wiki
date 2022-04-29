@@ -46,16 +46,15 @@ had to change the default password to
 ./playbook.sh prod couchdb couchdb kwantu05.dedicated.co.za
 
 to add the db to a local trusted zone
-sudo firewall-cmd --zone=trusted --add-source=197.242.147.53/32 --permanent
-sudo firewall-cmd --zone=trusted --add-source=154.0.170.230/32 --permanent
-sudo firewall-cmd --zone=trusted --add-source=154.0.174.153/32 --permanent
-
-sudo firewall-cmd --zone=trusted --add-source=154.0.170.247/32 --permanent
-
-sudo firewall-cmd --zone=trusted --remove-source=10.155.78.84/32 --permanent
+sudo firewall-cmd --zone=trusted --add-source=41.76.208.248/32 --permanent
+sudo firewall-cmd --zone=trusted --add-source=41.76.208.57/32 --permanent
+sudo firewall-cmd --zone=trusted --add-source=41.76.208.255/32 --permanent
+sudo firewall-cmd --zone=trusted --add-source=41.76.209.15/32 --permanent
+sudo firewall-cmd --zone=trusted --add-source=41.76.208.144/32 --permanent
 
 firewall-cmd --reload
 
+# add a port
 firewall-cmd --add-port=8003/tcp --permanent
 firewall-cmd --reload
 
