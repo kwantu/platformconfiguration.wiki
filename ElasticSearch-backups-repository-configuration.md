@@ -1,6 +1,6 @@
 [back](https://github.com/kwantu/platformconfiguration/wiki/Installation-ElasticSearch-Kibana)
 
-# Configuring backup repositories.
+# Configuring backup repositories and Restoring them.
 
 1. First create the directory on the file system
 ```bash
