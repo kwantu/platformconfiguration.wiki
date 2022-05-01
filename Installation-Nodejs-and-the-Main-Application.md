@@ -140,4 +140,28 @@ sudo su - kwantu
 pm2 stop all
 ```
 
+## Then create and clone the kwantu Portal 
+1. Create the kwantu user and the folder
+```bash
+sudo su -
+useradd kwantu
+cd /opt
+mkdir kwantuPortal
+cd kwantuPortal
 
+# change the ownership to the kwantu user
+chown -R kwantu:kwantu /opt/kwantuPortal
+
+# change to the new kwantu user
+sudo s - kwantu
+cd /opt/
+```
+2. Then clone the betterdata app from github
+```bash
+# Note that you need the valid token. Get it from the secure lastpass Vault.
+git clone https://<token>@github.com/kwantu/kwantuPortal.git
+
+cd /opt/kwantuPortal
+
+npm install
+```
