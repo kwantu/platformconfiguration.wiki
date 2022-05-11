@@ -60,6 +60,12 @@ The zoom should be between 6 and 16
 1. Set the maximum document size for document uploads for the community
 2. Similarly we can set community currency symbol to be used in reports, grids and dashboards.
 
+```
+"settings": {
+"currencySymbol": "MK"
+}
+```
+
 3. "inactivityTime" parameter defines the time in seconds after which if there is no activity app screen will lock and ask for a password to continue further. If set to 0 then the screen will never lock itself and will remain open.
 
 In the community configuration file set the following. The size is in MB, so the example below is for 5MB maximum, currency symbol dollar sign and inactivityTime 0 i.e, screen will never lock automatically
