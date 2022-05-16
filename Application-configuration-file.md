@@ -607,6 +607,49 @@ Adoption profiles exist in the `apex` level. An example from the code below look
         ]
     },
 ```
+
+### Display Settings
+
+The display of the profiles page can be customized. You can add certain meta-data columns to the profiles grid and also change certain labels.
+
+**Code example 6:**
+```
+"display": {
+                "addRemoveFavourite": false,
+                "currentStep": false,
+                "validDate": false,
+                "searchLabel": {
+                    "i18n": {
+                        "en": "Search"
+                    }
+                },
+                "mayEdit": false,
+                "assignee": false,
+                "mayDelete": false,
+                "workflowStatus": false,
+                "dateAdded": false,
+                "offlineStatus": false,
+                "markCancelOfflineSync": false,
+                "favouriteStatus": false,
+                "recentsLabel": {
+                    "i18n": {
+                        "en": "Recent cases"
+                    }
+                },
+                "showAllLabel": {
+                    "i18n": {
+                        "en": "Show all cases"
+                    }
+                },
+                "mayAdd": false,
+                "description": {
+                    "i18n": {
+                        "en": "Please enter description"
+                    }
+                }
+            }
+```
+
 ### Types of pages under the "Tab" list
 
 | # | Tab id | Description and effect in the app|
