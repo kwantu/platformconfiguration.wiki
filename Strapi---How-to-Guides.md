@@ -1,3 +1,5 @@
+## [Return to Home Page](https://github.com/kwantu/platformconfiguration/wiki/Strapi)
+
 ## How to guides
 
 1. [How to create a Strapi portal](https://github.com/kwantu/platformconfiguration/wiki/How-to-create-a-Strapi-portal)
