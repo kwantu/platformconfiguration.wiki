@@ -1,5 +1,3 @@
-[back](https://github.com/kwantu/platformconfiguration/wiki/)
-
 ## General Information
 
 ### 1. Intro to Strapi
