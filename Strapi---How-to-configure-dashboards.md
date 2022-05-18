@@ -1,4 +1,6 @@
-# Creating Dashboards
+## [Return to Guides](https://github.com/kwantu/platformconfiguration/wiki/Strapi---How-to-Guides)
+
+## Creating Dashboards
 
 To use any of the dashboard components in strapi you must first create the dashboards and nodes you need in betterdata. These will provide you with dashboard and node Ids that will be used in strapi.
 
