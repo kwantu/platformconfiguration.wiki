@@ -1,8 +1,6 @@
 ## [Return to Guides](https://github.com/kwantu/platformconfiguration/wiki/Strapi---How-to-Guides)
 
-# Creating a Blog
-
-## Circular lists
+### Circular lists
 
 To create a blog you will need to start by creating the circular components. You will need one Circularlist component. This is the component that is the container on your page that will display several objects. These objects will be the Circular components. These come in several types: pdf, word, image, txt and blog. The first 4 types require you to upload a document of that type. The CircularList knows what Circular components to display based on a filterkey. It is required that the filterkeys match.
 
@@ -25,7 +23,7 @@ To create a blog you will need to start by creating the circular components. You
 | video | This component is needed for creating a blog. Each textbox will correspond to a blogVideo component in your blog template |
 | videoType | This defines what platform the video is from. Either YouTube or Wistia. |
 
-## Blog Objects
+### Blog Objects
 If you aren’t using the blog type then the above components are all you need to create. However, if you are then you need to create a page to be a template for your blog. This page will consist of the blog components that are blogText, blogImage and blogVideo. These objects simply point to which field in the Circular to use. A blogText component with the field text = text1 will point at text1 in the Circular component. 
 
 So simply create the blog components you need for your blog. For example, 2 blogText and 1 blogImage. Then create a new page. Add the blog components you created in the layout you want. Then make sure you link your CircularList to this page and you are done!
