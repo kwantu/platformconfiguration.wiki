@@ -1,3 +1,5 @@
+## [Return to Guides](https://github.com/kwantu/platformconfiguration/wiki/Strapi---How-to-Guides)
+
 ## Structure
 
 The structure of configuring a website is to follow the sequence of steps:
