@@ -1,11 +1,5 @@
 [back](https://github.com/kwantu/platformconfiguration/wiki/)
 
-## Table Of Contents:
-1. [General Information](https://github.com/kwantu/platformconfiguration/wiki/Strapi#general-information)
-2. [Components](https://github.com/kwantu/platformconfiguration/wiki/Strapi-Components-Documentation)
-3. [How To Guides](https://github.com/kwantu/platformconfiguration/wiki/Strapi---How-to-Guides)
-4. [Known Issues](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Known-Issues)
-
 ## General Information
 
 ### 1. Intro to Strapi
@@ -21,3 +15,8 @@
 ### 5. Current known Issues
 
 [Known Issues](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Known-Issues)
+
+## Useful Links:
+1. [Components](https://github.com/kwantu/platformconfiguration/wiki/Strapi-Components-Documentation)
+2. [How To Guides](https://github.com/kwantu/platformconfiguration/wiki/Strapi---How-to-Guides)
+3. [Known Issues](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Known-Issues)
