@@ -1,3 +1,6 @@
+
+## [Return to Home Page](https://github.com/kwantu/platformconfiguration/wiki/Strapi)
+
 ## Components
 
 Components are the building blocks of Strapi pages. There are a number of components that are available. Click a component to understand more about how the component works.
