@@ -1,3 +1,5 @@
+## [Return to Guides](https://github.com/kwantu/platformconfiguration/wiki/Strapi---How-to-Guides)
+
 # Creating a Blog
 
 ## Circular lists
