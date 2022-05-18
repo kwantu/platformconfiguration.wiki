@@ -7,7 +7,7 @@ Components are the building blocks of Strapi pages. There are a number of compon
 
 | Component Name | Description |
 | ---------| --------- |
-| Banner | A banner is a component that contains an adjustable number of slides. Each slide has an image, a text component and a button. |
+| [Banner](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component-Banner) | A banner is a component that contains an adjustable number of slides. Each slide has an image, a text component and a button. |
 | Bulletpointfeature | This component displays a list with a button at the bottom for the user to click at the bottom |
 | Chart | This component displays a chart from betterdata |
 | Contact |  |
