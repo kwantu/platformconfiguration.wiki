@@ -1,10 +1,12 @@
-# What is a Heat Map?
+## [Return to Guides](https://github.com/kwantu/platformconfiguration/wiki/Strapi---How-to-Guides)
+
+### What is a Heat Map?
 
 A Heat Map is a data visualisation tool used to graphically represent the magnitude of a parameter within a collection of boundaries. In this case the boundaries could for a district, country, sector etc. and the parameter is any numerical value such as: The cost of projects, Satisfaction level, etc.
 
 ![image](https://user-images.githubusercontent.com/89082670/161746654-a3669530-72b2-4af7-b802-b6a23c9b6d75.png)
 
-# BetterData setup
+### BetterData setup
 
 Before you can render a Heat Map in Strapi you must first configure a dashboard on BetterData with the Choropleth Map (Heat Map) Widget. The map has a series of fields that will be required to be filled out to render properly. Below is a list of the fields.
 
@@ -28,7 +30,7 @@ Before you can render a Heat Map in Strapi you must first configure a dashboard 
 
 ![image](https://user-images.githubusercontent.com/89082670/161748235-9a607813-2add-412f-bdd6-717fd5588d66.png)
 
-# Strapi Setup
+### Strapi Setup
 
 Once you have your dashboard on BetterData setup with a working Heat Map then you can create a Heat Map Strapi Component. These are the following fields for the Heat Map Component.
 
