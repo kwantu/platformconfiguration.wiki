@@ -1,5 +1,3 @@
-# How to create a Strapi portal
-
 ## Structure
 
 The structure of configuring a website is to follow the sequence of steps:
