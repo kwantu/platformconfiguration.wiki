@@ -28,7 +28,7 @@ Each banner image contains these fields:
 | Image | This is where you upload the image for this section of the banner | yes |
 
 ### *Banner image fields example*
-![image](https://user-images.githubusercontent.com/89082670/169491864-e003d1d3-3c02-4ce4-83a5-f4a5c13e8492.png)
+![image](https://user-images.githubusercontent.com/89082670/169497839-85f61e4c-9d01-4d1d-81a0-f17477a822a9.png)
 
 
 ## 1.2.2 General Details
@@ -45,4 +45,4 @@ The Other fields consist of:
 | Height | Height of the banner | yes |
 
 ### *Banner fields example*
-![image](https://user-images.githubusercontent.com/89082670/169491942-c003c1fe-ddae-440f-9a4b-b82527ca9c1d.png)
+![image](https://user-images.githubusercontent.com/89082670/169498018-c4520c46-ecba-4cdf-bc8d-cfb37dac4352.png)
