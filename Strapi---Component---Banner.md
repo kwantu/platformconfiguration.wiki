@@ -4,7 +4,7 @@
 
 # 1.1 What is a banner?
 
-A banner is a component that contains a list of images. Each banner image can contain text and a link. The banner slowly rotates through each banner image whilst the user is on the page. The user can also click through each banner image manually.
+A banner is a component that contains a reel of images. Each banner image can contain text and a link. The banner slowly rotates through each banner image whilst the user is on the page. The user can also click through each banner image manually.
 
 To use the banner effectively, you want it to be eye-catching at the top of your page. Each banner image will contain a link to key pages of the website.
 
