@@ -8,7 +8,7 @@ A banner is a component that contains a reel of images. Each banner image can co
 
 To use the banner effectively, you want it to be eye-catching at the top of your page. Each banner image will contain a link to key pages of the website.
 
-### *Banner Example*
+_*Banner Example:*_
 ![image](https://user-images.githubusercontent.com/89082670/169493682-e496189e-8e3f-4fba-9fd2-ae83da1bc6f5.png)
 
 # 1.2 How to create a banner?
@@ -27,7 +27,7 @@ Each banner image contains these fields:
 | Url | This is the URL that the button will direct the user to | no |
 | Image | This is where you upload the image for this section of the banner | yes |
 
-### *Banner image fields example*
+*_Banner image fields example:_*
 ![image](https://user-images.githubusercontent.com/89082670/169497839-85f61e4c-9d01-4d1d-81a0-f17477a822a9.png)
 
 
@@ -44,5 +44,5 @@ The Other fields consist of:
 | DisplayTitle | A radio button to choose whether the title shows (This is not the banner image title, not sure of use) | yes |
 | Height | Height of the banner | yes |
 
-### *Banner fields example*
+_*Banner fields example:*_
 ![image](https://user-images.githubusercontent.com/89082670/169498018-c4520c46-ecba-4cdf-bc8d-cfb37dac4352.png)
