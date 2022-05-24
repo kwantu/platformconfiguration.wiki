@@ -52,6 +52,8 @@ sudo firewall-cmd --zone=trusted --add-source=41.76.208.255/32 --permanent
 sudo firewall-cmd --zone=trusted --add-source=41.76.209.15/32 --permanent
 sudo firewall-cmd --zone=trusted --add-source=41.76.208.144/32 --permanent
 
+firewall-cmd --zone=trusted --add-port=8003/tcp  --permanent
+
 firewall-cmd --reload
 
 # add a port
