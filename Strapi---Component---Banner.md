@@ -46,3 +46,5 @@ The Other fields consist of:
 
 _*Banner fields example:*_
 ![image](https://user-images.githubusercontent.com/89082670/169498018-c4520c46-ecba-4cdf-bc8d-cfb37dac4352.png)
+
+## 1.3 How can this be developed further?
