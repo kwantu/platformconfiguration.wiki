@@ -110,3 +110,6 @@ https://docs.google.com/document/d/1adzuH8hU06hsC86hC8X7nQFOI6kWc2Rk8rWwX-W2AeA/
 
 Extensive document - https://docs.google.com/document/d/17XLSmw2J_ufguyhwvLGPry_ldNhz5xjcz7ugN8CmRLg/edit?ts=5c136998#heading=h.3f1w5lqqexp0
 
+## Problems with yum db corruption
+[Fix db corruption](https://github.com/kwantu/platformconfiguration/wiki/Yum-db-corruption)
+
