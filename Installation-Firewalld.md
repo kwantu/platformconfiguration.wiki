@@ -61,3 +61,6 @@ firewall-cmd --reload
 firewall-cmd --add-port=8003/tcp --permanent
 firewall-cmd --reload
 
+
+firewall-cmd --permanent --add-rich-rule='rule family="ipv4" source address="154.0.174.125/32" port protocol="tcp" port="8003" accept'
+firewall-cmd --permanent --add-rich-rule='rule family="ipv4" source address="154.0.174.125/32" port protocol="tcp" port="5985" accept'
