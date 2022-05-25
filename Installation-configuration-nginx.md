@@ -184,5 +184,9 @@ server {
        dest=/root/work/letsencrypt.sh
 update=no
 ```
+
+## Setting up authentication to exist from nginx
+
+
 ## Issues regarding loading and converting of certificates
 [Prepare windows certificates for use in nginx](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-nginx-windows-certificates)
