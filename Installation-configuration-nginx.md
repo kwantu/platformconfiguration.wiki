@@ -186,6 +186,10 @@ update=no
 ```
 
 ## Setting up authentication to exist from nginx
+We create a local port 8888 that is blocked from the outside, and that is used to access exist from within node. This uses a nginx to authenticate.
+
+https://www.digitalocean.com/community/tutorials/how-to-set-up-basic-http-authentication-with-nginx-on-centos-7
+
 
 
 ## Issues regarding loading and converting of certificates
