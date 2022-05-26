@@ -190,7 +190,12 @@ We create a local port 8888 that is blocked from the outside, and that is used t
 
 https://www.digitalocean.com/community/tutorials/how-to-set-up-basic-http-authentication-with-nginx-on-centos-7
 
+```bash
+sudo yum install -y httpd-tools
+sudo htpasswd -c /etc/nginx/.htpasswd <name>
+sudo htpasswd -c /etc/nginx/.htpasswd kwantuexistdb
 
+```
 
 ## Issues regarding loading and converting of certificates
 [Prepare windows certificates for use in nginx](https://github.com/kwantu/platformconfiguration/wiki/Installation-configuration-nginx-windows-certificates)
