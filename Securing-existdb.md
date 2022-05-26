@@ -70,4 +70,6 @@ Then review each of the entries that calls exist and set the following
 
 ## Update the exist to create the /kwantu-api collection and set the permissions
 
-Run /db/kwantu-resource/_tools/updatePermissions.xq, after making sure that all the 
+Run /db/kwantu-resource/_tools/updatePermissions.xq, after making sure that all the /db/... collections are "rw-------" only. 
+Use the user manager to make sure that the user guest does not have access to any groups except the guest accounts.
+
