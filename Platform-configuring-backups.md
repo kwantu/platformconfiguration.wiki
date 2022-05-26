@@ -33,7 +33,17 @@ chmod 400 my.cnf
 systemctl restart mysqld
 ```
 
-## Dropbox-Uploader
+## Dropbox
+```bash
+cd ~
+wget https://github.com/dropbox/dbxcli/releases/download/v3.0.0/dbxcli-linux-amd64
+cd /usr/local/bin/
+mv /root/dbxcli-linux-amd64 dbxcli
+chmod 755 dbxcli
+
+
+
+###Dropbox-Uploader
 ``` bash
 Install from github
 cd /opt
