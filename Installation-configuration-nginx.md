@@ -195,6 +195,8 @@ sudo yum install -y httpd-tools
 sudo htpasswd -c /etc/nginx/.htpasswd <name>
 sudo htpasswd -c /etc/nginx/.htpasswd kwantuexistdb
 
+YWRtaW46ZHBWNjNIMkE1VHlOVEhVbXp4dFA=
+
 ```
 
 ## Issues regarding loading and converting of certificates
