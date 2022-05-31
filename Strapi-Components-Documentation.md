@@ -10,6 +10,8 @@ Components are the building blocks of Strapi pages. There are a number of compon
 | [Banner](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Banner) | A banner is a component that contains an adjustable number of slides. Each slide has an image, a text component and a button. | No Work Needed | Yes |
 | [Bulletpointfeature](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Bulletpointfeature) | This component displays a list with a button at the bottom for the user to click at the bottom | Minor Improvements Needed | Yes |
 | [Chart](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Chart) | This component displays a chart from betterdata | No Work Needed | Yes |
+| [CircularLists](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---CircularLists) | This component renders a collection of items such as links to blogs and documents | No Work Needed | No |
+| [Circulars](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Circulars) | This component defines the item that appears inside a CircularList] | No Work Needed | No |
 | [Contact](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Contact) |  | No Work Needed | No |
 | [Contextsdo](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Contextsdo) |  | No Work Needed | No |
 | [Elasticchart](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Elasticchart) | Displays an elastic chart from betterdata | No Work Needed | No |
