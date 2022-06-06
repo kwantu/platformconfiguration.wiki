@@ -5,6 +5,9 @@ Add this line to chttpd in local.ini
 ```
 [chttpd]
 authentication_handlers = {chttpd_auth, jwt_authentication_handler}, {chttpd_auth, default_authentication_handler}
+[jwt_keys]
+hmac:_default=RChHK0tiUGVTaFZtWXEzdDZ3OXokQyZFKUhATWNRZlRqV25acjR1N3ghQSVEKkctSmFOZFJnVWtYcDJzNXY4eQ==
+
 ```
 ## Create the data base folders
 
