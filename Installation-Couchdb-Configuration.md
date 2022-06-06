@@ -1,5 +1,11 @@
 [back to installations page ...](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 
+## Enable the JWT
+Add this line to chttpd in local.ini
+```
+[chttpd]
+authentication_handlers = {chttpd_auth, jwt_authentication_handler}, {chttpd_auth, default_authentication_handler}
+```
 ## Create the data base folders
 
 ```bash
