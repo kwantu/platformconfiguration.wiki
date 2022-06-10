@@ -113,3 +113,6 @@ Extensive document - https://docs.google.com/document/d/17XLSmw2J_ufguyhwvLGPry_
 ## Problems with yum db corruption
 [Fix db corruption](https://github.com/kwantu/platformconfiguration/wiki/Yum-db-corruption)
 
+
+# Azure file share
+
