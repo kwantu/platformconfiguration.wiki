@@ -114,5 +114,5 @@ Extensive document - https://docs.google.com/document/d/17XLSmw2J_ufguyhwvLGPry_
 [Fix db corruption](https://github.com/kwantu/platformconfiguration/wiki/Yum-db-corruption)
 
 
-# Azure file share
-
+## Azure file share
+[Fix db corruption](https://github.com/kwantu/platformconfiguration/wiki/Azure-file-share-backups)
