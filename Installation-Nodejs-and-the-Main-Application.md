@@ -76,7 +76,7 @@ npm install -g bower
 npm install -g gulp
 npm install -g pm2
 npm install --only=prod
-bower install --allow-root
+bower install
 ```
 If you have a problem with bower requiring a proxy server then create the following `.bowerrc` is next to the `bower.json`. And if there is no .bowerrc file near the bower.json file, you can create one by yourself.
 
