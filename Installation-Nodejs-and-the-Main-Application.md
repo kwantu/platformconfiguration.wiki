@@ -16,29 +16,6 @@ yum install centos-release-scl
 yum group install "Development Tools"
 yum install gcc gcc-c++ kernel-devel make
 ```
-## Install Node we are using the nvm installation approach
-
-1. Install nvm
-```bash
-wget https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh
-chmod 755 install.sh
-./install.sh
-nvm install 12.8
-```
-
-2. Then install npm<br>
-```bash
-yum install npm
-```
-Once again, if there is a proxy then tell npm where to find it.<br>
-```bash
-#DRDLR
-npm config set proxy http://10.131.100.135:3128
-#DPW
-npm config set proxy http://10.123.227.33:3128
-npm config set https-proxy http://10.123.227.33:3128
-npm config set strict-ssl false
-```
 
 ## Then create and clone the betterdata application 
 1. Create the kwantu user and the folder
@@ -68,8 +45,34 @@ git config --global http.proxy http://10.131.100.135:3128
 #DPW
 git config --global http.proxy http://10.123.227.33:3128
 ```
-3. Then install the betterdata app using npm
+## Install Node we are using the nvm installation approach
+1. Install nvm
 ```bash
+wget https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh
+chmod 755 install.sh
+./install.sh
+nvm install 12.8
+```
+
+2. Then install npm<br>
+```bash
+yum install npm
+```
+Once again, if there is a proxy then tell npm where to find it.<br>
+```bash
+#DRDLR
+npm config set proxy http://10.131.100.135:3128
+#DPW
+npm config set proxy http://10.123.227.33:3128
+npm config set https-proxy http://10.123.227.33:3128
+npm config set strict-ssl false
+```
+
+3. Then install the betterdata app using npm
+
+```bash
+
+
 cd /opt/betterdata-mobile/mobile1.8
 
 npm install -g bower
