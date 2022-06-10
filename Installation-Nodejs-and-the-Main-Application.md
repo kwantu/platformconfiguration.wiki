@@ -30,7 +30,7 @@ cd betterdata-mobile
 chown -R kwantu:kwantu /opt/betterdata-mobile
 
 # change to the new kwantu user
-sudo s - kwantu
+sudo su - kwantu
 cd /opt/betterdata-mobile/
 ```
 2. Then clone the betterdata app from github
