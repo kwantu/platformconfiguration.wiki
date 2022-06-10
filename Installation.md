@@ -115,4 +115,4 @@ Extensive document - https://docs.google.com/document/d/17XLSmw2J_ufguyhwvLGPry_
 
 
 ## Azure file share
-[Fix db corruption](https://github.com/kwantu/platformconfiguration/wiki/Azure-file-share-backups)
+[Azure file share to backup linux files](https://github.com/kwantu/platformconfiguration/wiki/Azure-file-share-backups)
