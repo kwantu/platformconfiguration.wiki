@@ -120,29 +120,6 @@ cd /opt/betterdata-mobile/mobile1.8
 /bin/su -c '/bin/echo starting betterdata; cd /opt/betterdata-mobile/mobile1.8; sh /opt/betterdata-mobile/mobile1.8/installation/build.sh PROD01 &' - kwantu
 ```
 
-## First time setup
-Once server is up we need to run
-1. create index service for all communities
-2. Publish community configuration for 29000 community
-3. set build access to 38 user to 0
-4. Run clearOutAllOldWorkers.xq for communities
-5. Run /db/kwantu-resource/_tools/updatePermissions.xq on new exist to set public services access.
-
-## Resetting the change feed control for the first time.
-1. In the mysql database go to mobile1_8.`changes_feed_control`
-2. Remove all the records.
-3. Insert the all_db record into the table
-```sql
-INSERT INTO `mobile1_8`.`changes_feed_control` (`db_name`,`bookmark`,`status`,`mode`)
-VALUES ('all_dbs',0,'setup','setup');
-...
-
-To stop the application
-```bash
-sudo su - kwantu
-pm2 stop all
-```
-
 ## Then create and clone the kwantu Portal 
 1. Create the kwantu user and the folder
 ```bash
@@ -167,4 +144,29 @@ git clone https://<token>@github.com/kwantu/kwantuPortal.git
 cd /opt/kwantuPortal
 
 npm install
+```
+
+
+## First time setup
+From here onwards not on Ansible. </br>
+Once server is up we need to run
+1. create index service for all communities
+2. Publish community configuration for 29000 community
+3. set build access to 38 user to 0
+4. Run clearOutAllOldWorkers.xq for communities
+5. Run /db/kwantu-resource/_tools/updatePermissions.xq on new exist to set public services access.
+
+## Resetting the change feed control for the first time.
+1. In the mysql database go to mobile1_8.`changes_feed_control`
+2. Remove all the records.
+3. Insert the all_db record into the table
+```sql
+INSERT INTO `mobile1_8`.`changes_feed_control` (`db_name`,`bookmark`,`status`,`mode`)
+VALUES ('all_dbs',0,'setup','setup');
+...
+
+To stop the application
+```bash
+sudo su - kwantu
+pm2 stop all
 ```
