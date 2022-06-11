@@ -73,3 +73,11 @@ fc-list | grep "Arial"
 ```
 If you do not find any result in grep then install above packages using "reinstall" command again.
 
+# FAQ
+## Changing the ports that exist run on for version 3.3.0
+```
+# for http port
+./tools/jetty/etc/jetty-http.xml
+# for https port
+./tools/jetty/etc/jetty-ssl.xml:14:
+```
