@@ -287,4 +287,5 @@ Setting this argument to a number greater than zero can keep your CouchDB instal
 vim /etc/defaults/couchdb 
 export ERL_FLAGS="+A 4"
 ```
-
+### Clousseau
+https://dev.to/yenyih/how-to-setup-clouseau-for-couchdb-search-on-unix-like-systems-14gj
