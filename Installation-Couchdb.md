@@ -7,10 +7,9 @@
 
 In CentOS open the following yum package repository
 ```bash
-# on ubuntu
-sudo mkdir /etc/yum.repos.d
-
-sudo vim /etc/yum.repos.d/bintray-apache-couchdb-rpm.repo
+# 
+sudo yum install -y yum-utils
+sudo yum-config-manager --add-repo https://couchdb.apache.org/repo/couchdb.repo
 ```
 Place the following text into the repo
 ```ini
