@@ -62,6 +62,7 @@ git config --global http.proxy http://10.123.227.33:3128
 ## Install Node we are using the nvm installation approach
 1. Install nvm
 ```bash
+sudo su - kwantu
 cd /opt
 sudo wget https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh
 sudo chmod 755 install.sh
