@@ -17,8 +17,22 @@ yum group install "Development Tools"
 yum install gcc gcc-c++ kernel-devel make
 ```
 
+1. Then install npm<br>
+```bash
+yum install npm
+```
+Once again, if there is a proxy then tell npm where to find it.<br>
+```bash
+#DRDLR
+npm config set proxy http://10.131.100.135:3128
+#DPW
+npm config set proxy http://10.123.227.33:3128
+npm config set https-proxy http://10.123.227.33:3128
+npm config set strict-ssl false
+```
+
 ## Then create and clone the betterdata application 
-1. Create the kwantu user and the folder
+2. Create the kwantu user and the folder
 ```bash
 sudo su -
 useradd kwantu
@@ -33,7 +47,7 @@ chown -R kwantu:kwantu /opt/betterdata-mobile
 sudo su - kwantu
 cd /opt/betterdata-mobile/
 ```
-2. Then clone the betterdata app from github
+3. Then clone the betterdata app from github
 ```bash
 # Note that you need the valid token. Get it from the secure lastpass Vault.
 git clone https://<token>@github.com/kwantu/mobile1.8.git
@@ -48,26 +62,12 @@ git config --global http.proxy http://10.123.227.33:3128
 ## Install Node we are using the nvm installation approach
 1. Install nvm
 ```bash
-wget https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh
-chmod 755 install.sh
+cd /opt
+sudo wget https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh
+sudo chmod 755 install.sh
 ./install.sh
 nvm install 12.8
 ```
-
-2. Then install npm<br>
-```bash
-yum install npm
-```
-Once again, if there is a proxy then tell npm where to find it.<br>
-```bash
-#DRDLR
-npm config set proxy http://10.131.100.135:3128
-#DPW
-npm config set proxy http://10.123.227.33:3128
-npm config set https-proxy http://10.123.227.33:3128
-npm config set strict-ssl false
-```
-
 3. Then install the betterdata app using npm
 
 ```bash
