@@ -14,6 +14,10 @@ When a community adopts a new application, an application adoption configuration
 |8.0| `showHelp ` | Values may be true or false.  Determines if SDO help is shown on or off by default |
 |9.0| `"icon": "fileName"` | Specifies the icon for the app.  They may be sourced from here - https://fontawesome.com/v4.7/icons/. If this property is not present it will fallback to the property defined in app config. |
 |10.0| `"desc": "<i18n object>"` | Specifies the description for the app. (Supports multi-language). If this property is not defined then it will fallback to the property defined in the app config.|
+| 11.0 | `restrictAvailability` | If this field is set to true then only users with a role on the app will be able to view the app. If false then it is hidden |
+| 12.0 | `adoptionProfile` | This is the unique identifier for the adoption file |
+| 13.0 | `version` | This is the version number of the app adoption file |
+
 
 ```
 {
