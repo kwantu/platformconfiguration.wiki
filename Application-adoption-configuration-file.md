@@ -17,6 +17,8 @@ When a community adopts a new application, an application adoption configuration
 | 11.0 | `restrictAvailability` | If this field is set to `true` then only users with a role on the app will be able to view the app. If `false` then it is hidden |
 | 12.0 | `adoptionProfile` | This is the unique identifier for the adoption file |
 | 13.0 | `version` | This is the version number of the app adoption file |
+| 14.0 | `permissions`| This allows you to overwrite any permissions in the [application config](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file). The format for this is the exact same |
+| 15.0 | `rolesMap` | This allows you to overwrite roles in the [application config](https://github.com/kwantu/platformconfiguration/wiki/Application-configuration-file). The format for this is the exact same |
 
 
 ```
