@@ -143,18 +143,22 @@ then (model/customModel/cepEvaluationHealth/menCount + model/customModel/cepEval
 
 ```XML
                                                 <calculated>
-                                                    <sum uniqueOnly="">
-                                                        <elementAtomic dataType="currency">
-															<indicatorSet indicatorId="" setId="" Scope="currentUUID" dataType="string">
-																<element elementId="TotalPaymentWages"/>
-														</indicatorSet>
-                                                        </elementAtomic>
-                                                        <elementAtomic dataType="currency">
-															<indicatorSet indicatorId="" setId="" Scope="currentUUID" dataType="">
-																<element elementId="TotalPaymentOther"/>
-															</indicatorSet>
-                                                        </elementAtomic>
-                                                    </sum>
+                                                    <subtract uniqueOnly="false">
+                                                        <from>
+                                                            <elementAtomic dataType="currency">
+    															<indicatorSet indicatorId="" setId="" Scope="currentUUID" dataType="">
+    																<element elementId="TotalPaymentWages"/>
+    														</indicatorSet>
+                                                            </elementAtomic>
+                                                        </from>
+                                                        <this>
+                                                            <elementAtomic dataType="currency">
+    															<indicatorSet indicatorId="" setId="" Scope="currentUUID" dataType="">
+    																<element elementId="TotalPaymentOther"/>
+    															</indicatorSet>
+                                                            </elementAtomic>
+                                                        </this>
+                                                    </subtract>
                                                 </calculated>
 ```
 
