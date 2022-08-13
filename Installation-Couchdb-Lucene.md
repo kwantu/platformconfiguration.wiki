@@ -1,5 +1,59 @@
 [back to installation...](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 
+## Clouseau
+
+1. Install Clouseau 2.21.0  
+```
+https://github.com/cloudant-labs/clouseau/releases/tag/2.21.0 
+```
+2. Add additional jar files for logging purposes not shipped
+```
+log4j-1.2.14.jar
+slf4j-log4j12-1.7.32.jar
+
+Add log4j.properties  for logging configuration
+
+log4j.rootLogger=CONSOLE, FILE
+log4j.appender.CONSOLE=org.apache.log4j.ConsoleAppender
+log4j.appender.CONSOLE.layout=org.apache.log4j.PatternLayout
+log4j.appender.CONSOLE.layout.ConversionPattern=%d{ISO8601} %c [%p] %m%n
+log4j.appender.FILE =org.apache.log4j.FileAppender
+log4j.appender.FILE.File=/opt/clouseau/log.out
+log4j.appender.FILE.Threshold=warn
+log4j.appender.FILE.layout=org.apache.log4j.PatternLayout
+```
+
+3. Add a executable file clouseau under etc/
+```
+#!/bin/sh
+/usr/bin/java -server \
+     -Xmx2G \
+     -Dsun.net.inetaddr.ttl=30 \
+     -Dsun.net.inetaddr.negative.ttl=30 \
+     -Dlog4j.configuration=file:/opt/clouseau/log4j.properties \
+     -XX:OnOutOfMemoryError="kill -9 %p" \
+     -XX:+UseConcMarkSweepGC \
+     -XX:+CMSParallelRemarkEnabled \
+     -classpath '/opt/clouseau/*' \
+     com.cloudant.clouseau.Main \
+     /opt/clouseau/clouseau.ini
+```
+
+4. Indexes community bucket (_design/search)
+```
+userRole
+assignee
+activityRoleUser
+title
+sdo (Verify where it is used now)
+list
+ 
+Indexes at cache bucket (_design/search)
+cache
+```
+
+---
+This is now obsolete
 ## Couchdb-lucene (rnewson)
 
 This is the installation for the rnewson implementation of lucene for Couchdb.<br>
