@@ -196,3 +196,7 @@ SELECT * FROM `mobile1_8`.`user_roles_map` WHERE communityId IN ( 'b9341c47-ce52
 			'be1b7e46-aecd-4295-a4f3-c69efb25510b');
 ```
 
+# Setting up replication
+
+https://medium.com/@naingdroid/how-to-replicate-mysql-databases-eb1de4400082
+https://www.digitalocean.com/community/tutorials/how-to-set-up-replication-in-mysql
