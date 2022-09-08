@@ -107,4 +107,4 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 
 # Other client specific applications
 1. [EPWP](https://github.com/kwantu/platformconfiguration/wiki/EPWP_Setup)
-
+2. [SEF](https://github.com/kwantu/platformconfiguration/wiki/SEF_Support_processes)
