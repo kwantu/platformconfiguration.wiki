@@ -61,6 +61,13 @@ git config --global http.proxy http://10.123.227.33:3128
 ```
 ## Install Node we are using the nvm installation approach
 1. Install nvm
+
+Note that if there is a proxy server then set the environment variables:
+```
+set HTTP_PROXY=10.123.227.33:3128
+
+```
+
 ```bash
 sudo su - kwantu
 cd /opt
