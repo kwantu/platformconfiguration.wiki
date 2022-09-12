@@ -86,6 +86,10 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 
 * [Configure performance and load testing services](https://github.com/kwantu/platformconfiguration/wiki/load-testing)
 
+## Lucene and Clouseau
+
+* [Clouseau index issues](https://github.com/kwantu/platformconfiguration/wiki/lucene-clouseau-issues)
+
 ## ETL, Reports and Dashboards
 
 * [Managing the ETL environment](https://github.com/kwantu/platformconfiguration/wiki/etl-environment-mysql)
