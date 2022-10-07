@@ -49,7 +49,7 @@ _*Pie Chart Example 1*_
 | Group By | This is where you can define whether the query used in elastic will group the data by a certain field. Currently we are limited to 2 options. | No |
 | Field | This defines which fields from the data source will be selected in the query. | Yes |
 | Label | This defines what labels to use for the above fields. | Yes |
-| Function | This defines what aggregate function will be applied to the above fields. Currently the choices are:  Sum, Average, Count, Distinct Count| Yes |
+| Function | This defines what aggregate function will be applied to the above fields. Currently the choices are:  Sum, Average, Count, Distinct Count | Yes |
 | Chart Library | This defines which chart library you want to draw from.  Older charts tend to use Vega charts but more recently we use eCharts | Yes |
 
 ### 1.2.2.2 Gaps in pie charts
