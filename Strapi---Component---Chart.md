@@ -8,7 +8,7 @@ A Chart component renders a chart from Betterdata. These charts come in differen
 ## 1.2 How to create a Chart
 
 ### 1.2.1 Setup in Betterdata
-Before creating a chart in Strapi we must first have a dashboard setup in Betterdata with a Chart. The VegaChart Widget requires a report as a datasource. To see how to create a report [click here](https://github.com/kwantu/platformconfiguration/wiki/SDO-reports). In this report you will have to configure a chart. This information will define the chart on the dashboard. One the report is setup you can create your chart.
+Before creating a chart in Strapi we must first have a dashboard setup in Betterdata with a Chart. The VegaChart Widget requires a report as a datasource. To see how to create a report [click here](https://github.com/kwantu/platformconfiguration/wiki/SDO-reports). In this report you will have to configure a chart. This information will define the chart on the dashboard. Once the report is setup you can create your chart.
 
 _*Chart Example 1*_
 
