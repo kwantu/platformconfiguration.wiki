@@ -30,7 +30,13 @@ _*Chart Example 1*_
 
 ### 1.2.2.1 Pie Chart
 
-This chart type renders a pie chart. There are 2 ways of using this chart. You can use this chart to use data from multiple fields or just one field. You may want to use multiple fields for example: Incoming and Outgoing. For this user story a client may want to see a pie chart that shows the total flow of cash incoming and outgoing across all of their businesses. To achieve this we can input the `Field` as `"incoming,outgoing"` and use the `function` `Sum`. For an example where there is just one field used then imagine a client wants to have a count of how many of his businesses he has in each province. To achieve this we can set the `Group By` to be `province`, the `Field` to `businessName` and finally the `Function` to `Distinct Count`.
+This chart type renders a pie chart. There are 2 ways of using this chart. 
+
+**Scenario 1**
+You can use this chart to use data from multiple fields or just one field. You may want to use multiple fields for example: Incoming and Outgoing. For this user story a client may want to see a pie chart that shows the total flow of cash incoming and outgoing across all of their businesses. To achieve this we can input the `Field` as `"incoming,outgoing"` and use the `function` `Sum`. 
+
+**Scenario 2**
+For an example where there is just one field used then imagine a client wants to have a count of how many of his businesses he has in each province. To achieve this we can set the `Group By` to be `province`, the `Field` to `businessName` and finally the `Function` to `Distinct Count`.
 
 _*Pie Chart Example 1*_
 
