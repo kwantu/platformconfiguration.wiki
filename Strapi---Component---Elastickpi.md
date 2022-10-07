@@ -28,7 +28,7 @@ _*Kpi Example 1*_
 | Function |  This defines what aggregate function will be applied to the above field. Currently the choices are:  Sum, Average, Count, Distinct Count | No |
 | Prefix |  This defines a prefix label that will appear above the field value | No |
 | Suffix |  This defines a suffix label that will appear after the field value | No |
-| JS Function |  JS stands for Java Script. The only option for this is `Percentage`. This is only used in certain circumstances. To use this you **MUST** provide 2 fields comma separated with no whitespace. This function will then calculate the percentage difference of the 2 fields provided | No |
+| JS Function |  JS stands for Java Script. The only option for this is `Percentage`. This is only used in certain circumstances. To use this you **MUST** provide 2 fields comma separated with no whitespace, For example: `Numerator,Denominator`. This function will then calculate the percentage difference of the 2 fields provided | No |
 | Run across communities | If the community this dashboard is on has child communities and you would like to pull data from all communities then tick this | No |
 | filter | Here select which fields correspond to which filters you have defined | No |
 
