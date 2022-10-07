@@ -10,5 +10,5 @@
 | Elastic Bar Chart | What is the purpose of the X axis, Y axis, Field, Label | Discussion | N/A |
 | Elastic Bar Chart | Can we create stacked and grouped bar charts? | Discussion | N/A |
 | Elastic Mix-line-bar Charts | What is the purpose of the X axis, Y axis, Y1 axis, Field, Label | Discussion |N/A |
-| Elastic Kpi | Is it possible to have where clauses for kpis so that, For example: A user may want a count of the field gender where that value is equal to 'Male' | Discussion |N/A |
+| Elastic Kpi | Is it possible to have where clauses for kpis so that, For example: A user may want a count of the field `gender` where that value is equal to `Male` | Discussion |N/A |
 | Elastic Kpi | Check functionality | Discussion |N/A |
