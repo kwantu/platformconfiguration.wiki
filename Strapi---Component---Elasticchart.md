@@ -1,7 +1,47 @@
 [Return to Components](https://github.com/kwantu/platformconfiguration/wiki/Strapi-Components-Documentation)
 
-# Elasticchart
+# 1. Elastic Charts
 
-## Strapi
+## 1.1 What are Elastic Charts?
+An Elastic Chart component renders a chart from Betterdata. This component builds a query in elastic based on the users inputs to the fields. The component will then run that query in elastic to get the data required to populate the chart.
 
-## BetterData
+## 1.2 Setup in Betterdata
+The benefit of the elastic chart is that we no longer need to create a report to pull the data from. This means the setup is simpler. There are currently 3 different types of charts _Pie_, _Bar_ and _Line-Bar_. The structure of the widget changes depending which of these you pick.
+
+### 1.2.1 Basic fields
+
+Regardless of what chart type you choose the following fields will be the same.
+
+_*Chart Example 1*_
+
+![image](https://user-images.githubusercontent.com/89082670/194513008-7f17b64f-6f46-4a78-86dc-a7d4ad63408f.png)
+![image](https://user-images.githubusercontent.com/89082670/194513107-b4b03462-cf9f-4ea2-a710-08f4001e0c2d.png)
+
+| Field | Description | Required? |
+| ----- | ----------- | --------- |
+| Node ID | Unique Identifier for the node (randomly generated) | Yes |
+| Box title | Title for the box the chart will be inside, this title only shows when you hover over the box with a mouse | Yes |
+| Widget | All dashboard nodes require you to pick a widget. For this case select *Elastic Chart* | Yes |
+| SDO | This is where you select your data object that will be used as the data source | Yes |
+| Chart type | This is where you select the type of chart you want to render. The following fields will change depending on your choice. The current chart types available are: _Pie_, _Bar_ and _Line-Bar_ | yes |
+| Context filter | This defines the context of the data. _Currently this only works for Strapi_. The case for this is where you want the chart to be filtered on a specific field. For example: filtering on a specific District. | No |
+| filter | Here select which fields correspond to which filters you have defined | No |
+| Run across communities | If the community this dashboard is on has child communities and you would like to pull data from all communities then tick this | No |
+
+### 1.2.1 Pie Chart
+
+This chart type renders a pie chart. There are 2 ways of using this chart. You can use this chart to use data from multiple fields or just one field. You may want to use multiple fields for example: Incoming and Outgoing. For this user story a client may want to see a pie chart that shows the total flow of cash incoming and outgoing across all of their businesses. To achieve this we can input the _Field_ as `"incoming,outgoing"` and use the _function_ `Sum`. For an example where there is just one field used then imagine a client wants to have a count of how many of his businesses he has in each province. To achieve this we can set the _Group By_ to be `province`, the _Field_ to `businessName` and finally the _Function_ to `Distinct Count`.
+
+_*Pie Chart Example 1*_
+
+![image](https://user-images.githubusercontent.com/89082670/194516308-1b2ee217-ab14-4260-b3a0-cd1fcccd6a5a.png)
+
+
+| Field | Description | Required? |
+| ----- | ----------- | --------- |
+| Template | This is a textbox containing the code that will define the template of the chart you are using. It will default to a basic template but can be edited if you know what is required. | Yes |
+| Group By | This is where you can define whether the query used in elastic will group the data by a certain field. Currently we are limited to 2 options. | No |
+| Field | This defines which fields from the data source will be selected in the query. | Yes |
+| Label | This defines what labels to use for the above fields. | Yes |
+| Function | This defines what aggregate function will be applied to the above fields. Currently the choices are:  Sum, Average, Count, Distinct Count| Yes |
+| Chart Library | This defines which chart library you want to draw from.  Older charts tend to use Vega charts but more recently we use eCharts | Yes |
