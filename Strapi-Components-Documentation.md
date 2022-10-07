@@ -15,11 +15,11 @@ Components are the building blocks of Strapi pages. There are a number of compon
 | [Communities](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Communities) | This is the component that creates a new portal based off a communityId | No Work Needed | Yes |
 | [Contact](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Contact) |  | No Work Needed | No |
 | [Contextsdo](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Contextsdo) |  | No Work Needed | No |
-| [Elasticchart](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Elasticchart) | Displays an elastic chart from betterdata | No Work Needed | No |
+| [Elasticchart](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Elasticchart) | Displays an elastic chart from betterdata | Discussion  | Yes |
 | [Elasticcrosstab](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Elasticcrosstab) | Displays an elastic cross tab from betterdata | No Work Needed | No |
-| [Elasticgrid](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Elasticgrid) | Displays an Elastic grid from betterdata | No Work Needed | No |
+| [Elasticgrid](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Elasticgrid) | Displays an Elastic grid from betterdata | Discussion  | Yes |
 | [Elasticheatmap](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Elasticheatmap) | Displays an Elastic heat map from betterdata | No Work Needed | No |
-| [Elastickpi](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Elastickpi) | Displays an Elastic kpi from betterdata | No Work Needed | No |
+| [Elastickpi](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Elastickpi) | Displays an Elastic kpi from betterdata | Discussion | Yes |
 | [Elasticquery](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Elasticquery) |  | No Work Needed | No |
 | [Featureimages](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Featureimages) | Displays an image with text and a button. | No Work Needed | No |
 | [Filters](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Filters) | Displays a filter that will filter nodes from the same dashboard. | No Work Needed | No |
