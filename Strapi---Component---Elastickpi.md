@@ -35,3 +35,4 @@ _*Kpi Example 1*_
 ### 1.2.2 Gaps in Kpi
 
 1. Is it possible to have where clauses for kpis so that, For example: A user may want a count of the field `gender` where that value is equal to 'Male'
+2. Double check JS Function
