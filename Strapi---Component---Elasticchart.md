@@ -45,3 +45,14 @@ _*Pie Chart Example 1*_
 | Label | This defines what labels to use for the above fields. | Yes |
 | Function | This defines what aggregate function will be applied to the above fields. Currently the choices are:  Sum, Average, Count, Distinct Count| Yes |
 | Chart Library | This defines which chart library you want to draw from.  Older charts tend to use Vega charts but more recently we use eCharts | Yes |
+
+### 1.2.2 Gaps in pie charts
+
+1. Can we provide labels that are not dynamically set by fields in elastic?
+2. Can we provide percentages upon mouse-over of a segment in the chart?
+3. 
+
+## Overall Gaps
+
+1. Does the context filter work in BetterData?
+2. Can we have a chart that is hard-coded to be pre-filtered. Similar to how the context filter works in strapi. For this we cannot use the filter option as we only want the filter to effect the specific chart and no other dashboard widgets.
