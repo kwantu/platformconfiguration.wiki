@@ -70,7 +70,7 @@ _*Bar Chart Example 1*_
 | Function | This defines what aggregate function will be applied to the above fields. Currently the choices are:  Sum, Average, Count, Distinct Count| Yes |
 | Chart Library | This defines which chart library you want to draw from.  Older charts tend to use Vega charts but more recently we use eCharts | Yes |
 
-### 1.2.3.2 Gaps in bar charts
+### 1.2.4.2 Gaps in bar charts
 
 1. What is the purpose of the X axis, Y axis, Field, Label
 2. Can we create stacked and grouped bar charts?
@@ -95,11 +95,11 @@ _*Line-Bar Chart Example 1*_
 | Function | This defines what aggregate function will be applied to the above fields. Currently the choices are:  Sum, Average, Count, Distinct Count| Yes |
 | Chart Library | This defines which chart library you want to draw from.  Older charts tend to use Vega charts but more recently we use eCharts | Yes |
 
-### 1.2.3.2 Gaps in bar charts
+### 1.2.4.2 Gaps in Mix-line-bar charts
 
 1. What is the purpose of the X axis, Y axis, Y1 axis, Field, Label
 
-## Overall Gaps
+## 1.3 Overall Gaps
 
 1. Does the context filter work in BetterData?
 2. Can we have a chart that is hard-coded to be pre-filtered. Similar to how the context filter works in strapi. For this we cannot use the filter option as we only want the filter to effect the specific chart and no other dashboard widgets.
