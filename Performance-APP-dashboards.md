@@ -127,3 +127,13 @@
           }
 
 ```
+## Outstanding items
+There are few things pending in my list, but those are not needed for DALRRD, so I will cover them gradually.
+
+//TODO - Pending work
+//calculate trColor
+//transformed values as per definition (Currently it is 1 is 100% 0 otherwise, but we need to pick from UI)
+//higher better lower better (Formula to be applied)
+//question level colors //Question level overriding of the color scheme
+//parent node level colors // Node level overriding of the color scheme
+//TR aggregation function is sum by default - do we need a way to define ?
