@@ -10,7 +10,7 @@
 5. Build is up on staging, so please start integration testing.
 6. I also created one service to populate the same for already captured nodes. Please ping me if you already have data captured and want to use that.  
 7. If all sound good then please push this information to the document for later references.
-8. The structure of the node result is below with small description after the \\ about the field… please check that once…
+8. The structure of the node result is below with small description after the // about the field… please check that once…
 
 ```json
 {
