@@ -34,6 +34,7 @@ FROM community WHERE elasticCode = 'sef' AND communityid LIKE 'sef-%';
 ```
 
 ## Refresh all the reports on the UIF Month End Run
+Note that this can only be done if the month end is completed and in complete status
 ```
 curl http://localhost:8888/exist/restdb/kwantu-resource/_tools/refreshUIFReports.xq?communityId=xxxxxx&seq=n
 ```
