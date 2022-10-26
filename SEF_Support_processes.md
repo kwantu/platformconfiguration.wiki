@@ -32,3 +32,8 @@ ORDER BY p.`G_COMMUNITYID` DESC;
 SELECT CONCAT("curl http://localhost:5002/apicall/createUIFReportWorker?communityId=",communityId)
 FROM community WHERE elasticCode = 'sef' AND communityid LIKE 'sef-%';
 ```
+
+## Refresh all the reports on the UIF Month End Run
+```
+curl http://localhost:8888/exist/restdb/kwantu-resource/_tools/refreshUIFReports.xq?communityId=xxxxxx&seq=n
+```
