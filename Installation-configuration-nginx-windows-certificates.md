@@ -27,3 +27,4 @@ server {
  include /etc/nginx/mime.types;
 }
 ```
+https://gist.github.com/mediaupstream/a2694859b1afa59f26be5e8f6fd4806a
