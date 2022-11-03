@@ -52,7 +52,7 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 
 ## Reports and Dashboards
 
-### [Dashboards](https://github.com/kwantu/platformconfiguration/wiki/Dashboards)
+1. [Dashboards](https://github.com/kwantu/platformconfiguration/wiki/Dashboards)
 
 ## API to access the workflow directly
 
