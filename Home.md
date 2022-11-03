@@ -50,6 +50,10 @@ This section of the documentation covers Apps.
 
 Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 
+## Reports and Dashboards
+
+### [Dashboards](https://github.com/kwantu/platformconfiguration/wiki/Dashboards)
+
 ## API to access the workflow directly
 
 * [GET api](https://github.com/kwantu/platformconfiguration/wiki/GETAPI)
