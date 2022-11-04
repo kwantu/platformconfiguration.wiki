@@ -17,5 +17,11 @@ Dashboards are a high level summary of reporting data extracted from Data-object
 [How to configure dashboards](https://github.com/kwantu/platformconfiguration/wiki/Strapi---How-to-configure-dashboards)
 
 1. [Maps](https://github.com/kwantu/platformconfiguration/wiki/configuration-maps-leaflet-dashboards)
-2. [ElasticCharts]
+2. [ElasticCharts](https://github.com/kwantu/platformconfiguration/wiki/Dashboards-elasticharts)
+|Type|notes|
+|----|------|------|
+|[Bar](https://github.com/kwantu/platformconfiguration/wiki/Dashboards-elasticharts-bar)|Notes....|
+|[Stackedbar](https://github.com/kwantu/platformconfiguration/wiki/Dashboards-elasticharts-stackedbar)|Notes....|
+|[Groupedbar](https://github.com/kwantu/platformconfiguration/wiki/Dashboards-elasticharts-groupedbar)|Notes....|
+
 3. [Performance](https://github.com/kwantu/platformconfiguration/wiki/Performance-APP-dashboards)
