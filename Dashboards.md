@@ -20,7 +20,7 @@ Dashboards are a high level summary of reporting data extracted from Data-object
 2. [ElasticCharts](https://github.com/kwantu/platformconfiguration/wiki/Dashboards-elasticharts)
 
 |Type|Notes|
-|----|------|------|
+|----|------|
 |[Bar](https://github.com/kwantu/platformconfiguration/wiki/Dashboards-elasticharts-bar)|Notes....|
 |[Stackedbar](https://github.com/kwantu/platformconfiguration/wiki/Dashboards-elasticharts-stackedbar)|Notes....|
 |[Groupedbar](https://github.com/kwantu/platformconfiguration/wiki/Dashboards-elasticharts-groupedbar)|Notes....|
