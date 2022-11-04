@@ -18,7 +18,8 @@ Dashboards are a high level summary of reporting data extracted from Data-object
 
 1. [Maps](https://github.com/kwantu/platformconfiguration/wiki/configuration-maps-leaflet-dashboards)
 2. [ElasticCharts](https://github.com/kwantu/platformconfiguration/wiki/Dashboards-elasticharts)
-|Type|notes|
+
+|Type|Notes|
 |----|------|------|
 |[Bar](https://github.com/kwantu/platformconfiguration/wiki/Dashboards-elasticharts-bar)|Notes....|
 |[Stackedbar](https://github.com/kwantu/platformconfiguration/wiki/Dashboards-elasticharts-stackedbar)|Notes....|
