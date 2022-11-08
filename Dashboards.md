@@ -25,5 +25,6 @@ Dashboards are a high level summary of reporting data extracted from Data-object
 |Barchart|[Bar](https://github.com/kwantu/platformconfiguration/wiki/Dashboards-elasticharts-bar)|Notes....|
 |Barchart|[Stackedbar](https://github.com/kwantu/platformconfiguration/wiki/Dashboards-elasticharts-stackedbar)|Notes....|
 |Barchart|[Groupedbar](https://github.com/kwantu/platformconfiguration/wiki/Dashboards-elasticharts-groupedbar)|Notes....|
+|Barchart|[MixedLinebar](https://github.com/kwantu/platformconfiguration/wiki/Dashboards-elasticharts-mixedlinebar)|Notes....|
 
 3. [Performance](https://github.com/kwantu/platformconfiguration/wiki/Performance-APP-dashboards)
