@@ -7,6 +7,23 @@ Layout
 
 ![image](https://user-images.githubusercontent.com/13048828/200645093-b0a5461b-44aa-41ec-b993-8b7e0d1a65e9.png)
 
+Layout Fields
+
+|   Field	| description   	|
+|---	|---	|
+|  field 	| field used to fetch data [list of comma seperated fields]   	|
+|  function 	| the aggr function used to fetch the fields data like sum or average   	|
+|   groupBy(1 to 5)	|Field on which group by will be applicable   	|
+|   xAxis	|Field on which the candle category will be decided   	|
+|   label	|   labels for each field respectively 	|
+|   	|   	|
+
+
+## Note
+
+Only fields defined in field list as comma seperated and groupBy fields are will be retuned in the datasource response
+
+
 
 Config
 
