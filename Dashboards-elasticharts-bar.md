@@ -35,3 +35,10 @@ Config
             "filterMapping": []
           }
 ```
+
+Rendered chart
+
+![image](https://user-images.githubusercontent.com/13048828/200745844-8bf404e5-0547-45de-a7c7-f89e2d56408e.png)
+
+
+
