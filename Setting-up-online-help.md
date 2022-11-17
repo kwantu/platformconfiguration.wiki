@@ -32,42 +32,32 @@ User section help will cover 7 pages. You can configure more than one help secti
 
 Application help will cover areas depending on application config and the contexts available. For example below are from CA outcome harvesting application
 
+
+| ID        | Level           |  Page |
+| :------------- |:-------------| :-----|
+| profile:details | Profile | Details page|
+| profile:forms | Profile | Workflow page |
+| profile:data | Profile | Data page |
+| profile:default | Profile |Whichever page is set as the default |
+| profile:roles | Profile | Roles page |
+| profile:settings | Profile | Not used |
+| profile:profileExternal | Profile | Not used |
+| profile:subprofilenodes | Profile | Not used |
+| profile:profileDashboard | Profile | Not used |
+| profile:subprocess:processName | Profile | A specific sub process workflow page|
+| application:instances | Application | Profile listing page |
+| application:pending | Application | Not used |
+| application:appLevel | Application | Not used |
+| application:adoption | Application | Adoption workflow page |
+| application:appRoles | Application | Roles page |
+| profile:profileDashboard | Application | Not used |
+| subprofile:profileRegistration:categoryName | Sub profile | Sub profile category listing page |
+| subprofile:profileRegistration:list | Sub profile | Not used |
+| subprofile:profileRegistration:node | Sub profile | Default page |
+| subprofile:profileRegistration:nodeForms | Sub profile | Workflow page |
+| subprofile:profileRegistration:subprofileDashboard | Sub profile | Not used |
+| subprofile:profileRegistration:nodeRoles | Sub profile | Roles page |
 ```
-profile:default
-profile:details
-profile:actions
-profile:forms
-profile:data
-profile:subprofilenodes
-profile:profileDashboard
-profile:roles
-profile:profileExternal
-profile:settings
 
-profile:subprocess:profileRegistration
-profile:subprocess:programmes
-profile:subprocess:Projects
-profile:subprocess:outcomes
-profile:subprocess:promiseData
-profile:subprocess:importData
 
-application:instances
-application:pending
-application:appLevel
-application:adoption
-application:appRoles
-
-application:listarea:ChartsData
-application:listarea:ReportsData
-
-subprofile:profileRegistration:catecgorynodes
-subprofile:profileRegistration:list
-subprofile:profileRegistration:node
-subprofile:profileRegistration:nodeForms
-subprofile:profileRegistration:subprofileDashboard
-subprofile:profileRegistration:nodeRoles
-
-subprofile:group:Projects
-subprofile:group:outcomes
-application:group:importData
 ```
