@@ -28,6 +28,7 @@ Components are the building blocks of Strapi pages. There are a number of compon
 | [Hubspotforms](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Hubspotforms) | Will display a hubspot form | No Work Needed | No |
 | [KPIS](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---KPIS) |  | No Work Needed | No |
 | [Lists](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Lists) |  | No Work Needed | No |
+| [New Instance List](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---New---Instance---Lists) |  | No Work Needed | Yes |
 | [PageTitles](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---PageTitles) | Will display a Title with the label you input | No Work Needed | No |
 | [Paragraphs](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Paragraphs) | Allows you to create a paragraph of text using markup (better to use a text_component as this can be created and edited on the page). | No Work Needed | No |
 | [Payments](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Component---Payments) |  | No Work Needed | No |
