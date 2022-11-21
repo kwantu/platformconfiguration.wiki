@@ -30,6 +30,7 @@ The following table lists the steps involved in creating a Kwantu platform app.
 |  8) Test the app                  |                      |              |
 |  9) Versioning the next generation|                      | Templates    |
 | 10) Adopting an app               |                      | Core apps    |
+| 11) Creating an activity          |                      | Core apps    |
 
 * Introduction to the concept of developing Apps on the Kwantu platform
 * Establishing a server environment for: (development, testing and production)
