@@ -122,7 +122,18 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 
 This covers the specification for apps to configure apps on the platform.
 
+| App        | Description           |  Link |
+| :------------- |:-------------| :-----|
+| Config apps | Covers the community, app and workflow config apps | https://docs.google.com/document/d/1LuEnuP9WzAT4fyMUc4P5U85YXmC0_eF4UxfTIszOXcs/edit# |
+| Taxonomy | Covers the taxonomy editor | https://docs.google.com/document/d/1Z3ZjA4HZ--Rc3sRfqk1RSThpI3gKulvKroFcXbB9U0k/edit#heading=h.3ofsqig2719p |
+| Reports | Covers the reports | https://docs.google.com/document/d/16Io6k4uz2JD0sJlrP-9O8nxl1r2af1Zm0uc83he8aV4/edit# |
 
 # Platform specification
 
 This covers the specification for core platform functionality.
+
+| Module        | Description           |  Link |
+| :------------- |:-------------| :-----|
+| User management | Covers user management |  |
+| Notifications | Covers platform notifications | https://docs.google.com/document/d/1djrVPUX8-r8dvRE9-VRnFqRK0SHAVLi98nPJ2Y931Sg/edit# |
+| |  |  |
