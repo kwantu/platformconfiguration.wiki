@@ -134,6 +134,6 @@ This covers the specification for core platform functionality.
 
 | Module        | Description           |  Link |
 | :------------- |:-------------| :-----|
-| User management | Covers user management |  |
+| User management | Covers user management | https://docs.google.com/document/d/1tLvlcWyxyEyA_02gFR3dQvK8Y8EAgLolu-BI6adus8Y/edit# |
 | Notifications | Covers platform notifications | https://docs.google.com/document/d/1djrVPUX8-r8dvRE9-VRnFqRK0SHAVLi98nPJ2Y931Sg/edit# |
 | |  |  |
