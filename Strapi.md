@@ -18,3 +18,4 @@
 1. [Components](https://github.com/kwantu/platformconfiguration/wiki/Strapi-Components-Documentation)
 2. [How To Guides](https://github.com/kwantu/platformconfiguration/wiki/Strapi---How-to-Guides)
 3. [Known Issues](https://github.com/kwantu/platformconfiguration/wiki/Strapi---Known-Issues)
+4. [Roadmap](https://github.com/kwantu/platformconfiguration/wiki/Roadmap-for-dashboards)
