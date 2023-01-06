@@ -165,8 +165,8 @@ Once server is up we need to run
 2. Remove all the records.
 3. Insert the all_db record into the table
 ```sql
-INSERT INTO `mobile1_8`.`changes_feed_control` (`db_name`,`bookmark`,`status`,`mode`)
-VALUES ('all_dbs',0,'setup','setup');
+INSERT INTO `mobile1_8`.`changes_feed_control` (`db_name`,`bookmark`,`status`,`mode`, `type`)
+VALUES ('all_dbs',0,'setup','setup', 'all_dbs');
 ...
 
 To stop the application
