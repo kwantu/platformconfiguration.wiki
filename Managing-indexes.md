@@ -39,12 +39,12 @@ http://<couchdb server domain:port>/<database>/<index>?q=<>&limit=n
 
 where 
 index = index from the tables above
-q = search query to send
+q = search query to send. *:* is the default query to return everything
 limit = number of records to return
 
 Example
-http://10.155.78.82:8003/kwantu_apps_nat-d-24-957e12db-727d-4ccf-9ecb-0a8253a6f4a0/_design/clouseau/_search/list?q=*&limit=1
+http://10.155.78.82:8003/kwantu_apps_nat-d-24-957e12db-727d-4ccf-9ecb-0a8253a6f4a0/_design/clouseau/_search/list?q=*:*&limit=1
 
 Curl example
- curl --noproxy "*" -u<admin user>:<admin password> http://10.155.78.82:8003/kwantu_apps_nat-d-24-957e12db-727d-4ccf-9ecb-0a8253a6f4a0/_design/clouseau/_search/list?q=*&limit=1
+ curl --noproxy "*" -u<admin user>:<admin password> http://10.155.78.82:8003/kwantu_apps_nat-d-24-957e12db-727d-4ccf-9ecb-0a8253a6f4a0/_design/clouseau/_search/list?q=*:*&limit=1
 ```
