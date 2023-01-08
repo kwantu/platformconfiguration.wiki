@@ -3,7 +3,7 @@
 This service creates all the indexes needed for a community, or recreates them. <br>
 Note that you can pass the value of **'all'** for the communityId. In this case it will create indexes for all the communities on the server. <br>
 
-```http
+```
 https://<hostname>/exist/rest/db/kwantu-resource/api/rest/createIndex?communityId=<communityId>&delete=<deleteOrcreate>
 
 where:
