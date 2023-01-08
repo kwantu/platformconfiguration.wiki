@@ -48,3 +48,10 @@ http://10.155.78.82:8003/kwantu_apps_nat-d-24-957e12db-727d-4ccf-9ecb-0a8253a6f4
 Curl example
  curl --noproxy "*" -u<admin user>:<admin password> http://10.155.78.82:8003/kwantu_apps_nat-d-24-957e12db-727d-4ccf-9ecb-0a8253a6f4a0/_design/clouseau/_search/list?q=*:*&limit=1
 ```
+Helper code to create the call for all communities
+```sql
+select 
+concat("curl --noproxy ""*"" -u<admin user>:<admin password> ""<couchdb server domain:port>/kwantu_apps_",communityid,"/<index>?q=*:*&limit=1"" >> curl.out")
+from `community` 
+where accessType = '1'
+```
