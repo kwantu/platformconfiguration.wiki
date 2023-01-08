@@ -14,3 +14,26 @@ where:
 for example:
 https://kwantu.me/exist/rest/db/kwantu-resource/api/rest/createIndex?communityId=10000&delete=false
 ```
+
+##List of indices
+```
+"bucket": "kwantu_apps_<COMMUNITY_ID>"
+
+_design/clouseau/_search/list
+_design/clouseau/_search/userRole
+_design/clouseau/_search/assignee
+_design/clouseau/_search/activityRoleUser
+_design/clouseau/_search/title
+_design/clouseau/_search/searchWorker
+_design/clouseau/_search/sdo
+               
+"bucket": "kwantu_configs"          
+
+_design/clouseau/_search/qrcode
+
+
+"bucket": "kwantu_user_notifications_<USER_ID>"
+
+_design/clouseau/_search/notifications
+_design/clouseau/_search/fav
+```
