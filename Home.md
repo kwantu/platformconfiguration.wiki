@@ -68,7 +68,7 @@ Get started [here](https://github.com/kwantu/platformconfiguration/wiki/App).
 
 ## Support and maintenance services and procedures<br>
 * This section deals with all those [support and maintenance services and procedures](https://github.com/kwantu/platformconfiguration/wiki/Support-and-Maintenance-Services-and-Procedures) used to perform updates on the databases and data, set up communities etc.
-* [manage indexes](https://github.com/kwantu/platformconfiguration/wiki/Service-to-create-indexes-for-a-community-in-couchdb) 
+* [Manage indexes](https://github.com/kwantu/platformconfiguration/wiki/Managing-indexes) 
 * [Configuration builds to production](https://github.com/kwantu/platformconfiguration/wiki/Service-to-publish-configuration-for-a-community-to-the-production-server)
 * [Setting up online help](https://github.com/kwantu/platformconfiguration/wiki/Setting-up-online-help)
 * [Daily System Administration](https://github.com/kwantu/platformconfiguration/wiki/Daily-Systems-Administratrion)
