@@ -6,7 +6,7 @@ https://github.com/kwantu/platformconfiguration/wiki/Service-to-create-indexes-f
 ## Clouseau search indexes
 The following clouseau search indexes are used
 
-1. "bucket": "kwantu_apps_<COMMUNITY_ID>"
+**1. Indexes on the database: "kwantu_apps_<COMMUNITY_ID>"**
 
 | Index|Notes|
 | :------| :---|
@@ -18,12 +18,33 @@ The following clouseau search indexes are used
 | _design/clouseau/_search/searchWorker| |
 | _design/clouseau/_search/sdo| |
                
-"bucket": "kwantu_configs"          
+**2. Indexes on the database: "kwantu_configs" **         
 
-_design/clouseau/_search/qrcode
+| Index|Notes|
+| :------| :---|
+| _design/clouseau/_search/qrcode| |
 
-"bucket": "kwantu_user_notifications_<USER_ID>"
+**3. Indexes on the database: "kwantu_user_notifications_<USER_ID>"**
 
-_design/clouseau/_search/notifications
-_design/clouseau/_search/fav
+| Index|Notes|
+| :------| :---|
+| _design/clouseau/_search/notifications| |
+| _design/clouseau/_search/fav| |
 
+### Calls to test and initiate the creation of indexes
+The structure of a call to an index is done through a service to the database. Note that the call will need to be properly authenticated.
+
+```
+http://<couchdb server domain:port>/<database>/<index>?q=<>&limit=n
+
+where 
+index = index from the tables above
+q = search query to send
+limit = number of records to return
+
+Example
+http://10.155.78.82:8003/kwantu_apps_nat-d-24-957e12db-727d-4ccf-9ecb-0a8253a6f4a0/_design/clouseau/_search/list?q=*&limit=1
+
+Curl example
+ curl --noproxy "*" -u<admin user>:<admin password> http://10.155.78.82:8003/kwantu_apps_nat-d-24-957e12db-727d-4ccf-9ecb-0a8253a6f4a0/_design/clouseau/_search/list?q=*&limit=1
+```
