@@ -22,9 +22,9 @@ The database servers holds a database per community. This means that we can easi
 
 | Software  | Notes  |
 | :-----| :-----|
-| CouchDB server version 3.1.1 |This is a critical performance tool. If there are load issue, we may need to segment it into a number of severs. |
+| CouchDB server version 3.3.1 |This is a critical performance tool. If there are load issue, we may need to segment it into a number of severs. |
 | Java |For use by the Lucene indexer|
-| Lucene indexer | |
+| Clouseau indexer | |
 
 # Reports server (s)
 
