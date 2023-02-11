@@ -29,6 +29,43 @@ In RedHat/CentOS run the command:
 $ sudo yum -y install epel-release && yum install couchdb
 ```
 
+## Upgrade to Couchdb 3.3.1 issues
+The update will update couchdb, make sure that the vm.args and local.ini are up to date.
+
+1. Update couchdb with the rest of the server
+``` bash
+sudo yum install erlang-reltool
+sudo yum clean all
+sudo yum -y install epel-release
+sudo yum -y update
+
+# if new kernel installed be sure it reboots
+reboot now 
+```
+
+1. Couchdb 3.3.1 requires erlang 20 - 24, but centos by default only installs 16. Before updating we need to remove the old erlang, manually download the rpm from Erlang website, and then install couchdb.
+
+``` bash
+wget https://packages.erlang-solutions.com/erlang-solutions-1.0-1.noarch.rpm
+rpm -Uvh erlang-solutions-1.0-1.noarch.rpm
+yum install gcc gcc-c++ glibc-devel make ncurses-devel openssl-devel autoconf java-1.8.0-openjdk-devel git wget wxBase.x86_64
+
+# now get the latest erlang package - we use 24 because clouseau needs it
+wget https://packages.erlang-solutions.com/erlang/rpm/centos/7/x86_64/esl-erlang_24.3.4.1-1~centos~7_amd64.rpm
+rpm -i esl-erlang_24.3.4.1-1~centos~7_amd64.rpm
+
+# If you get conflicts manually remove erlang 16
+yum erase erlang-erts-R16B-03.18.el7.x86_64
+
+# then  install erlang again
+rpm -i esl-erlang_24.3.4.1-1~centos~7_amd64.rpm
+
+
+
+================================
+This is deprecated
+
+
 ## Install runit service manager
 
 1. Download runit repo for centos
