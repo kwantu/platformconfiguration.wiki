@@ -60,7 +60,11 @@ yum erase erlang-erts-R16B-03.18.el7.x86_64
 # then  install erlang again
 rpm -i esl-erlang_24.3.4.1-1~centos~7_amd64.rpm
 
-
+# in one case libodbc.so.2 needed, fix with 
+#error: Failed dependencies:
+#        libodbc.so.2()(64bit) is needed by esl-erlang-24.3.4.1-1.x86_64
+yum install unixODBC
+```
 
 ================================
 This is deprecated
