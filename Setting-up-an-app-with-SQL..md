@@ -22,6 +22,9 @@
 
 7. Run the service `/db/kwantu-resource/etl/couchdbToMySQL/prepareTables.xql` with the correct `appId`, `communityId` and `appCode`. (If this fails then the most likely issue is with dataTypes being missing)
 
-8. Now update the `etl_control` table with a new row for each community (You can use the `/db/kwantu-resource/etl/couchdbToMySQL/insertEtl.xq` service to do this automatically by updating the parameters for the `$hubCommunityId` and `$childrenTitle`)
+8. Now update the `etl_control` table with a new row for each community (You can use the `/db/kwantu-resource/etl/couchdbToMySQL/insertEtl.xq` service to do this automatically by updating the parameters for the `$hubCommunityId` and `$childrenTitle`. The value of this variable should be the one highlighted yellow in the picture below.)
+
+![image](https://user-images.githubusercontent.com/89082670/219090856-d156f77d-c56e-4e96-8287-3954007782b4.png)
+
 
 Now the etl should start processing
