@@ -7,4 +7,4 @@
 5. Update `etl_appcodes` to have an `app_file_precode` (this must match the precode used in the `table_name` inside the data object `<sql/>` tag that looks like this `tableName="PROJ_localAuthSiteReport"`. Here 'PROJ' is the precode).
 6. Run the service `/db/kwantu-resource/etl/couchdbToMySQL/populate_community_to_hubs_mapping.xql`. This will update the `etl_communityid_appid_mapping` table so that it contains all communities that inside `community_hubs`.
 7. Run the service `/db/kwantu-resource/etl/couchdbToMySQL/prepareTables.xql` with the correct `appId`, `communityId` and `appCode`.
-8. Now update the `etl_control` table with a new row for each community (You can use the `/db/kwantu-resource/etl/couchdbToMySQL/insertEtl.xq` service to do this automatically by updating the parameters for the `$hubCommunityId` and `$childrenTitle` that you will find inside the communityConfig for the hub community.)
+8. Now update the `etl_control` table with a new row for each community (You can use the `/db/kwantu-resource/etl/couchdbToMySQL/insertEtl.xq` service to do this automatically by updating the parameters for the `$hubCommunityId` and `$childrenTitle`)
