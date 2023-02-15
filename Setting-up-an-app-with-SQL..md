@@ -20,6 +20,8 @@
 
 6. Run the service `/db/kwantu-resource/etl/couchdbToMySQL/populate_community_to_hubs_mapping.xql`. This will update the `etl_communityid_appid_mapping` table so that it contains all communities that inside `community_hubs`.
 
-7. Run the service `/db/kwantu-resource/etl/couchdbToMySQL/prepareTables.xql` with the correct `appId`, `communityId` and `appCode`.
+7. Run the service `/db/kwantu-resource/etl/couchdbToMySQL/prepareTables.xql` with the correct `appId`, `communityId` and `appCode`. (If this fails then the most likely issue is with dataTypes being missing)
 
 8. Now update the `etl_control` table with a new row for each community (You can use the `/db/kwantu-resource/etl/couchdbToMySQL/insertEtl.xq` service to do this automatically by updating the parameters for the `$hubCommunityId` and `$childrenTitle`)
+
+Now the etl should start processing
