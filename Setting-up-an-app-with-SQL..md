@@ -6,7 +6,7 @@
  
 ![image](https://user-images.githubusercontent.com/89082670/219081473-d838c55a-140c-47e1-afb6-23b98fcdbf79.png)
 
-3. Add a new row (if not already present) in the `etl_types_appid_mapping` table located in the _mobile1_8 database_ containing `etl_type = 'mySqlSubprocess'` and the appId.
+3. Add a new row (if not already present) in the `etl_types_appid_mapping` table located in the _mobile1_8 database_ containing `etl_type = 'mysqlSubprocess'` and the appId.
 
 ![image](https://user-images.githubusercontent.com/89082670/219082471-cef7c9ce-3a01-433f-a0ce-d00f6b09c0bf.png)
 
