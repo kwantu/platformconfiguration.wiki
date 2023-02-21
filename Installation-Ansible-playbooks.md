@@ -103,7 +103,7 @@ cd ansible/roles
 | Name | Function | Tag options |
 |----|------|-------|
 |BASICS| Basic initial server configuration.| restart_service=true (Restarts the services after running)<br/> clean_temp=false Clears the /tmp/ dir)|
-|COUCHDB| Installs Couchdb Setup. Currently 3.1.2 | -e "couchdb_clustered=true administrator_password=<set password here> jwt_key=<jwt_key here> admins_lucene_password=<set password>"|
+|COUCHDB| Installs Couchdb Setup. Currently 3.3.1 | -e "couchdb_clustered=true administrator_password=<set password here> jwt_key=<jwt_key here> admins_lucene_password=<set password>"|
 |COUCHDB_OPTIMIZE| Set up the optimisation parameters and file limits | ???|
 |ELASTIC| Installs Elastic stack | -e "elastic_setup=true elastic_set_passwords=true" when setting up a new instance. -e "elastic_upgrade_latest=true" when you want to run the upgrade after all the preparations for upgrade has been done|
 |KIBANA| Installs Kibana | -e "kibana_set_passwords=true kibana_setup=true KIBANA_ELASTIC_password=xxxxxxxx"  when setting up a new instance. -e= "kibana_upgrade_latest=true" when you want to run the upgrade after all the preparations for upgrade has been done|
