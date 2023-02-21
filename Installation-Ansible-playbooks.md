@@ -41,6 +41,16 @@ Within each of these environments, you can choose the following host groups <br/
 sudo su - admin
 ssh-copy-id root@<server ip/fqdn>
 ```
+
+Also make sure that the DNS servers to be used are accessible
+```bash
+vi /etc/resolv.conf
+
+nameserver 8.8.8.8
+nameserver 8.8.4.4
+#nameserver 1xx.1xx.1xx.x
+#nameserver 1xx.1xx.1xx.x
+```
 3. Setup the hosts to be set up in the environments/setup/hosts
 
 4. Run the initial setup scripts
