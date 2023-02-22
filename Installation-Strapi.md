@@ -101,9 +101,11 @@ In some cases the build process of NextJs fails, because the there is some error
 1. Create the pem file with the intermediate certificates
 2. Insert the following into the build script:  "export NODE_EXTRA_CA_CERTS=''/etc/nginx/ssh/dalrrd.pem''" Make sure that the certificate file may be read by the user kwantu that executes these procesess.
 3. Delete /opt/kwantuPortal/node_modules folder with al its children
-4. As user kwantu do the npm install
+4. Make sure that you use the correct node version, v14.16.0 at the moment
+5. As user kwantu do the npm install
 ```batch
 chown -R /opt/kwantuPortal
+nvm use v14.16.0
 sudo su - kwantu
 cd /opt/kwantuPortal
 npm install
