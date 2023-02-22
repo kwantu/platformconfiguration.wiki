@@ -108,5 +108,6 @@ chown -R /opt/kwantuPortal
 sudo su - kwantu
 nvm use v14.16.0
 cd /opt/kwantuPortal
+rm -rf /opt/kwantuPortal/node_modules
 npm install
 ```
