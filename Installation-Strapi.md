@@ -105,8 +105,8 @@ In some cases the build process of NextJs fails, because the there is some error
 5. As user kwantu do the npm install
 ```batch
 chown -R /opt/kwantuPortal
-nvm use v14.16.0
 sudo su - kwantu
+nvm use v14.16.0
 cd /opt/kwantuPortal
 npm install
-
+```
