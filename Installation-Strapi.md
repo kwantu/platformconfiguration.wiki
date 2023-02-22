@@ -94,7 +94,9 @@ chmod 755 build.sh
 ```
 # Troubleshooting issues
 
-## In some cases the build process of NextJs fails, because the there is some error like "> Build error occurred FetchError: request to https://netefatsacms.dalrrd.gov.za/graphql failed, reason: unable to verify the first certificate ... errno: 'UNABLE_TO_VERIFY_LEAF_SIGNATURE',  code: 'UNABLE_TO_VERIFY_LEAF_SIGNATURE'"
+## UNABLE_TO_VERIFY_LEAF_SIGNATURE
+
+In some cases the build process of NextJs fails, because the there is some error like "> Build error occurred FetchError: request to https://netefatsacms.dalrrd.gov.za/graphql failed, reason: unable to verify the first certificate ... errno: 'UNABLE_TO_VERIFY_LEAF_SIGNATURE',  code: 'UNABLE_TO_VERIFY_LEAF_SIGNATURE'"
 
 1. Create the pem file with the intermediate certificates
 2. Insert the following into the build script:  "export NODE_EXTRA_CA_CERTS=''/etc/nginx/ssh/dalrrd.pem''" Make sure that the certificate file may be read by the user kwantu that executes these procesess.
