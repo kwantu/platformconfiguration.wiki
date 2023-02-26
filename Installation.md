@@ -99,8 +99,8 @@ This manages the indexes for the profiles and sub-profiles searches. [The instal
 [Install strapi and mongo](https://github.com/kwantu/platformconfiguration/wiki/Installation-Strapi)
 
 ## Zabbix agent
-[Install Zabbix monitor](https://github.com/kwantu/platformconfiguration/wiki/Installation-Zabbix)
-[Install Zabbix agent](https://github.com/kwantu/platformconfiguration/wiki/Installation-Zabbix-agent)
+* [Install Zabbix monitor](https://github.com/kwantu/platformconfiguration/wiki/Installation-Zabbix)
+* [Install Zabbix agent](https://github.com/kwantu/platformconfiguration/wiki/Installation-Zabbix-agent)
 
 # Build and update processes
 
