@@ -1,9 +1,12 @@
 [back to install](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 
-# Installation Zabbix agent - Note that we are using Zabbix 5
-
+# Installation Zabbix agent - 5
+Note that we are using Zabbix 5
+<br/>
 https://computingforgeeks.com/install-and-configure-zabbix-agent-on-centos/
+<br/>
 https://www.zabbix.com/download?zabbix=5.0&os_distribution=centos&os_version=7&components=agent&db=&ws=
+<br/>
 ## Step 1: Add Zabbix repository. 
 To add Zabbix repository run 
 ```bash
