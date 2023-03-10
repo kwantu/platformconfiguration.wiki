@@ -3,6 +3,14 @@
 # Overview of the API to update the system using the workflow engine
 This describes the resources that make up the kwantu data API. All these below endpoints will be used to add application data.
 
+## Add versioning to the API so that it calls the specific
+
+## Worfklow processes
+1. Instantiate the workflow - no data: take it to step 2` seq 1 - So that it it is done only once
+2. Update the workflow, at step 2, and it stays there.
+3. Call the worklfow to transition to complete, 
+4. Instantiate the same processId to the next sequence.
+
 # /api/addProfile
 
 
