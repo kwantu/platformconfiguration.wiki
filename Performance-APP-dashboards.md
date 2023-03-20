@@ -127,6 +127,35 @@
           }
 
 ```
+## Quarterly performance dashboard
+
+This dashboard displays programme level data (i.e. data at level 1 of the hierarchy). This data has been aggregated up from the capture level, which is the leaf level (For DALRRD this is level 4). Each instance of this object is split by quarter. The data from this dashboard comes from the service `db/kwantu-resource/etl/elasticSearch/drdlr/performanceDRDLR/performanceDrdlrCreateReport.xqm`. This service uses the nodeResult file at the Programme level to calculate the data.
+
+### Fields
+
+This is a table showing each field present in the performance indicator dashboard object and what calculation the service does on the nodeResult data if required.
+
+| Field | description | calculation | 
+| ----- | ----------- | ----------- |
+| resultArea | The name of the indicator | `nodeName` |
+| quarter | The quarter the performance was captured | This is represented by "Q" + (quarter as number). For example: Q1, Q2, Q3, Q4 |
+| level | The level of the hierarchy | `nodeLevel` |
+| nodeName | The name of the node | `nodeName` |
+| outline | The outline of the node | `nodeOutline` |
+| sortedOutline | The outline of the node represented in a way that the grids can sort properly. | Take 1.1.1.12 for example. This would become 01010112 |
+| sortedNodeName | This is only used for the programme level and adds the outline in front of the node name. This is so charts can sort correctly | Take Administration with outline 1 for example. This becomes 1. Administration |
+| levelName | This is the level name. For example: Output indicator or Programme | levelName |
+| targetCount | This is the count of targets for this quarter. At the programme level this is the sum of all targets from its children | This is calculated as `aggrTrDue + aggrTrNotDue`  |
+| targetsDue | The number of targets that are due for this quarter | `aggrTrDue` |
+| targetsNotDue | The number of targets that are _NOT_ due for this quarter | `aggrTrNotDue` |
+| targetsAchievedCount | The number of targets that have been achieved for this quarter. This includes indicators that do _NOT_ have targets | `aggTrValueNode` |
+| targetsNotAchieved | The number of targets that have _NOT_ been achieved for this quarter. This includes indicators that do _NOT_ have targets | Currently calculated as `aggTrDenomNode -  aggTrValueNode` (However this is an incorrect calculation) |
+| percentTargetsMet | The percentage of targets that have been met (Current implementation is that given there is a target has that target been met) | This is currently calculated as `aggTrValueNode / aggTrDenomNode * 100` (However this is an incorrect calculation) |
+| percentTargetsNotMet | The percentage of targets that have ¬NOT¬ been met (Current implementation is that given there is a target has that target been met) | This is currently calculated as `100 - aggTrValueNode / aggTrDenomNode * 100` (However this is an incorrect calculation) |
+| overallPerformance | This is the overall performance of this node calculated by the performance of its children. | `nodePerformance` |
+
+## Indicator performance dashboard
+
 ## Outstanding items
 There are few things pending in my list, but those are not needed for DALRRD, so I will cover them gradually.
 ```
