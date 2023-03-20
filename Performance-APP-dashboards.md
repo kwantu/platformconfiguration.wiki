@@ -156,6 +156,8 @@ This is a table showing each field present in the quarterly performance dashboar
 
 ## Indicator performance dashboard
 
+This dashboard shows data on indicator questions. This data comes from the question repeat at the capture level, which is the leaf level. (For DALRRD this is level 4). The data from this dashboard comes from the service `db/kwantu-resource/etl/elasticSearch/drdlr/performanceDRDLR/performanceDrdlrCreateReport.xqm`. This service uses the nodeResult file at the Output Indicator level to calculate the data.
+
 ## Outstanding items
 There are few things pending in my list, but those are not needed for DALRRD, so I will cover them gradually.
 ```
