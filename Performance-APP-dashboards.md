@@ -133,7 +133,7 @@ This dashboard displays programme level data (i.e. data at level 1 of the hierar
 
 ### Fields
 
-This is a table showing each field present in the performance indicator dashboard object and what calculation the service does on the nodeResult data if required.
+This is a table showing each field present in the quarterly performance dashboard object and what calculation the service does on the nodeResult data if required.
 
 | Field | description | calculation | 
 | ----- | ----------- | ----------- |
