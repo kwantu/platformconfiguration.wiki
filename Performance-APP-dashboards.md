@@ -129,6 +129,41 @@
           }
 
 ```
+### Data fields for a node
+
+| Field | Description |
+| ----- | ----------- |
+| aggrTrDue | The number targets due for this node and children |
+| aggTrDenomNode | Duplicate of aggrTrDue |
+| aggrTrNotDue  | The number of targets not due for this node and children |
+| aggrTrAchived| The number of targets that have been achieved given that they are due |
+| aggTrValueNode | The number of targets achieved even if not due |
+| nodePerformance | The performance of this node calculated from its children and itself |
+| aggrPerformanceNode| The performance of this node relative to its siblings (i.e. the weighted performance) |
+| reportedPerformance | The reported performance from questions of the node |
+
+### Data fields for a child
+
+| Field | Description |
+| ----- | ----------- |
+| aggrChildPerformance | The aggrPerformanceNode of child (The weighted performance of the child) This will be summed with all other children to make the nodePerformance for the node |
+| childPerformance | The nodePerformance of the child |
+| aggrTrDue | The number targets due for this node and child |
+| aggrTrAchived | The number of targets that have been achieved given that they are due for the child |
+| aggrTrNotDue | The number of targets not due for the child |
+| aggTrValueNode | The number of targets achieved even if not due |
+| reportedPerformance | The reported performance from questions of that child |
+
+### Data fields for questions
+
+| Field | Description |
+| ----- | ----------- |
+| | |
+| | |
+| | |
+| | |
+| | |
+
 ## Quarterly performance dashboard
 
 This dashboard displays programme level data (i.e. data at level 1 of the hierarchy). This data has been aggregated up from the capture level, which is the leaf level (For DALRRD this is level 4). Each instance of this object is split by quarter. The data from this dashboard comes from the service `db/kwantu-resource/etl/elasticSearch/drdlr/performanceDRDLR/performanceDrdlrCreateReport.xqm`. This service uses the nodeResult file at the Programme level to calculate the data.
