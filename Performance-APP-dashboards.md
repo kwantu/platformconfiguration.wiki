@@ -52,6 +52,7 @@
               "label": ""
             },
             "aggrTrDue": 1, //Count of all the questions in the node and all its descendants having a defined target (i.e number of question in entire branch where Target is not blank and not 0)
+            "aggrTrAchived": 1, //This attribute counts number of question where target was due AND value is captured
             "progress": "",//Related to partner activity
             "notStarted": “", ,//Related to partner activity
             "complete": “", ,//Related to partner activity
@@ -86,6 +87,7 @@
                     "nodeUUID": "ad2eabf8-e4bb-485b-bddd-64c825ebf47a",//UUID
                     "key": "",
                     "aggrTrDue": 1,//aggrTrDue of Child
+                     "aggrTrAchived": 1, //aggrTrAchieved of child
                     "aggrTrNotDue": 0,//aggrTrNotDue of child
                     "aggTrValueNode": 0,//aggrTrValueNode of child
                     "reportedPerformance": 0//reportedPerformance of child
