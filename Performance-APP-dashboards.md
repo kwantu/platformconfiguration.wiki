@@ -158,11 +158,12 @@
 
 | Field | Description |
 | ----- | ----------- |
-| | |
-| | |
-| | |
-| | |
-| | |
+| target | The target for this question |
+| actual | The recorded result for this question |
+| audit | The audited result  for this question |
+| percent | The percent difference between the actual and the target |
+| notDue | True if the target is not due and False otherwise |
+| trValue | Boolean representation of whether target is met. So if percent = 100% then 1 else 0 |
 
 ## Quarterly performance dashboard
 
