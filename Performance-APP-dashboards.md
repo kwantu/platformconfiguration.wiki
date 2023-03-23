@@ -56,9 +56,9 @@
             "progress": "",//Related to partner activity
             "notStarted": “", ,//Related to partner activity
             "complete": “", ,//Related to partner activity
-            "aggTrDenomNode": 0, ,//Count of targets achieved on the node (Doesn’t include children data)
-            "aggrTrNotDue": 0, //Count of all the questions where target is either blank or 0 (Including self and entire branch)
-            "aggTrValueNode": 0, //Count of Targets achived on descendant nodes (Does not include self)
+            "aggTrDenomNode": 0, ,//Count of targets achieved on the node (Doesn’t include children data) AND for the parent of disaggregated nodes (The capturing level) it will calculate on the basis of combinedPerf repeat
+            "aggrTrNotDue": 0, //Count of all the questions where target is either blank or 0 (Including self and entire branch)  AND for the parent of disaggregated nodes (The capturing level) it will calculate on the basis of combinedPerf repeat
+            "aggTrValueNode": 0, //Count of Targets achived on descendant nodes (Does not include self)  AND for the parent of disaggregated nodes (The capturing level) it will calculate on the basis of combinedPerf repeat
             "nodeMilestoneLevel": “", //Milestone level
             "nodeMilestoneName": "",//Milestone Name
             "childPerformanceRepeat": { //Children data (This could be blank if children or any of its descendant is not captured yet. It will fill gradually if any of the node is captured at the leaf level)
@@ -108,6 +108,19 @@
               "summary": "",
               "header": ""
             },
+        "combinedPerf": {
+              "combinedRef": {
+                "combinedData": [    //Question information from disaggregated nodes
+                                       
+                                        "label": //Question label,
+                                        "target": “", //Cumulative Target value from all disaagregated nodes
+                                        "actual": “", //Actual Value from all disaagregated nodes
+                                        "audit": “", // Audit Value from all disaagregated nodes
+]
+              },
+              "summary": "",
+              "header": ""
+            }
             "quesPerf": {
               "quesRef": {
                 "quesData": [//Question information
