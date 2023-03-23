@@ -52,7 +52,7 @@
               "label": ""
             },
             "aggrTrDue": 1, //Count of all the questions in the node and all its descendants having a defined target (i.e number of question in entire branch where Target is not blank and not 0)
-            "aggrTrAchived": 1, //This attribute counts number of question where target was due AND value is captured
+            "aggrDueTrAchived": 1, //This attribute counts number of question where target was due AND value is captured
             "progress": "",//Related to partner activity
             "notStarted": “", ,//Related to partner activity
             "complete": “", ,//Related to partner activity
@@ -87,7 +87,7 @@
                     "nodeUUID": "ad2eabf8-e4bb-485b-bddd-64c825ebf47a",//UUID
                     "key": "",
                     "aggrTrDue": 1,//aggrTrDue of Child
-                     "aggrTrAchived": 1, //aggrTrAchieved of child
+                     "aggrDueTrAchived": 1, //aggrTrAchieved of child
                     "aggrTrNotDue": 0,//aggrTrNotDue of child
                     "aggTrValueNode": 0,//aggrTrValueNode of child
                     "reportedPerformance": 0//reportedPerformance of child
@@ -136,7 +136,7 @@
 | aggrTrDue | The number targets due for this node and children |
 | aggTrDenomNode | Duplicate of aggrTrDue |
 | aggrTrNotDue  | The number of targets not due for this node and children |
-| aggrTrAchived| The number of targets that have been achieved given that they are due |
+| aggrDueTrAchived| The number of targets that have been achieved given that they are due |
 | aggTrValueNode | The number of targets achieved even if not due |
 | nodePerformance | The performance of this node calculated from its children and itself |
 | aggrPerformanceNode| The performance of this node relative to its siblings (i.e. the weighted performance) |
@@ -149,7 +149,7 @@
 | aggrChildPerformance | The aggrPerformanceNode of child (The weighted performance of the child) This will be summed with all other children to make the nodePerformance for the node |
 | childPerformance | The nodePerformance of the child |
 | aggrTrDue | The number targets due for this node and child |
-| aggrTrAchived | The number of targets that have been achieved given that they are due for the child |
+| aggrDueTrAchived | The number of targets that have been achieved given that they are due for the child |
 | aggrTrNotDue | The number of targets not due for the child |
 | aggTrValueNode | The number of targets achieved even if not due |
 | reportedPerformance | The reported performance from questions of that child |
