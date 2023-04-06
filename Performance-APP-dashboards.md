@@ -209,6 +209,39 @@ This is a table showing each field present in the quarterly performance dashboar
 
 This dashboard shows data on indicator questions. This data comes from the question repeat at the capture level, which is the leaf level. (For DALRRD this is level 4). The data from this dashboard comes from the service `db/kwantu-resource/etl/elasticSearch/drdlr/performanceDRDLR/performanceDrdlrCreateReport.xqm`. This service uses the nodeResult file at the Output Indicator level to calculate the data.
 
+# Calculation Scheme Explanation
+There are four different variants of calculation schemes are available in the system. One can apply the scheme at the plan level, which can be overridden at the node level, which further can be overridden at the fields level while defining the questions.
+
+The ultimate impact of the calculation scheme will reflect at the question level according to the following formulas.
+
+## Higher better
+This is the default calculation scheme where the "higher value" will be counted as a better achievement.
+The formula for the percentage = 
+                (actual / target) * 100 
+
+## Lower better
+In a lower-better scheme, the better achievement will be counted when the actual value is less than or equal to the target. 
+The formula for the percentage = 
+                  100 - ((actual / target) * 100) - 100)
+
+## Higher better Transform
+The Higher-better transform scheme is available for requirements like when we want to transform the percentage in slabs. For example, if we want our achievements to be calculated like 0-50% = 0%, 50-94% = 50%, and above 95% = 100%, then we can configure the slabs with the given transformation value of percentage to the slab.
+The formula for the percentage = 
+                transform((actual / target) * 100)
+
+## Lower better Transform
+The Lower-better transform scheme is available for requirements like when we want to transform the percentage in slabs but in a lower-better manner. For example, if we want our achievements to be calculated like 0-20% = 100%, 21-49% = 50%, and below 50% = 0%, then we can configure the slabs with the given transformation value of percentage to the slab.
+The formula for the percentage = 
+                  transform(100 - ((actual / target) * 100) - 100))
+
+Important to note that 
+1. The transformed value should be in percentage.
+2. The slabs are calculated from top to bottom with a cut-off configuration.
+
+
+
+----------------------------------------------------------------
+
 ## Outstanding items
 There are few things pending in my list, but those are not needed for DALRRD, so I will cover them gradually.
 ```
