@@ -85,10 +85,11 @@ $ sudo vim /etc/.mysqld_exporter.cnf
 
 # Add correct username and password for user create
 
+```
 [client]
 user=mysqld_exporter
 password=StrongPassword
-
+```
 # Set ownership permissions:
 $ sudo chown root:prometheus /etc/.mysqld_exporter.cnf
 
@@ -101,7 +102,7 @@ Create a new service file:
 sudo vi /etc/systemd/system/mysql_exporter.service
 
 Add the following content
-
+```
 [Unit]
 Description=Prometheus MySQL Exporter
 After=network.target
@@ -133,7 +134,7 @@ ExecStart=/usr/local/bin/mysqld_exporter \
 
 [Install]
 WantedBy=multi-user.target
-
+```
 If your server has a public and private network, you may need to replace 0.0.0.0:9104 with private IP, e.g. 192.168.4.5:9104
 Step 6 – When done, reload systemd and start mysql_exporter service
 
