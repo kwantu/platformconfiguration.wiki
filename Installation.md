@@ -33,6 +33,9 @@ The following checklist of activities manages the installation of the typical ap
 7. [selinux setup issues](https://github.com/kwantu/platformconfiguration/wiki/Installation-selinux-issues)
 <br>
 
+## KwantuControl
+1. [Prometheus](https://github.com/kwantu/platformconfiguration/wiki/Installation-Prometheus)
+
 # Detailed list of applications and how to go about installing them
 ## General utilities on a new server
 
