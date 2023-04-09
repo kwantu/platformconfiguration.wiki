@@ -1,6 +1,6 @@
 [back...](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 
-#Setup new server disks
+# Setup new server disks
 
 https://www.howtoforge.com/linux_lvm
 
