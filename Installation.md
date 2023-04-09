@@ -5,8 +5,8 @@
 Note that a collection if installation items are stored in /home/willem/installation<br>
 
 ## Server basic setups
-1.[Ansible Playbooks](https://github.com/kwantu/platformconfiguration/wiki/Installation-Ansible-playbooks)
-2.[Disks setup and extension](https://github.com/kwantu/platformconfiguration/wiki/Installation-Disks-Setup-Extension)
+1. [Ansible Playbooks](https://github.com/kwantu/platformconfiguration/wiki/Installation-Ansible-playbooks)
+2. [Disks setup and extension](https://github.com/kwantu/platformconfiguration/wiki/Installation-Disks-Setup-Extension)
 
 ## Application Server Installation
 The following checklist of activities manages the installation of the typical application server
