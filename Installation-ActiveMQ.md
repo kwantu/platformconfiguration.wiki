@@ -11,42 +11,52 @@ yum install java-11-openjdk-devel
 sudo update-alternatives --config java
 ```
 
-## activemq
+## activemq installation
 
 ```
 cd /opt
 wget https://archive.apache.org/dist/activemq/5.17.0/apache-activemq-5.17.0-bin.tar.gz
 tar -xvzf apache-activemq-5.17.0-bin.tar.gz 
 mv apache-activemq-5.17.0 apache-activemq
-----
-
-### Create the service
 
 ```
 
+### Create the service file to make activemq as systemctl service
+
 vim /usr/lib/systemd/system/activemq.service
+```
+[Unit]
+
+Description=activemq message queue
+
+After=network.target
+
+[Service]
+
+PIDFile=/opt/apache-activemq-5.17.0/apache-activemq-5.17.0/data/activemq.pid
+
+ExecStart=/opt/apache-activemq-5.17.0/apache-activemq-5.17.0/bin/activemq start
+
+ExecStop=/opt/apache-activemq-5.17.0/apache-activemq-5.17.0/bin/activemq stop
+
+User=root
+
+Group=root
+
+[Install]
+
+WantedBy=multi-user.target
+```
 
 
 
-
-after this make activemq as systemctl service
-
-with name activemq
-
-inside amq/conf folder
+### Inside <activemq>/conf folder setup jetty-realm.properties
 there is a file 
 jetty-realm.properties
- where we have user credentials stored
+where we have user credentials stored
 
-for staging I did
-
-
+```
+# username: password [,rolename ...]
 admin: s0meP@ssword123, admin
 Mq7BS0Sb9CjOwcKBHk: Mq7BS0Sb9Cj0wcKBHk, user
-
-
-let's keep same on prod
-
-
-order is 
-# username: password [,rolename ...]
+```
