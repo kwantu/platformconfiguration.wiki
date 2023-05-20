@@ -21,6 +21,7 @@ The following checklist of activities manages the installation of the typical ap
 9. Scripts in /opt to start things.
 10. [Set up the firewall](https://github.com/kwantu/platformconfiguration/wiki/Installation-Firewalld)
 11. [Adding user for app that does not have login rights as root](https://github.com/kwantu/platformconfiguration/wiki/Installation-add-user-no-root-access)
+12. [ActiveMQ](https://github.com/kwantu/platformconfiguration/wiki/Installation-ActiveMQ)
 
 <br>
 
