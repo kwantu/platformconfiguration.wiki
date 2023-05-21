@@ -20,35 +20,35 @@ tar -xvzf apache-activemq-5.17.0-bin.tar.gz
 mv apache-activemq-5.17.0 apache-activemq
 
 ```
+### Create the user to be used
+
+```
+useradd activemq
+```
 
 ### Create the service file to make activemq as systemctl service
 
 vim /usr/lib/systemd/system/activemq.service
 ```
 [Unit]
-
 Description=activemq message queue
-
 After=network.target
 
 [Service]
 
-PIDFile=/opt/apache-activemq-5.17.0/apache-activemq-5.17.0/data/activemq.pid
+PIDFile=/opt/apache-activemq/data/activemq.pid
+ExecStart=/opt/apache-activemq/bin/activemq start
+ExecStop=/opt/apache-activemq/bin/activemq stop
 
-ExecStart=/opt/apache-activemq-5.17.0/apache-activemq-5.17.0/bin/activemq start
-
-ExecStop=/opt/apache-activemq-5.17.0/apache-activemq-5.17.0/bin/activemq stop
-
-User=root
-
-Group=root
+User=activemq
+Group=activemq
 
 [Install]
 
 WantedBy=multi-user.target
 ```
 
-
+and 
 
 ### Inside <activemq>/conf folder setup jetty-realm.properties
 there is a file 
@@ -57,8 +57,8 @@ where we have user credentials stored
 
 ```
 # username: password [,rolename ...]
-admin: s0meP@ssword123, admin
-Mq7BS0Sb9CjOwcKBHk: Mq7BS0Sb9Cj0wcKBHk, user
+admin: <password>, admin
+activemquser: <password>, user
 ```
 
 ###Configure nginx
@@ -98,7 +98,7 @@ on app server
 "amq": {
         "restURL": "http://localhost:8161/api/message/",
         "username": "admin",
-        "password": "s0meP@ssword123"
+        "password": "<password>"
         
     },
 ```
