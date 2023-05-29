@@ -38,3 +38,28 @@ Note that this can only be done if the month end is completed and in complete st
 ```
 curl http://localhost:8888/exist/restdb/kwantu-resource/_tools/refreshUIFReports.xq?communityId=xxxxxx&seq=n
 ```
+## Fix the benefiary date of birth and gender problems
+
+
+The service to fix DOB and Gender is placed on staging at the following location.
+
+	/db/kwantu-resource/webhookServices/customAPIServices/SEF/fixParticipantGenderAndDOB.xq
+
+
+Point to note:
+
+1. This service will only fix the RSA cases for now.
+2. The output progress of the service can be seen in exist logs by using grep on S001 like below
+```  
+    tail -fn 200 /usr/local/exist/webapp/WEB-INF/logs/exist.log | grep "S001" 
+```    
+3. These logs will print the ID Number of Non-RSA data as well which is not in correct format and needs to be fixed manually.
+
+4. For pagination purpose to avoid any memory leak three parameters are specified
+```
+declare variable $local:startPage := 1;   (: Page to be processed :)
+
+declare variable $local:pageSize := 1000;  (: Page size :)
+
+declare variable $local:autoTravelAllPages := true();   (: If this is true it will scroll through all the pages one by one automatically, otherwise you need to run manually :)
+```
