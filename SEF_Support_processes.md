@@ -38,6 +38,12 @@ Note that this can only be done if the month end is completed and in complete st
 ```
 curl http://localhost:8888/exist/restdb/kwantu-resource/_tools/refreshUIFReports.xq?communityId=xxxxxx&seq=n
 ```
+## Exclude participants from payment
+```
+ curl "http://localhost:8888/exist/rest/db/kwantu-resource/webhookServices/customAPIServices/SEF/excludeParticipantFromPayment.xql?tranchedeailsId=159296&idnumber=9607230771084" >> curl.out
+```
+
+
 ## Fix the benefiary date of birth and gender problems
 
 
