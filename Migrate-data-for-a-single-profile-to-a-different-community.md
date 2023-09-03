@@ -1,3 +1,4 @@
+moved to new wiki
 [back](https://github.com/kwantu/platformconfiguration/wiki/Platform-support-and-maintenance-tools)
 
 # Migrate data for a single profile to a different community
