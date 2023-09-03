@@ -1,3 +1,4 @@
+moved to the new wiki
 # Generate the node results for the performance app
 ``` 
 https://staging.kwantu.net/apicall/calculateNodeResults
