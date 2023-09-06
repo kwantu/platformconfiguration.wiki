@@ -10,19 +10,7 @@
 
 For pie chart the following config is needed:
 
-Widget - Select Elastic KPI
-SDO - Select the SDO on which the KPI will operate
-Field - Enter the element ID for the field on which the KPI will operate.
 
-- Use meta._id for document ID
-- Enter two fields with comma separation for a percentage
-
-Function - Select count, count distinct or sum
-Prefix and Suffix - text entered here will appear before or after the KPI value
-JS function - select if you wish to calculate a percentage.  See note above on the Field
-Filters - Select the matching fields that relate to the filters
-Run across communities - used in hub communities.  Will aggregate the KPI across all nodes
-Decimal - select how many decimal places are shown
 
 ——
 
