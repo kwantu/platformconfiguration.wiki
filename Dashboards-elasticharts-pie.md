@@ -27,6 +27,37 @@ Label: Select the field used for the label
 Function: Select the function used to calculate the size of the slices
 Chart library : Select which type of chart will be used
 
+The following element IDs can be used from the wrapper data:
+
+    
+            "_seq" : "1",
+            "_subprofileId" : "",
+            "_workflowDueDate" : "",
+            "_workflowStepAssigneeName" : "",
+            "_rev" : "",
+            "_communityId" : 
+            "_profileId" : 
+            "_workflowStepId" : "completion",
+            "_created" : "",
+            "_applicationId" : 
+            "_workflowValidDate" : "",
+            "_context" : "approved",
+            "_workflowStatus" : "Complete",
+            "_status" : "Updated",
+            "_workflowStepAssignmentDateTime" : "",
+            "_workflowStepAssigneeId" : "",
+            "_workflowStepComment" : "",
+            "_workflowStepName" : "Approved",
+            "_rowId" : 
+            "_spuuid" : "",
+            "_title" :
+            "_workflowUUID" : "",
+            "_id" : 
+            "_workflowStepTransitionDateTime" : "",
+            "_workflowStepTransitionId" : "",
+            _setId
+          
+
 
 ### Rendered Pie chart
 
