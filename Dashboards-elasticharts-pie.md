@@ -16,9 +16,17 @@ For pie chart the following config is needed:
 
 Pie chart
 
-Group by taxonomy code
-Count
-Field = same as taxonomy
+Node ID: Auto generated
+Box title : Enter display title
+Widget: Select 'Elastic Chart'
+SDO: Select SDO on which the chart will be based
+Chart type : Select 'Pie'
+Group by: If taxonomy select the code here.  Otherwise put element ID
+Field: Select which field will be used to calculate the size of the slices
+Label: Select the field used for the label
+Function: Select the function used to calculate the size of the slices
+Chart library : Select which type of chart will be used
+
 
 ### Rendered Pie chart
 
