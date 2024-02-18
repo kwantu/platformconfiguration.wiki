@@ -1,5 +1,7 @@
 [back to installation](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 
+`migrated to new wiki`
+
 #Couchdb Cluster Configuration
 
 ## Install and firewall
