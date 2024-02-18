@@ -1,5 +1,7 @@
 [back to installations page ...](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 
+`migrated to the new wiki`
+
 ## Enable the JWT
 Add this line to chttpd in local.ini
 ```
