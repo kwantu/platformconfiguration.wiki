@@ -1,4 +1,7 @@
 [back to Ansible](https://github.com/kwantu/platformconfiguration/wiki/Installation-Ansible-playbooks)
+
+`migrated to new wiki`
+
 # Firewalld installation and use
 ## Start Firewalld
 ```bash
