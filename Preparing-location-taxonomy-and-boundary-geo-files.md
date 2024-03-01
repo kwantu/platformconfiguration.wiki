@@ -83,7 +83,7 @@ The structure for the file is given below
 ```
 
 In the above geo file, the naming convention maps this to a particular location... the name of the geo file is 
-```<LOCATION_CODE_AS_IN_TAXONOMY>:geo"
+```<LOCATION_CODE_AS_IN_TAXONOMY>:geo"```
 
 The geo file represents boundary in standard GeoJson format
 You can find more details about GeoJson here 
