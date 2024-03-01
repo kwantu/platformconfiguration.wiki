@@ -42,7 +42,7 @@ For the first level of taxonomy structure is
 
 For the second level onwards structure of the file remains same however to establish the mapping we use naming convenstion as 
 
-**<taxonomy_name><underscore><version><underscore><parent_taxonomy_name><underscore><parent_version><underscore><code of parent for which this branch shows children>**
+```<taxonomy_name>_<version>_<parent_taxonomy_name>_<parent_version>_<code of parent for which this branch shows children>```
 
 For example: ```level01_1_level00_1_AF```
 Here level01 is the name of taxonomy which will list provinces and 1 is the version, followed by level00 as parent taxonomy fillowed by its version, and finally "AF" as the code of Afghanistan, so that **level01_1_level00_1_AF** will list provinces in Afghanistan... similarly ```level01_1_level00_1_ZA``` will list provinces in South Africa and so on...
