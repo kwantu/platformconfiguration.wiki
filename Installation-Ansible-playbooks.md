@@ -1,3 +1,5 @@
+https://wiki.kwantu.me/en/Installation/Installation-Ansible-playbooks
+
 [back](https://github.com/kwantu/platformconfiguration/wiki/Installation)
 # Using Ansible to configure new servers and update existing ones
 
