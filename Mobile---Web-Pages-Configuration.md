@@ -88,3 +88,6 @@ Once an item from Application Selector is clicked or user is automatically navig
 ```
 
 templateAray holds all the items or called components that are rendered on page. This application landing page also holds the images that will be displayed on the clickable Cards and actions that will come up as floating buttons for some user interaction buttons.
+
+
+
