@@ -497,3 +497,63 @@ card has two styles,  square boxes and list style
 }
 ```
 
+### process-view
+
+```
+{
+    "x": 0,
+    "y": 0,
+    "width": 12,
+    "height": 2,
+    "id": "node75099",
+    "customDataObject": {
+        "widget": "process-view",
+        "config": {
+            "edit": {
+                "targetPageUUID": "dashboard:GRM:3:Survey_Process:layout"
+            },
+            "delete": {
+                "targetPageUUID": ""
+            },
+            "process": {
+                "processTitle": {
+                    "setId": "pmisSocialAudit",
+                    "field": "name",
+                    "default": "New Survey"
+                },
+                "processDescription": {
+                    "description": "",
+                    "setId": "pmisSocialAudit",
+                    "field": "other",
+                    "label": "Other: "
+                }
+            }
+        }
+    }
+}
+```
+
+### task-dashboard
+
+```
+
+{
+    "x": 0,
+    "y": 0,
+    "width": 12,
+    "height": 2,
+    "id": "node65458",
+    "customDataObject": {
+        "widget": "task-dashboard",
+        "title": "Jobs",
+        "config": {
+            "TaskDashboard": {
+                "scope": "profile"
+            }
+        }
+    }
+}
+
+```
+
+
