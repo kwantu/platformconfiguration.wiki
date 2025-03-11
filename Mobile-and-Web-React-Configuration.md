@@ -62,6 +62,76 @@ There are initially few widgets implemented
 
 - **dataList**
   - profileListing
+
+```
+{
+    "profileListing": {
+        "nullMessage": "",
+        "searchAvailable": true,
+        "titleField": "projectName", -- specifies the title displayed on the list must be from data model
+        "includeImageOnTop": true, -- if specified will look for "imageField" to render on top and will not be rendered on the field list
+        "displayStyledField": { -- field that will be displayed as styled from data model
+            "label": "Status",
+            "field": "projectStatus"
+        },
+        "descField": "projectType", -- field that will be displayed as description
+        "makeAsFavourite": true, -- if true mark favourite will appear
+        "showStatus": false, -- if true will show workflow status
+        "listStyle": "cardList", -- normalList/cardList
+        "uiView": "react", -- uiView to render in case of cardList
+        "filter1": {
+            "defaultField": "",
+            "filters": [
+                {
+                    "filterField": "description",
+                    "filterLabel": "Description"
+                },
+                {
+                    "filterField": "projectSector.code",
+                    "filterLabel": "Sector"
+                }
+            ]
+        },
+        "pagination": true,
+        "presetFilter1": [
+            {
+                "label": "Rehab & wells",
+                "filter": {
+                    "values": [
+                        {
+                            "value": "1"
+                        },
+                        {
+                            "value": "3"
+                        }
+                    ],
+                    "field": "projectType.code"
+                }
+            },
+            {
+                "label": "Construction",
+                "filter": {
+                    "values": [
+                        {
+                            "value": "2"
+                        }
+                    ],
+                    "field": "projectType.code"
+                }
+            }
+        ],
+        "profileStatus": false,
+        "targetPageUUID": "dashboard:GRM:3:Projects_Object:layout", -- next page once clicked
+        "setId": "publicPMISDetails:1", -- setId to render
+        "sort": { -- sort options
+            "order": "",
+            "field": "number<number>"
+        },
+        "imageField": "photosRepeat.photodef.photoData.photos" -- any image field or field from repeat
+    }
+}
+
+```
   - subprofileListing
   - newInstanceListing
   - contentRole
