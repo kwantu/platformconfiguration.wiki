@@ -53,7 +53,10 @@ There is standard structure of these files.
   ]
 }
 ```
+Sample files mall in one.
+[documents_backup.json](https://github.com/user-attachments/files/19179549/documents_backup.json)
 
+ 
 The templateArray stores all the components of a page. These components are independent, renderable units arranged in a top-to-bottom layout. The templateArray follows an array structure.
 
 Multiple component types are supported within templateArray, and each component is identified by its "widget" property. Additionally, some components may have subtypes.
@@ -559,6 +562,8 @@ card has two styles,  square boxes and list style
 }
 
 ```
+
+Task configurations 
 
 ***
 
