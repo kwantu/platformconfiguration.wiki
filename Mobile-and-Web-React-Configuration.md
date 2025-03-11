@@ -1,4 +1,4 @@
-User management on the mobile application is managed centrally from BetterData. One user logs in to the mobile application it looks for all the communities where user has access to community and has accessControl property set to user’s role inside applicationConfiguration.
+User management in the mobile application is centrally handled by BetterData. When a user logs into the mobile application, it retrieves all the communities the user has access to. It then checks whether the accessControl property in the applicationConfiguration matches the user’s role or "*" for any role.
 
 <img width="269" alt="image" src="https://github.com/user-attachments/assets/aa28b323-7c43-42ae-9c8d-9516b2238725" />
 
@@ -29,7 +29,7 @@ There is standard structure of these files.
   "displayTitle": "Schools Application",
   "filterCount": "",
   "title": "BEEI",
-  "type": "dashboard",
+  "type": "page",
   "adoptions": [],
   "templateArray": [
     {
@@ -54,9 +54,9 @@ There is standard structure of these files.
 }
 ```
 
-tempateArray holds all the components of the page. components are independent renderable units rendered on page from top to bottom layout. tempateArray is an array structure.
+The templateArray stores all the components of a page. These components are independent, renderable units arranged in a top-to-bottom layout. The templateArray follows an array structure.
 
-There are multiple supported components under templateArray and each component are identified by its "widget" property. There could be subtypes as well.
+Multiple component types are supported within templateArray, and each component is identified by its "widget" property. Additionally, some components may have subtypes.
 
 There are initially few widgets implemented 
 
