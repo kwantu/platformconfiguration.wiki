@@ -556,4 +556,43 @@ card has two styles,  square boxes and list style
 
 ```
 
+### global-search
+
+```
+{
+    "x": 0,
+    "y": 0,
+    "width": 12,
+    "height": 2,
+    "id": "node61252",
+    "customDataObject": {
+        "widget": "global-search",
+        "title": "Search",
+        "config": {
+            "newinstanceList": {
+                "setId": "",
+                "targetPageUUID": "",
+                "nullMessage": "",
+                "label": "",
+                "uiView": "grid",
+                "showAdd": false,
+                "showWorkflowStatus": false,
+                "spListShowAll": false,
+                "spListStatusFilter": "",
+                "spListAsignee": false
+            },
+            "workflowStatus": {
+                "processes": [],
+                "wfCanEdit": "",
+                "wfStatus": "",
+                "vegaHeight": 250,
+                "vegaWidth": 400
+            },
+            "mysqlGrid": {
+                "query": ""
+            }
+        }
+    }
+}
+```
 
