@@ -497,6 +497,8 @@ card has two styles,  square boxes and list style
 }
 ```
 
+***
+
 ### process-view
 
 ```
@@ -533,6 +535,8 @@ card has two styles,  square boxes and list style
 }
 ```
 
+***
+
 ### task-dashboard
 
 ```
@@ -555,6 +559,9 @@ card has two styles,  square boxes and list style
 }
 
 ```
+
+***
+
 
 ### global-search
 
