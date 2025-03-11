@@ -1,5 +1,13 @@
 All the task configurations
 
+In task there are two out of three types of tasks are implemented
+* open - Opens the existing process created by some server actions on workflow movement of any step
+* instantiate - prepares a UI with a button that can instantiate a new sequence or new instance workflow. If it is new instance instantiate like in case of "Record Engagement Meeting" it presents with a button to create a new workflow and another link to open the created instances in a list view. If it is instantiate with "type": "newSequence" means it will create the workflow if not created else will open for editing if not complete else create new sequence if current sequence is complete.
+
+Monitoring a step - 
+* A workflow is either monitored or unmonitored. Unmonitored means will act normal as per the workflow rules. If one step is captured workflow will move to next step if default transition is true and will assign to user as workflow rules say. It follows workflow Statuses.
+* If it is a monitored workflow means that task is responsible to capture that sepcic step only and will be back to task page. Monitored workflow has its own special statuses "Underway" and "Complete" . If monitored step is passed it marks that task as Complete else Underway.
+
 
 
 # BEEI - Task Type Technical Documentation
