@@ -563,7 +563,7 @@ card has two styles,  square boxes and list style
 
 ```
 
-Task configurations 
+[Task configurations](https://github.com/kwantu/platformconfiguration/wiki/React-Task-Configurations)
 
 ***
 
