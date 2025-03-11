@@ -227,3 +227,147 @@ There are initially few widgets implemented
 }
 ```
 <img width="320" alt="image" src="https://github.com/user-attachments/assets/3d6c107e-7367-4a58-86e7-4fc9b41c7419" />
+
+
+### dataList - newInstanceListing
+
+```
+{
+    "width": 12,
+    "height": 2,
+    "x": 0,
+    "y": 0,
+    "customDataObject": {
+        "config": {
+            "newInstanceListing": {
+                "nullMessage": "",
+                "searchAvailable": true,
+                "titleField": "title",
+                "includeImageOnTop": false,
+                "descField": "description",
+                "makeAsFavourite": true,
+                "subProcessId": "spCase",
+                "processId": "Case",
+                "showStatus": false,
+                "listStyle": "cardList",
+                "filter": {
+                    "defaultField": "",
+                    "filters": []
+                },
+                "uiView": "grid",
+                "pagination": true,
+                "targetPageUUID": "dashboard:GRM:3:Grievances_Object:layout",
+                "setId": "grievance:1",
+                "sort": {
+                    "order": "",
+                    "field": ""
+                },
+                "imageField": "evidence"
+            }
+        },
+        "widget": "dataList",
+        "title": "Farms"
+    },
+    "id": "node97891"
+}
+
+```
+
+### dataList - contentRole
+
+```
+
+{
+    "width": 12,
+    "height": 2,
+    "x": 0,
+    "y": 0,
+    "customDataObject": {
+        "config": {
+            "contentRole": {
+                "filter": "#APPLICATION_ID",
+                "type": "subprofile",
+                "targetPageUUID": "dashboard:BEEI:1:Schools_Details:layout"
+            }
+        },
+        "widget": "dataList",
+        "title": "User data"
+    },
+    "id": "node97892"
+}
+
+<img width="323" alt="image" src="https://github.com/user-attachments/assets/c5d2875d-faf2-4277-8e98-5ee7f14bb263" />
+
+
+```
+
+
+### dataList - favourites
+
+```
+{
+    "width": 12,
+    "height": 2,
+    "x": 0,
+    "y": 0,
+    "customDataObject": {
+        "config": {
+            "favourites": {
+                "config": [
+                    {
+                        "type": "profile",
+                        "targetPageUUID": "dashboard:GRM:3:Projects_Object:layout"
+                    },
+                    {
+                        "type": "subprofile",
+                        "targetPageUUID": "",
+                        "category": "aaa"
+                    }
+                ]
+            }
+        },
+        "widget": "dataList",
+        "title": "Favourites"
+    },
+    "id": "node97891"
+}
+
+```
+
+### dataList - participants
+
+```
+
+{
+    "x": 0,
+    "y": 0,
+    "width": 12,
+    "height": 2,
+    "id": "node65458",
+    "customDataObject": {
+        "widget": "dataList",
+        "title": "Growbeds",
+        "config": {
+            "participants": {
+                "uiView": "card",
+                "searchAvailable": false,
+                "listStyle": "cardList",
+                "includeImageOnTop": false,
+                "imageField": "",
+                "targetPageUUID": "dashboard:BEEI:1:Participants_Profile:layout",
+                "sort": {
+                    "field": "",
+                    "order": ""
+                },
+                "makeAsFavourite": true,
+                "pagination": true,
+                "setId": "ufGrowBed:1",
+                "category": "",
+                "nullMessage": "No assistance added to this school."
+            }
+        }
+    }
+}
+
+```
+
