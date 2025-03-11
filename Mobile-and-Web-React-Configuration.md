@@ -75,6 +75,8 @@ There are initially few widgets implemented
 - **global-search**
 
 
+***
+
 ### dataList - profileListing
 
 ```
@@ -370,4 +372,55 @@ There are initially few widgets implemented
 }
 
 ```
+
+***
+
+### card
+
+card has two styles,  square boxes and list style
+
+```
+{
+    "x": 0,
+    "y": 0,
+    "width": 3,
+    "height": 2,
+    "id": "node49831",
+    "customDataObject": {
+        "widget": "card",
+        "title": "BankDetails",
+        "config": {
+            "list": {
+                "targetPageUUID": "dashboard:BEEI:1:Contracts_Object:layout",
+                "icon": "analysis.png",
+                "type": "fullWidth",
+                "title": "Participant contract details",
+                "description": "View and update participant contract details to complete the process."
+            }
+        }
+    }
+}
+
+{
+    "x": 0,
+    "y": 0,
+    "width": 3,
+    "height": 2,
+    "id": "node49831",
+    "customDataObject": {
+        "widget": "card",
+        "title": "Farm setup",
+        "config": {
+            "card": {
+                "targetPageUUID": "dashboard:UF:1:Farm_Setup:layout",
+                "icon": "analysis.png",
+                "title": "Farm setup"
+            }
+        }
+    }
+},
+
+```
+
+
 
