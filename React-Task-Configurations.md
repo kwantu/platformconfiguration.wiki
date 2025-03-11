@@ -89,7 +89,6 @@ This document provides a technical breakdown of different `taskList.taskType` co
 ```
 ---
 
-
 [td-5b8aa9fd-709c-4d20-b48a-c65c3135d932-1-stage1.json](https://github.com/user-attachments/files/19180341/td-5b8aa9fd-709c-4d20-b48a-c65c3135d932-1-stage1.json)
 
 [td-5b8aa9fd-709c-4d20-b48a-c65c3135d932-1-stage2.json](https://github.com/user-attachments/files/19180342/td-5b8aa9fd-709c-4d20-b48a-c65c3135d932-1-stage2.json)
@@ -240,8 +239,6 @@ This document provides a technical breakdown of different `taskList.taskType` co
 
 
 ---
-
-This pattern continues for all subsequent stages, formatted in markdown syntax with appropriate headers, bold highlights, and JSON code blocks for clarity.
 
 ## **Usage**
 This documentation can be used for reference when implementing new task types or modifying existing workflows in the project.
