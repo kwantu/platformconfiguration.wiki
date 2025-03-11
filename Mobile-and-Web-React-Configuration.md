@@ -9,10 +9,9 @@ Kwantu Mobile application lists all the applications on a page called Applicatio
 <img width="321" alt="image" src="https://github.com/user-attachments/assets/b343d39e-3331-4cc0-a7f7-162f24df9a21" />
 
 Once you click on the application item in the list it opens a specific page defined under applicationConfiguration layoutV2 property.
+"layoutV2": "dashboard:BEEI:1:landing:layout"
 
- "layoutV2": "dashboard:BEEI:1:landing:layout",
 <img width="439" alt="image" src="https://github.com/user-attachments/assets/dc134e4e-0a01-4377-8ef9-96f3f20fd8b2" />
-
 
 There is standard structure of these files.
 
@@ -54,3 +53,24 @@ There is standard structure of these files.
   ]
 }
 ```
+
+tempateArray holds all the components of the page. components are independent renderable units rendered on page from top to bottom layout. tempateArray is an array structure.
+
+There are multiple supported components under templateArray and each component are identified by its "widget" property. There could be subtypes as well.
+
+There are initially few widgets implemented 
+
+- **dataList**
+  - profileListing
+  - subprofileListing
+  - newInstanceListing
+  - contentRole
+  - favourites
+  - participants
+
+- **card**
+- **kul-react-sdo**
+- **process-view**
+- **task-dashboard**
+- **global-search**
+
