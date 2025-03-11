@@ -62,6 +62,20 @@ There are initially few widgets implemented
 
 - **dataList**
   - profileListing
+  - subprofileListing
+  - newInstanceListing
+  - contentRole
+  - favourites
+  - participants
+
+- **card**
+- **kul-react-sdo**
+- **process-view**
+- **task-dashboard**
+- **global-search**
+
+
+### dataList - profileListing
 
 ```
 {
@@ -143,17 +157,73 @@ There are initially few widgets implemented
     },
     "id": "node97891"
 }
+```
+
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/cf994f73-b9bf-4178-b106-eae718dad66f" />
+
+
+### dataList - subprofileListing
 
 ```
-  - subprofileListing
-  - newInstanceListing
-  - contentRole
-  - favourites
-  - participants
-
-- **card**
-- **kul-react-sdo**
-- **process-view**
-- **task-dashboard**
-- **global-search**
-
+{
+    "x": 0,
+    "y": 0,
+    "width": 12,
+    "height": 2,
+    "id": "node65458",
+    "customDataObject": {
+        "widget": "dataList",
+        "title": "Growbeds",
+        "config": {
+            "subprofileListing": {
+                "uiView": "card",
+                "searchAvailable": true,
+                "listStyle": "cardList",
+                "includeImageOnTop": false,
+                "imageField": "",
+                "targetPageUUID": "dashboard:UF:2:GB_Object:layout",
+                "filter1": {
+                    "defaultField": "",
+                    "filters": [
+                        {
+                            "filterLabel": "Name",
+                            "filterField": "name"
+                        },
+                        {
+                            "filterLabel": "Address",
+                            "filterField": "address"
+                        }
+                    ]
+                },
+                "presetTabs1": [
+                    {
+                        "label": "Spinach",
+                        "field": "currentCrop",
+                        "values": [
+                            "Spinach_Swiss Chard",
+                            "a"
+                        ]
+                    },
+                    {
+                        "label": "Red cabbage",
+                        "field": "currentCrop",
+                        "values": [
+                            "Red cabbage(Red cabbage)"
+                        ]
+                    }
+                ],
+                "sort": {
+                    "field": "number<number>",
+                    "order": ""
+                },
+                "makeAsFavourite": true,
+                "pagination": true,
+                "setId": "ufGrowBed:1",
+                "category": "ufGrowBed:1",
+                "nullMessage": ""
+            }
+        }
+    }
+}
+```
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/3d6c107e-7367-4a58-86e7-4fc9b41c7419" />
