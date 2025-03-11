@@ -455,5 +455,45 @@ card has two styles,  square boxes and list style
     },
     "id": "node75097"
 }
+
+{
+    "width": 12,
+    "height": 2,
+    "x": 0,
+    "y": 0,
+    "customDataObject": {
+        "config": {
+            "sdo": {
+                "canCreateProcess": true,
+                "process": {
+                    "type": "newSequence",
+                    "targetPageUUID": "dashboard:BEEI:1:Assistants_Process:layout",
+                    "processId": "SchoolCandidateSelection",
+                    "processLabel": "Select the assistants that will work at this school",
+                    "processDescription": "Process not available. Create assistance process here.",
+                    "button": {
+                        "i18n": {
+                            "en": "Capture assistance"
+                        }
+                    }
+                },
+                "includeImageOnTop": false,
+                "contextFilter": "",
+                "acrossCommunity": false,
+                "showStatus": false,
+                "workflowStatus": "Yes",
+                "objectTitle": "Assistants Details",
+                "uiView": "MReview",
+                "canEdit": true,
+                "targetPageUUID": "dashboard:BEEI:1:Assistants_Process:layout",
+                "setId": "taCandidateSelection:1",
+                "imageField": ""
+            }
+        },
+        "widget": "kul-react-sdo",
+        "title": "School"
+    },
+    "id": "node75097"
+}
 ```
 
