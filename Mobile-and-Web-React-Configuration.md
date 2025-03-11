@@ -428,5 +428,32 @@ card has two styles,  square boxes and list style
 ### kul-react-sdo
 
 
-
+```
+{
+    "width": 12,
+    "height": 2,
+    "x": 0,
+    "y": 0,
+    "customDataObject": {
+        "config": {
+            "sdo": {
+                "includeImageOnTop": false,
+                "contextFilter": "",
+                "acrossCommunity": false,
+                "showStatus": false,
+                "workflowStatus": "Yes",
+                "objectTitle": "School",
+                "uiView": "reactView",
+                "canEdit": "Yes",
+                "targetPageUUID": "dashboard:BEEI:1:School_Process:layout",
+                "setId": "taSchool:1",
+                "imageField": ""
+            }
+        },
+        "widget": "kul-react-sdo",
+        "title": "School"
+    },
+    "id": "node75097"
+}
+```
 
