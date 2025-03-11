@@ -291,7 +291,7 @@ There are initially few widgets implemented
         "config": {
             "contentRole": {
                 "filter": "#APPLICATION_ID",
-                "type": "subprofile",
+                "type": "subprofile", -- profile/subprofile
                 "targetPageUUID": "dashboard:BEEI:1:Schools_Details:layout"
             }
         },
