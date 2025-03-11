@@ -1,10 +1,13 @@
-User management in the mobile application is centrally handled by BetterData. When a user logs into the mobile application, it retrieves all the communities the user has access to. It then checks whether the accessControl property in the applicationConfiguration matches the user’s role or "*" for any role.
-
-<img width="269" alt="image" src="https://github.com/user-attachments/assets/aa28b323-7c43-42ae-9c8d-9516b2238725" />
+## Overview
 
 
+User management in the mobile application is centrally handled by BetterData. Upon logging in, the application retrieves all communities the user has access to and verifies if the accessControl property in the applicationConfiguration matches the user’s role or is set to "*" (indicating any role).
+
+
+### Application Selector Page
 Kwantu Mobile application lists all the applications on a page called ApplicationSelector page.
 
+<img width="269" alt="image" src="https://github.com/user-attachments/assets/aa28b323-7c43-42ae-9c8d-9516b2238725" />
 
 <img width="321" alt="image" src="https://github.com/user-attachments/assets/b343d39e-3331-4cc0-a7f7-162f24df9a21" />
 
@@ -14,7 +17,6 @@ Once you click on the application item in the list it opens a specific page defi
 <img width="439" alt="image" src="https://github.com/user-attachments/assets/dc134e4e-0a01-4377-8ef9-96f3f20fd8b2" />
 
 There is standard structure of these files.
-
 
 ```
 {
