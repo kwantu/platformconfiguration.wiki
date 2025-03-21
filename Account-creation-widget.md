@@ -11,7 +11,7 @@ The following parameters are defined during configuration:
 * The SMS welcome message sent to users signing up with a mobile number
 * Error messages
 
-# 1. User Information Requirements
+# User Information Requirements
 
 ## Required fields:
 
@@ -35,7 +35,7 @@ The form must validate if the email or mobile number entered is already associat
 * Google OAuth integration
 * Other third-party authentication services (Apple, Microsoft, etc.)
 
-# 2. Email/Mobile Verification Process
+# Email/Mobile Verification Process
 
 **Email Verification**
 
@@ -74,7 +74,7 @@ The form must validate if the email or mobile number entered is already associat
 * Expired/invalid code: Allow up to 3 attempts before enforcing cooldown period
 * Resend option: Available after 30 seconds, limited to 3 resends per day
 
-# 3. Password Reset Process
+# Password Reset Process
 
 (i) User initiates reset:
 
@@ -99,7 +99,7 @@ The form must validate if the email or mobile number entered is already associat
 * Notification to primary contact method upon successful reset
 * Automatic account lockout after 5 successive failed attempts
 
-# 4. Account Status Attributes
+# Account Status Attributes
 
 (i) Primary Status Flags
 
@@ -125,7 +125,7 @@ The form must validate if the email or mobile number entered is already associat
 * privacyPolicyAcceptedVersion: STRING
 * termsAcceptanceTimestamp: DATETIME
 
-# 5. Technical Implementation Notes
+# Technical Implementation Notes
 
 (i) Data Storage
 
