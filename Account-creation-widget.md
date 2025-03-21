@@ -32,72 +32,72 @@ The form must validate if the email or mobile number entered is already associat
 
 # Alternative Sign-Up Methods
 
-Google OAuth integration
-Other third-party authentication services (Apple, Microsoft, etc.)
+* Google OAuth integration
+* Other third-party authentication services (Apple, Microsoft, etc.)
 
 # 2. Email/Mobile Verification Process
 
 **Email Verification**
 
-System sends verification email containing:
+(i) System sends verification email containing:
 
-Unique verification link with time-limited token (24-hour validity)
-Clear subject line indicating purpose
-Branding and security information
+* Unique verification link with time-limited token (24-hour validity)
+* Clear subject line indicating purpose
+* Branding and security information
 
-User clicks verification link:
+(ii) User clicks verification link:
 
-System validates token
-Upon success, marks email as verified
-Redirects to account activation confirmation page
+* System validates token
+* Upon success, marks email as verified
+* Redirects to account activation confirmation page
 
-Error handling:
+(iii) Error handling:
 
-Expired token: Display message with option to request new verification email
-Invalid token: Display security error with support contact
+* Expired token: Display message with option to request new verification email
+* Invalid token: Display security error with support contact
 
 **Mobile Verification**
 
-System sends SMS containing:
+(i) System sends SMS containing:
 
-6-digit verification code (10-minute validity)
-Brief explanation of purpose
+* 6-digit verification code (10-minute validity)
+* Brief explanation of purpose
 
-User enters verification code:
+(ii) User enters verification code:
 
-System validates code
-Upon success, marks mobile number as verified
-Displays account activation confirmation
+* System validates code
+* Upon success, marks mobile number as verified
+* Displays account activation confirmation
 
-Error handling:
+(iii) Error handling:
 
-Expired/invalid code: Allow up to 3 attempts before enforcing cooldown period
-Resend option: Available after 30 seconds, limited to 3 resends per day
+* Expired/invalid code: Allow up to 3 attempts before enforcing cooldown period
+* Resend option: Available after 30 seconds, limited to 3 resends per day
 
 # 3. Password Reset Process
 
-User initiates reset:
+(i) User initiates reset:
 
-Requests via "Forgot Password" link
-Enters email address or mobile number
+* Requests via "Forgot Password" link
+* Enters email address or mobile number
 
-Verification:
+(ii) Verification:
 
-System sends reset link (email) or code (SMS)
-Token/code valid for 1 hour
+* System sends reset link (email) or code (SMS)
+* Token/code valid for 1 hour
 
-Password reset:
+(iii) Password reset:
 
-User creates new password meeting security requirements
-System validates password strength and uniqueness
-Upon success, invalidates all active sessions
-Notifies user of successful password change
+* User creates new password meeting security requirements
+* System validates password strength and uniqueness
+* Upon success, invalidates all active sessions
+* Notifies user of successful password change
 
-Security measures:
+(iv) Security measures:
 
-Rate limiting for reset requests (5 per hour per identifier)
-Notification to primary contact method upon successful reset
-Automatic account lockout after 5 successive failed attempts
+* Rate limiting for reset requests (5 per hour per identifier)
+* Notification to primary contact method upon successful reset
+* Automatic account lockout after 5 successive failed attempts
 
 # 4. Account Status Attributes
 
