@@ -15,16 +15,16 @@ The following parameters are defined during configuration:
 
 ## Required fields:
 
-Email address OR mobile number (primary identifier)
-First name
-Last name
-Password
-Confirmation checkbox for Terms and Conditions and Privacy Policy agreement
+* Email address OR mobile number (primary identifier)
+* First name
+* Last name
+* Password
+* Confirmation checkbox for Terms and Conditions and Privacy Policy agreement
 
 ## Optional fields:
 
-Organisation name
-Position
+* Organisation name
+* Position
 
 **Case where user has account on another hub**
 
