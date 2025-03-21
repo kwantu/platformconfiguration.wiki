@@ -6,6 +6,7 @@ The following parameters are defined during configuration:
 
 * If the widget is active or not
 * Which user role or roles are assigned to users
+* On which community or communities the roles are assigned
 * The HTML welcome message sent to users signing up by email
 * The SMS welcome message sent to users signing up with a mobile number
 * Error messages
