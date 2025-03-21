@@ -8,6 +8,7 @@ The following parameters are defined during configuration:
 * Which user role or roles are assigned to users
 * The HTML welcome message sent to users signing up by email
 * The SMS welcome message sent to users signing up with a mobile number
+* Error messages
 
 # 1. User Information Requirements
 
@@ -23,6 +24,10 @@ Confirmation checkbox for Terms and Conditions and Privacy Policy agreement
 
 Organisation name
 Position
+
+**Case where user has account on another hub**
+
+The form must validate if the email or mobile number entered is already associated with an account on another hub.  If it is then the user should be prompted that they may (i) link their existing account to this hub or (ii) use a different email or mobile number.
 
 # Alternative Sign-Up Methods
 
