@@ -101,49 +101,49 @@ The form must validate if the email or mobile number entered is already associat
 
 # 4. Account Status Attributes
 
-Primary Status Flags
+(i) Primary Status Flags
 
-accountStatus: ENUM ["PENDING", "ACTIVE", "SUSPENDED", "CLOSED"]
-emailVerified: BOOLEAN
-mobileVerified: BOOLEAN
-lastLoginTimestamp: DATETIME
-failedLoginAttempts: INTEGER
-accountLockoutUntil: DATETIME (null if not locked)
+* accountStatus: ENUM ["PENDING", "ACTIVE", "SUSPENDED", "CLOSED"]
+* emailVerified: BOOLEAN
+* mobileVerified: BOOLEAN
+* lastLoginTimestamp: DATETIME
+* failedLoginAttempts: INTEGER
+* accountLockoutUntil: DATETIME (null if not locked)
 
-Security Attributes
+(ii) Security Attributes
 
-passwordLastChanged: DATETIME
-twoFactorEnabled: BOOLEAN
-activeSessionCount: INTEGER
-securityLevel: ENUM ["STANDARD", "ENHANCED", "HIGH"]
+* passwordLastChanged: DATETIME
+* twoFactorEnabled: BOOLEAN
+* activeSessionCount: INTEGER
+* securityLevel: ENUM ["STANDARD", "ENHANCED", "HIGH"]
 
-Activity Tracking
+(iii) Activity Tracking
 
-creationTimestamp: DATETIME
-lastActivityTimestamp: DATETIME
-termsAcceptedVersion: STRING
-privacyPolicyAcceptedVersion: STRING
-termsAcceptanceTimestamp: DATETIME
+* creationTimestamp: DATETIME
+* lastActivityTimestamp: DATETIME
+* termsAcceptedVersion: STRING
+* privacyPolicyAcceptedVersion: STRING
+* termsAcceptanceTimestamp: DATETIME
 
 # 5. Technical Implementation Notes
 
-Data Storage
+(i) Data Storage
 
-User credentials must be stored using industry-standard hashing (Argon2 or bcrypt)
-PII data should be encrypted at rest
-Verification tokens should never be stored in plaintext
+* User credentials must be stored using industry-standard hashing (Argon2 or bcrypt)
+* PII data should be encrypted at rest
+* Verification tokens should never be stored in plaintext
 
-API Endpoints
+(ii) API Endpoints
 
-POST /api/v1/auth/register - Create new account
-POST /api/v1/auth/verify-email - Verify email address
-POST /api/v1/auth/verify-mobile - Verify mobile number
-POST /api/v1/auth/reset-password - Initiate password reset
-POST /api/v1/auth/confirm-reset - Complete password reset
+* POST /api/v1/auth/register - Create new account
+* POST /api/v1/auth/verify-email - Verify email address
+* POST /api/v1/auth/verify-mobile - Verify mobile number
+* POST /api/v1/auth/reset-password - Initiate password reset
+* POST /api/v1/auth/confirm-reset - Complete password reset
 
-Security Requirements
+(iii) Security Requirements
 
-HTTPS required for all endpoints
-CSRF protection for all forms
-Rate limiting on all authentication endpoints
-IP-based anomaly detection for suspicious activities
+* HTTPS required for all endpoints
+* CSRF protection for all forms
+* Rate limiting on all authentication endpoints
+* IP-based anomaly detection for suspicious activities
