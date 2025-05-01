@@ -48,6 +48,8 @@ Your app can reference multiple data objects.  These may be unique to your app o
 
 ## Permissions
 
+See the [permissions page](https://github.com/kwantu/platformconfiguration/wiki/App-permissions)
+
 ## Roles
 
 ## Pages
