@@ -13,7 +13,6 @@ The application server manages the the application the transaction management. I
 | Node.js |To run the application |
 |Nginx | Reverse proxy server |
 |HaProxy |Load balancer|
-|Strapi |CMS manager for the portal|
 
 # Database server (s)
 
