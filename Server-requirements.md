@@ -10,7 +10,7 @@ The application server manages the the application the transaction management. I
 | :-----| :-----|
 | Redis database server for the transaction manager |This is a critical performance tool. If there are load issue, we may need to segment it into a number of severs. |
 | Exist-db 3.0 |This will run some basic server based operations|
-| Node.js |To run the application |
+| Node.js |v18.20.4 To run the application |
 |Nginx | Reverse proxy server |
 |HaProxy |Load balancer|
 
