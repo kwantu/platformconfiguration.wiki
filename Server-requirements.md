@@ -8,20 +8,20 @@ The application server manages the the application the transaction management. I
 
 | Software  | Notes  |
 | :-----| :-----|
-| Redis database server for the transaction manager |This is a critical performance tool. If there are load issue, we may need to segment it into a number of severs. |
-| Exist-db 3.0 |This will run some basic server based operations|
+| Redis-stack server for the transaction manager and the processing queue |This is a critical performance tool.|
+| Apache Artemis | Message queue for secure communications with clients and components |
 | Node.js |v18.20.4 To run the application |
-|Nginx | Reverse proxy server |
-|HaProxy |Load balancer|
+| Nginx | Reverse proxy server |
+| HaProxy | Load balancer|
 
 # Database server (s)
 
-The database servers holds a database per community. This means that we can easily separate different communities onto different servers, or we can cluster the servers and add a load-balancer in front. The optimal scenario will depend on your context.  We recommend three servers running in a cluster with Linux 24GB, 8 cores
+The database servers holds a database per community. This means that we can easily separate different communities onto different servers, or we can cluster the servers and add a load-balancer in front. The optimal scenario will depend on your context.  We recommend three servers running in a cluster with Linux 24GB, 8 cores depending on the loads. This may be extended into multiple clusters, one for main databases and search indexes on SSD drives, one cluster for document management, and multiple clusters for user account buckets
 (Note that the ram levels are related to caching of content, and is a factor of performance requirements.
 
 | Software  | Notes  |
 | :-----| :-----|
-| CouchDB server version 3.3.1 |This is a critical performance tool. If there are load issue, we may need to segment it into a number of severs. |
+| CouchDB server version 3.5.2 | Clustered into at least 3 servers, with multiple clusters for higher load requirements. |
 | Java |For use by the Lucene indexer|
 | Clouseau indexer | |
 
@@ -32,9 +32,9 @@ The report servers holds an elasticsearch database for fast search and dashboard
 
 | Software  | Notes  |
 | :-----| :-----|
-| ElasticSearch version 7x |If the reporting load is too big, this could be clustered |
+| Exist-db 6.2 | Report server and etl processors |
+| ElasticSearch / Opensearch | Drives the dashbaords |
 | Java |For use by the etl and reporting engines|
-| Kibana version 7.x | user interface to the elasticsearch engine|
 # Minimum requirements
 
 The minimum recommended requirements are:
@@ -62,7 +62,7 @@ The Kwantu platform is based on the following stack.
 | JavaScript | [Node.js](https://github.com/nodejs/node) |9.4.0 |[MIT license](https://en.wikipedia.org/wiki/MIT_license) |
 | Jasper reports | [Ireport](https://github.com/Jaspersoft/jasperreports) | 6.3.0 |[GPLv3](http://www.gnu.org/licenses/gpl-3.0.html)|
 | Redis |  | 3.2.12 |[Three clause BSD license](https://redis.io/topics/license)|
-| MySQL Community Edition |  | 6.3.0 |[GPL License]|
+| Mariadb Community Edition |  | 10.6.0 |[GPL License]|
 |  | Oracle Java OpenJDK | 1.8.0_181-b13|[GPLv2](http://openjdk.java.net/legal/gplv2+ce.html)|
 | Apache Lucene |  | 7.6.0|[Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)|
 | Git |  | 1.7.1 ||
